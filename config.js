@@ -11,6 +11,6 @@ window.CTET_CONFIG = {
 
   // Supabase database (optional). When set, students must sign up / log in with email + password. Leave empty to save results only in this browser.
   // Find these in Supabase: Project Settings → API.
-  supabaseUrl: "",        // e.g. "https://abcdxyz.supabase.co"
-  supabaseAnonKey: ""     // the "anon" / "publishable" key (safe to put in a public site)
+  supabaseUrl: "https://whddnlsbdvfbdjqmwzum.supabase.co",        // e.g. "https://abcdxyz.supabase.co"
+  supabaseAnonKey: "sb_publishable_isfUAdWCUgkahPI1-B3wIQ_Q3I1g3bM"     // the "anon" / "publishable" key (safe to put in a public site)
 };
