@@ -2351,6 +2351,1182 @@
     "en": "Extensive reading builds fluency and the reading habit.",
     "hi": "Extensive reading builds fluency and the reading habit."
    }
+  },
+  {
+   "id": "x_en01",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "According to Chomsky, children are born with an inborn ability to acquire language. He called it the:",
+    "hi": "According to Chomsky, children are born with an inborn ability to acquire language. He called it the:"
+   },
+   "options": {
+    "en": [
+     "Language Acquisition Device (LAD)",
+     "scaffold",
+     "Zone of Proximal Development",
+     "affective filter"
+    ],
+    "hi": [
+     "Language Acquisition Device (LAD)",
+     "scaffold",
+     "Zone of Proximal Development",
+     "affective filter"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Chomsky argued every child has an innate LAD that lets them work out the rules of the language they hear.",
+    "hi": "Chomsky argued every child has an innate LAD that lets them work out the rules of the language they hear."
+   }
+  },
+  {
+   "id": "x_en02",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "In Krashen's theory, 'i+1' means input that is:",
+    "hi": "In Krashen's theory, 'i+1' means input that is:"
+   },
+   "options": {
+    "en": [
+     "given only in the mother tongue",
+     "slightly beyond the learner's current level",
+     "far above the learner's level",
+     "exactly at the learner's current level"
+    ],
+    "hi": [
+     "given only in the mother tongue",
+     "slightly beyond the learner's current level",
+     "far above the learner's level",
+     "exactly at the learner's current level"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Comprehensible input just a little above the current level pushes acquisition forward.",
+    "hi": "Comprehensible input just a little above the current level pushes acquisition forward."
+   }
+  },
+  {
+   "id": "x_en03",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "According to Krashen, language 'acquisition' differs from 'learning' because acquisition is:",
+    "hi": "According to Krashen, language 'acquisition' differs from 'learning' because acquisition is:"
+   },
+   "options": {
+    "en": [
+     "subconscious and happens through meaningful communication",
+     "always faster for adults",
+     "based on memorising grammar rules",
+     "possible only inside a classroom"
+    ],
+    "hi": [
+     "subconscious and happens through meaningful communication",
+     "always faster for adults",
+     "based on memorising grammar rules",
+     "possible only inside a classroom"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Acquisition is natural and subconscious; learning is conscious study of rules.",
+    "hi": "Acquisition is natural and subconscious; learning is conscious study of rules."
+   }
+  },
+  {
+   "id": "x_en04",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "A Class 2 child mixes Hindi words while speaking English in class. The teacher should:",
+    "hi": "A Class 2 child mixes Hindi words while speaking English in class. The teacher should:"
+   },
+   "options": {
+    "en": [
+     "ignore the child's answer",
+     "punish the child for not speaking pure English",
+     "ask the child to stay silent until fluent",
+     "accept it and use the home language as a resource to build English"
+    ],
+    "hi": [
+     "ignore the child's answer",
+     "punish the child for not speaking pure English",
+     "ask the child to stay silent until fluent",
+     "accept it and use the home language as a resource to build English"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "NCF 2005 treats multilingualism as a resource; code-mixing is a normal step towards a new language.",
+    "hi": "NCF 2005 treats multilingualism as a resource; code-mixing is a normal step towards a new language."
+   }
+  },
+  {
+   "id": "x_en05",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "The natural order in which children develop language skills is:",
+    "hi": "The natural order in which children develop language skills is:"
+   },
+   "options": {
+    "en": [
+     "Writing, Reading, Listening, Speaking",
+     "Listening, Speaking, Reading, Writing",
+     "Reading, Writing, Listening, Speaking",
+     "Speaking, Listening, Reading, Writing"
+    ],
+    "hi": [
+     "Writing, Reading, Listening, Speaking",
+     "Listening, Speaking, Reading, Writing",
+     "Reading, Writing, Listening, Speaking",
+     "Speaking, Listening, Reading, Writing"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Children listen and speak before they learn to read and write (LSRW).",
+    "hi": "Children listen and speak before they learn to read and write (LSRW)."
+   }
+  },
+  {
+   "id": "x_en06",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Reading a text quickly to get its main idea is called:",
+    "hi": "Reading a text quickly to get its main idea is called:"
+   },
+   "options": {
+    "en": [
+     "intensive reading",
+     "scanning",
+     "skimming",
+     "reading aloud"
+    ],
+    "hi": [
+     "intensive reading",
+     "scanning",
+     "skimming",
+     "reading aloud"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Skimming is for the gist; scanning is for a specific piece of information.",
+    "hi": "Skimming is for the gist; scanning is for a specific piece of information."
+   }
+  },
+  {
+   "id": "x_en07",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Looking through a railway timetable to find the departure time of one train is an example of:",
+    "hi": "Looking through a railway timetable to find the departure time of one train is an example of:"
+   },
+   "options": {
+    "en": [
+     "intensive reading",
+     "skimming",
+     "scanning",
+     "extensive reading"
+    ],
+    "hi": [
+     "intensive reading",
+     "skimming",
+     "scanning",
+     "extensive reading"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Scanning means searching a text for a specific detail.",
+    "hi": "Scanning means searching a text for a specific detail."
+   }
+  },
+  {
+   "id": "x_en08",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "A child can tell that 'cat' and 'hat' differ only in their first sound. This shows:",
+    "hi": "A child can tell that 'cat' and 'hat' differ only in their first sound. This shows:"
+   },
+   "options": {
+    "en": [
+     "vocabulary knowledge",
+     "phonemic awareness",
+     "writing fluency",
+     "reading comprehension"
+    ],
+    "hi": [
+     "vocabulary knowledge",
+     "phonemic awareness",
+     "writing fluency",
+     "reading comprehension"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Phonemic awareness is the ability to hear and work with the individual sounds in words.",
+    "hi": "Phonemic awareness is the ability to hear and work with the individual sounds in words."
+   }
+  },
+  {
+   "id": "x_en09",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "The whole language approach to reading emphasises:",
+    "hi": "The whole language approach to reading emphasises:"
+   },
+   "options": {
+    "en": [
+     "drilling letters in isolation",
+     "memorising spelling lists",
+     "learning grammar rules first",
+     "reading meaningful, whole texts in context"
+    ],
+    "hi": [
+     "drilling letters in isolation",
+     "memorising spelling lists",
+     "learning grammar rules first",
+     "reading meaningful, whole texts in context"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "It treats reading as making meaning from real texts, not as decoding parts in isolation.",
+    "hi": "It treats reading as making meaning from real texts, not as decoding parts in isolation."
+   }
+  },
+  {
+   "id": "x_en10",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Before reading a story, the teacher asks children to guess what will happen by looking at the title and the picture. This is a:",
+    "hi": "Before reading a story, the teacher asks children to guess what will happen by looking at the title and the picture. This is a:"
+   },
+   "options": {
+    "en": [
+     "pre-reading activity",
+     "post-reading activity",
+     "writing activity",
+     "summative assessment"
+    ],
+    "hi": [
+     "pre-reading activity",
+     "post-reading activity",
+     "writing activity",
+     "summative assessment"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Prediction before reading activates prior knowledge and builds interest.",
+    "hi": "Prediction before reading activates prior knowledge and builds interest."
+   }
+  },
+  {
+   "id": "x_en11",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Children in Class 1 'pretend read' a familiar picture book by retelling it from the pictures. The teacher should see this as:",
+    "hi": "Children in Class 1 'pretend read' a familiar picture book by retelling it from the pictures. The teacher should see this as:"
+   },
+   "options": {
+    "en": [
+     "a waste of class time",
+     "an important stage of emergent literacy",
+     "a sign of a reading disability",
+     "cheating"
+    ],
+    "hi": [
+     "a waste of class time",
+     "an important stage of emergent literacy",
+     "a sign of a reading disability",
+     "cheating"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Pretend reading shows children understand that books carry stories and meaning.",
+    "hi": "Pretend reading shows children understand that books carry stories and meaning."
+   }
+  },
+  {
+   "id": "x_en12",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "At the primary level, grammar is best taught:",
+    "hi": "At the primary level, grammar is best taught:"
+   },
+   "options": {
+    "en": [
+     "by giving the rules first and examples later",
+     "by memorising definitions",
+     "through translation into the mother tongue",
+     "in context, through meaningful use of language"
+    ],
+    "hi": [
+     "by giving the rules first and examples later",
+     "by memorising definitions",
+     "through translation into the mother tongue",
+     "in context, through meaningful use of language"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Children pick up grammar best when they meet it in real use.",
+    "hi": "Children pick up grammar best when they meet it in real use."
+   }
+  },
+  {
+   "id": "x_en13",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "In the Direct Method of teaching English, the teacher:",
+    "hi": "In the Direct Method of teaching English, the teacher:"
+   },
+   "options": {
+    "en": [
+     "translates every sentence into the mother tongue",
+     "teaches through English itself, without translation",
+     "focuses mainly on grammar rules",
+     "uses only written exercises"
+    ],
+    "hi": [
+     "translates every sentence into the mother tongue",
+     "teaches through English itself, without translation",
+     "focuses mainly on grammar rules",
+     "uses only written exercises"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The Direct Method links words straight to meaning using objects, pictures and actions.",
+    "hi": "The Direct Method links words straight to meaning using objects, pictures and actions."
+   }
+  },
+  {
+   "id": "x_en14",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Total Physical Response (TPR), developed by James Asher, teaches language by linking it to:",
+    "hi": "Total Physical Response (TPR), developed by James Asher, teaches language by linking it to:"
+   },
+   "options": {
+    "en": [
+     "physical actions done in response to commands",
+     "written tests",
+     "translation exercises",
+     "grammar drills"
+    ],
+    "hi": [
+     "physical actions done in response to commands",
+     "written tests",
+     "translation exercises",
+     "grammar drills"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "In TPR children respond with their bodies, e.g. 'Stand up', 'Touch your nose'.",
+    "hi": "In TPR children respond with their bodies, e.g. 'Stand up', 'Touch your nose'."
+   }
+  },
+  {
+   "id": "x_en15",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "The process approach to writing focuses on:",
+    "hi": "The process approach to writing focuses on:"
+   },
+   "options": {
+    "en": [
+     "dictation",
+     "only the final written product",
+     "copying from the blackboard",
+     "brainstorming, drafting, revising and editing"
+    ],
+    "hi": [
+     "dictation",
+     "only the final written product",
+     "copying from the blackboard",
+     "brainstorming, drafting, revising and editing"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "It values the stages of writing, not just the final answer.",
+    "hi": "It values the stages of writing, not just the final answer."
+   }
+  },
+  {
+   "id": "x_en16",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "A portfolio in the English class is mainly used to:",
+    "hi": "A portfolio in the English class is mainly used to:"
+   },
+   "options": {
+    "en": [
+     "conduct a one-time final test",
+     "rank children in the class",
+     "track a child's progress over time through samples of work",
+     "replace all teaching"
+    ],
+    "hi": [
+     "conduct a one-time final test",
+     "rank children in the class",
+     "track a child's progress over time through samples of work",
+     "replace all teaching"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Portfolios support continuous assessment by collecting work over time.",
+    "hi": "Portfolios support continuous assessment by collecting work over time."
+   }
+  },
+  {
+   "id": "x_en17",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Role play in the English class mainly helps children to:",
+    "hi": "Role play in the English class mainly helps children to:"
+   },
+   "options": {
+    "en": [
+     "read silently",
+     "memorise spellings",
+     "improve handwriting",
+     "use spoken language in real-life situations"
+    ],
+    "hi": [
+     "read silently",
+     "memorise spellings",
+     "improve handwriting",
+     "use spoken language in real-life situations"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Role play builds speaking and communicative skills in a low-stress way.",
+    "hi": "Role play builds speaking and communicative skills in a low-stress way."
+   }
+  },
+  {
+   "id": "x_en18",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which of these are productive language skills?",
+    "hi": "Which of these are productive language skills?"
+   },
+   "options": {
+    "en": [
+     "Listening and reading",
+     "Listening only",
+     "Reading only",
+     "Speaking and writing"
+    ],
+    "hi": [
+     "Listening and reading",
+     "Listening only",
+     "Reading only",
+     "Speaking and writing"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Speaking and writing produce language; listening and reading receive it.",
+    "hi": "Speaking and writing produce language; listening and reading receive it."
+   }
+  },
+  {
+   "id": "x_en19",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Assertion (A): Children should be encouraged to speak English even if they make errors.\nReason (R): Errors are a natural part of learning a language.",
+    "hi": "Assertion (A): Children should be encouraged to speak English even if they make errors.\nReason (R): Errors are a natural part of learning a language."
+   },
+   "options": {
+    "en": [
+     "A is true, but R is false",
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A is true, but R is false",
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is false, but R is true"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Errors show the child is trying out rules; encouraging speech builds fluency and confidence.",
+    "hi": "Errors show the child is trying out rules; encouraging speech builds fluency and confidence."
+   }
+  },
+  {
+   "id": "x_en20",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "A child often writes 'b' for 'd'. The most suitable step for the teacher is to:",
+    "hi": "A child often writes 'b' for 'd'. The most suitable step for the teacher is to:"
+   },
+   "options": {
+    "en": [
+     "make the child write the letters 100 times",
+     "label the child as weak",
+     "give remedial practice using multisensory activities",
+     "ignore it completely"
+    ],
+    "hi": [
+     "make the child write the letters 100 times",
+     "label the child as weak",
+     "give remedial practice using multisensory activities",
+     "ignore it completely"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Tracing, sand writing and other multisensory work helps with letter reversal; repeated issues may need screening for dyslexia.",
+    "hi": "Tracing, sand writing and other multisensory work helps with letter reversal; repeated issues may need screening for dyslexia."
+   }
+  },
+  {
+   "id": "x_hi01",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "विद्यालय आने से पहले ही बच्चे अपनी मातृभाषा में:",
+    "hi": "विद्यालय आने से पहले ही बच्चे अपनी मातृभाषा में:"
+   },
+   "options": {
+    "en": [
+     "बिल्कुल भी नहीं बोल पाते",
+     "व्याकरण के नियम पढ़ चुके होते हैं",
+     "केवल अलग-अलग शब्द रटते हैं",
+     "भाषा की नियमबद्ध व्यवस्था को काफ़ी हद तक अर्जित कर चुके होते हैं"
+    ],
+    "hi": [
+     "बिल्कुल भी नहीं बोल पाते",
+     "व्याकरण के नियम पढ़ चुके होते हैं",
+     "केवल अलग-अलग शब्द रटते हैं",
+     "भाषा की नियमबद्ध व्यवस्था को काफ़ी हद तक अर्जित कर चुके होते हैं"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "बच्चे अपने परिवेश में सहज रूप से भाषा अर्जित करते हैं; विद्यालय को इसी क्षमता पर आगे काम करना चाहिए।",
+    "hi": "बच्चे अपने परिवेश में सहज रूप से भाषा अर्जित करते हैं; विद्यालय को इसी क्षमता पर आगे काम करना चाहिए।"
+   }
+  },
+  {
+   "id": "x_hi02",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005 के अनुसार कक्षा में बहुभाषिकता को:",
+    "hi": "राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005 के अनुसार कक्षा में बहुभाषिकता को:"
+   },
+   "options": {
+    "en": [
+     "एक संसाधन के रूप में देखना चाहिए",
+     "सीखने में बाधा मानना चाहिए",
+     "केवल अंग्रेज़ी कक्षा तक सीमित रखना चाहिए",
+     "पूरी तरह रोकना चाहिए"
+    ],
+    "hi": [
+     "एक संसाधन के रूप में देखना चाहिए",
+     "सीखने में बाधा मानना चाहिए",
+     "केवल अंग्रेज़ी कक्षा तक सीमित रखना चाहिए",
+     "पूरी तरह रोकना चाहिए"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "NCF 2005 बहुभाषिकता को संसाधन मानती है जिससे बच्चों की भाषायी क्षमता बढ़ती है।",
+    "hi": "NCF 2005 बहुभाषिकता को संसाधन मानती है जिससे बच्चों की भाषायी क्षमता बढ़ती है।"
+   }
+  },
+  {
+   "id": "x_hi03",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "कक्षा 2 का एक बच्चा अपनी बोली में कहता है, 'हम घरे जात हैं।' शिक्षक को:",
+    "hi": "कक्षा 2 का एक बच्चा अपनी बोली में कहता है, 'हम घरे जात हैं।' शिक्षक को:"
+   },
+   "options": {
+    "en": [
+     "उसकी बोली पर हँसना चाहिए",
+     "उसे बोलने से रोकना चाहिए",
+     "तुरंत टोककर गलती बतानी चाहिए",
+     "बच्चे की बोली का सम्मान करते हुए धीरे-धीरे मानक रूप से परिचित कराना चाहिए"
+    ],
+    "hi": [
+     "उसकी बोली पर हँसना चाहिए",
+     "उसे बोलने से रोकना चाहिए",
+     "तुरंत टोककर गलती बतानी चाहिए",
+     "बच्चे की बोली का सम्मान करते हुए धीरे-धीरे मानक रूप से परिचित कराना चाहिए"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "घर की भाषा का सम्मान बच्चे का आत्मविश्वास बनाए रखता है और मानक भाषा सीखने का आधार बनता है।",
+    "hi": "घर की भाषा का सम्मान बच्चे का आत्मविश्वास बनाए रखता है और मानक भाषा सीखने का आधार बनता है।"
+   }
+  },
+  {
+   "id": "x_hi04",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "भाषा सबसे प्रभावी ढंग से अर्जित होती है:",
+    "hi": "भाषा सबसे प्रभावी ढंग से अर्जित होती है:"
+   },
+   "options": {
+    "en": [
+     "लिखित परीक्षाओं से",
+     "सार्थक संदर्भों और समृद्ध भाषायी परिवेश में",
+     "केवल अनुवाद द्वारा",
+     "व्याकरण के नियम रटने से"
+    ],
+    "hi": [
+     "लिखित परीक्षाओं से",
+     "सार्थक संदर्भों और समृद्ध भाषायी परिवेश में",
+     "केवल अनुवाद द्वारा",
+     "व्याकरण के नियम रटने से"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "भाषा उपयोग और सार्थक बातचीत के माध्यम से स्वाभाविक रूप से सीखी जाती है।",
+    "hi": "भाषा उपयोग और सार्थक बातचीत के माध्यम से स्वाभाविक रूप से सीखी जाती है।"
+   }
+  },
+  {
+   "id": "x_hi05",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "'भाषा अर्जन' और 'भाषा अधिगम' में मुख्य अंतर यह है कि:",
+    "hi": "'भाषा अर्जन' और 'भाषा अधिगम' में मुख्य अंतर यह है कि:"
+   },
+   "options": {
+    "en": [
+     "अर्जन केवल विद्यालय में होता है",
+     "दोनों में कोई अंतर नहीं है",
+     "अधिगम में किसी प्रयास की आवश्यकता नहीं होती",
+     "अर्जन सहज और स्वाभाविक होता है, जबकि अधिगम सचेत प्रयास से होता है"
+    ],
+    "hi": [
+     "अर्जन केवल विद्यालय में होता है",
+     "दोनों में कोई अंतर नहीं है",
+     "अधिगम में किसी प्रयास की आवश्यकता नहीं होती",
+     "अर्जन सहज और स्वाभाविक होता है, जबकि अधिगम सचेत प्रयास से होता है"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "मातृभाषा का अर्जन परिवेश से सहज होता है; दूसरी भाषा प्रायः सचेत अधिगम से सीखी जाती है।",
+    "hi": "मातृभाषा का अर्जन परिवेश से सहज होता है; दूसरी भाषा प्रायः सचेत अधिगम से सीखी जाती है।"
+   }
+  },
+  {
+   "id": "x_hi06",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "पढ़ना सीखने का मुख्य उद्देश्य है:",
+    "hi": "पढ़ना सीखने का मुख्य उद्देश्य है:"
+   },
+   "options": {
+    "en": [
+     "केवल अक्षरों को पहचानना",
+     "लिखित सामग्री का अर्थ ग्रहण करना",
+     "बहुत तेज़ी से पढ़ना",
+     "ज़ोर-ज़ोर से बोलना"
+    ],
+    "hi": [
+     "केवल अक्षरों को पहचानना",
+     "लिखित सामग्री का अर्थ ग्रहण करना",
+     "बहुत तेज़ी से पढ़ना",
+     "ज़ोर-ज़ोर से बोलना"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "पठन का अर्थ है पाठ से अर्थ निकालना; अक्षर पहचान केवल एक साधन है।",
+    "hi": "पठन का अर्थ है पाठ से अर्थ निकालना; अक्षर पहचान केवल एक साधन है।"
+   }
+  },
+  {
+   "id": "x_hi07",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "प्रारंभिक कक्षाओं में 'प्रिंट-समृद्ध वातावरण' का अर्थ है:",
+    "hi": "प्रारंभिक कक्षाओं में 'प्रिंट-समृद्ध वातावरण' का अर्थ है:"
+   },
+   "options": {
+    "en": [
+     "कक्षा में चार्ट, कहानियाँ, लेबल और बच्चों के लेखन जैसी पठन सामग्री का होना",
+     "केवल श्यामपट्ट पर व्याकरण के नियम लिखना",
+     "केवल पाठ्यपुस्तक का प्रयोग",
+     "कक्षा की दीवारें खाली रखना"
+    ],
+    "hi": [
+     "कक्षा में चार्ट, कहानियाँ, लेबल और बच्चों के लेखन जैसी पठन सामग्री का होना",
+     "केवल श्यामपट्ट पर व्याकरण के नियम लिखना",
+     "केवल पाठ्यपुस्तक का प्रयोग",
+     "कक्षा की दीवारें खाली रखना"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "चारों ओर छपी सामग्री देखकर बच्चे पढ़ने की ओर स्वाभाविक रूप से आकर्षित होते हैं।",
+    "hi": "चारों ओर छपी सामग्री देखकर बच्चे पढ़ने की ओर स्वाभाविक रूप से आकर्षित होते हैं।"
+   }
+  },
+  {
+   "id": "x_hi08",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "कहानी सुनाने के बाद शिक्षक पूछती है, 'अगर तुम उस पात्र की जगह होते तो क्या करते?' यह प्रश्न विकसित करता है:",
+    "hi": "कहानी सुनाने के बाद शिक्षक पूछती है, 'अगर तुम उस पात्र की जगह होते तो क्या करते?' यह प्रश्न विकसित करता है:"
+   },
+   "options": {
+    "en": [
+     "सुलेख",
+     "कल्पनाशीलता और चिंतन",
+     "केवल स्मरण शक्ति",
+     "शुद्ध उच्चारण"
+    ],
+    "hi": [
+     "सुलेख",
+     "कल्पनाशीलता और चिंतन",
+     "केवल स्मरण शक्ति",
+     "शुद्ध उच्चारण"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "ऐसे खुले प्रश्न बच्चों को सोचने, कल्पना करने और अपने विचार व्यक्त करने का अवसर देते हैं।",
+    "hi": "ऐसे खुले प्रश्न बच्चों को सोचने, कल्पना करने और अपने विचार व्यक्त करने का अवसर देते हैं।"
+   }
+  },
+  {
+   "id": "x_hi09",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "लेखन के प्रारंभिक चरण में बच्चों का आड़ी-तिरछी रेखाएँ बनाना:",
+    "hi": "लेखन के प्रारंभिक चरण में बच्चों का आड़ी-तिरछी रेखाएँ बनाना:"
+   },
+   "options": {
+    "en": [
+     "अनुशासनहीनता है",
+     "लापरवाही का संकेत है",
+     "समय की बर्बादी है",
+     "लेखन विकास का स्वाभाविक चरण है"
+    ],
+    "hi": [
+     "अनुशासनहीनता है",
+     "लापरवाही का संकेत है",
+     "समय की बर्बादी है",
+     "लेखन विकास का स्वाभाविक चरण है"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "घसीटा लेखन (scribbling) उभरती साक्षरता का हिस्सा है; बच्चा लिखने के विचार से जुड़ रहा है।",
+    "hi": "घसीटा लेखन (scribbling) उभरती साक्षरता का हिस्सा है; बच्चा लिखने के विचार से जुड़ रहा है।"
+   }
+  },
+  {
+   "id": "x_hi10",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "मौन पठन का मुख्य लाभ है:",
+    "hi": "मौन पठन का मुख्य लाभ है:"
+   },
+   "options": {
+    "en": [
+     "कक्षा में अनुशासन बनाए रखना",
+     "शिक्षक का समय बचाना",
+     "उच्चारण में सुधार",
+     "पढ़ते समय अर्थ पर ध्यान केंद्रित करना और पढ़ने की गति बढ़ना"
+    ],
+    "hi": [
+     "कक्षा में अनुशासन बनाए रखना",
+     "शिक्षक का समय बचाना",
+     "उच्चारण में सुधार",
+     "पढ़ते समय अर्थ पर ध्यान केंद्रित करना और पढ़ने की गति बढ़ना"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "मौन पठन में बच्चा अर्थ ग्रहण पर ध्यान देता है, जिससे समझ और गति दोनों बढ़ती हैं।",
+    "hi": "मौन पठन में बच्चा अर्थ ग्रहण पर ध्यान देता है, जिससे समझ और गति दोनों बढ़ती हैं।"
+   }
+  },
+  {
+   "id": "x_hi11",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "कक्षा में बाल साहित्य का छोटा पुस्तकालय होने से:",
+    "hi": "कक्षा में बाल साहित्य का छोटा पुस्तकालय होने से:"
+   },
+   "options": {
+    "en": [
+     "बच्चों में पढ़ने की रुचि और आदत विकसित होती है",
+     "परीक्षा के अंक घटते हैं",
+     "बच्चों का ध्यान भटकता है",
+     "पाठ्यपुस्तक की आवश्यकता बढ़ती है"
+    ],
+    "hi": [
+     "बच्चों में पढ़ने की रुचि और आदत विकसित होती है",
+     "परीक्षा के अंक घटते हैं",
+     "बच्चों का ध्यान भटकता है",
+     "पाठ्यपुस्तक की आवश्यकता बढ़ती है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "रोचक कहानियाँ और चित्र-पुस्तकें बच्चों को स्वयं पढ़ने के लिए प्रेरित करती हैं।",
+    "hi": "रोचक कहानियाँ और चित्र-पुस्तकें बच्चों को स्वयं पढ़ने के लिए प्रेरित करती हैं।"
+   }
+  },
+  {
+   "id": "x_hi12",
+   "section": "hindi",
+   "concept": "hin_teaching",
+   "q": {
+    "en": "प्राथमिक स्तर पर व्याकरण सिखाने का सबसे उपयुक्त तरीका है:",
+    "hi": "प्राथमिक स्तर पर व्याकरण सिखाने का सबसे उपयुक्त तरीका है:"
+   },
+   "options": {
+    "en": [
+     "परिभाषाएँ रटवाना",
+     "अनुवाद कराना",
+     "भाषा प्रयोग के संदर्भ में, उदाहरणों के माध्यम से",
+     "पहले नियम बताकर फिर अभ्यास कराना"
+    ],
+    "hi": [
+     "परिभाषाएँ रटवाना",
+     "अनुवाद कराना",
+     "भाषा प्रयोग के संदर्भ में, उदाहरणों के माध्यम से",
+     "पहले नियम बताकर फिर अभ्यास कराना"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "संदर्भ में व्याकरण सीखने से बच्चे नियम को प्रयोग से समझते हैं, रटने से नहीं।",
+    "hi": "संदर्भ में व्याकरण सीखने से बच्चे नियम को प्रयोग से समझते हैं, रटने से नहीं।"
+   }
+  },
+  {
+   "id": "x_hi13",
+   "section": "hindi",
+   "concept": "hin_teaching",
+   "q": {
+    "en": "व्याकरण शिक्षण की आगमन विधि में शिक्षक:",
+    "hi": "व्याकरण शिक्षण की आगमन विधि में शिक्षक:"
+   },
+   "options": {
+    "en": [
+     "पहले नियम बताता है, फिर उदाहरण देता है",
+     "केवल नियम लिखवाता है",
+     "पहले उदाहरण देता है, फिर बच्चे नियम तक पहुँचते हैं",
+     "केवल अनुवाद कराता है"
+    ],
+    "hi": [
+     "पहले नियम बताता है, फिर उदाहरण देता है",
+     "केवल नियम लिखवाता है",
+     "पहले उदाहरण देता है, फिर बच्चे नियम तक पहुँचते हैं",
+     "केवल अनुवाद कराता है"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "आगमन विधि उदाहरण से नियम की ओर चलती है; निगमन विधि नियम से उदाहरण की ओर।",
+    "hi": "आगमन विधि उदाहरण से नियम की ओर चलती है; निगमन विधि नियम से उदाहरण की ओर।"
+   }
+  },
+  {
+   "id": "x_hi14",
+   "section": "hindi",
+   "concept": "hin_teaching",
+   "q": {
+    "en": "भाषा कक्षा में रचनात्मक आकलन का मुख्य उद्देश्य है:",
+    "hi": "भाषा कक्षा में रचनात्मक आकलन का मुख्य उद्देश्य है:"
+   },
+   "options": {
+    "en": [
+     "बच्चों को पास या फेल करना",
+     "सीखने के दौरान कठिनाइयाँ पहचानकर सुधार करना",
+     "बच्चों की आपस में तुलना करना",
+     "केवल अंक देना"
+    ],
+    "hi": [
+     "बच्चों को पास या फेल करना",
+     "सीखने के दौरान कठिनाइयाँ पहचानकर सुधार करना",
+     "बच्चों की आपस में तुलना करना",
+     "केवल अंक देना"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "रचनात्मक आकलन सीखने के लिए आकलन है, जो शिक्षण को बेहतर बनाने में मदद करता है।",
+    "hi": "रचनात्मक आकलन सीखने के लिए आकलन है, जो शिक्षण को बेहतर बनाने में मदद करता है।"
+   }
+  },
+  {
+   "id": "x_hi15",
+   "section": "hindi",
+   "concept": "hin_teaching",
+   "q": {
+    "en": "प्राथमिक स्तर पर कविता शिक्षण का मुख्य उद्देश्य है:",
+    "hi": "प्राथमिक स्तर पर कविता शिक्षण का मुख्य उद्देश्य है:"
+   },
+   "options": {
+    "en": [
+     "कविता की व्याख्या लिखवाना",
+     "कठिन शब्दों के अर्थ रटना",
+     "कवि का जीवन परिचय याद करना",
+     "कविता का आनंद लेना और भावों को महसूस करना"
+    ],
+    "hi": [
+     "कविता की व्याख्या लिखवाना",
+     "कठिन शब्दों के अर्थ रटना",
+     "कवि का जीवन परिचय याद करना",
+     "कविता का आनंद लेना और भावों को महसूस करना"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "छोटे बच्चों के लिए कविता लय, आनंद और भावानुभूति का माध्यम है।",
+    "hi": "छोटे बच्चों के लिए कविता लय, आनंद और भावानुभूति का माध्यम है।"
+   }
+  },
+  {
+   "id": "x_hi16",
+   "section": "hindi",
+   "concept": "hin_teaching",
+   "q": {
+    "en": "बच्चों द्वारा भाषा में की गई त्रुटियाँ:",
+    "hi": "बच्चों द्वारा भाषा में की गई त्रुटियाँ:"
+   },
+   "options": {
+    "en": [
+     "यह दिखाती हैं कि बच्चा सीख नहीं सकता",
+     "तुरंत दंड के योग्य हैं",
+     "हमेशा लापरवाही के कारण होती हैं",
+     "सीखने की प्रक्रिया का स्वाभाविक हिस्सा हैं और उनकी समझ के बारे में बताती हैं"
+    ],
+    "hi": [
+     "यह दिखाती हैं कि बच्चा सीख नहीं सकता",
+     "तुरंत दंड के योग्य हैं",
+     "हमेशा लापरवाही के कारण होती हैं",
+     "सीखने की प्रक्रिया का स्वाभाविक हिस्सा हैं और उनकी समझ के बारे में बताती हैं"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "त्रुटियाँ शिक्षक को बताती हैं कि बच्चा किस नियम को कैसे समझ रहा है।",
+    "hi": "त्रुटियाँ शिक्षक को बताती हैं कि बच्चा किस नियम को कैसे समझ रहा है।"
+   }
+  },
+  {
+   "id": "x_hi17",
+   "section": "hindi",
+   "concept": "hin_teaching",
+   "q": {
+    "en": "अभिकथन (A): भाषा केवल हिंदी के कालांश में ही नहीं सीखी जाती।\nकारण (R): सभी विषयों के शिक्षण में भाषा का प्रयोग होता है।",
+    "hi": "अभिकथन (A): भाषा केवल हिंदी के कालांश में ही नहीं सीखी जाती।\nकारण (R): सभी विषयों के शिक्षण में भाषा का प्रयोग होता है।"
+   },
+   "options": {
+    "en": [
+     "A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+     "A गलत है, पर R सही है",
+     "A सही है, पर R गलत है"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+     "A गलत है, पर R सही है",
+     "A सही है, पर R गलत है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "यही 'पाठ्यचर्या में भाषा' (Language Across the Curriculum) का विचार है।",
+    "hi": "यही 'पाठ्यचर्या में भाषा' (Language Across the Curriculum) का विचार है।"
+   }
+  },
+  {
+   "id": "x_hi18",
+   "section": "hindi",
+   "concept": "hin_grammar",
+   "q": {
+    "en": "'विद्यालय' शब्द का सही संधि-विच्छेद है:",
+    "hi": "'विद्यालय' शब्द का सही संधि-विच्छेद है:"
+   },
+   "options": {
+    "en": [
+     "विद्या + लय",
+     "विद + आलय",
+     "विद्या + आलय",
+     "विद्य + आलय"
+    ],
+    "hi": [
+     "विद्या + लय",
+     "विद + आलय",
+     "विद्या + आलय",
+     "विद्य + आलय"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "आ + आ = आ, यह दीर्घ स्वर संधि है।",
+    "hi": "आ + आ = आ, यह दीर्घ स्वर संधि है।"
+   }
+  },
+  {
+   "id": "x_hi19",
+   "section": "hindi",
+   "concept": "hin_grammar",
+   "q": {
+    "en": "'चौराहा' शब्द में कौन-सा समास है?",
+    "hi": "'चौराहा' शब्द में कौन-सा समास है?"
+   },
+   "options": {
+    "en": [
+     "द्वंद्व",
+     "द्विगु",
+     "अव्ययीभाव",
+     "बहुव्रीहि"
+    ],
+    "hi": [
+     "द्वंद्व",
+     "द्विगु",
+     "अव्ययीभाव",
+     "बहुव्रीहि"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "चार राहों का समूह; पहला पद संख्यावाचक है, इसलिए द्विगु समास।",
+    "hi": "चार राहों का समूह; पहला पद संख्यावाचक है, इसलिए द्विगु समास।"
+   }
+  },
+  {
+   "id": "x_hi20",
+   "section": "hindi",
+   "concept": "hin_grammar",
+   "q": {
+    "en": "इनमें से कौन-सा शब्द 'जल' का पर्यायवाची नहीं है?",
+    "hi": "इनमें से कौन-सा शब्द 'जल' का पर्यायवाची नहीं है?"
+   },
+   "options": {
+    "en": [
+     "नीर",
+     "अनल",
+     "तोय",
+     "वारि"
+    ],
+    "hi": [
+     "नीर",
+     "अनल",
+     "तोय",
+     "वारि"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "'अनल' का अर्थ आग है; नीर, वारि और तोय जल के पर्यायवाची हैं।",
+    "hi": "'अनल' का अर्थ आग है; नीर, वारि और तोय जल के पर्यायवाची हैं।"
+   }
+  },
+  {
+   "id": "x_hi21",
+   "section": "hindi",
+   "concept": "hin_grammar",
+   "q": {
+    "en": "'सुंदरता' शब्द में प्रत्यय है:",
+    "hi": "'सुंदरता' शब्द में प्रत्यय है:"
+   },
+   "options": {
+    "en": [
+     "अता",
+     "रता",
+     "ता",
+     "इता"
+    ],
+    "hi": [
+     "अता",
+     "रता",
+     "ता",
+     "इता"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "सुंदर + ता = सुंदरता; 'ता' प्रत्यय से भाववाचक संज्ञा बनती है।",
+    "hi": "सुंदर + ता = सुंदरता; 'ता' प्रत्यय से भाववाचक संज्ञा बनती है।"
+   }
+  },
+  {
+   "id": "x_hi22",
+   "section": "hindi",
+   "concept": "hin_grammar",
+   "q": {
+    "en": "'आदान' शब्द का विलोम है:",
+    "hi": "'आदान' शब्द का विलोम है:"
+   },
+   "options": {
+    "en": [
+     "ग्रहण",
+     "प्रदान",
+     "अपमान",
+     "दान"
+    ],
+    "hi": [
+     "ग्रहण",
+     "प्रदान",
+     "अपमान",
+     "दान"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "आदान का अर्थ लेना है और प्रदान का अर्थ देना।",
+    "hi": "आदान का अर्थ लेना है और प्रदान का अर्थ देना।"
+   }
   }
  ]
 }

@@ -361,5 +361,49 @@
    "en": "Teach grammar and vocabulary in context, focus on fluency before accuracy, use TPR and the communicative approach, and treat language as part of every subject.",
    "hi": "व्याकरण और शब्दावली संदर्भ में पढ़ाएँ, पहले प्रवाह फिर शुद्धता पर ध्यान दें, TPR और संप्रेषणात्मक विधि अपनाएँ, और भाषा को हर विषय का हिस्सा मानें।"
   }
+ },
+ "hin_acquisition": {
+  "name": {
+   "en": "Hindi: language acquisition and multilingualism",
+   "hi": "हिंदी: भाषा अर्जन और बहुभाषिकता"
+  },
+  "section": "hindi",
+  "note": {
+   "en": "Children acquire their home language naturally before school. Treat home languages and dialects as a resource, and build on them through meaningful use.",
+   "hi": "बच्चे विद्यालय से पहले ही घर की भाषा सहज रूप से अर्जित कर लेते हैं। घर की भाषा और बोली को संसाधन मानें और सार्थक प्रयोग से उस पर आगे बढ़ें।"
+  }
+ },
+ "hin_reading": {
+  "name": {
+   "en": "Hindi: reading and writing",
+   "hi": "हिंदी: पठन और लेखन"
+  },
+  "section": "hindi",
+  "note": {
+   "en": "Reading means making meaning. A print-rich room, children's literature, silent reading and open questions build readers; scribbling is a normal stage of writing.",
+   "hi": "पढ़ने का अर्थ है अर्थ ग्रहण करना। प्रिंट-समृद्ध कक्षा, बाल साहित्य, मौन पठन और खुले प्रश्न अच्छे पाठक बनाते हैं; घसीटा लेखन लेखन का स्वाभाविक चरण है।"
+  }
+ },
+ "hin_teaching": {
+  "name": {
+   "en": "Hindi: teaching methods and assessment",
+   "hi": "हिंदी: शिक्षण विधियाँ और आकलन"
+  },
+  "section": "hindi",
+  "note": {
+   "en": "Teach grammar in context and inductively (examples to rule). Errors are part of learning. Formative assessment is for improving learning; poetry is for enjoyment.",
+   "hi": "व्याकरण संदर्भ में और आगमन विधि (उदाहरण से नियम) से पढ़ाएँ। त्रुटियाँ सीखने का हिस्सा हैं। रचनात्मक आकलन सीखने को बेहतर बनाने के लिए है; कविता आनंद के लिए।"
+  }
+ },
+ "hin_grammar": {
+  "name": {
+   "en": "Hindi: grammar and usage",
+   "hi": "हिंदी: व्याकरण और भाषा प्रयोग"
+  },
+  "section": "hindi",
+  "note": {
+   "en": "Common items: sandhi, samas, synonyms, antonyms, prefixes and suffixes.",
+   "hi": "मुख्य बिंदु: संधि, समास, पर्यायवाची, विलोम, उपसर्ग और प्रत्यय।"
+  }
  }
 }

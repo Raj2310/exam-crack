@@ -25,6 +25,19 @@
     "hi": "25 और ज़रूरी प्रश्न · सभी खंड"
    },
    "count": 25
+  },
+  {
+   "id": "set3",
+   "file": "set3.json",
+   "title": {
+    "en": "Set 3",
+    "hi": "सेट 3"
+   },
+   "description": {
+    "en": "25 questions · includes assertion–reason",
+    "hi": "25 प्रश्न · अभिकथन–कारण सहित"
+   },
+   "count": 25
   }
  ]
 }

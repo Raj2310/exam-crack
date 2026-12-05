@@ -1,0 +1,682 @@
+{
+ "id": "set3",
+ "title": {
+  "en": "Set 3",
+  "hi": "सेट 3"
+ },
+ "description": {
+  "en": "25 questions · includes assertion–reason",
+  "hi": "25 प्रश्न · अभिकथन–कारण सहित"
+ },
+ "suggestedMinutes": 25,
+ "questions": [
+  {
+   "id": "s3_01",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "Assertion (A): A teacher gives hints to a child solving a puzzle and slowly withdraws them as the child becomes able to do it alone.\nReason (R): In Vygotsky's theory, scaffolding is temporary support within the Zone of Proximal Development that is reduced as the learner becomes independent.",
+    "hi": "अभिकथन (A): एक शिक्षक पहेली हल कर रहे बच्चे को संकेत देता है और जैसे-जैसे बच्चा स्वयं करने लगता है, धीरे-धीरे संकेत कम कर देता है।\nकारण (R): वाइगोत्स्की के सिद्धांत में पाड़ (स्कैफ़ोल्डिंग) समीपस्थ विकास के क्षेत्र में दिया गया अस्थायी सहारा है, जो बच्चे के आत्मनिर्भर होने पर कम कर दिया जाता है।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true, and R names exactly what the teacher is doing: scaffolding inside the ZPD, faded as competence grows.",
+    "hi": "दोनों सही हैं और R ठीक वही बताता है जो शिक्षक कर रहा है: ZPD में पाड़ देना और क्षमता बढ़ने पर उसे हटाना।"
+   }
+  },
+  {
+   "id": "s3_02",
+   "section": "cdp",
+   "concept": "piaget",
+   "q": {
+    "en": "Assertion (A): A 5-year-old says a tall, thin glass holds more water than a short, wide glass, even after seeing the same water poured from one to the other.\nReason (R): Children in the pre-operational stage have not yet acquired conservation and focus on only one dimension (centration).",
+    "hi": "अभिकथन (A): 5 वर्ष का बच्चा कहता है कि लंबे-पतले गिलास में छोटे-चौड़े गिलास से अधिक पानी है, जबकि उसने वही पानी एक से दूसरे में डालते हुए देखा।\nकारण (R): पूर्व-संक्रियात्मक अवस्था के बच्चों में संरक्षण की समझ नहीं होती और वे केवल एक आयाम पर ध्यान देते हैं (केंद्रीकरण)।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true. Lack of conservation and centration (looking only at height) is exactly why the child makes this error.",
+    "hi": "दोनों सही हैं। संरक्षण की कमी और केंद्रीकरण (केवल ऊँचाई देखना) ही इस गलती का कारण है।"
+   }
+  },
+  {
+   "id": "s3_03",
+   "section": "cdp",
+   "concept": "kohlberg",
+   "q": {
+    "en": "A child says, \"I helped my friend so that my teacher will think I am a good girl.\" According to Kohlberg, this reasoning belongs to which orientation?",
+    "hi": "एक बच्ची कहती है, \"मैंने अपनी सहेली की मदद की ताकि शिक्षिका मुझे अच्छी लड़की समझें।\" कोहलबर्ग के अनुसार यह तर्क किस अभिविन्यास का है?"
+   },
+   "options": {
+    "en": [
+     "Punishment and obedience",
+     "Good boy–good girl (interpersonal conformity)",
+     "Social contract",
+     "Universal ethical principles"
+    ],
+    "hi": [
+     "दंड और आज्ञापालन",
+     "अच्छा लड़का–अच्छी लड़की (अंतर्वैयक्तिक अनुरूपता)",
+     "सामाजिक अनुबंध",
+     "सार्वभौमिक नैतिक सिद्धांत"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Seeking approval and wanting to be seen as 'good' is Stage 3 of the conventional level.",
+    "hi": "दूसरों की स्वीकृति पाना और 'अच्छा' दिखना पारंपरिक स्तर की अवस्था 3 है।"
+   }
+  },
+  {
+   "id": "s3_04",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "Assertion (A): Dyslexia is a learning disability mainly related to reading.\nReason (R): Children with dyslexia have below-average intelligence.",
+    "hi": "अभिकथन (A): डिस्लेक्सिया मुख्य रूप से पढ़ने से संबंधित अधिगम अक्षमता है।\nकारण (R): डिस्लेक्सिया वाले बच्चों की बुद्धि औसत से कम होती है।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A is true. R is false: dyslexia is not linked to low intelligence, and many children with it have average or above-average intelligence.",
+    "hi": "A सही है। R गलत है: डिस्लेक्सिया का कम बुद्धि से कोई संबंध नहीं; ऐसे कई बच्चों की बुद्धि औसत या उससे अधिक होती है।"
+   }
+  },
+  {
+   "id": "s3_05",
+   "section": "cdp",
+   "concept": "assessment",
+   "q": {
+    "en": "Assertion (A): Formative assessment takes place during the teaching–learning process.\nReason (R): The main purpose of formative assessment is to rank and certify students at the end of the year.",
+    "hi": "अभिकथन (A): रचनात्मक आकलन शिक्षण–अधिगम प्रक्रिया के दौरान होता है।\nकारण (R): रचनात्मक आकलन का मुख्य उद्देश्य वर्ष के अंत में विद्यार्थियों को श्रेणी देना और प्रमाणित करना है।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A is true. R is false: ranking and certifying is summative assessment. Formative assessment is assessment for learning, used to give feedback and improve teaching.",
+    "hi": "A सही है। R गलत है: श्रेणी देना और प्रमाणित करना योगात्मक आकलन है। रचनात्मक आकलन 'सीखने के लिए आकलन' है, जो प्रतिपुष्टि और शिक्षण सुधार के लिए होता है।"
+   }
+  },
+  {
+   "id": "s3_06",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "A baby gains control over head and neck before the legs. This follows which principle of development?",
+    "hi": "शिशु पैरों से पहले सिर और गर्दन पर नियंत्रण पाता है। यह विकास के किस सिद्धांत को दर्शाता है?"
+   },
+   "options": {
+    "en": [
+     "Proximodistal",
+     "Cephalocaudal",
+     "Differentiation to integration",
+     "Individual differences"
+    ],
+    "hi": [
+     "समीप-दूराभिमुख (प्रॉक्सिमोडिस्टल)",
+     "शिरःपदाभिमुख (सेफलोकॉडल)",
+     "विभेदन से एकीकरण",
+     "वैयक्तिक भिन्नता"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Cephalocaudal means development proceeds from head to toe.",
+    "hi": "शिरःपदाभिमुख का अर्थ है विकास सिर से पैर की दिशा में होता है।"
+   }
+  },
+  {
+   "id": "s3_07",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "Assertion (A): Correctly reciting definitions from memory is the best sign that a child has understood a concept.\nReason (R): In a constructivist classroom, children actively build knowledge through experience and interaction.",
+    "hi": "अभिकथन (A): परिभाषाएँ याद करके सही-सही सुना देना इस बात का सबसे अच्छा संकेत है कि बच्चे ने अवधारणा समझ ली है।\nकारण (R): रचनावादी कक्षा में बच्चे अनुभव और अंतःक्रिया द्वारा सक्रिय रूप से ज्ञान का निर्माण करते हैं।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A is false: rote recall does not show understanding; applying the idea in new situations does. R is a true statement of constructivism.",
+    "hi": "A गलत है: रटकर सुनाना समझ का प्रमाण नहीं; नई स्थिति में प्रयोग करना है। R रचनावाद का सही कथन है।"
+   }
+  },
+  {
+   "id": "s3_08",
+   "section": "cdp",
+   "concept": "intelligence",
+   "q": {
+    "en": "Assertion (A): According to Howard Gardner, a child who excels at dance and sports shows strong bodily-kinaesthetic intelligence.\nReason (R): IQ is calculated as mental age divided by chronological age, multiplied by 100.",
+    "hi": "अभिकथन (A): हावर्ड गार्डनर के अनुसार नृत्य और खेल में निपुण बच्चे में शारीरिक-गतिसंवेदी बुद्धि प्रबल होती है।\nकारण (R): बुद्धि-लब्धि (IQ) = मानसिक आयु ÷ वास्तविक आयु × 100।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Both statements are true, but the IQ formula has nothing to do with Gardner's theory of multiple intelligences, so R does not explain A.",
+    "hi": "दोनों कथन सही हैं, परंतु IQ का सूत्र गार्डनर के बहु-बुद्धि सिद्धांत की व्याख्या नहीं करता, इसलिए R, A की व्याख्या नहीं है।"
+   }
+  },
+  {
+   "id": "s3_09",
+   "section": "cdp",
+   "concept": "policy",
+   "q": {
+    "en": "Assertion (A): The RTE Act, 2009 provides free and compulsory education to all children aged 6 to 14 years.\nReason (R): NCF 2005 recommends connecting knowledge to life outside the school.",
+    "hi": "अभिकथन (A): शिक्षा का अधिकार अधिनियम, 2009 के अंतर्गत 6 से 14 वर्ष के सभी बच्चों को निःशुल्क और अनिवार्य शिक्षा का प्रावधान है।\nकारण (R): राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005 ज्ञान को स्कूल के बाहर के जीवन से जोड़ने की सिफ़ारिश करती है।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Both are true, but they come from different documents with different aims. NCF 2005's guiding principle does not explain the RTE Act's legal right.",
+    "hi": "दोनों सही हैं, परंतु ये अलग-अलग दस्तावेज़ों से हैं। NCF 2005 का मार्गदर्शक सिद्धांत RTE अधिनियम के कानूनी अधिकार की व्याख्या नहीं करता।"
+   }
+  },
+  {
+   "id": "s3_10",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "Which of these letters has both a horizontal and a vertical line of symmetry?",
+    "hi": "इनमें से किस अक्षर में क्षैतिज और ऊर्ध्वाधर दोनों सममिति रेखाएँ हैं?"
+   },
+   "options": {
+    "en": [
+     "A",
+     "B",
+     "H",
+     "E"
+    ],
+    "hi": [
+     "A",
+     "B",
+     "H",
+     "E"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "H can be folded top-to-bottom and left-to-right. A has only a vertical line; B and E have only a horizontal line.",
+    "hi": "H को ऊपर-नीचे और बाएँ-दाएँ दोनों तरह मोड़ा जा सकता है। A में केवल ऊर्ध्वाधर, B और E में केवल क्षैतिज रेखा है।"
+   }
+  },
+  {
+   "id": "s3_11",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "What is the next number in the pattern 2, 6, 12, 20, 30, …?",
+    "hi": "पैटर्न 2, 6, 12, 20, 30, … में अगली संख्या क्या है?"
+   },
+   "options": {
+    "en": [
+     "40",
+     "42",
+     "44",
+     "36"
+    ],
+    "hi": [
+     "40",
+     "42",
+     "44",
+     "36"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The differences are 4, 6, 8, 10, so the next difference is 12: 30 + 12 = 42. (Each term is n × (n + 1).)",
+    "hi": "अंतर 4, 6, 8, 10 हैं, अगला अंतर 12: 30 + 12 = 42। (हर पद n × (n + 1) है।)"
+   }
+  },
+  {
+   "id": "s3_12",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "The perimeter of a rectangle is 30 cm and its length is 9 cm. What is its area?",
+    "hi": "एक आयत का परिमाप 30 सेमी और लंबाई 9 सेमी है। उसका क्षेत्रफल कितना है?"
+   },
+   "options": {
+    "en": [
+     "54 sq cm",
+     "45 sq cm",
+     "36 sq cm",
+     "63 sq cm"
+    ],
+    "hi": [
+     "54 वर्ग सेमी",
+     "45 वर्ग सेमी",
+     "36 वर्ग सेमी",
+     "63 वर्ग सेमी"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Length + breadth = 30 ÷ 2 = 15, so breadth = 6 cm. Area = 9 × 6 = 54 sq cm.",
+    "hi": "लंबाई + चौड़ाई = 30 ÷ 2 = 15, अतः चौड़ाई = 6 सेमी। क्षेत्रफल = 9 × 6 = 54 वर्ग सेमी।"
+   }
+  },
+  {
+   "id": "s3_13",
+   "section": "maths",
+   "concept": "ratio_profit",
+   "q": {
+    "en": "In a class of 40 children, the ratio of boys to girls is 3 : 5. How many girls are there?",
+    "hi": "40 बच्चों की कक्षा में लड़कों और लड़कियों का अनुपात 3 : 5 है। लड़कियाँ कितनी हैं?"
+   },
+   "options": {
+    "en": [
+     "15",
+     "24",
+     "25",
+     "30"
+    ],
+    "hi": [
+     "15",
+     "24",
+     "25",
+     "30"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Total parts = 3 + 5 = 8. One part = 40 ÷ 8 = 5. Girls = 5 × 5 = 25.",
+    "hi": "कुल भाग = 3 + 5 = 8। एक भाग = 40 ÷ 8 = 5। लड़कियाँ = 5 × 5 = 25।"
+   }
+  },
+  {
+   "id": "s3_14",
+   "section": "maths",
+   "concept": "m_errors",
+   "q": {
+    "en": "Assertion (A): Some Class 5 children say that 0.25 is greater than 0.5.\nReason (R): These children are treating the digits after the decimal point like whole numbers (25 > 5).",
+    "hi": "अभिकथन (A): कक्षा 5 के कुछ बच्चे कहते हैं कि 0.25, 0.5 से बड़ा है।\nकारण (R): ये बच्चे दशमलव के बाद के अंकों को पूर्ण संख्याओं की तरह देख रहे हैं (25 > 5)।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true, and R is the misconception that causes A. Place-value charts or shading 0.5 and 0.25 on a grid help fix it.",
+    "hi": "दोनों सही हैं और R ही A की भ्रांति का कारण है। स्थानीय मान चार्ट या ग्रिड पर 0.5 और 0.25 रंगना इसे दूर करता है।"
+   }
+  },
+  {
+   "id": "s3_15",
+   "section": "maths",
+   "concept": "m_aids",
+   "q": {
+    "en": "A child says, \"This is a rectangle because it looks like a door.\" According to Van Hiele, the child is at which level?",
+    "hi": "एक बच्चा कहता है, \"यह आयत है क्योंकि यह दरवाज़े जैसा दिखता है।\" वैन हीले के अनुसार बच्चा किस स्तर पर है?"
+   },
+   "options": {
+    "en": [
+     "Visualisation (Level 0)",
+     "Analysis (Level 1)",
+     "Informal deduction (Level 2)",
+     "Formal deduction (Level 3)"
+    ],
+    "hi": [
+     "दृश्यीकरण (स्तर 0)",
+     "विश्लेषण (स्तर 1)",
+     "अनौपचारिक निगमन (स्तर 2)",
+     "औपचारिक निगमन (स्तर 3)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "At the visualisation level, shapes are recognised by overall appearance, not by their properties.",
+    "hi": "दृश्यीकरण स्तर पर आकृतियाँ अपने गुणों से नहीं, बल्कि समग्र रूप देखकर पहचानी जाती हैं।"
+   }
+  },
+  {
+   "id": "s3_16",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Which Indian state shares its borders with Nepal, Bhutan and China?",
+    "hi": "भारत का कौन-सा राज्य नेपाल, भूटान और चीन तीनों से सीमा साझा करता है?"
+   },
+   "options": {
+    "en": [
+     "Assam",
+     "Sikkim",
+     "Arunachal Pradesh",
+     "Mizoram"
+    ],
+    "hi": [
+     "असम",
+     "सिक्किम",
+     "अरुणाचल प्रदेश",
+     "मिज़ोरम"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Sikkim borders Nepal to the west, Bhutan to the east and China (Tibet) to the north. Arunachal Pradesh does not border Nepal.",
+    "hi": "सिक्किम के पश्चिम में नेपाल, पूर्व में भूटान और उत्तर में चीन (तिब्बत) है। अरुणाचल प्रदेश की सीमा नेपाल से नहीं लगती।"
+   }
+  },
+  {
+   "id": "s3_17",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Which animal finds its way in the dark by making high-pitched sounds and listening to their echoes?",
+    "hi": "कौन-सा जानवर ऊँची आवृत्ति की आवाज़ें निकालकर और उनकी प्रतिध्वनि सुनकर अँधेरे में रास्ता खोजता है?"
+   },
+   "options": {
+    "en": [
+     "Owl",
+     "Snake",
+     "Bat",
+     "Cat"
+    ],
+    "hi": [
+     "उल्लू",
+     "साँप",
+     "चमगादड़",
+     "बिल्ली"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Bats use echolocation. Owls hunt at night with sharp eyes and hearing, but do not use echoes.",
+    "hi": "चमगादड़ प्रतिध्वनि (इकोलोकेशन) का उपयोग करते हैं। उल्लू रात में तेज़ आँखों और सुनने की शक्ति से शिकार करता है, प्रतिध्वनि से नहीं।"
+   }
+  },
+  {
+   "id": "s3_18",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Assertion (A): Field visits to a pond, market or post office are useful in teaching EVS.\nReason (R): Field visits give children first-hand experience of their surroundings, which EVS aims to build on.",
+    "hi": "अभिकथन (A): तालाब, बाज़ार या डाकघर का क्षेत्र भ्रमण पर्यावरण अध्ययन के शिक्षण में उपयोगी है।\nकारण (R): क्षेत्र भ्रमण से बच्चों को अपने परिवेश का प्रत्यक्ष अनुभव मिलता है, जिस पर पर्यावरण अध्ययन आधारित है।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true, and R explains A: EVS builds on children's direct experience of their environment.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: पर्यावरण अध्ययन बच्चों के परिवेश के प्रत्यक्ष अनुभव पर आधारित है।"
+   }
+  },
+  {
+   "id": "s3_19",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "Assertion (A): At the primary level, science and social science are taught as separate subjects from Class 1.\nReason (R): NCF 2005 recommends an integrated EVS approach for Classes 3 to 5.",
+    "hi": "अभिकथन (A): प्राथमिक स्तर पर कक्षा 1 से ही विज्ञान और सामाजिक विज्ञान अलग-अलग विषयों के रूप में पढ़ाए जाते हैं।\nकारण (R): राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005 कक्षा 3 से 5 के लिए एकीकृत पर्यावरण अध्ययन की सिफ़ारिश करती है।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A is false: EVS is integrated (with language and maths in Classes 1–2, as one EVS subject in Classes 3–5). R is true.",
+    "hi": "A गलत है: पर्यावरण अध्ययन एकीकृत है (कक्षा 1–2 में भाषा और गणित के साथ, कक्षा 3–5 में एक विषय के रूप में)। R सही है।"
+   }
+  },
+  {
+   "id": "s3_20",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "What is the main purpose of rooftop rainwater harvesting?",
+    "hi": "छत पर वर्षा जल संचयन का मुख्य उद्देश्य क्या है?"
+   },
+   "options": {
+    "en": [
+     "To stop rain from falling on the roof",
+     "To cool the house in summer",
+     "To make rainwater salty",
+     "To store water and recharge groundwater"
+    ],
+    "hi": [
+     "छत पर बारिश गिरने से रोकना",
+     "गर्मियों में घर को ठंडा रखना",
+     "वर्षा जल को खारा बनाना",
+     "पानी को संचित करना और भूजल का पुनर्भरण करना"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Collecting rainwater from roofs stores it for use and lets it seep down to refill groundwater.",
+    "hi": "छत से वर्षा जल इकट्ठा करने से वह उपयोग के लिए संचित होता है और ज़मीन में रिसकर भूजल को भरता है।"
+   }
+  },
+  {
+   "id": "s3_21",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "While Class 4 children work in groups on a project about water use at home, which is the most suitable way for the teacher to assess them?",
+    "hi": "कक्षा 4 के बच्चे घर में पानी के उपयोग पर समूह परियोजना कर रहे हैं। शिक्षक के लिए आकलन का सबसे उपयुक्त तरीका कौन-सा है?"
+   },
+   "options": {
+    "en": [
+     "Observation with anecdotal records",
+     "A written test of definitions at the end",
+     "Ranking groups by neatness only",
+     "Asking only the group leader questions"
+    ],
+    "hi": [
+     "उपाख्यानात्मक अभिलेख के साथ अवलोकन",
+     "अंत में परिभाषाओं की लिखित परीक्षा",
+     "केवल साफ़-सफ़ाई के आधार पर समूहों को श्रेणी देना",
+     "केवल समूह नेता से प्रश्न पूछना"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Observing children as they work, and noting what they do and say, captures process skills like cooperation, questioning and recording.",
+    "hi": "काम करते समय बच्चों का अवलोकन और उनके कहे-किए को लिखना सहयोग, प्रश्न पूछने और अभिलेखन जैसे प्रक्रिया कौशलों का आकलन करता है।"
+   }
+  },
+  {
+   "id": "s3_22",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Assertion (A): Children acquire their first language naturally, without formal instruction.\nReason (R): English is spoken as a second language by many people in India."
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Both are true, but the status of English in India does not explain how a child acquires a first language. Natural exposure and an innate capacity (Chomsky's LAD) do."
+   }
+  },
+  {
+   "id": "s3_23",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Reading a passage quickly to get its general idea is called:"
+   },
+   "options": {
+    "en": [
+     "Scanning",
+     "Skimming",
+     "Intensive reading",
+     "Loud reading"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Skimming is for the gist. Scanning is for finding a specific piece of information, such as a date or a name."
+   }
+  },
+  {
+   "id": "s3_24",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Assertion (A): In the early stages, a teacher should correct every grammatical error a learner makes while speaking.\nReason (R): Errors are a natural part of the language-learning process."
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A is false: constant correction discourages young learners from speaking; the focus should be on fluency first. R is true: errors show that learning is happening."
+   }
+  },
+  {
+   "id": "s3_25",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which activity best develops speaking skills in a Class 4 English class?"
+   },
+   "options": {
+    "en": [
+     "Copying sentences from the board",
+     "Silent reading of a lesson",
+     "Dictation of new words",
+     "Role play of a shop scene"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Role play gives every child a real reason to talk and practise language in context."
+   }
+  }
+ ]
+}
