@@ -1,0 +1,365 @@
+{
+ "piaget": {
+  "name": {
+   "en": "Piaget's cognitive development",
+   "hi": "पियाजे का संज्ञानात्मक विकास"
+  },
+  "section": "cdp",
+  "note": {
+   "en": "Four stages: sensorimotor 0–2 (object permanence), pre-operational 2–7 (egocentrism, animism, centration), concrete operational 7–11 (conservation, reversibility), formal operational 11+ (abstract thinking). Processes: schema, assimilation, accommodation, equilibration.",
+   "hi": "चार अवस्थाएँ: संवेदी-गामक 0–2 (वस्तु स्थायित्व), पूर्व-संक्रियात्मक 2–7 (अहंकेंद्रितता, जीववाद, केंद्रीकरण), मूर्त संक्रियात्मक 7–11 (संरक्षण, उत्क्रमणीयता), औपचारिक संक्रियात्मक 11+ (अमूर्त चिंतन)। प्रक्रियाएँ: स्कीमा, आत्मसातीकरण, समायोजन, साम्यधारण।"
+  }
+ },
+ "vygotsky": {
+  "name": {
+   "en": "Vygotsky's socio-cultural theory",
+   "hi": "वाइगोत्स्की का सामाजिक-सांस्कृतिक सिद्धांत"
+  },
+  "section": "cdp",
+  "note": {
+   "en": "Learning happens through social interaction. ZPD = gap between what a child can do alone and with help. Scaffolding = temporary support that is withdrawn gradually. Private speech helps children guide their own thinking.",
+   "hi": "सीखना सामाजिक अंतःक्रिया से होता है। ZPD = बच्चा अकेले क्या कर सकता है और मदद से क्या कर सकता है, इनके बीच का अंतर। पाड़ (स्कैफोल्डिंग) = अस्थायी सहायता जो धीरे-धीरे हटाई जाती है। निजी वाक् बच्चे को अपने चिंतन को दिशा देने में मदद करता है।"
+  }
+ },
+ "kohlberg": {
+  "name": {
+   "en": "Kohlberg's moral development",
+   "hi": "कोलबर्ग का नैतिक विकास"
+  },
+  "section": "cdp",
+  "note": {
+   "en": "3 levels × 2 stages: pre-conventional (punishment; self-interest), conventional (good boy/girl; law and order), post-conventional (social contract; universal principles). Studied through moral dilemmas. Critic: Carol Gilligan (ethic of care).",
+   "hi": "3 स्तर × 2 अवस्थाएँ: पूर्व-परंपरागत (दंड; स्वार्थ), परंपरागत (अच्छा लड़का/लड़की; कानून व्यवस्था), उत्तर-परंपरागत (सामाजिक अनुबंध; सार्वभौमिक सिद्धांत)। नैतिक दुविधाओं से अध्ययन। आलोचक: कैरोल गिलिगन (देखभाल की नैतिकता)।"
+  }
+ },
+ "development": {
+  "name": {
+   "en": "Principles of growth and development",
+   "hi": "वृद्धि और विकास के सिद्धांत"
+  },
+  "section": "cdp",
+  "note": {
+   "en": "Development is continuous, sequential and predictable, but its rate differs between children. It goes head to toe (cephalocaudal) and centre outwards (proximodistal). Heredity and environment interact. Family is the primary agent of socialisation.",
+   "hi": "विकास सतत, क्रमिक और पूर्वानुमेय है, पर हर बच्चे की गति अलग होती है। यह सिर से पैर (मस्तकाधोमुखी) और केंद्र से बाहर (निकट-दूर) की ओर होता है। आनुवंशिकता और वातावरण की अंतःक्रिया होती है। परिवार समाजीकरण की प्राथमिक संस्था है।"
+  }
+ },
+ "inclusion": {
+  "name": {
+   "en": "Inclusive education and special needs",
+   "hi": "समावेशी शिक्षा और विशेष आवश्यकताएँ"
+  },
+  "section": "cdp",
+  "note": {
+   "en": "Inclusion means the school adapts to every child. Dyslexia = reading, dysgraphia = writing, dyscalculia = maths. Autism involves difficulty with social communication. Gifted children can be offered acceleration or enrichment.",
+   "hi": "समावेशन का अर्थ है विद्यालय हर बच्चे के अनुसार बदले। डिस्लेक्सिया = पढ़ना, डिस्ग्राफिया = लिखना, डिस्कैलकुलिया = गणित। ऑटिज़्म में सामाजिक संप्रेषण में कठिनाई होती है। प्रतिभाशाली बच्चों को त्वरण या संवर्धन दिया जा सकता है।"
+  }
+ },
+ "assessment": {
+  "name": {
+   "en": "Assessment",
+   "hi": "आकलन"
+  },
+  "section": "cdp",
+  "note": {
+   "en": "Assessment FOR learning is formative and improves teaching. Assessment OF learning is summative. Assessment AS learning is self-assessment and builds metacognition. Tools include portfolios, rubrics and anecdotal records.",
+   "hi": "सीखने के लिए आकलन रचनात्मक है और शिक्षण सुधारता है। सीखने का आकलन योगात्मक है। सीखने के रूप में आकलन स्व-आकलन है और अधिसंज्ञान बढ़ाता है। साधन: पोर्टफोलियो, रूब्रिक, उपाख्यानात्मक अभिलेख।"
+  }
+ },
+ "constructivism": {
+  "name": {
+   "en": "Constructivism and child-centred teaching",
+   "hi": "रचनावाद और बाल-केंद्रित शिक्षण"
+  },
+  "section": "cdp",
+  "note": {
+   "en": "Children actively build knowledge. Errors are windows into their thinking. The teacher is a facilitator who uses open questions, group work and varied methods for different learners.",
+   "hi": "बच्चे सक्रिय रूप से ज्ञान बनाते हैं। त्रुटियाँ उनके चिंतन को दिखाती हैं। शिक्षक सुगमकर्ता है जो खुले प्रश्न, समूह कार्य और विविध विधियाँ अपनाता है।"
+  }
+ },
+ "learning_theories": {
+  "name": {
+   "en": "Learning theories",
+   "hi": "अधिगम के सिद्धांत"
+  },
+  "section": "cdp",
+  "note": {
+   "en": "Pavlov: classical conditioning. Skinner: operant conditioning. Thorndike: trial and error, law of effect. Bandura: observational learning. Kohler: insight. Bruner: enactive → iconic → symbolic. Bloom: remember → … → create.",
+   "hi": "पावलोव: शास्त्रीय अनुबंधन। स्किनर: क्रियाप्रसूत अनुबंधन। थॉर्नडाइक: प्रयास-त्रुटि, प्रभाव का नियम। बंडूरा: अवलोकनात्मक अधिगम। कोहलर: अंतर्दृष्टि। ब्रूनर: सक्रियता → प्रतिमात्मक → सांकेतिक। ब्लूम: स्मरण → … → सृजन।"
+  }
+ },
+ "intelligence": {
+  "name": {
+   "en": "Intelligence",
+   "hi": "बुद्धि"
+  },
+  "section": "cdp",
+  "note": {
+   "en": "Gardner's multiple intelligences: linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, naturalist. Binet and Simon made the first intelligence test (1905).",
+   "hi": "गार्डनर की बहु-बुद्धि: भाषाई, तार्किक-गणितीय, स्थानिक, संगीतात्मक, शारीरिक-गतिसंवेदी, अंतर्वैयक्तिक, अंतःवैयक्तिक, प्रकृतिवादी। पहला बुद्धि परीक्षण बिने और साइमन ने बनाया (1905)।"
+  }
+ },
+ "motivation": {
+  "name": {
+   "en": "Motivation",
+   "hi": "अभिप्रेरणा"
+  },
+  "section": "cdp",
+  "note": {
+   "en": "Intrinsic motivation comes from interest in the task itself; extrinsic from rewards or fear. Attributing failure to effort (which a child can control) keeps motivation high.",
+   "hi": "आंतरिक अभिप्रेरणा कार्य में रुचि से आती है; बाह्य पुरस्कार या डर से। असफलता को प्रयास (जो बच्चे के नियंत्रण में है) से जोड़ने पर अभिप्रेरणा बनी रहती है।"
+  }
+ },
+ "gender": {
+  "name": {
+   "en": "Gender and stereotypes",
+   "hi": "जेंडर और रूढ़ियाँ"
+  },
+  "section": "cdp",
+  "note": {
+   "en": "Teachers should give all tasks to all children, use examples that break stereotypes, and discuss gendered roles shown in textbooks.",
+   "hi": "शिक्षक को सभी कार्य सभी बच्चों को देने चाहिए, रूढ़ि तोड़ने वाले उदाहरण देने चाहिए और पाठ्यपुस्तक की जेंडर भूमिकाओं पर चर्चा करनी चाहिए।"
+  }
+ },
+ "language_dev": {
+  "name": {
+   "en": "Language development",
+   "hi": "भाषा विकास"
+  },
+  "section": "cdp",
+  "note": {
+   "en": "Chomsky: children have an innate Language Acquisition Device. Vygotsky: language is a tool for thinking. Children's 'errors' show they are working out rules.",
+   "hi": "चॉम्स्की: बच्चों में जन्मजात भाषा अर्जन उपकरण होता है। वाइगोत्स्की: भाषा चिंतन का साधन है। बच्चों की 'त्रुटियाँ' दिखाती हैं कि वे नियम बना रहे हैं।"
+  }
+ },
+ "policy": {
+  "name": {
+   "en": "NCF 2005, RTE 2009 and NEP 2020",
+   "hi": "NCF 2005, RTE 2009 और NEP 2020"
+  },
+  "section": "cdp",
+  "note": {
+   "en": "NCF 2005: connect learning to life, move away from rote. RTE 2009: free and compulsory education for ages 6–14, no corporal punishment (Section 17). NEP 2020: 5+3+3+4 structure, foundational literacy and numeracy.",
+   "hi": "NCF 2005: सीखने को जीवन से जोड़ना, रटंत से हटना। RTE 2009: 6–14 वर्ष के लिए निःशुल्क व अनिवार्य शिक्षा, शारीरिक दंड निषिद्ध (धारा 17)। NEP 2020: 5+3+3+4 ढाँचा, बुनियादी साक्षरता और संख्याज्ञान।"
+  }
+ },
+ "numbers": {
+  "name": {
+   "en": "Numbers, patterns and operations",
+   "hi": "संख्याएँ, पैटर्न और संक्रियाएँ"
+  },
+  "section": "maths",
+  "note": {
+   "en": "Revise place value, Indian number names (lakh, crore), LCM/HCF by prime factors, divisibility, Roman numerals and number patterns (squares, differences).",
+   "hi": "स्थानीय मान, भारतीय संख्या नाम (लाख, करोड़), अभाज्य गुणनखंड से LCM/HCF, विभाज्यता, रोमन अंक और संख्या पैटर्न (वर्ग, अंतर) दोहराएँ।"
+  }
+ },
+ "geometry": {
+  "name": {
+   "en": "Shapes, symmetry and angles",
+   "hi": "आकृतियाँ, सममिति और कोण"
+  },
+  "section": "maths",
+  "note": {
+   "en": "Cube/cuboid: 6 faces, 12 edges, 8 vertices. Square has 4 lines of symmetry, rectangle 2, equilateral triangle 3. Each hour on a clock = 30°.",
+   "hi": "घन/घनाभ: 6 फलक, 12 किनारे, 8 शीर्ष। वर्ग में 4 सममिति रेखाएँ, आयत में 2, समबाहु त्रिभुज में 3। घड़ी में हर घंटे का अंतर = 30°।"
+  }
+ },
+ "measurement": {
+  "name": {
+   "en": "Measurement, time, area and perimeter",
+   "hi": "मापन, समय, क्षेत्रफल और परिमाप"
+  },
+  "section": "maths",
+  "note": {
+   "en": "Convert units first (1 kg = 1000 g, 1 m = 100 cm). Perimeter of rectangle = 2(l + b); area = l × b. Doubling a square's side makes its area 4 times.",
+   "hi": "पहले इकाइयाँ बदलें (1 किग्रा = 1000 ग्राम, 1 मी = 100 सेमी)। आयत का परिमाप = 2(ल + चौ); क्षेत्रफल = ल × चौ। वर्ग की भुजा दोगुनी करने पर क्षेत्रफल 4 गुना।"
+  }
+ },
+ "fractions": {
+  "name": {
+   "en": "Fractions and decimals",
+   "hi": "भिन्न और दशमलव"
+  },
+  "section": "maths",
+  "note": {
+   "en": "To compare fractions, convert to decimals or a common denominator. 'a/b of N' = N ÷ b × a.",
+   "hi": "भिन्नों की तुलना के लिए दशमलव या समान हर में बदलें। 'N का a/b' = N ÷ b × a।"
+  }
+ },
+ "ratio_profit": {
+  "name": {
+   "en": "Ratio, profit and loss",
+   "hi": "अनुपात और लाभ-हानि"
+  },
+  "section": "maths",
+  "note": {
+   "en": "Profit % = profit ÷ cost price × 100. To divide in a ratio, find the value of one part first. Dec 2024 had about 9 ratio questions.",
+   "hi": "लाभ % = लाभ ÷ क्रय मूल्य × 100। अनुपात में बाँटने के लिए पहले एक भाग का मान निकालें। दिसंबर 2024 में लगभग 9 प्रश्न अनुपात पर थे।"
+  }
+ },
+ "m_methods": {
+  "name": {
+   "en": "Maths teaching methods",
+   "hi": "गणित शिक्षण विधियाँ"
+  },
+  "section": "maths",
+  "note": {
+   "en": "NCF 2005 goal: mathematisation of the child's thinking. Use concrete → pictorial → symbolic, everyday contexts, open-ended questions and discussion. Rote and speed pressure cause maths anxiety.",
+   "hi": "NCF 2005 का लक्ष्य: बच्चे के चिंतन का गणितीकरण। मूर्त → चित्र → प्रतीक, दैनिक संदर्भ, खुले प्रश्न और चर्चा अपनाएँ। रटना और गति का दबाव गणित का डर पैदा करते हैं।"
+  }
+ },
+ "m_prenumber": {
+  "name": {
+   "en": "Pre-number concepts and subitizing",
+   "hi": "पूर्व-संख्या अवधारणाएँ और सबिटाइज़िंग"
+  },
+  "section": "maths",
+  "note": {
+   "en": "Pre-number: classification, seriation, one-to-one correspondence, conservation. Subitizing = recognising small quantities instantly without counting.",
+   "hi": "पूर्व-संख्या: वर्गीकरण, क्रमबद्धता, एक-से-एक संगति, संरक्षण। सबिटाइज़िंग = छोटी मात्रा को बिना गिने तुरंत पहचानना।"
+  }
+ },
+ "m_errors": {
+  "name": {
+   "en": "Error analysis and remedial teaching",
+   "hi": "त्रुटि विश्लेषण और उपचारात्मक शिक्षण"
+  },
+  "section": "maths",
+  "note": {
+   "en": "Common errors: subtracting the smaller digit from the larger in each column, not carrying, reading decimals as whole numbers. Diagnose the misconception first, then reteach with concrete material.",
+   "hi": "आम त्रुटियाँ: हर स्तंभ में बड़े से छोटा अंक घटाना, हासिल न लेना, दशमलव को पूर्ण संख्या की तरह पढ़ना। पहले भ्रांति का निदान, फिर मूर्त सामग्री से दोबारा पढ़ाना।"
+  }
+ },
+ "m_aids": {
+  "name": {
+   "en": "Van Hiele and teaching aids",
+   "hi": "वैन हिले और शिक्षण सामग्री"
+  },
+  "section": "maths",
+  "note": {
+   "en": "Van Hiele levels: visualisation → analysis → informal deduction → deduction → rigour. Aids: Dienes blocks (place value), tangram (spatial sense), geoboard (shapes, area).",
+   "hi": "वैन हिले स्तर: दृश्यीकरण → विश्लेषण → अनौपचारिक निगमन → निगमन → दृढ़ता। सामग्री: डीन्स ब्लॉक (स्थानीय मान), टैनग्राम (स्थानिक समझ), जियोबोर्ड (आकृतियाँ, क्षेत्रफल)।"
+  }
+ },
+ "evs_nature": {
+  "name": {
+   "en": "Nature and scope of EVS",
+   "hi": "EVS की प्रकृति और क्षेत्र"
+  },
+  "section": "evs",
+  "note": {
+   "en": "NCF 2005: EVS is integrated with language and maths in Classes 1–2, separate in 3–5. Six themes: Family & Friends, Food, Shelter, Water, Travel, Things We Make & Do. Textbooks should avoid definitions and invite exploration.",
+   "hi": "NCF 2005: कक्षा 1–2 में EVS भाषा और गणित के साथ एकीकृत, 3–5 में अलग विषय। छह थीम: परिवार और मित्र, भोजन, आवास, पानी, यात्रा, चीज़ें जो हम बनाते और करते हैं। पाठ्यपुस्तक परिभाषाओं से बचे और खोज के लिए प्रेरित करे।"
+  }
+ },
+ "evs_methods": {
+  "name": {
+   "en": "EVS teaching methods",
+   "hi": "EVS शिक्षण विधियाँ"
+  },
+  "section": "evs",
+  "note": {
+   "en": "Use nature walks, field trips, surveys, stories and experiments. Build process skills: observe, classify, infer, predict. Address children's alternative ideas through experience and discussion, not just correction.",
+   "hi": "प्रकृति भ्रमण, क्षेत्र भ्रमण, सर्वेक्षण, कहानियाँ और प्रयोग अपनाएँ। प्रक्रिया कौशल: अवलोकन, वर्गीकरण, अनुमान, पूर्वानुमान। बच्चों की वैकल्पिक धारणाओं को अनुभव और चर्चा से बदलें, केवल सुधार से नहीं।"
+  }
+ },
+ "evs_assessment": {
+  "name": {
+   "en": "Assessment in EVS",
+   "hi": "EVS में आकलन"
+  },
+  "section": "evs",
+  "note": {
+   "en": "Assess continuously through observation, portfolios, projects and discussion. CBSE indicators include observation, discussion, classification, questioning, experimentation and concern for justice.",
+   "hi": "अवलोकन, पोर्टफोलियो, परियोजना और चर्चा से सतत आकलन करें। CBSE संकेतकों में अवलोकन, चर्चा, वर्गीकरण, प्रश्न पूछना, प्रयोग और न्याय के प्रति सरोकार शामिल हैं।"
+  }
+ },
+ "evs_inclusion": {
+  "name": {
+   "en": "Diversity, gender and inclusion in EVS",
+   "hi": "EVS में विविधता, जेंडर और समावेशन"
+  },
+  "section": "evs",
+  "note": {
+   "en": "Respect different family types and backgrounds, question gender roles through discussion, and use tactile and audio material for children with visual impairment.",
+   "hi": "विभिन्न परिवारों और पृष्ठभूमियों का सम्मान करें, चर्चा से जेंडर भूमिकाओं पर प्रश्न उठाएँ, और दृष्टिबाधित बच्चों के लिए स्पर्श व श्रव्य सामग्री अपनाएँ।"
+  }
+ },
+ "evs_health": {
+  "name": {
+   "en": "Health, body and diseases",
+   "hi": "स्वास्थ्य, शरीर और रोग"
+  },
+  "section": "evs",
+  "note": {
+   "en": "Malaria: female Anopheles; dengue: Aedes. Scurvy – vitamin C; night blindness – A; rickets – D; anaemia – iron. Braille uses 6 dots. Pasteurisation: Louis Pasteur.",
+   "hi": "मलेरिया: मादा एनाफ़िलीज़; डेंगू: एडीज़। स्कर्वी – विटामिन C; रतौंधी – A; रिकेट्स – D; एनीमिया – लौह। ब्रेल में 6 बिंदु। पाश्चुरीकरण: लुई पाश्चर।"
+  }
+ },
+ "evs_animals": {
+  "name": {
+   "en": "Animals and their senses",
+   "hi": "जानवर और उनकी इंद्रियाँ"
+  },
+  "section": "evs",
+  "note": {
+   "en": "From NCERT Class 3–5: ants follow smell trails, bats use echoes, sloths sleep about 17 hours, elephant herds are led by the oldest female, insects have 6 legs.",
+   "hi": "NCERT कक्षा 3–5 से: चींटियाँ गंध की लकीर पर चलती हैं, चमगादड़ गूँज से रास्ता पाते हैं, स्लॉथ लगभग 17 घंटे सोता है, हाथियों के झुंड की नेता सबसे बूढ़ी हथिनी, कीटों के 6 पैर।"
+  }
+ },
+ "evs_geo": {
+  "name": {
+   "en": "States, culture and places",
+   "hi": "राज्य, संस्कृति और स्थान"
+  },
+  "section": "evs",
+  "note": {
+   "en": "Know dances and art by state (Kalbelia – Rajasthan, Bihu – Assam, Madhubani – Bihar), Union Territories, Ladakh (Pashmina, cold desert) and stilt houses in Assam.",
+   "hi": "राज्यों के नृत्य और कला याद रखें (कालबेलिया – राजस्थान, बिहू – असम, मधुबनी – बिहार), केंद्र शासित प्रदेश, लद्दाख (पश्मीना, ठंडा रेगिस्तान) और असम के खंभों वाले घर।"
+  }
+ },
+ "evs_environment": {
+  "name": {
+   "en": "Plants, water and conservation",
+   "hi": "पौधे, पानी और संरक्षण"
+  },
+  "section": "evs",
+  "note": {
+   "en": "Chipko movement (saving trees), Amrita Devi and the Bishnois (Khejri trees), stepwells for water harvesting, neem as a natural pesticide, seeds dispersed by wind (aak/madar).",
+   "hi": "चिपको आंदोलन (पेड़ बचाना), अमृता देवी और बिश्नोई (खेजड़ी), जल संचयन के लिए बावड़ियाँ, प्राकृतिक कीटनाशक नीम, हवा से फैलने वाले बीज (आक/मदार)।"
+  }
+ },
+ "eng_reading": {
+  "name": {
+   "en": "Teaching reading",
+   "hi": "पठन शिक्षण"
+  },
+  "section": "english",
+  "note": {
+   "en": "Skimming = getting the gist; scanning = finding specific information. Phonics links letters and sounds; whole language focuses on meaning. Pre-reading skills include listening and print awareness.",
+   "hi": "स्किमिंग = मुख्य विचार; स्कैनिंग = विशेष जानकारी खोजना। फ़ोनिक्स अक्षर-ध्वनि संबंध सिखाता है; संपूर्ण भाषा दृष्टिकोण अर्थ पर ज़ोर देता है। पूर्व-पठन कौशल: सुनना और मुद्रित सामग्री की पहचान।"
+  }
+ },
+ "eng_acquisition": {
+  "name": {
+   "en": "Language acquisition",
+   "hi": "भाषा अर्जन"
+  },
+  "section": "english",
+  "note": {
+   "en": "Krashen: comprehensible input (i+1) and a low affective filter. Order of skills: listening, speaking, reading, writing. Multilingualism is a resource. Invented spelling and overgeneralisation are normal stages.",
+   "hi": "क्रशेन: बोधगम्य इनपुट (i+1) और कम भावात्मक फ़िल्टर। कौशलों का क्रम: सुनना, बोलना, पढ़ना, लिखना। बहुभाषिकता संसाधन है। आविष्कृत वर्तनी और अतिसामान्यीकरण सामान्य चरण हैं।"
+  }
+ },
+ "eng_teaching": {
+  "name": {
+   "en": "Teaching English in class",
+   "hi": "कक्षा में अंग्रेज़ी शिक्षण"
+  },
+  "section": "english",
+  "note": {
+   "en": "Teach grammar and vocabulary in context, focus on fluency before accuracy, use TPR and the communicative approach, and treat language as part of every subject.",
+   "hi": "व्याकरण और शब्दावली संदर्भ में पढ़ाएँ, पहले प्रवाह फिर शुद्धता पर ध्यान दें, TPR और संप्रेषणात्मक विधि अपनाएँ, और भाषा को हर विषय का हिस्सा मानें।"
+  }
+ }
+}

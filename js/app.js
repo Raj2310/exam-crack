@@ -1,0 +1,496 @@
+// CTET Practice — single-page app (no build step). Works on GitHub Pages.
+(function () {
+  const CFG = window.CTET_CONFIG || {};
+  const Store = window.Store;
+  const app = document.getElementById("app");
+  const modal = document.getElementById("modal");
+  const PASS = CFG.passPercent || 60;
+
+  // ---------- text ----------
+  const T = {
+    en: {
+      hello: "Hello", sub: "Pick a set. Each answer is checked straight away, with the reason and the concept behind it.",
+      name: "Name", save: "Save", mode: "Mode", instant: "Instant feedback", exam: "Exam mode",
+      instantHelp: "See right/wrong and the explanation after every question.",
+      examHelp: "Answer all questions first, like the real exam. Feedback comes at the end.",
+      sets: "Question sets", questions: "questions", start: "Start", resume: "Resume", again: "Try again",
+      best: "Best", attempts: "attempts", notTried: "Not attempted yet", history: "My results",
+      weakTitle: "Concepts to practise", weakHelp: "From your past attempts. Tap one to practise similar questions.",
+      q: "Question", of: "of", next: "Next", prev: "Back", finish: "Finish", submit: "Submit test",
+      correct: "Correct!", wrong: "Not quite", correctAns: "Correct answer", yourAns: "Your answer", why: "Why",
+      concept: "Concept", practiceSimilar: "Practise similar questions", time: "Time",
+      unanswered: "unanswered", confirmSubmit: "Submit now? Unanswered questions will be marked wrong.",
+      result: "Result", score: "Score", passMsg: "Above the CTET pass mark", failMsg: "Below the CTET pass mark",
+      bySection: "By section", feedback: "Feedback", review: "Review answers", home: "Home",
+      practice: "Practise", skipped: "Skipped", noMore: "No more practice questions for this concept right now.",
+      anotherQ: "Another question", close: "Close", similarFor: "Practice", savedDB: "Result saved to the database.",
+      savedLocal: "Result saved on this device.", dbOff: "Database not connected yet — results are saved on this device only.",
+      historyEmpty: "No attempts yet.", view: "View", dur: "Time taken", min: "min",
+      fbGreat: "Excellent work! You are well above the pass mark. Keep revising so the score holds on exam day.",
+      fbPass: "Good — you are above the pass mark. A little more work on the weak concepts below will make it safe.",
+      fbNear: "You are close to the pass mark. Focus on the concepts below and try this set again.",
+      fbLow: "This needs more practice. Read the concept notes below, practise similar questions, then retry the set.",
+      fbWeakest: "Weakest section", fbStrongest: "Strongest section",
+      allRight: "No weak concepts in this set — well done!",
+      sections: { cdp: "Child Development & Pedagogy", maths: "Mathematics", evs: "EVS", english: "English", hindi: "Hindi" },
+      loadErr: "Could not load the questions. If you opened index.html directly, run it from a web server or GitHub Pages."
+    },
+    hi: {
+      hello: "नमस्ते", sub: "एक सेट चुनें। हर उत्तर तुरंत जाँचा जाएगा, साथ में कारण और उससे जुड़ी अवधारणा भी।",
+      name: "नाम", save: "सेव", mode: "मोड", instant: "तुरंत फ़ीडबैक", exam: "परीक्षा मोड",
+      instantHelp: "हर प्रश्न के बाद सही/गलत और व्याख्या देखें।",
+      examHelp: "असली परीक्षा की तरह पहले सभी प्रश्न हल करें। फ़ीडबैक अंत में मिलेगा।",
+      sets: "प्रश्न सेट", questions: "प्रश्न", start: "शुरू करें", resume: "जारी रखें", again: "फिर से करें",
+      best: "सर्वश्रेष्ठ", attempts: "प्रयास", notTried: "अभी तक प्रयास नहीं किया", history: "मेरे परिणाम",
+      weakTitle: "अभ्यास के लिए अवधारणाएँ", weakHelp: "आपके पिछले प्रयासों से। मिलते-जुलते प्रश्नों के अभ्यास के लिए किसी पर टैप करें।",
+      q: "प्रश्न", of: "/", next: "अगला", prev: "पिछला", finish: "समाप्त करें", submit: "टेस्ट जमा करें",
+      correct: "सही!", wrong: "गलत", correctAns: "सही उत्तर", yourAns: "आपका उत्तर", why: "कारण",
+      concept: "अवधारणा", practiceSimilar: "मिलते-जुलते प्रश्नों का अभ्यास", time: "समय",
+      unanswered: "बिना उत्तर", confirmSubmit: "अभी जमा करें? बिना उत्तर वाले प्रश्न गलत माने जाएँगे।",
+      result: "परिणाम", score: "अंक", passMsg: "CTET उत्तीर्ण अंक से ऊपर", failMsg: "CTET उत्तीर्ण अंक से नीचे",
+      bySection: "खंड के अनुसार", feedback: "फ़ीडबैक", review: "उत्तरों की समीक्षा", home: "होम",
+      practice: "अभ्यास", skipped: "छोड़ा गया", noMore: "इस अवधारणा के और अभ्यास प्रश्न अभी उपलब्ध नहीं हैं।",
+      anotherQ: "एक और प्रश्न", close: "बंद करें", similarFor: "अभ्यास", savedDB: "परिणाम डेटाबेस में सेव हो गया।",
+      savedLocal: "परिणाम इस डिवाइस पर सेव हो गया।", dbOff: "डेटाबेस अभी जुड़ा नहीं है — परिणाम केवल इस डिवाइस पर सेव हैं।",
+      historyEmpty: "अभी कोई प्रयास नहीं।", view: "देखें", dur: "लगा समय", min: "मिनट",
+      fbGreat: "बहुत बढ़िया! आप उत्तीर्ण अंक से काफ़ी ऊपर हैं। दोहराते रहें ताकि परीक्षा के दिन भी यही स्कोर रहे।",
+      fbPass: "अच्छा — आप उत्तीर्ण अंक से ऊपर हैं। नीचे दी गई कमज़ोर अवधारणाओं पर थोड़ा और काम करने से स्कोर सुरक्षित हो जाएगा।",
+      fbNear: "आप उत्तीर्ण अंक के करीब हैं। नीचे दी गई अवधारणाओं पर ध्यान दें और यह सेट फिर से करें।",
+      fbLow: "इसमें और अभ्यास चाहिए। नीचे अवधारणा नोट्स पढ़ें, मिलते-जुलते प्रश्नों का अभ्यास करें, फिर सेट दोबारा करें।",
+      fbWeakest: "सबसे कमज़ोर खंड", fbStrongest: "सबसे मज़बूत खंड",
+      allRight: "इस सेट में कोई कमज़ोर अवधारणा नहीं — शाबाश!",
+      sections: { cdp: "बाल विकास एवं शिक्षाशास्त्र", maths: "गणित", evs: "पर्यावरण अध्ययन", english: "अंग्रेज़ी", hindi: "हिंदी" },
+      loadErr: "प्रश्न लोड नहीं हो सके। यदि आपने index.html सीधे खोला है, तो इसे वेब सर्वर या GitHub Pages से चलाएँ।"
+    }
+  };
+
+  const S = {
+    lang: Store.local.get("ctet_lang", CFG.defaultLanguage || "hi"),
+    mode: Store.local.get("ctet_mode", "instant"),
+    student: Store.local.get("ctet_student", CFG.studentName || "Student"),
+    index: null, concepts: null, pool: null, setCache: {}, run: null, timer: null
+  };
+  const t = k => (T[S.lang] && T[S.lang][k]) || T.en[k] || k;
+  const L = obj => (obj && typeof obj === "object") ? (obj[S.lang] || obj.en || "") : (obj || "");
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const secName = id => (T[S.lang].sections[id] || T.en.sections[id] || id);
+  const uid = () => (crypto.randomUUID ? crypto.randomUUID() : "a" + Date.now() + Math.random().toString(16).slice(2));
+  const fmtTime = s => { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
+  const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+  async function getJSON(path) {
+    const res = await fetch(path, { cache: "no-cache" });
+    if (!res.ok) throw new Error(path + " " + res.status);
+    return res.json();
+  }
+  async function loadBase() {
+    if (!S.index) S.index = await getJSON("data/sets/index.json");
+    if (!S.concepts) S.concepts = await getJSON("data/concepts.json");
+  }
+  async function loadPool() { if (!S.pool) S.pool = (await getJSON("data/practice-pool.json")).questions; return S.pool; }
+  async function loadSet(id) {
+    if (S.setCache[id]) return S.setCache[id];
+    await loadBase();
+    const meta = S.index.sets.find(s => s.id === id);
+    if (!meta) throw new Error("Unknown set " + id);
+    const data = await getJSON("data/sets/" + meta.file);
+    S.setCache[id] = data;
+    return data;
+  }
+
+  // ---------- language button ----------
+  const langBtn = document.getElementById("langBtn");
+  function paintLang() {
+    langBtn.textContent = S.lang === "hi" ? "English" : "हिंदी";
+    document.documentElement.lang = S.lang;
+  }
+  langBtn.addEventListener("click", () => {
+    S.lang = S.lang === "hi" ? "en" : "hi"; Store.local.set("ctet_lang", S.lang); paintLang(); route();
+  });
+
+  // ---------- routing ----------
+  window.addEventListener("hashchange", route);
+  function go(hash) { if (location.hash === hash) route(); else location.hash = hash; }
+  async function route() {
+    stopTimer(); closeModal();
+    // Routes use plain names (#home, #history, #quiz-set1-3, #result-<id>) so they also work inside claude.ai previews.
+    const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+    try {
+      await loadBase();
+      let m;
+      if ((m = h.match(/^quiz-([A-Za-z0-9_]+)-(\d+)$/))) return renderQuiz(m[1], parseInt(m[2], 10));
+      if (h.startsWith("result-")) return renderResult(h.slice(7));
+      if (h === "history") return renderHistory();
+      return renderHome();
+    } catch (e) {
+      console.error(e);
+      app.innerHTML = `<div class="card"><b>⚠️</b> ${esc(t("loadErr"))}<div class="muted small">${esc(e.message)}</div></div>`;
+    }
+  }
+
+  // ---------- helpers on attempts ----------
+  const runKey = id => "ctet_run_" + S.student + "_" + id;
+  function weakConceptsFromHistory() {
+    const agg = {};
+    Store.attempts().filter(a => a.student === S.student).slice(0, 10).forEach(a => {
+      Object.entries(a.concept_stats || {}).forEach(([c, v]) => {
+        agg[c] = agg[c] || { right: 0, total: 0 }; agg[c].right += v.right; agg[c].total += v.total;
+      });
+    });
+    return Object.entries(agg).filter(([, v]) => v.right < v.total)
+      .sort((x, y) => (x[1].right / x[1].total) - (y[1].right / y[1].total)).slice(0, 6);
+  }
+
+  // ---------- HOME ----------
+  function renderHome() {
+    const attempts = Store.attempts().filter(a => a.student === S.student);
+    const setsHtml = S.index.sets.map(s => {
+      const mine = attempts.filter(a => a.set_id === s.id);
+      const best = mine.length ? Math.max(...mine.map(a => Math.round(100 * a.score / a.total))) : null;
+      const run = Store.local.get(runKey(s.id), null);
+      const cls = best === null ? "" : best >= PASS ? "green" : "red";
+      return `<div class="card set-card">
+        <div class="row"><span class="set-title">${esc(L(s.title))}</span><span class="pill">${s.count} ${esc(t("questions"))}</span></div>
+        <div class="muted">${esc(L(s.description))}</div>
+        <div class="row small">
+          ${best === null ? `<span class="muted">${esc(t("notTried"))}</span>` :
+            `<span class="pill ${cls}">${esc(t("best"))}: ${best}%</span><span class="muted">${mine.length} ${esc(t("attempts"))}</span>`}
+        </div>
+        <div class="btn-row">
+          ${run ? `<button class="btn" data-resume="${s.id}">${esc(t("resume"))} (${Object.keys(run.answers).length}/${s.count})</button>` : ""}
+          <button class="btn ${run ? "secondary" : ""}" data-start="${s.id}">${esc(best === null ? t("start") : t("again"))}</button>
+        </div>
+      </div>`;
+    }).join("");
+
+    const weak = weakConceptsFromHistory();
+    const weakHtml = weak.length ? `<h2>${esc(t("weakTitle"))}</h2><div class="muted small">${esc(t("weakHelp"))}</div>
+      <div class="card">${weak.map(([c, v]) => `<div class="list-row"><span>${esc(L(S.concepts[c] && S.concepts[c].name) || c)}</span>
+        <span><span class="pill red">${v.right}/${v.total}</span> <button class="btn secondary" style="min-height:36px;padding:6px 12px" data-practice="${c}">${esc(t("practice"))}</button></span></div>`).join("")}</div>` : "";
+
+    app.innerHTML = `
+      <h1>${esc(t("hello"))}, ${esc(S.student)} 👋</h1>
+      <div class="muted">${esc(t("sub"))}</div>
+      <div class="card">
+        <div class="field"><input id="nameInput" value="${esc(S.student)}" aria-label="${esc(t("name"))}"><button class="btn secondary" id="saveName">${esc(t("save"))}</button></div>
+        <div style="margin-top:12px" class="toggle">
+          <button data-mode="instant" class="${S.mode === "instant" ? "on" : ""}">${esc(t("instant"))}</button>
+          <button data-mode="exam" class="${S.mode === "exam" ? "on" : ""}">${esc(t("exam"))}</button>
+        </div>
+        <div class="muted small" style="margin-top:6px">${esc(S.mode === "instant" ? t("instantHelp") : t("examHelp"))}</div>
+      </div>
+      <h2>${esc(t("sets"))}</h2>
+      ${setsHtml}
+      ${weakHtml}
+      <div style="margin-top:18px"><a class="btn ghost block" href="#history">${esc(t("history"))}</a></div>
+      ${Store.hasDB() ? "" : `<div class="notice">${esc(t("dbOff"))}</div>`}
+    `;
+    app.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => { S.mode = b.dataset.mode; Store.local.set("ctet_mode", S.mode); renderHome(); });
+    app.querySelector("#saveName").onclick = () => {
+      const v = app.querySelector("#nameInput").value.trim(); if (!v) return;
+      S.student = v; Store.local.set("ctet_student", v); renderHome();
+    };
+    app.querySelectorAll("[data-start]").forEach(b => b.onclick = () => startSet(b.dataset.start));
+    app.querySelectorAll("[data-resume]").forEach(b => b.onclick = () => {
+      const run = Store.local.get(runKey(b.dataset.resume), null);
+      go(`#quiz-${b.dataset.resume}-${run ? run.pos || 0 : 0}`);
+    });
+    app.querySelectorAll("[data-practice]").forEach(b => b.onclick = () => openPractice(b.dataset.practice, []));
+  }
+
+  async function startSet(id) {
+    const set = await loadSet(id);
+    const run = { id: uid(), set_id: id, mode: S.mode, started: Date.now(), elapsed: 0, answers: {}, pos: 0, total: set.questions.length };
+    Store.local.set(runKey(id), run);
+    go(`#quiz-${id}-0`);
+  }
+
+  // ---------- QUIZ ----------
+  function stopTimer() { if (S.timer) { clearInterval(S.timer); S.timer = null; } }
+
+  async function renderQuiz(setId, pos) {
+    stopTimer();
+    const set = await loadSet(setId);
+    let run = Store.local.get(runKey(setId), null);
+    if (!run) { await startSet(setId); return; }
+    S.run = run;
+    const qs = set.questions;
+    pos = Math.min(Math.max(0, pos || 0), qs.length - 1);
+    run.pos = pos; Store.local.set(runKey(setId), run);
+    const q = qs[pos];
+    const ans = run.answers[q.id];
+    const instant = run.mode === "instant";
+    const locked = instant && ans !== undefined;
+    const answered = Object.keys(run.answers).length;
+    const opts = L(q.options);
+
+    const optHtml = opts.map((o, i) => {
+      let cls = "opt";
+      if (locked) {
+        if (i === q.answer) cls += " correct";
+        else if (ans && i === ans.choice) cls += " wrong";
+        else cls += " dim";
+      } else if (ans && ans.choice === i) cls += " selected";
+      return `<button class="${cls}" data-i="${i}" ${locked ? "disabled" : ""}><span class="k">${i + 1}</span><span>${esc(o)}</span></button>`;
+    }).join("");
+
+    const palette = qs.map((qq, i) => {
+      const a = run.answers[qq.id];
+      let cls = "";
+      if (a) cls = instant ? (a.correct ? "right" : "wrongp") : "done";
+      if (i === pos) cls += " cur";
+      return `<button class="${cls}" data-jump="${i}">${i + 1}</button>`;
+    }).join("");
+
+    const last = pos === qs.length - 1;
+    app.innerHTML = `
+      <div class="quiz-head">
+        <div class="quiz-meta"><span>${esc(L(set.title))} · ${esc(secName(q.section))}</span><span>⏱ <span id="clock">${fmtTime(run.elapsed)}</span></span></div>
+        <div class="progress"><div style="width:${Math.round(100 * answered / qs.length)}%"></div></div>
+      </div>
+      <div class="muted small">${esc(t("q"))} ${pos + 1} ${esc(t("of"))} ${qs.length}</div>
+      <div class="qtext">${esc(L(q.q))}</div>
+      <div class="options">${optHtml}</div>
+      <div id="fb"></div>
+      <div class="palette">${palette}</div>
+      <div class="navbar"><div class="inner">
+        <button class="btn ghost" id="prevBtn" ${pos === 0 ? "disabled" : ""}>‹ ${esc(t("prev"))}</button>
+        ${last ? `<button class="btn" id="finishBtn">${esc(instant ? t("finish") : t("submit"))}</button>`
+               : `<button class="btn" id="nextBtn">${esc(t("next"))} ›</button>`}
+      </div></div>
+    `;
+    if (locked) showFeedback(q, ans);
+
+    // timer
+    let tick = Date.now();
+    S.timer = setInterval(() => {
+      const now = Date.now(); run.elapsed += (now - tick) / 1000; tick = now;
+      const el = document.getElementById("clock"); if (el) el.textContent = fmtTime(run.elapsed);
+      Store.local.set(runKey(setId), run);
+    }, 1000);
+
+    app.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+      const i = parseInt(b.dataset.i, 10);
+      if (instant && run.answers[q.id] !== undefined) return;
+      run.answers[q.id] = { choice: i, correct: i === q.answer };
+      Store.local.set(runKey(setId), run);
+      renderQuiz(setId, pos);
+      if (instant) setTimeout(() => { const f = document.getElementById("fb"); if (f) f.scrollIntoView({ behavior: "smooth", block: "nearest" }); }, 50);
+    });
+    app.querySelectorAll("[data-jump]").forEach(b => b.onclick = () => go(`#quiz-${setId}-${b.dataset.jump}`));
+    const prev = document.getElementById("prevBtn"); if (prev) prev.onclick = () => go(`#quiz-${setId}-${pos - 1}`);
+    const next = document.getElementById("nextBtn"); if (next) next.onclick = () => go(`#quiz-${setId}-${pos + 1}`);
+    const fin = document.getElementById("finishBtn"); if (fin) fin.onclick = () => finishRun(set, run);
+  }
+
+  function showFeedback(q, ans) {
+    const box = document.getElementById("fb");
+    const c = S.concepts[q.concept];
+    const opts = L(q.options);
+    box.innerHTML = `
+      <div class="feedback ${ans.correct ? "ok" : "bad"}">
+        <div class="verdict">${ans.correct ? "✅ " + esc(t("correct")) : "❌ " + esc(t("wrong"))}</div>
+        ${ans.correct ? "" : `<div><span class="label">${esc(t("yourAns"))}:</span> (${ans.choice + 1}) ${esc(opts[ans.choice])}</div>
+          <div><span class="label">${esc(t("correctAns"))}:</span> (${q.answer + 1}) ${esc(opts[q.answer])}</div>`}
+        ${L(q.explain) ? `<div style="margin-top:6px"><span class="label">${esc(t("why"))}:</span> ${esc(L(q.explain))}</div>` : ""}
+        ${c ? `<details class="concept" ${ans.correct ? "" : "open"}><summary>📘 ${esc(t("concept"))}: ${esc(L(c.name))}</summary><p>${esc(L(c.note))}</p></details>` : ""}
+        <div style="margin-top:10px"><button class="btn secondary block" id="simBtn">🔁 ${esc(t("practiceSimilar"))}</button></div>
+      </div>`;
+    document.getElementById("simBtn").onclick = () => openPractice(q.concept, [q.id]);
+  }
+
+  async function finishRun(set, run) {
+    const qs = set.questions;
+    const unanswered = qs.filter(q => run.answers[q.id] === undefined).length;
+    if (unanswered && !(await askConfirm(t("confirmSubmit") + ` (${unanswered} ${t("unanswered")})`))) return;
+    stopTimer();
+    const answers = qs.map(q => {
+      const a = run.answers[q.id];
+      return { qid: q.id, choice: a ? a.choice : null, correct: Boolean(a && a.correct), concept: q.concept, section: q.section };
+    });
+    const concept_stats = {}, section_stats = {};
+    answers.forEach(a => {
+      concept_stats[a.concept] = concept_stats[a.concept] || { right: 0, total: 0 };
+      section_stats[a.section] = section_stats[a.section] || { right: 0, total: 0 };
+      concept_stats[a.concept].total++; section_stats[a.section].total++;
+      if (a.correct) { concept_stats[a.concept].right++; section_stats[a.section].right++; }
+    });
+    const attempt = {
+      id: run.id, student: S.student, set_id: set.id, set_title: set.title.en || set.id, mode: run.mode,
+      score: answers.filter(a => a.correct).length, total: qs.length, duration_sec: Math.round(run.elapsed),
+      created_at: new Date().toISOString(), answers, concept_stats, section_stats
+    };
+    const res = await Store.saveAttempt(attempt);
+    Store.local.remove(runKey(set.id));
+    Store.local.set("ctet_last_save", res.saved);
+    go("#result-" + attempt.id);
+  }
+
+  // In-page confirm dialog (browser confirm() is blocked in some embedded viewers)
+  function askConfirm(msg) {
+    return new Promise(resolve => {
+      modal.classList.remove("hidden");
+      modal.innerHTML = `<div class="sheet"><p style="font-size:17px;margin:4px 0 16px">${esc(msg)}</p>
+        <div class="btn-row"><button class="btn ghost" data-no>${esc(t("prev"))}</button><button class="btn" data-yes>${esc(t("submit"))}</button></div></div>`;
+      modal.querySelector("[data-yes]").onclick = () => { closeModal(); resolve(true); };
+      modal.querySelector("[data-no]").onclick = () => { closeModal(); resolve(false); };
+    });
+  }
+
+  // ---------- RESULT ----------
+  async function findAttempt(id) {
+    let a = Store.attempts().find(x => x.id === id);
+    if (!a) { const r = await Store.listAttempts(S.student); a = r.list.find(x => x.id === id); }
+    return a;
+  }
+
+  function barHtml(label, right, total) {
+    const pct = total ? Math.round(100 * right / total) : 0;
+    const color = pct >= 80 ? "var(--green)" : pct >= PASS ? "var(--blue-2)" : "var(--red)";
+    return `<div class="bar"><div class="lbl"><span>${esc(label)}</span><span>${right}/${total} · ${pct}%</span></div>
+      <div class="track"><div class="fill" style="width:${pct}%;background:${color}"></div></div></div>`;
+  }
+
+  async function renderResult(id) {
+    const a = await findAttempt(id);
+    if (!a) return renderHome();
+    const set = await loadSet(a.set_id);
+    const byId = Object.fromEntries(set.questions.map(q => [q.id, q]));
+    const pct = Math.round(100 * a.score / a.total);
+    const fb = pct >= 80 ? t("fbGreat") : pct >= PASS ? t("fbPass") : pct >= PASS - 15 ? t("fbNear") : t("fbLow");
+    const secs = Object.entries(a.section_stats || {});
+    const ranked = secs.slice().sort((x, y) => (x[1].right / x[1].total) - (y[1].right / y[1].total));
+    const weak = Object.entries(a.concept_stats || {}).filter(([, v]) => v.right < v.total)
+      .sort((x, y) => (x[1].right / x[1].total) - (y[1].right / y[1].total));
+    const lastSave = Store.local.get("ctet_last_save", null);
+
+    const review = a.answers.map((r, i) => {
+      const q = byId[r.qid]; if (!q) return "";
+      const opts = L(q.options);
+      const cls = r.choice === null ? "skip" : r.correct ? "ok" : "bad";
+      return `<div class="review-item ${cls}">
+        <div class="small muted">${i + 1}. ${esc(secName(q.section))}</div>
+        <div style="font-weight:600">${esc(L(q.q))}</div>
+        <div class="small">${r.choice === null ? `<span class="pill amber">${esc(t("skipped"))}</span>` :
+          `${esc(t("yourAns"))}: (${r.choice + 1}) ${esc(opts[r.choice])} ${r.correct ? "✅" : "❌"}`}</div>
+        ${r.correct ? "" : `<div class="small"><b>${esc(t("correctAns"))}:</b> (${q.answer + 1}) ${esc(opts[q.answer])}</div>`}
+        ${L(q.explain) ? `<div class="small muted">${esc(L(q.explain))}</div>` : ""}
+      </div>`;
+    }).join("");
+
+    app.innerHTML = `
+      <h1>${esc(t("result"))} · ${esc(L(set.title))}</h1>
+      <div class="card score">
+        <div class="big">${a.score}/${a.total}</div>
+        <div class="pct">${pct}% · ${esc(t("dur"))} ${Math.max(1, Math.round(a.duration_sec / 60))} ${esc(t("min"))}</div>
+        <div style="margin-top:8px"><span class="pill ${pct >= PASS ? "green" : "red"}">${esc(pct >= PASS ? t("passMsg") : t("failMsg"))} (${PASS}%)</span></div>
+      </div>
+      <div class="card"><b>${esc(t("feedback"))}</b><p style="margin:6px 0 0">${esc(fb)}</p>
+        ${ranked.length > 1 ? `<p class="small" style="margin:8px 0 0">📉 ${esc(t("fbWeakest"))}: <b>${esc(secName(ranked[0][0]))}</b> · 📈 ${esc(t("fbStrongest"))}: <b>${esc(secName(ranked[ranked.length - 1][0]))}</b></p>` : ""}
+      </div>
+      <h2>${esc(t("bySection"))}</h2>
+      <div class="card">${secs.map(([s, v]) => barHtml(secName(s), v.right, v.total)).join("")}</div>
+      <h2>${esc(t("weakTitle"))}</h2>
+      <div class="card weak">${weak.length ? weak.map(([c, v]) => {
+        const cc = S.concepts[c] || { name: { en: c }, note: { en: "" } };
+        return `<div class="list-row" style="flex-direction:column;align-items:stretch">
+          <div class="top"><b>${esc(L(cc.name))}</b><span class="pill red">${v.right}/${v.total}</span></div>
+          <div class="small">${esc(L(cc.note))}</div>
+          <button class="btn secondary" data-practice="${c}" style="margin-top:6px">🔁 ${esc(t("practiceSimilar"))}</button>
+        </div>`;
+      }).join("") : `<div>${esc(t("allRight"))}</div>`}</div>
+      <h2>${esc(t("review"))}</h2>
+      ${review}
+      <div class="btn-row" style="margin-top:16px">
+        <button class="btn secondary" id="againBtn">${esc(t("again"))}</button>
+        <a class="btn" href="#home">${esc(t("home"))}</a>
+      </div>
+      <div class="muted small" style="margin-top:10px">${esc(lastSave === "db" ? t("savedDB") : Store.hasDB() ? t("savedLocal") : t("dbOff"))}</div>
+    `;
+    Store.local.remove("ctet_last_save");
+    app.querySelectorAll("[data-practice]").forEach(b => b.onclick = () => openPractice(b.dataset.practice, a.answers.map(x => x.qid)));
+    document.getElementById("againBtn").onclick = () => startSet(a.set_id);
+    window.scrollTo(0, 0);
+  }
+
+  // ---------- HISTORY ----------
+  async function renderHistory() {
+    app.innerHTML = `<h1>${esc(t("history"))}</h1><div class="loading">…</div>`;
+    const r = await Store.listAttempts(S.student);
+    const rows = r.list.map(a => {
+      const pct = Math.round(100 * a.score / a.total);
+      const d = new Date(a.created_at);
+      const setMeta = S.index.sets.find(s => s.id === a.set_id);
+      return `<div class="list-row"><div><b>${esc(setMeta ? L(setMeta.title) : a.set_title)}</b>
+        <div class="muted small">${d.toLocaleDateString()} ${d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} · ${esc(a.mode === "exam" ? t("exam") : t("instant"))}</div></div>
+        <div style="text-align:right"><span class="pill ${pct >= PASS ? "green" : "red"}">${a.score}/${a.total} · ${pct}%</span><br>
+        <a href="#result-${encodeURIComponent(a.id)}" class="small">${esc(t("view"))}</a></div></div>`;
+    }).join("");
+    app.innerHTML = `<h1>${esc(t("history"))} · ${esc(S.student)}</h1>
+      <div class="card">${rows || esc(t("historyEmpty"))}</div>
+      ${r.source === "local" ? `<div class="notice">${esc(Store.hasDB() ? t("savedLocal") : t("dbOff"))}</div>` : ""}
+      <a class="btn ghost block" href="#home">${esc(t("home"))}</a>`;
+  }
+
+  // ---------- PRACTICE SIMILAR (modal) ----------
+  function closeModal() { modal.classList.add("hidden"); modal.innerHTML = ""; }
+  modal.addEventListener("click", e => { if (e.target === modal) closeModal(); });
+
+  async function openPractice(concept, excludeIds) {
+    const pool = await loadPool();
+    const c = S.concepts[concept];
+    const seen = new Set(excludeIds || []);
+    let queue = shuffle(pool.filter(q => q.concept === concept && !seen.has(q.id)));
+    // also use other sets' questions on the same concept (not the current run's)
+    for (const s of S.index.sets) {
+      try {
+        const data = await loadSet(s.id);
+        queue = queue.concat(shuffle(data.questions.filter(q => q.concept === concept && !seen.has(q.id) && !(S.run && S.run.set_id === s.id))));
+      } catch (e) { /* ignore */ }
+    }
+    let i = 0;
+    modal.classList.remove("hidden");
+
+    function show() {
+      const q = queue[i];
+      const head = `<div class="sheet-head"><b>🔁 ${esc(t("similarFor"))}: ${esc(c ? L(c.name) : concept)}</b><button class="close" aria-label="${esc(t("close"))}">×</button></div>`;
+      if (!q) {
+        modal.innerHTML = `<div class="sheet">${head}${c ? `<div class="card small">${esc(L(c.note))}</div>` : ""}<div class="card">${esc(t("noMore"))}</div>
+          <button class="btn block" data-close>${esc(t("close"))}</button></div>`;
+        bindClose(); return;
+      }
+      const opts = L(q.options);
+      modal.innerHTML = `<div class="sheet">${head}
+        <div class="muted small">${i + 1} / ${queue.length}</div>
+        <div class="qtext">${esc(L(q.q))}</div>
+        <div class="options">${opts.map((o, k) => `<button class="opt" data-k="${k}"><span class="k">${k + 1}</span><span>${esc(o)}</span></button>`).join("")}</div>
+        <div id="pfb"></div></div>`;
+      bindClose();
+      modal.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+        const k = parseInt(b.dataset.k, 10);
+        const ok = k === q.answer;
+        modal.querySelectorAll(".opt").forEach((x, j) => {
+          x.disabled = true;
+          x.classList.add(j === q.answer ? "correct" : j === k ? "wrong" : "dim");
+        });
+        Store.logPractice({ student: S.student, question_id: q.id, concept: q.concept, correct: ok, created_at: new Date().toISOString() });
+        modal.querySelector("#pfb").innerHTML = `<div class="feedback ${ok ? "ok" : "bad"}">
+          <div class="verdict">${ok ? "✅ " + esc(t("correct")) : "❌ " + esc(t("wrong"))}</div>
+          ${ok ? "" : `<div><span class="label">${esc(t("correctAns"))}:</span> (${q.answer + 1}) ${esc(opts[q.answer])}</div>`}
+          ${L(q.explain) ? `<div style="margin-top:6px"><span class="label">${esc(t("why"))}:</span> ${esc(L(q.explain))}</div>` : ""}
+          ${c ? `<details class="concept"><summary>📘 ${esc(t("concept"))}: ${esc(L(c.name))}</summary><p>${esc(L(c.note))}</p></details>` : ""}
+          <div class="btn-row" style="margin-top:10px"><button class="btn secondary" data-close>${esc(t("close"))}</button>
+          <button class="btn" id="nextP">${esc(t("anotherQ"))} ›</button></div></div>`;
+        bindClose();
+        modal.querySelector("#nextP").onclick = () => { i++; show(); };
+      });
+    }
+    function bindClose() { modal.querySelectorAll(".close,[data-close]").forEach(b => b.onclick = closeModal); }
+    show();
+  }
+
+  // ---------- start ----------
+  paintLang();
+  Store.syncPending();
+  route();
+})();

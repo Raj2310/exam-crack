@@ -1,0 +1,714 @@
+{
+ "id": "set1",
+ "title": {
+  "en": "Set 1",
+  "hi": "सेट 1"
+ },
+ "description": {
+  "en": "25 must-do questions across all sections",
+  "hi": "सभी खंडों से 25 ज़रूरी प्रश्न"
+ },
+ "suggestedMinutes": 25,
+ "questions": [
+  {
+   "id": "cdp01",
+   "section": "cdp",
+   "concept": "piaget",
+   "q": {
+    "en": "According to Piaget, children of roughly 2–7 years are in which stage of cognitive development?",
+    "hi": "पियाजे के अनुसार, लगभग 2–7 वर्ष के बच्चे संज्ञानात्मक विकास की किस अवस्था में होते हैं?"
+   },
+   "options": {
+    "en": [
+     "Sensorimotor",
+     "Pre-operational",
+     "Concrete operational",
+     "Formal operational"
+    ],
+    "hi": [
+     "संवेदी-गामक",
+     "पूर्व-संक्रियात्मक",
+     "मूर्त संक्रियात्मक",
+     "औपचारिक संक्रियात्मक"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Pre-operational stage (2–7 yrs): symbolic play, egocentrism, animism, centration.",
+    "hi": "पूर्व-संक्रियात्मक अवस्था (2–7 वर्ष): प्रतीकात्मक खेल, अहंकेंद्रितता, जीववाद, केंद्रीकरण।"
+   }
+  },
+  {
+   "id": "cdp02",
+   "section": "cdp",
+   "concept": "piaget",
+   "q": {
+    "en": "A 4-year-old says the sun follows her because it wants to play with her. This reflects:",
+    "hi": "4 वर्ष की एक बच्ची कहती है कि सूरज उसके साथ खेलने के लिए उसका पीछा करता है। यह दर्शाता है:"
+   },
+   "options": {
+    "en": [
+     "Animism",
+     "Conservation",
+     "Reversibility",
+     "Hypothetical-deductive reasoning"
+    ],
+    "hi": [
+     "जीववाद (सजीव चिंतन)",
+     "संरक्षण",
+     "उत्क्रमणीयता",
+     "परिकल्पनात्मक-निगमनात्मक तर्क"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Attributing life and intentions to non-living things is animism (pre-operational).",
+    "hi": "निर्जीव वस्तुओं में जीवन और इच्छाएँ मानना जीववाद है (पूर्व-संक्रियात्मक अवस्था)।"
+   }
+  },
+  {
+   "id": "cdp06",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "The 'Zone of Proximal Development' refers to the gap between:",
+    "hi": "'समीपस्थ विकास का क्षेत्र' (ZPD) किसके बीच का अंतर है?"
+   },
+   "options": {
+    "en": [
+     "What a child can do alone and what she can do with guidance",
+     "Heredity and environment",
+     "Chronological age and mental age",
+     "Teaching and assessment"
+    ],
+    "hi": [
+     "बच्चा अकेले क्या कर सकता है और मार्गदर्शन से क्या कर सकता है",
+     "आनुवंशिकता और वातावरण",
+     "वास्तविक आयु और मानसिक आयु",
+     "शिक्षण और आकलन"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Vygotsky's ZPD — learning happens best within this zone with support from a more knowledgeable other.",
+    "hi": "वाइगोत्स्की – अधिक जानकार व्यक्ति की मदद से सीखना इसी क्षेत्र में सबसे अच्छा होता है।"
+   }
+  },
+  {
+   "id": "cdp07",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "Which of these is the best example of scaffolding?",
+    "hi": "पाड़/ढाँचा (स्कैफोल्डिंग) का सबसे अच्छा उदाहरण कौन-सा है?"
+   },
+   "options": {
+    "en": [
+     "Dictating answers to students",
+     "Giving prompts and cues, then withdrawing support gradually",
+     "Offering prizes for correct answers",
+     "Repeating a drill until memorised"
+    ],
+    "hi": [
+     "बच्चों को उत्तर लिखवाना",
+     "संकेत व सुराग देना और धीरे-धीरे सहायता कम करना",
+     "सही उत्तर पर इनाम देना",
+     "रटने तक अभ्यास कराना"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Scaffolding is temporary, adjustable support that is gradually removed.",
+    "hi": "स्कैफोल्डिंग अस्थायी सहायता है जिसे धीरे-धीरे हटा लिया जाता है।"
+   }
+  },
+  {
+   "id": "cdp10",
+   "section": "cdp",
+   "concept": "kohlberg",
+   "q": {
+    "en": "A child obeys rules 'to be seen as a good boy'. In Kohlberg's theory this is the:",
+    "hi": "बच्चा नियमों का पालन 'अच्छा लड़का' कहलाने के लिए करता है। कोलबर्ग के सिद्धांत में यह कौन-सा स्तर है?"
+   },
+   "options": {
+    "en": [
+     "Pre-conventional level",
+     "Conventional level",
+     "Post-conventional level",
+     "Autonomous stage"
+    ],
+    "hi": [
+     "पूर्व-परंपरागत",
+     "परंपरागत",
+     "उत्तर-परंपरागत",
+     "स्वायत्त अवस्था"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Stage 3 (good boy/good girl orientation) belongs to the conventional level.",
+    "hi": "अवस्था 3 (अच्छा लड़का/अच्छी लड़की अभिविन्यास) परंपरागत स्तर में आती है।"
+   }
+  },
+  {
+   "id": "cdp17",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "A child with average intelligence has persistent difficulty in reading and decoding words. This is most likely:",
+    "hi": "औसत बुद्धि वाले बच्चे को शब्दों को पढ़ने और पहचानने में लगातार कठिनाई होती है। यह संभवतः है:"
+   },
+   "options": {
+    "en": [
+     "Dyscalculia",
+     "Dysgraphia",
+     "Dyslexia",
+     "Dyspraxia"
+    ],
+    "hi": [
+     "डिस्कैलकुलिया",
+     "डिस्ग्राफिया",
+     "डिस्लेक्सिया",
+     "डिस्प्रैक्सिया"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Dyslexia – reading; dysgraphia – writing; dyscalculia – mathematics; dyspraxia – motor coordination.",
+    "hi": "डिस्लेक्सिया – पढ़ना; डिस्ग्राफिया – लिखना; डिस्कैलकुलिया – गणित; डिस्प्रैक्सिया – गति समन्वय।"
+   }
+  },
+  {
+   "id": "cdp22",
+   "section": "cdp",
+   "concept": "assessment",
+   "q": {
+    "en": "The main purpose of 'assessment for learning' is to:",
+    "hi": "'सीखने के लिए आकलन' का मुख्य उद्देश्य है:"
+   },
+   "options": {
+    "en": [
+     "Rank students",
+     "Use feedback to improve teaching and learning during the process",
+     "Certify students at year end",
+     "Fail weak students"
+    ],
+    "hi": [
+     "बच्चों को श्रेणी देना",
+     "प्रक्रिया के दौरान प्रतिपुष्टि से शिक्षण और अधिगम में सुधार करना",
+     "वर्ष के अंत में प्रमाणपत्र देना",
+     "कमज़ोर बच्चों को अनुत्तीर्ण करना"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Assessment for learning is formative. Assessment 'of' learning is summative; 'as' learning is self-assessment.",
+    "hi": "सीखने के लिए आकलन = रचनात्मक; सीखने का आकलन = योगात्मक; सीखने के रूप में आकलन = स्व-आकलन।"
+   }
+  },
+  {
+   "id": "cdp24",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "From a constructivist view, children's errors are:",
+    "hi": "रचनावादी दृष्टिकोण से बच्चों की त्रुटियाँ:"
+   },
+   "options": {
+    "en": [
+     "Signs of laziness",
+     "To be ignored",
+     "Windows into their thinking and a natural part of learning",
+     "Proof of low intelligence"
+    ],
+    "hi": [
+     "आलस्य का संकेत हैं",
+     "अनदेखी करनी चाहिए",
+     "उनके चिंतन को समझने का माध्यम और सीखने का स्वाभाविक भाग हैं",
+     "कम बुद्धि का प्रमाण हैं"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Errors reveal children's reasoning and help the teacher plan.",
+    "hi": "त्रुटियाँ बच्चों के तर्क को दर्शाती हैं और शिक्षक को योजना बनाने में मदद करती हैं।"
+   }
+  },
+  {
+   "id": "mc04",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "LCM of 12, 18 and 30 is:",
+    "hi": "12, 18 और 30 का LCM (ल.स.प.) है:"
+   },
+   "options": {
+    "en": [
+     "60",
+     "90",
+     "180",
+     "360"
+    ],
+    "hi": [
+     "60",
+     "90",
+     "180",
+     "360"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "12 = 2²·3, 18 = 2·3², 30 = 2·3·5 → 2²·3²·5 = 180.",
+    "hi": "12 = 2²·3, 18 = 2·3², 30 = 2·3·5 → 2²·3²·5 = 180।"
+   }
+  },
+  {
+   "id": "mc11",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "Which set contains only 3-D shapes?",
+    "hi": "किस समूह में केवल त्रि-आयामी (3-D) आकृतियाँ हैं?"
+   },
+   "options": {
+    "en": [
+     "Circle, cone, cube",
+     "Sphere, cylinder, cuboid",
+     "Square, cuboid, sphere",
+     "Triangle, prism, cone"
+    ],
+    "hi": [
+     "वृत्त, शंकु, घन",
+     "गोला, बेलन, घनाभ",
+     "वर्ग, घनाभ, गोला",
+     "त्रिभुज, प्रिज़्म, शंकु"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Circle, square and triangle are 2-D.",
+    "hi": "वृत्त, वर्ग और त्रिभुज द्वि-आयामी हैं।"
+   }
+  },
+  {
+   "id": "mc13",
+   "section": "maths",
+   "concept": "fractions",
+   "q": {
+    "en": "Arrange in ascending order: 3/4, 5/8, 2/3",
+    "hi": "आरोही क्रम में लिखिए: 3/4, 5/8, 2/3"
+   },
+   "options": {
+    "en": [
+     "5/8, 2/3, 3/4",
+     "2/3, 5/8, 3/4",
+     "3/4, 2/3, 5/8",
+     "5/8, 3/4, 2/3"
+    ],
+    "hi": [
+     "5/8, 2/3, 3/4",
+     "2/3, 5/8, 3/4",
+     "3/4, 2/3, 5/8",
+     "5/8, 3/4, 2/3"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "0.625 < 0.667 < 0.75.",
+    "hi": "0.625 < 0.667 < 0.75।"
+   }
+  },
+  {
+   "id": "mc19",
+   "section": "maths",
+   "concept": "ratio_profit",
+   "q": {
+    "en": "An article bought for ₹240 is sold for ₹300. Profit per cent is:",
+    "hi": "₹240 में खरीदी वस्तु ₹300 में बेची गई। लाभ प्रतिशत है:"
+   },
+   "options": {
+    "en": [
+     "20%",
+     "25%",
+     "60%",
+     "30%"
+    ],
+    "hi": [
+     "20%",
+     "25%",
+     "60%",
+     "30%"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Profit 60 on 240 → 60/240 × 100 = 25%.",
+    "hi": "लाभ 60; 60/240 × 100 = 25%।"
+   }
+  },
+  {
+   "id": "mp04",
+   "section": "maths",
+   "concept": "m_errors",
+   "q": {
+    "en": "A child writes 52 − 37 = 25. The error shows the child:",
+    "hi": "एक बच्चा 52 − 37 = 25 लिखता है। यह त्रुटि दर्शाती है कि बच्चा:"
+   },
+   "options": {
+    "en": [
+     "Cannot add",
+     "Subtracts the smaller digit from the larger in each column, without regrouping",
+     "Does not know tables",
+     "Is careless"
+    ],
+    "hi": [
+     "जोड़ नहीं सकता",
+     "हर स्तंभ में बड़े अंक से छोटा अंक घटाता है, हासिल (उधार) नहीं लेता",
+     "पहाड़े नहीं जानता",
+     "लापरवाह है"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A conceptual error about borrowing/regrouping and place value.",
+    "hi": "उधार लेने और स्थानीय मान की अवधारणात्मक त्रुटि।"
+   }
+  },
+  {
+   "id": "mp06",
+   "section": "maths",
+   "concept": "m_aids",
+   "q": {
+    "en": "According to the van Hiele model, the first level of geometric thinking is:",
+    "hi": "वैन हिले मॉडल के अनुसार ज्यामितीय चिंतन का पहला स्तर है:"
+   },
+   "options": {
+    "en": [
+     "Analysis",
+     "Informal deduction",
+     "Visualisation",
+     "Rigour"
+    ],
+    "hi": [
+     "विश्लेषण",
+     "अनौपचारिक निगमन",
+     "दृश्यीकरण (मानसचित्रण)",
+     "दृढ़ता"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Visualisation (recognising shapes by appearance) → Analysis → Informal deduction → Deduction → Rigour.",
+    "hi": "दृश्यीकरण → विश्लेषण → अनौपचारिक निगमन → निगमन → दृढ़ता।"
+   }
+  },
+  {
+   "id": "ep01",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "As per NCF 2005, in Classes I and II, EVS is:",
+    "hi": "NCF 2005 के अनुसार कक्षा 1 और 2 में पर्यावरण अध्ययन:"
+   },
+   "options": {
+    "en": [
+     "Taught as a separate subject",
+     "Integrated with language and mathematics",
+     "Not taught",
+     "Taught as science"
+    ],
+    "hi": [
+     "अलग विषय के रूप में पढ़ाया जाता है",
+     "भाषा और गणित के साथ एकीकृत है",
+     "नहीं पढ़ाया जाता",
+     "विज्ञान के रूप में पढ़ाया जाता है"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "From Class III to V, EVS is a separate subject with an integrated (science + social science + environment) approach.",
+    "hi": "कक्षा 3 से 5 तक यह एकीकृत दृष्टिकोण के साथ अलग विषय है।"
+   }
+  },
+  {
+   "id": "ep02",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "Which is one of the six NCF 2005 themes for primary EVS?",
+    "hi": "NCF 2005 की प्राथमिक EVS की छह थीमों में से एक कौन-सी है?"
+   },
+   "options": {
+    "en": [
+     "Electricity",
+     "Shelter",
+     "Magnetism",
+     "Atoms"
+    ],
+    "hi": [
+     "विद्युत",
+     "आवास (आश्रय)",
+     "चुंबकत्व",
+     "परमाणु"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The themes: Family and Friends, Food, Shelter, Water, Travel, Things We Make and Do.",
+    "hi": "थीम: परिवार और मित्र, भोजन, आवास, पानी, यात्रा, चीज़ें जो हम बनाते और करते हैं।"
+   }
+  },
+  {
+   "id": "ep06",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "A child says plants eat soil. The teacher should:",
+    "hi": "एक बच्चा कहता है कि पौधे मिट्टी खाते हैं। शिक्षक को चाहिए:"
+   },
+   "options": {
+    "en": [
+     "Mark it wrong",
+     "Ignore it",
+     "Design experiences and discussion to help the child rethink",
+     "Ask the child to memorise the right answer"
+    ],
+    "hi": [
+     "गलत का निशान लगाना",
+     "अनदेखा करना",
+     "ऐसे अनुभव और चर्चा कराना जिससे बच्चा दोबारा सोचे",
+     "सही उत्तर रटवाना"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Alternative conceptions are addressed through experiences, not correction alone.",
+    "hi": "वैकल्पिक अवधारणाओं को केवल सुधारने से नहीं, अनुभवों से बदला जाता है।"
+   }
+  },
+  {
+   "id": "ec02",
+   "section": "evs",
+   "concept": "evs_health",
+   "q": {
+    "en": "Malaria spreads through the bite of the female:",
+    "hi": "मलेरिया किस मादा मच्छर के काटने से फैलता है?"
+   },
+   "options": {
+    "en": [
+     "Culex mosquito",
+     "Aedes mosquito",
+     "Anopheles mosquito",
+     "Housefly"
+    ],
+    "hi": [
+     "क्यूलेक्स",
+     "एडीज़",
+     "एनाफ़िलीज़",
+     "घरेलू मक्खी"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The parasite is Plasmodium.",
+    "hi": "परजीवी: प्लाज़्मोडियम।"
+   }
+  },
+  {
+   "id": "ec11",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "The Chipko Movement was related to:",
+    "hi": "चिपको आंदोलन किससे संबंधित था?"
+   },
+   "options": {
+    "en": [
+     "Saving rivers",
+     "Saving trees",
+     "Saving tigers",
+     "Clean air"
+    ],
+    "hi": [
+     "नदियाँ बचाना",
+     "पेड़ बचाना",
+     "बाघ बचाना",
+     "स्वच्छ हवा"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "People hugged trees to stop felling.",
+    "hi": "लोगों ने पेड़ों से चिपककर कटाई रोकी।"
+   }
+  },
+  {
+   "id": "ec17",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Which pair are both Union Territories?",
+    "hi": "कौन-सा जोड़ा दोनों केंद्र शासित प्रदेशों का है?"
+   },
+   "options": {
+    "en": [
+     "Ladakh and Puducherry",
+     "Goa and Delhi",
+     "Sikkim and Ladakh",
+     "Tripura and Puducherry"
+    ],
+    "hi": [
+     "लद्दाख और पुदुचेरी",
+     "गोवा और दिल्ली",
+     "सिक्किम और लद्दाख",
+     "त्रिपुरा और पुदुचेरी"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "",
+    "hi": ""
+   }
+  },
+  {
+   "id": "en01",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Reading a text quickly to get the general idea is called:",
+    "hi": "Reading a text quickly to get the general idea is called:"
+   },
+   "options": {
+    "en": [
+     "Scanning",
+     "Skimming",
+     "Intensive reading",
+     "Loud reading"
+    ],
+    "hi": [
+     "Scanning",
+     "Skimming",
+     "Intensive reading",
+     "Loud reading"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Scanning = looking for specific information.",
+    "hi": "Scanning = looking for specific information."
+   }
+  },
+  {
+   "id": "en03",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "According to Krashen, language is acquired through:",
+    "hi": "According to Krashen, language is acquired through:"
+   },
+   "options": {
+    "en": [
+     "Grammar drills",
+     "Comprehensible input (i + 1)",
+     "Translation",
+     "Punishment of errors"
+    ],
+    "hi": [
+     "Grammar drills",
+     "Comprehensible input (i + 1)",
+     "Translation",
+     "Punishment of errors"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Input slightly beyond the learner's current level.",
+    "hi": "Input slightly beyond the learner's current level."
+   }
+  },
+  {
+   "id": "en05",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Linking letters to their sounds to teach reading is the:",
+    "hi": "Linking letters to their sounds to teach reading is the:"
+   },
+   "options": {
+    "en": [
+     "Whole language approach",
+     "Phonics approach",
+     "Grammar-translation method",
+     "Direct method"
+    ],
+    "hi": [
+     "Whole language approach",
+     "Phonics approach",
+     "Grammar-translation method",
+     "Direct method"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Whole language focuses on meaning through real texts.",
+    "hi": "Whole language focuses on meaning through real texts."
+   }
+  },
+  {
+   "id": "en09",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "A child writes 'bcoz' for 'because'. This 'invented spelling' is:",
+    "hi": "A child writes 'bcoz' for 'because'. This 'invented spelling' is:"
+   },
+   "options": {
+    "en": [
+     "A sign of a learning disability",
+     "A natural developmental stage",
+     "Carelessness",
+     "Something to punish"
+    ],
+    "hi": [
+     "A sign of a learning disability",
+     "A natural developmental stage",
+     "Carelessness",
+     "Something to punish"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It shows the child is applying sound–letter knowledge.",
+    "hi": "It shows the child is applying sound–letter knowledge."
+   }
+  },
+  {
+   "id": "en06",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Singing 'Head, shoulders, knees and toes' with actions uses:",
+    "hi": "Singing 'Head, shoulders, knees and toes' with actions uses:"
+   },
+   "options": {
+    "en": [
+     "Total Physical Response (TPR)",
+     "Grammar-translation",
+     "Audio-lingual drill",
+     "Dictation"
+    ],
+    "hi": [
+     "Total Physical Response (TPR)",
+     "Grammar-translation",
+     "Audio-lingual drill",
+     "Dictation"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "TPR (James Asher) links language to movement.",
+    "hi": "TPR (James Asher) links language to movement."
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "set3",
+ "title": {"en": "Set 3", "hi": "सेट 3"},
+ "description": {"en": "Describe the set", "hi": "सेट का विवरण"},
+ "suggestedMinutes": 25,
+ "questions": [
+  {
+   "id": "s3_01",
+   "section": "cdp",
+   "concept": "piaget",
+   "q": {"en": "Question text in English", "hi": "हिंदी में प्रश्न"},
+   "options": {
+    "en": ["Option 1", "Option 2", "Option 3", "Option 4"],
+    "hi": ["विकल्प 1", "विकल्प 2", "विकल्प 3", "विकल्प 4"]
+   },
+   "answer": 1,
+   "explain": {"en": "Why option 2 is right.", "hi": "विकल्प 2 क्यों सही है।"}
+  }
+ ]
+}

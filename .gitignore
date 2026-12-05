@@ -1,0 +1,30 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (tools/validate_sets.py)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node (if you ever add tooling)
+node_modules/
+npm-debug.log*
+
+# Local secrets / scratch — keep private keys out of the repo.
+# Note: config.js is NOT ignored on purpose. GitHub Pages needs it, and the
+# Supabase anon/publishable key in it is meant to be public.
+# Never put the Supabase "service_role" / secret key in any file here.
+.env
+.env.*
+*.local.js
+scratch/
+config.js

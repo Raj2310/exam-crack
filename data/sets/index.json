@@ -1,0 +1,30 @@
+{
+ "sets": [
+  {
+   "id": "set1",
+   "file": "set1.json",
+   "title": {
+    "en": "Set 1",
+    "hi": "सेट 1"
+   },
+   "description": {
+    "en": "25 must-do questions · all sections",
+    "hi": "25 ज़रूरी प्रश्न · सभी खंड"
+   },
+   "count": 25
+  },
+  {
+   "id": "set2",
+   "file": "set2.json",
+   "title": {
+    "en": "Set 2",
+    "hi": "सेट 2"
+   },
+   "description": {
+    "en": "25 more must-do questions · all sections",
+    "hi": "25 और ज़रूरी प्रश्न · सभी खंड"
+   },
+   "count": 25
+  }
+ ]
+}
