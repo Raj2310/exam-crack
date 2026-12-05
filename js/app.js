@@ -161,6 +161,7 @@
       if ((m = h.match(/^quiz-([A-Za-z0-9_]+)-(\d+)$/))) return renderQuiz(m[1], parseInt(m[2], 10));
       if (h.startsWith("result-")) return renderResult(h.slice(7));
       if (h === "history") return renderHistory();
+      await finalizeCompletedRuns();
       return renderHome();
     } catch (e) {
       console.error(e);
@@ -288,7 +289,8 @@
       const pct = a => Math.round(100 * a.score / a.total);
       const last = mine[0] || null;
       const best = mine.length ? Math.max(...mine.map(pct)) : null;
-      const run = Store.local.get(runKey(s.id), null);
+      let run = Store.local.get(runKey(s.id), null);
+      if (run && run.saved) run = null;
       const runN = run ? Object.keys(run.answers || {}).length : 0;
       let status;
       if (last) {
@@ -435,7 +437,7 @@
 
     // timer
     let tick = Date.now();
-    S.timer = setInterval(() => {
+    if (!run.saved) S.timer = setInterval(() => {
       const now = Date.now(); run.elapsed += (now - tick) / 1000; tick = now;
       const el = document.getElementById("clock"); if (el) el.textContent = fmtTime(run.elapsed);
       Store.local.set(runKey(setId), run);
@@ -445,7 +447,15 @@
       const i = parseInt(b.dataset.i, 10);
       if (instant && run.answers[q.id] !== undefined) return;
       run.answers[q.id] = { choice: i, correct: i === q.answer };
+      run.updated = Date.now();
       Store.local.set(runKey(setId), run);
+      // Instant mode: save the result as soon as every question is answered, so it counts
+      // even if Finish is never tapped. The run stays so the last feedback can still be read.
+      if (instant && !run.saved && qs.every(qq => run.answers[qq.id] !== undefined)) {
+        run.saved = run.id;
+        Store.local.set(runKey(setId), run);
+        saveRun(set, run).catch(e => console.warn(e));
+      }
       renderQuiz(setId, pos);
       if (instant) setTimeout(() => { const f = document.getElementById("fb"); if (f) f.scrollIntoView({ behavior: "smooth", block: "nearest" }); }, 50);
     });
@@ -474,10 +484,19 @@
   }
 
   async function finishRun(set, run) {
+    if (run.saved) { stopTimer(); Store.local.remove(runKey(set.id)); return go("#result-" + run.saved); }
     const qs = set.questions;
     const unanswered = qs.filter(q => run.answers[q.id] === undefined).length;
     if (unanswered && !(await askConfirm(t("confirmSubmit") + ` (${unanswered} ${t("unanswered")})`))) return;
     stopTimer();
+    const attempt = await saveRun(set, run);
+    Store.local.remove(runKey(set.id));
+    go("#result-" + attempt.id);
+  }
+
+  // Turn a run into a finished attempt and save it (locally first, then the database).
+  async function saveRun(set, run) {
+    const qs = set.questions;
     const answers = qs.map(q => {
       const a = run.answers[q.id];
       return { qid: q.id, choice: a ? a.choice : null, correct: Boolean(a && a.correct), concept: q.concept, section: q.section };
@@ -492,12 +511,29 @@
     const attempt = {
       id: run.id, user_id: S.user ? S.user.id : null, student: S.student, set_id: set.id, set_title: set.title.en || set.id, mode: run.mode,
       score: answers.filter(a => a.correct).length, total: qs.length, duration_sec: Math.round(run.elapsed),
-      created_at: new Date().toISOString(), answers, concept_stats, section_stats
+      created_at: new Date(run.updated || Date.now()).toISOString(), answers, concept_stats, section_stats
     };
     const res = await Store.saveAttempt(attempt);
-    Store.local.remove(runKey(set.id));
     Store.local.set("ctet_last_save", res.saved);
-    go("#result-" + attempt.id);
+    return attempt;
+  }
+
+  // Tests where every question was answered but Finish was never tapped (e.g. instant mode
+  // before auto-save existed) are saved as finished. Runs already saved are cleared away.
+  async function finalizeCompletedRuns() {
+    for (const s of S.index.sets) {
+      const key = runKey(s.id);
+      const run = Store.local.get(key, null);
+      if (!run) continue;
+      if (run.saved) { Store.local.remove(key); continue; }
+      if (Object.keys(run.answers || {}).length < s.count) continue;
+      try {
+        const set = await loadSet(s.id);
+        if (set.questions.some(q => run.answers[q.id] === undefined)) continue;
+        await saveRun(set, run);
+        Store.local.remove(key);
+      } catch (e) { console.warn(e); }
+    }
   }
 
   // In-page confirm dialog (browser confirm() is blocked in some embedded viewers)
