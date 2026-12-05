@@ -27,4 +27,3 @@ npm-debug.log*
 .env.*
 *.local.js
 scratch/
-config.js
