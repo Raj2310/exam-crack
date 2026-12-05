@@ -1,5 +1,5 @@
 // Storage: keeps everything in the browser (localStorage) and, if Supabase is configured,
-// also saves attempts and practice answers to the database.
+// also handles email + password login and saves attempts and practice answers to the database.
 (function () {
   const CFG = window.CTET_CONFIG || {};
   const hasDB = () => Boolean(CFG.supabaseUrl && CFG.supabaseAnonKey);
@@ -15,22 +15,110 @@
     remove(key) { try { localStorage.removeItem(key); } catch (e) { /* ignore */ } }
   };
 
-  function headers(extra) {
+  const root = () => CFG.supabaseUrl.replace(/\/+$/, "");
+  const base = () => root() + "/rest/v1/";
+
+  // ---------- auth (Supabase Auth REST API, no SDK) ----------
+  // Session saved in localStorage: {access_token, refresh_token, expires_at (ms), user: {id, email, name}}
+  const SESSION_KEY = "ctet_session";
+
+  // Error with a short code the app turns into a Hindi/English message.
+  function authError(code, detail) { const e = new Error(detail || code); e.code = code; return e; }
+
+  function keepSession(data) {
+    if (!data || !data.access_token || !data.user) return null;
+    const u = data.user;
+    const s = {
+      access_token: data.access_token,
+      refresh_token: data.refresh_token,
+      expires_at: Date.now() + (Number(data.expires_in) || 3600) * 1000,
+      user: { id: u.id, email: u.email, name: (u.user_metadata && u.user_metadata.name) || "" }
+    };
+    local.set(SESSION_KEY, s);
+    return s;
+  }
+
+  async function authCall(path, body, token) {
     const h = { apikey: CFG.supabaseAnonKey, "Content-Type": "application/json" };
-    // Legacy anon keys are JWTs and also go in the Authorization header.
-    if (String(CFG.supabaseAnonKey).startsWith("eyJ")) h.Authorization = "Bearer " + CFG.supabaseAnonKey;
+    if (token) h.Authorization = "Bearer " + token;
+    let res;
+    try { res = await fetch(root() + "/auth/v1/" + path, { method: "POST", headers: h, body: JSON.stringify(body || {}) }); }
+    catch (e) { throw authError("network", String(e)); }
+    let data = {};
+    try { data = await res.json(); } catch (e) { /* empty body */ }
+    if (!res.ok) {
+      const msg = String(data.msg || data.error_description || data.message || data.error || res.status);
+      const all = String(data.error_code || data.code || "") + " " + msg;
+      if (/invalid_credentials|invalid login/i.test(all)) throw authError("badLogin", msg);
+      if (/user_already_exists|already registered|already been registered/i.test(all)) throw authError("exists", msg);
+      if (/weak_password|password should be/i.test(all)) throw authError("weakPw", msg);
+      if (/email_not_confirmed|not confirmed/i.test(all)) throw authError("notConfirmed", msg);
+      if (/email_address_invalid|invalid format|validate email/i.test(all)) throw authError("badEmail", msg);
+      if (res.status === 429 || /rate limit/i.test(msg)) throw authError("rateLimit", msg);
+      throw authError("unknown", msg);
+    }
+    return data;
+  }
+
+  const auth = {
+    session() { return hasDB() ? local.get(SESSION_KEY, null) : null; },
+    user() { const s = this.session(); return s ? s.user : null; },
+
+    async signUp(email, password, name) {
+      const data = await authCall("signup", { email, password, data: { name } });
+      const s = keepSession(data);
+      // No session back means "Confirm email" is still switched on in Supabase.
+      if (!s) throw authError("confirmOn");
+      return s.user;
+    },
+
+    async signIn(email, password) {
+      const s = keepSession(await authCall("token?grant_type=password", { email, password }));
+      if (!s) throw authError("unknown", "no session");
+      return s.user;
+    },
+
+    async signOut() {
+      const s = local.get(SESSION_KEY, null);
+      local.remove(SESSION_KEY);
+      if (s && hasDB()) { try { await authCall("logout", {}, s.access_token); } catch (e) { /* already signed out locally */ } }
+    },
+
+    // A valid access token, refreshed if it is about to expire. null = not logged in (or session ended).
+    async token() {
+      const s = this.session();
+      if (!s) return null;
+      if (Date.now() < s.expires_at - 60000) return s.access_token;
+      try {
+        const fresh = keepSession(await authCall("token?grant_type=refresh_token", { refresh_token: s.refresh_token }));
+        if (fresh) { fresh.user.name = fresh.user.name || s.user.name; local.set(SESSION_KEY, fresh); return fresh.access_token; }
+      } catch (e) {
+        if (e.code === "network") return s.access_token; // offline: keep the session, try again later
+      }
+      local.remove(SESSION_KEY);
+      return null;
+    }
+  };
+
+  // ---------- database (REST) ----------
+  async function headers(extra) {
+    const h = { apikey: CFG.supabaseAnonKey, "Content-Type": "application/json" };
+    const tok = await auth.token();
+    if (tok) h.Authorization = "Bearer " + tok;
+    // Legacy anon keys are JWTs and may also go in the Authorization header (new sb_publishable_ keys must not).
+    else if (String(CFG.supabaseAnonKey).startsWith("eyJ")) h.Authorization = "Bearer " + CFG.supabaseAnonKey;
     return Object.assign(h, extra || {});
   }
-  const base = () => CFG.supabaseUrl.replace(/\/+$/, "") + "/rest/v1/";
 
   async function insert(table, row) {
     const res = await fetch(base() + table, {
-      method: "POST", headers: headers({ Prefer: "return=minimal" }), body: JSON.stringify(row)
+      method: "POST", headers: await headers({ Prefer: "return=minimal" }), body: JSON.stringify(row)
     });
     if (res.status === 409) return; // already saved earlier (duplicate client_id)
     if (!res.ok) throw new Error(table + " insert failed: " + res.status + " " + (await res.text()));
   }
 
+  // user_id is not sent: the database fills it from the login token (default auth.uid()).
   function toRow(a) {
     return {
       client_id: a.id, student: a.student, set_id: a.set_id, set_title: a.set_title, mode: a.mode,
@@ -40,17 +128,28 @@
   }
   function fromRow(r) {
     return {
-      id: r.client_id || r.id, student: r.student, set_id: r.set_id, set_title: r.set_title, mode: r.mode,
+      id: r.client_id || r.id, user_id: r.user_id, student: r.student, set_id: r.set_id, set_title: r.set_title, mode: r.mode,
       score: r.score, total: r.total, duration_sec: r.duration_sec, created_at: r.created_at,
       answers: r.answers || [], concept_stats: r.concept_stats || {}, section_stats: r.section_stats || {}, synced: true
     };
   }
+  const evRow = ev => ({ student: ev.student, question_id: ev.question_id, concept: ev.concept, correct: ev.correct, created_at: ev.created_at });
 
   const Store = {
     hasDB,
     local,
+    auth,
 
     attempts() { return local.get("ctet_attempts", []); },
+
+    // Attempts saved in this browser before login existed have no user_id.
+    // The first account to log in on this device takes them over, so old results are not lost.
+    adoptLocalAttempts(userId) {
+      const list = this.attempts();
+      let changed = false;
+      list.forEach(a => { if (!a.user_id) { a.user_id = userId; a.synced = false; changed = true; } });
+      if (changed) local.set("ctet_attempts", list);
+    },
 
     // Save a finished attempt locally, then try the database.
     async saveAttempt(attempt) {
@@ -58,7 +157,7 @@
       attempt.synced = false;
       list.unshift(attempt);
       local.set("ctet_attempts", list.slice(0, 200));
-      if (!hasDB()) return { saved: "local" };
+      if (!hasDB() || !auth.user()) return { saved: "local" };
       try {
         await insert("attempts", toRow(attempt));
         this._markSynced(attempt.id);
@@ -75,16 +174,18 @@
       if (it) { it.synced = true; local.set("ctet_attempts", list); }
     },
 
-    // Retry attempts that could not be saved earlier (e.g. no internet).
+    // Retry the logged-in user's attempts that could not be saved earlier (e.g. no internet).
     async syncPending() {
-      if (!hasDB()) return;
-      for (const a of this.attempts().filter(x => !x.synced)) {
+      const u = auth.user();
+      if (!hasDB() || !u) return;
+      for (const a of this.attempts().filter(x => !x.synced && x.user_id === u.id)) {
         try { await insert("attempts", toRow(a)); this._markSynced(a.id); } catch (e) { break; }
       }
       const queue = local.get("ctet_practice_queue", []);
       const left = [];
       for (const ev of queue) {
-        try { await insert("practice_events", ev); } catch (e) { left.push(ev); }
+        if (ev.user_id && ev.user_id !== u.id) { left.push(ev); continue; }
+        try { await insert("practice_events", evRow(ev)); } catch (e) { left.push(ev); }
       }
       local.set("ctet_practice_queue", left);
     },
@@ -93,19 +194,23 @@
       const all = local.get("ctet_practice_log", []);
       all.unshift(ev);
       local.set("ctet_practice_log", all.slice(0, 500));
-      if (!hasDB()) return;
-      try { await insert("practice_events", ev); }
+      if (!hasDB() || !auth.user()) return;
+      try { await insert("practice_events", evRow(ev)); }
       catch (e) { const q = local.get("ctet_practice_queue", []); q.push(ev); local.set("ctet_practice_queue", q); }
     },
 
-    // All attempts for a student: database (if configured) merged with this browser's copies.
-    async listAttempts(student) {
-      const mine = this.attempts().filter(a => !student || a.student === student);
-      if (!hasDB()) return { list: mine, source: "local" };
+    // This browser's attempts for the current person: by account when logged in, by name otherwise.
+    localAttempts(who) {
+      return this.attempts().filter(a => who.userId ? a.user_id === who.userId : (!a.user_id && a.student === who.name));
+    },
+
+    // All attempts for the current person: database (if logged in) merged with this browser's copies.
+    // The database only returns the logged-in user's own rows (Row Level Security).
+    async listAttempts(who) {
+      const mine = this.localAttempts(who);
+      if (!hasDB() || !who.userId) return { list: mine, source: "local" };
       try {
-        const url = base() + "attempts?select=*&order=created_at.desc&limit=200" +
-          (student ? "&student=eq." + encodeURIComponent(student) : "");
-        const res = await fetch(url, { headers: headers() });
+        const res = await fetch(base() + "attempts?select=*&order=created_at.desc&limit=200", { headers: await headers() });
         if (!res.ok) throw new Error(res.status);
         const remote = (await res.json()).map(fromRow);
         const ids = new Set(remote.map(a => a.id));

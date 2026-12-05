@@ -1,6 +1,6 @@
 # CTET Practice
 
-A small, mobile-friendly practice website for CTET Paper 1. It is built for Ranjana, but anyone can use it by typing their own name on the home screen.
+A small, mobile-friendly practice website for CTET Paper 1. It is for anyone preparing for CTET: with Supabase connected, each student signs up with email and password; without it, they type their name on the home screen.
 
 - **Question sets:** Set 1 and Set 2, with 25 must-do questions each, covering every section. The questions were chosen using the 2021–2026 topic analysis.
 - **Instant feedback:** the moment you tap an option, the site shows right or wrong, the correct answer, why, and the concept behind it.
@@ -50,7 +50,10 @@ Without a database, results stay in the phone's browser only. With Supabase, eve
    supabaseUrl: "https://xxxx.supabase.co",
    supabaseAnonKey: "eyJ...or sb_publishable_..."
    ```
-5. Commit and push. The home screen will stop showing "Database not connected".
+5. Turn on simple sign-up: **Authentication → Sign In / Providers → Email**. Keep **Email** enabled and switch **Confirm email** OFF, then Save. (With it on, new students can't log in until they click a link in an email, and Supabase's built-in email only sends a few per hour.)
+6. Commit and push. The site now opens on a **Log in / Sign up** page (email + password). The home screen will stop showing "Database not connected".
+
+**Login and passwords:** students sign up with their name, email and a password (at least 6 characters). Each student sees only their own results. There is no "reset password" email: the login page has a **Contact us** button with the phone number from `contactPhone` in `config.js`. To reset someone's password, open **Authentication → Users**, find their email, and use the menu on that row (for example "Send password recovery", or delete the user so they can sign up again). Results saved in the browser before login existed move into the first account that logs in on that phone.
 
 **Where to see the data:** Supabase → **Table Editor**.
 - `attempts` has one row per test: score, time taken, and every answer.
@@ -59,7 +62,7 @@ Without a database, results stay in the phone's browser only. With Supabase, eve
 
 If the phone is offline, the attempt is kept in the browser and sent to the database the next time the site opens.
 
-**Privacy note:** the anon key is public by design, so anyone with the site URL could read the scores table. Only names and scores are stored.
+**Privacy note:** the anon key is public by design, but Row Level Security in `schema.sql` lets each logged-in student read and add only their own rows. Visitors who are not logged in can't read anything. Old rows saved before login (empty `user_id`) are visible only to you in the Table Editor; the end of `schema.sql` shows how to give them to an account.
 
 ## 3. Add a new set (Set 3, Set 4, …)
 

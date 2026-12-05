@@ -33,7 +33,23 @@
       fbWeakest: "Weakest section", fbStrongest: "Strongest section",
       allRight: "No weak concepts in this set — well done!",
       sections: { cdp: "Child Development & Pedagogy", maths: "Mathematics", evs: "EVS", english: "English", hindi: "Hindi" },
-      loadErr: "Could not load the questions. If you opened index.html directly, run it from a web server or GitHub Pages."
+      loadErr: "Could not load the questions. If you opened index.html directly, run it from a web server or GitHub Pages.",
+      login: "Log in", signup: "Sign up", logout: "Log out", email: "Email", password: "Password",
+      loginTitle: "Log in to practise", signupTitle: "Create your account",
+      authSub: "Your results are saved to your account, so you can see them on any phone or computer.",
+      noAccount: "New here?", haveAccount: "Already have an account?", createAcc: "Create an account", toLogin: "Log in",
+      pwHelp: "At least 6 characters.", forgot: "Forgot your password?",
+      forgotHelp: "Call or WhatsApp us and we will reset it for you.", contactUs: "Contact us", call: "Call",
+      loggedInAs: "Logged in as", wait: "Please wait…",
+      errFill: "Please fill in all the fields.", errBadEmail: "Please enter a valid email address.",
+      errShortPw: "The password must have at least 6 characters.",
+      err_badLogin: "Wrong email or password.", err_exists: "An account with this email already exists. Please log in.",
+      err_weakPw: "This password is too weak. Use at least 6 characters.", err_badEmail: "Please enter a valid email address.",
+      err_notConfirmed: "This account is not confirmed yet. Please contact us.",
+      err_confirmOn: "Account created, but it needs email confirmation before you can log in. Please contact us.",
+      err_rateLimit: "Too many tries. Please wait a few minutes and try again.",
+      err_network: "No internet connection. Please check it and try again.",
+      err_unknown: "Something went wrong. Please try again."
     },
     hi: {
       hello: "नमस्ते", sub: "एक सेट चुनें। हर उत्तर तुरंत जाँचा जाएगा, साथ में कारण और उससे जुड़ी अवधारणा भी।",
@@ -60,14 +76,31 @@
       fbWeakest: "सबसे कमज़ोर खंड", fbStrongest: "सबसे मज़बूत खंड",
       allRight: "इस सेट में कोई कमज़ोर अवधारणा नहीं — शाबाश!",
       sections: { cdp: "बाल विकास एवं शिक्षाशास्त्र", maths: "गणित", evs: "पर्यावरण अध्ययन", english: "अंग्रेज़ी", hindi: "हिंदी" },
-      loadErr: "प्रश्न लोड नहीं हो सके। यदि आपने index.html सीधे खोला है, तो इसे वेब सर्वर या GitHub Pages से चलाएँ।"
+      loadErr: "प्रश्न लोड नहीं हो सके। यदि आपने index.html सीधे खोला है, तो इसे वेब सर्वर या GitHub Pages से चलाएँ।",
+      login: "लॉग इन", signup: "साइन अप", logout: "लॉग आउट", email: "ईमेल", password: "पासवर्ड",
+      loginTitle: "अभ्यास के लिए लॉग इन करें", signupTitle: "अपना खाता बनाएँ",
+      authSub: "आपके परिणाम आपके खाते में सेव होते हैं, ताकि आप उन्हें किसी भी फ़ोन या कंप्यूटर पर देख सकें।",
+      noAccount: "नए हैं?", haveAccount: "पहले से खाता है?", createAcc: "खाता बनाएँ", toLogin: "लॉग इन करें",
+      pwHelp: "कम से कम 6 अक्षर।", forgot: "पासवर्ड भूल गए?",
+      forgotHelp: "हमें कॉल या WhatsApp करें, हम आपका पासवर्ड रीसेट कर देंगे।", contactUs: "संपर्क करें", call: "कॉल करें",
+      loggedInAs: "लॉग इन:", wait: "कृपया प्रतीक्षा करें…",
+      errFill: "कृपया सभी जानकारी भरें।", errBadEmail: "कृपया सही ईमेल पता लिखें।",
+      errShortPw: "पासवर्ड में कम से कम 6 अक्षर होने चाहिए।",
+      err_badLogin: "ईमेल या पासवर्ड गलत है।", err_exists: "इस ईमेल से पहले ही खाता बना हुआ है। कृपया लॉग इन करें।",
+      err_weakPw: "यह पासवर्ड बहुत कमज़ोर है। कम से कम 6 अक्षर रखें।", err_badEmail: "कृपया सही ईमेल पता लिखें।",
+      err_notConfirmed: "यह खाता अभी पुष्टि नहीं हुआ है। कृपया हमसे संपर्क करें।",
+      err_confirmOn: "खाता बन गया, लेकिन लॉग इन से पहले ईमेल पुष्टि ज़रूरी है। कृपया हमसे संपर्क करें।",
+      err_rateLimit: "बहुत अधिक प्रयास हो गए। कुछ मिनट रुककर फिर से कोशिश करें।",
+      err_network: "इंटरनेट कनेक्शन नहीं है। कृपया जाँचें और फिर से कोशिश करें।",
+      err_unknown: "कुछ गड़बड़ हो गई। कृपया फिर से कोशिश करें।"
     }
   };
 
   const S = {
     lang: Store.local.get("ctet_lang", CFG.defaultLanguage || "hi"),
     mode: Store.local.get("ctet_mode", "instant"),
-    student: Store.local.get("ctet_student", CFG.studentName || "Student"),
+    student: Store.local.get("ctet_student", ""),
+    user: Store.auth.user(),   // {id, email, name} when logged in (only possible when Supabase is configured)
     index: null, concepts: null, pool: null, setCache: {}, run: null, timer: null
   };
   const t = k => (T[S.lang] && T[S.lang][k]) || T.en[k] || k;
@@ -113,9 +146,13 @@
   function go(hash) { if (location.hash === hash) route(); else location.hash = hash; }
   async function route() {
     stopTimer(); closeModal();
+    S.user = Store.auth.user(); // the session can end (e.g. refresh token expired)
     // Routes use plain names (#home, #history, #quiz-set1-3, #result-<id>) so they also work inside claude.ai previews.
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
     try {
+      // With a database, every page needs a login. Without one, the site works as before with a typed name.
+      if (needLogin()) return renderAuth(h === "signup" ? "signup" : "login");
+      if (h === "login" || h === "signup") { history.replaceState(null, "", "#home"); }
       await loadBase();
       let m;
       if ((m = h.match(/^quiz-([A-Za-z0-9_]+)-(\d+)$/))) return renderQuiz(m[1], parseInt(m[2], 10));
@@ -129,10 +166,13 @@
   }
 
   // ---------- helpers on attempts ----------
-  const runKey = id => "ctet_run_" + S.student + "_" + id;
+  // Who is practising: the logged-in account, or (no database) the typed name.
+  const who = () => S.user ? { userId: S.user.id, name: S.student } : { userId: null, name: S.student };
+  const needLogin = () => Store.hasDB() && !S.user;
+  const runKey = id => "ctet_run_" + (S.user ? S.user.id : S.student) + "_" + id;
   function weakConceptsFromHistory() {
     const agg = {};
-    Store.attempts().filter(a => a.student === S.student).slice(0, 10).forEach(a => {
+    Store.localAttempts(who()).slice(0, 10).forEach(a => {
       Object.entries(a.concept_stats || {}).forEach(([c, v]) => {
         agg[c] = agg[c] || { right: 0, total: 0 }; agg[c].right += v.right; agg[c].total += v.total;
       });
@@ -141,9 +181,86 @@
       .sort((x, y) => (x[1].right / x[1].total) - (y[1].right / y[1].total)).slice(0, 6);
   }
 
+  // ---------- LOGIN / SIGN UP ----------
+  const PHONE = String(CFG.contactPhone || "8902263001").replace(/\D/g, "");
+  const phoneIntl = PHONE.length === 10 ? "91" + PHONE : PHONE; // Indian mobile → add country code
+  function useAccount(user) {
+    S.user = user;
+    S.student = user.name || String(user.email || "").split("@")[0] || S.student;
+    Store.local.set("ctet_student", S.student);
+    Store.adoptLocalAttempts(user.id);
+    Store.syncPending();
+  }
+
+  function openContact() {
+    modal.classList.remove("hidden");
+    modal.innerHTML = `<div class="sheet">
+      <div class="sheet-head"><b>${esc(t("contactUs"))}</b>
+        <button class="btn ghost close" style="min-height:44px;padding:6px 14px">${esc(t("close"))}</button></div>
+      <p class="muted">${esc(t("forgotHelp"))}</p>
+      <p style="font-size:22px;font-weight:700;margin:8px 0 14px;letter-spacing:.5px">${esc(PHONE)}</p>
+      <div class="btn-row">
+        <a class="btn" href="tel:+${esc(phoneIntl)}">📞 ${esc(t("call"))}</a>
+        <a class="btn secondary" href="https://wa.me/${esc(phoneIntl)}" target="_blank" rel="noopener">WhatsApp</a>
+      </div></div>`;
+    modal.querySelector(".close").onclick = closeModal;
+  }
+
+  function renderAuth(kind) {
+    const isUp = kind === "signup";
+    app.innerHTML = `
+      <h1>${esc(t(isUp ? "signupTitle" : "loginTitle"))}</h1>
+      <div class="muted">${esc(t("authSub"))}</div>
+      <form class="card auth-form" id="authForm" novalidate>
+        ${isUp ? `<label>${esc(t("name"))}<input id="fName" autocomplete="name" required></label>` : ""}
+        <label>${esc(t("email"))}<input id="fEmail" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" required></label>
+        <label>${esc(t("password"))}<input id="fPw" type="password" autocomplete="${isUp ? "new-password" : "current-password"}" minlength="6" required>
+          ${isUp ? `<span class="muted small">${esc(t("pwHelp"))}</span>` : ""}</label>
+        <div id="authMsg" class="auth-msg hidden" role="alert"></div>
+        <button class="btn block" type="submit" id="authBtn">${esc(t(isUp ? "signup" : "login"))}</button>
+      </form>
+      <div class="card small" style="text-align:center">
+        ${esc(t(isUp ? "haveAccount" : "noAccount"))} <a href="${isUp ? "#login" : "#signup"}"><b>${esc(t(isUp ? "toLogin" : "createAcc"))}</b></a>
+      </div>
+      ${isUp ? "" : `<div class="card small" style="text-align:center">
+        <div><b>${esc(t("forgot"))}</b></div>
+        <div class="muted" style="margin:4px 0 10px">${esc(t("forgotHelp"))}</div>
+        <button class="btn secondary" type="button" id="contactBtn">📞 ${esc(t("contactUs"))}</button>
+      </div>`}`;
+
+    const form = app.querySelector("#authForm");
+    const msg = app.querySelector("#authMsg");
+    const btn = app.querySelector("#authBtn");
+    const show = text => { msg.textContent = text; msg.classList.remove("hidden"); };
+    const cb = app.querySelector("#contactBtn");
+    if (cb) cb.onclick = openContact;
+
+    form.onsubmit = async e => {
+      e.preventDefault();
+      msg.classList.add("hidden");
+      const name = isUp ? app.querySelector("#fName").value.trim() : "";
+      const email = app.querySelector("#fEmail").value.trim().toLowerCase();
+      const pw = app.querySelector("#fPw").value;
+      if (!email || !pw || (isUp && !name)) return show(t("errFill"));
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return show(t("errBadEmail"));
+      if (isUp && pw.length < 6) return show(t("errShortPw"));
+      btn.disabled = true; btn.textContent = t("wait");
+      try {
+        const user = isUp ? await Store.auth.signUp(email, pw, name) : await Store.auth.signIn(email, pw);
+        useAccount(user);
+        history.replaceState(null, "", "#home");
+        route();
+      } catch (err) {
+        console.warn(err);
+        show(t("err_" + (err.code || "unknown")));
+        btn.disabled = false; btn.textContent = t(isUp ? "signup" : "login");
+      }
+    };
+  }
+
   // ---------- HOME ----------
   function renderHome() {
-    const attempts = Store.attempts().filter(a => a.student === S.student);
+    const attempts = Store.localAttempts(who());
     const setsHtml = S.index.sets.map(s => {
       const mine = attempts.filter(a => a.set_id === s.id);
       const best = mine.length ? Math.max(...mine.map(a => Math.round(100 * a.score / a.total))) : null;
@@ -169,10 +286,12 @@
         <span><span class="pill red">${v.right}/${v.total}</span> <button class="btn secondary" style="min-height:36px;padding:6px 12px" data-practice="${c}">${esc(t("practice"))}</button></span></div>`).join("")}</div>` : "";
 
     app.innerHTML = `
-      <h1>${esc(t("hello"))}, ${esc(S.student)} 👋</h1>
+      <h1>${esc(t("hello"))}${S.student ? ", " + esc(S.student) : ""} 👋</h1>
       <div class="muted">${esc(t("sub"))}</div>
       <div class="card">
-        <div class="field"><input id="nameInput" value="${esc(S.student)}" aria-label="${esc(t("name"))}"><button class="btn secondary" id="saveName">${esc(t("save"))}</button></div>
+        ${S.user ? `<div class="account-row"><span class="muted small">${esc(t("loggedInAs"))} <b>${esc(S.user.email)}</b></span>
+          <button class="btn ghost" id="logoutBtn" style="min-height:44px;padding:6px 14px">${esc(t("logout"))}</button></div>` :
+          `<div class="field"><input id="nameInput" value="${esc(S.student)}" placeholder="${esc(t("name"))}" aria-label="${esc(t("name"))}"><button class="btn secondary" id="saveName">${esc(t("save"))}</button></div>`}
         <div style="margin-top:12px" class="toggle">
           <button data-mode="instant" class="${S.mode === "instant" ? "on" : ""}">${esc(t("instant"))}</button>
           <button data-mode="exam" class="${S.mode === "exam" ? "on" : ""}">${esc(t("exam"))}</button>
@@ -186,9 +305,17 @@
       ${Store.hasDB() ? "" : `<div class="notice">${esc(t("dbOff"))}</div>`}
     `;
     app.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => { S.mode = b.dataset.mode; Store.local.set("ctet_mode", S.mode); renderHome(); });
-    app.querySelector("#saveName").onclick = () => {
+    const saveName = app.querySelector("#saveName");
+    if (saveName) saveName.onclick = () => {
       const v = app.querySelector("#nameInput").value.trim(); if (!v) return;
       S.student = v; Store.local.set("ctet_student", v); renderHome();
+    };
+    const logoutBtn = app.querySelector("#logoutBtn");
+    if (logoutBtn) logoutBtn.onclick = async () => {
+      logoutBtn.disabled = true;
+      await Store.auth.signOut();
+      S.user = null;
+      go("#login");
     };
     app.querySelectorAll("[data-start]").forEach(b => b.onclick = () => startSet(b.dataset.start));
     app.querySelectorAll("[data-resume]").forEach(b => b.onclick = () => {
@@ -316,7 +443,7 @@
       if (a.correct) { concept_stats[a.concept].right++; section_stats[a.section].right++; }
     });
     const attempt = {
-      id: run.id, student: S.student, set_id: set.id, set_title: set.title.en || set.id, mode: run.mode,
+      id: run.id, user_id: S.user ? S.user.id : null, student: S.student, set_id: set.id, set_title: set.title.en || set.id, mode: run.mode,
       score: answers.filter(a => a.correct).length, total: qs.length, duration_sec: Math.round(run.elapsed),
       created_at: new Date().toISOString(), answers, concept_stats, section_stats
     };
@@ -340,7 +467,7 @@
   // ---------- RESULT ----------
   async function findAttempt(id) {
     let a = Store.attempts().find(x => x.id === id);
-    if (!a) { const r = await Store.listAttempts(S.student); a = r.list.find(x => x.id === id); }
+    if (!a) { const r = await Store.listAttempts(who()); a = r.list.find(x => x.id === id); }
     return a;
   }
 
@@ -416,7 +543,7 @@
   // ---------- HISTORY ----------
   async function renderHistory() {
     app.innerHTML = `<h1>${esc(t("history"))}</h1><div class="loading">…</div>`;
-    const r = await Store.listAttempts(S.student);
+    const r = await Store.listAttempts(who());
     const rows = r.list.map(a => {
       const pct = Math.round(100 * a.score / a.total);
       const d = new Date(a.created_at);
@@ -426,7 +553,7 @@
         <div style="text-align:right"><span class="pill ${pct >= PASS ? "green" : "red"}">${a.score}/${a.total} · ${pct}%</span><br>
         <a href="#result-${encodeURIComponent(a.id)}" class="small">${esc(t("view"))}</a></div></div>`;
     }).join("");
-    app.innerHTML = `<h1>${esc(t("history"))} · ${esc(S.student)}</h1>
+    app.innerHTML = `<h1>${esc(t("history"))}${S.student ? " · " + esc(S.student) : ""}</h1>
       <div class="card">${rows || esc(t("historyEmpty"))}</div>
       ${r.source === "local" ? `<div class="notice">${esc(Store.hasDB() ? t("savedLocal") : t("dbOff"))}</div>` : ""}
       <a class="btn ghost block" href="#home">${esc(t("home"))}</a>`;
@@ -473,7 +600,7 @@
           x.disabled = true;
           x.classList.add(j === q.answer ? "correct" : j === k ? "wrong" : "dim");
         });
-        Store.logPractice({ student: S.student, question_id: q.id, concept: q.concept, correct: ok, created_at: new Date().toISOString() });
+        Store.logPractice({ user_id: S.user ? S.user.id : null, student: S.student, question_id: q.id, concept: q.concept, correct: ok, created_at: new Date().toISOString() });
         modal.querySelector("#pfb").innerHTML = `<div class="feedback ${ok ? "ok" : "bad"}">
           <div class="verdict">${ok ? "✅ " + esc(t("correct")) : "❌ " + esc(t("wrong"))}</div>
           ${ok ? "" : `<div><span class="label">${esc(t("correctAns"))}:</span> (${q.answer + 1}) ${esc(opts[q.answer])}</div>`}
@@ -491,6 +618,7 @@
 
   // ---------- start ----------
   paintLang();
+  if (S.user) S.student = S.user.name || String(S.user.email).split("@")[0] || S.student;
   Store.syncPending();
   route();
 })();

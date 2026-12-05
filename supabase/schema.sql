@@ -1,12 +1,16 @@
 -- CTET Practice: database tables for Supabase.
--- Run this once in Supabase → SQL Editor → New query → Run.
+-- Run this in Supabase → SQL Editor → New query → Run. Safe to run again (idempotent).
+--
+-- Login: the site uses Supabase Auth with email + password. Each result row belongs to
+-- the account that saved it (user_id), and Row Level Security lets a logged-in user
+-- read and add only their own rows. Visitors who are not logged in can't read or write anything.
 
 -- One row per finished test (set attempt)
 create table if not exists public.attempts (
   id            uuid primary key default gen_random_uuid(),
   client_id     text unique,               -- id created in the browser (prevents duplicates when re-syncing)
   created_at    timestamptz not null default now(),
-  student       text not null,
+  student       text not null,             -- display name (from sign-up)
   set_id        text not null,
   set_title     text,
   mode          text,                      -- 'instant' or 'exam'
@@ -28,29 +32,54 @@ create table if not exists public.practice_events (
   correct     boolean
 );
 
+-- Owner of each row. Filled in automatically from the login token, so the site never sends it.
+-- Rows saved before login existed keep user_id = null: only you see them (Table Editor).
+alter table public.attempts        add column if not exists user_id uuid default auth.uid() references auth.users (id) on delete cascade;
+alter table public.practice_events add column if not exists user_id uuid default auth.uid() references auth.users (id) on delete cascade;
+
 create index if not exists attempts_student_idx on public.attempts (student, created_at desc);
 create index if not exists practice_student_idx on public.practice_events (student, created_at desc);
+create index if not exists attempts_user_idx on public.attempts (user_id, created_at desc);
+create index if not exists practice_user_idx on public.practice_events (user_id, created_at desc);
 
--- Row Level Security: the website uses the public anon key, so allow it to add and read rows.
--- NOTE: anyone who has the site URL could read these rows. Only names and scores are stored.
+-- Row Level Security
 alter table public.attempts enable row level security;
 alter table public.practice_events enable row level security;
 
+-- Remove the old "anyone can read/insert" policies from the name-only version.
 drop policy if exists "site can insert attempts" on public.attempts;
-create policy "site can insert attempts" on public.attempts for insert to anon with check (true);
 drop policy if exists "site can read attempts" on public.attempts;
-create policy "site can read attempts" on public.attempts for select to anon using (true);
-
 drop policy if exists "site can insert practice" on public.practice_events;
-create policy "site can insert practice" on public.practice_events for insert to anon with check (true);
 
--- Handy view: progress by concept for each student (open it in Table Editor or query it)
-create or replace view public.concept_progress as
-select a.student,
+drop policy if exists "users insert own attempts" on public.attempts;
+create policy "users insert own attempts" on public.attempts
+  for insert to authenticated with check (user_id = auth.uid());
+drop policy if exists "users read own attempts" on public.attempts;
+create policy "users read own attempts" on public.attempts
+  for select to authenticated using (user_id = auth.uid());
+
+drop policy if exists "users insert own practice" on public.practice_events;
+create policy "users insert own practice" on public.practice_events
+  for insert to authenticated with check (user_id = auth.uid());
+drop policy if exists "users read own practice" on public.practice_events;
+create policy "users read own practice" on public.practice_events
+  for select to authenticated using (user_id = auth.uid());
+
+-- Handy view: progress by concept for each student (open it in Table Editor or query it).
+-- security_invoker makes the view follow the table's RLS, so a user only sees their own rows through it.
+drop view if exists public.concept_progress;
+create view public.concept_progress with (security_invoker = true) as
+select a.user_id,
+       a.student,
        c.key as concept,
        sum((c.value->>'right')::int)  as right_answers,
        sum((c.value->>'total')::int)  as total_answers,
        round(100.0 * sum((c.value->>'right')::int) / nullif(sum((c.value->>'total')::int), 0)) as percent
 from public.attempts a, jsonb_each(a.concept_stats) c
-group by a.student, c.key
+group by a.user_id, a.student, c.key
 order by a.student, percent;
+
+-- Optional: give old name-only results to an account after that person signs up.
+-- Replace the email and name, then run:
+--   update public.attempts set user_id = (select id from auth.users where email = 'student@example.com')
+--   where user_id is null and student = 'Student Name';

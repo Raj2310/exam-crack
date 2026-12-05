@@ -4,7 +4,7 @@ Handoff notes for any coding agent (Claude Code, Codex, Cursor, etc.) working on
 
 ## What this is
 
-A mobile-first practice website for **CTET Paper 1** (the Indian teacher eligibility exam, Classes 1–5). It is built for one main user, **Ranjana**, but supports any name.
+A mobile-first practice website for **CTET Paper 1** (the Indian teacher eligibility exam, Classes 1–5). It is open to any student: with Supabase each one signs up (email + password); without it they type a name. There is no default name.
 
 She picks a question set, answers multiple-choice questions, and gets feedback straight away: right or wrong, the correct answer, why, the concept behind it, and a button to practise similar questions. At the end she sees a score against the 60% pass mark, a breakdown by section, and her weak concepts. Attempts are saved to Supabase when it is configured, otherwise to localStorage.
 
@@ -16,7 +16,7 @@ She picks a question set, answers multiple-choice questions, and gets feedback s
 ## Hard constraints (don't break these)
 
 1. **No build tooling.** Plain HTML/CSS/vanilla JS plus JSON. No frameworks, bundlers or npm dependencies. It must work by dropping the files on GitHub Pages.
-2. **Routes use plain hash names:** `#home`, `#history`, `#quiz-<setId>-<index>`, `#result-<attemptId>`. Don't switch to `#/path` style. The app is also previewed inside claude.ai artifacts, which only pass plain `#name` hashes.
+2. **Routes use plain hash names:** `#home`, `#history`, `#quiz-<setId>-<index>`, `#result-<attemptId>`, `#login`, `#signup`. Don't switch to `#/path` style. The app is also previewed inside claude.ai artifacts, which only pass plain `#name` hashes.
 3. **No `alert()`, `confirm()` or `prompt()`.** Embedded viewers block them. Use the in-page `askConfirm()` sheet in `js/app.js`.
 4. **Escape all data before inserting HTML.** Use `esc()` on every question, option, explanation and concept string. Data files may later be edited by hand.
 5. **Wrap every localStorage call in try/catch.** Use `Store.local.get/set/remove`, which already does this.
@@ -28,9 +28,9 @@ She picks a question set, answers multiple-choice questions, and gets feedback s
 
 ```
 index.html                 shell: top bar, #app mount, #modal; loads config.js → js/storage.js → js/app.js
-config.js                  window.CTET_CONFIG: studentName, defaultLanguage ('hi'|'en'), passPercent, supabaseUrl, supabaseAnonKey
+config.js                  window.CTET_CONFIG: defaultLanguage ('hi'|'en'), passPercent, contactPhone, supabaseUrl, supabaseAnonKey
 css/style.css              all styles (CSS variables at top)
-js/storage.js              window.Store: localStorage + Supabase REST (attempts, practice_events, offline queue/sync)
+js/storage.js              window.Store: localStorage + Supabase Auth (email/password) + REST (attempts, practice_events, offline queue/sync)
 js/app.js                  the whole SPA: i18n strings (T), routing, home, quiz, feedback, results, history, practice modal
 data/sets/index.json       list of sets shown on home: [{id, file, title{en,hi}, description{en,hi}, count}]
 data/sets/set1.json        Set 1 (25 questions)
@@ -92,9 +92,12 @@ concept_stats: {concept: {right, total}}, section_stats: {section: {right, total
 
 ## Storage rules (js/storage.js)
 
+- **Login:** `Store.auth` calls `/auth/v1/signup`, `/auth/v1/token?grant_type=password|refresh_token` and `/auth/v1/logout`. The session is kept in localStorage `ctet_session` and refreshed a minute before it expires. When Supabase is configured, every route shows `#login`/`#signup` until there is a session. The display name is `user_metadata.name` from sign-up.
+- **Ownership:** rows get `user_id` from the database default `auth.uid()`; the site never sends it. RLS lets `authenticated` users insert/select only rows where `user_id = auth.uid()`; `anon` has no access. Local attempts carry `user_id` and are filtered by it; legacy local attempts without one are adopted by the first account that logs in on the device.
+
 - Every attempt is always written to localStorage first (`ctet_attempts`, capped at 200), then sent to Supabase if configured.
 - Inserts that fail are retried by `Store.syncPending()` on the next page load. Practice events that fail go to the queue `ctet_practice_queue`.
-- Headers: `apikey` always. `Authorization: Bearer` only if the key looks like a JWT (starts with `eyJ`). New `sb_publishable_` keys must not be sent as Bearer.
+- Headers: `apikey` always. `Authorization: Bearer <user access token>` when logged in; otherwise Bearer only if the key looks like a JWT (starts with `eyJ`). New `sb_publishable_` keys must not be sent as Bearer.
 
 ## Common tasks
 
@@ -142,7 +145,7 @@ Check these flows:
 ## Known gaps / next ideas
 
 - Explanations say why the correct option is right, not why each wrong option is wrong. A possible addition is `explainOptions: {en:[], hi:[]}` per question, rendered when that option is chosen.
-- No sign-in. Students are identified by the name typed in. Supabase RLS allows anonymous insert and select on `attempts`.
+- Login is email + password via Supabase Auth REST (no SDK), only when Supabase is configured; without it the site falls back to a typed name. Password reset is manual: the login page's "Contact us" sheet shows `contactPhone` (tel: and WhatsApp links). "Confirm email" must be off in Supabase.
 - There are no assertion–reason items in Set 1 or Set 2 yet. A larger Hindi bank with them exists outside this repo and could become Set 3.
 - No admin page. Results are viewed in the Supabase Table Editor (`attempts`, `concept_progress`).
 - Possible additions: a PWA manifest for an installable icon, a set timer with auto-submit in exam mode, and spaced repetition of wrongly answered questions.
