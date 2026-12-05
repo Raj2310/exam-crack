@@ -1,0 +1,148 @@
+# AGENTS.md — CTET Practice
+
+Handoff notes for any coding agent (Claude Code, Codex, Cursor, etc.) working on this repo.
+
+## What this is
+
+A mobile-first practice website for **CTET Paper 1** (the Indian teacher eligibility exam, Classes 1–5). It is built for one main user, **Ranjana**, but supports any name.
+
+She picks a question set, answers multiple-choice questions, and gets feedback straight away: right or wrong, the correct answer, why, the concept behind it, and a button to practise similar questions. At the end she sees a score against the 60% pass mark, a breakdown by section, and her weak concepts. Attempts are saved to Supabase when it is configured, otherwise to localStorage.
+
+- Hosting: **GitHub Pages**, a static site with **no build step**.
+- Database: **Supabase** (optional), called through its REST API with plain `fetch`, no SDK.
+- Languages: **Hindi (default) and English**, toggled in the UI. English pedagogy questions stay in English in both modes, as in the real exam.
+- Exam context: the next CTET is on 12–13 Dec 2026. The exam has 150 MCQs in 5 sections of 30 each: CDP, Language I, Language II, Maths, EVS. There is no negative marking.
+
+## Hard constraints (don't break these)
+
+1. **No build tooling.** Plain HTML/CSS/vanilla JS plus JSON. No frameworks, bundlers or npm dependencies. It must work by dropping the files on GitHub Pages.
+2. **Routes use plain hash names:** `#home`, `#history`, `#quiz-<setId>-<index>`, `#result-<attemptId>`. Don't switch to `#/path` style. The app is also previewed inside claude.ai artifacts, which only pass plain `#name` hashes.
+3. **No `alert()`, `confirm()` or `prompt()`.** Embedded viewers block them. Use the in-page `askConfirm()` sheet in `js/app.js`.
+4. **Escape all data before inserting HTML.** Use `esc()` on every question, option, explanation and concept string. Data files may later be edited by hand.
+5. **Wrap every localStorage call in try/catch.** Use `Store.local.get/set/remove`, which already does this.
+6. **Set ids use only `[A-Za-z0-9_]`** (no hyphens), because the quiz route parses `quiz-<setId>-<n>`.
+7. **`config.js` stays committed.** GitHub Pages needs it. It holds only the Supabase *anon/publishable* key, which is public by design. Never add the `service_role` key anywhere.
+8. **Mobile first.** Tap targets are at least 44px. Test at a 390px width.
+
+## File map
+
+```
+index.html                 shell: top bar, #app mount, #modal; loads config.js → js/storage.js → js/app.js
+config.js                  window.CTET_CONFIG: studentName, defaultLanguage ('hi'|'en'), passPercent, supabaseUrl, supabaseAnonKey
+css/style.css              all styles (CSS variables at top)
+js/storage.js              window.Store: localStorage + Supabase REST (attempts, practice_events, offline queue/sync)
+js/app.js                  the whole SPA: i18n strings (T), routing, home, quiz, feedback, results, history, practice modal
+data/sets/index.json       list of sets shown on home: [{id, file, title{en,hi}, description{en,hi}, count}]
+data/sets/set1.json        Set 1 (25 questions)
+data/sets/set2.json        Set 2 (25 questions)
+data/sets/_template.json   template for a new set (not listed in index.json)
+data/practice-pool.json    {questions:[...]} — 84 extra questions used only by "Practise similar"
+data/concepts.json         {conceptId: {name{en,hi}, section, note{en,hi}}} — 33 concepts
+supabase/schema.sql        tables: attempts, practice_events; RLS policies; view concept_progress
+tools/validate_sets.py     validates sets, pool and concepts (run before every commit that touches data/)
+README.md                  human setup guide (GitHub Pages, Supabase, adding sets)
+```
+
+## Data model
+
+### Question (in sets and in the pool)
+```json
+{
+  "id": "cdp01",                       // unique across ALL files
+  "section": "cdp",                    // cdp | maths | evs | english | hindi
+  "concept": "piaget",                 // must be a key in data/concepts.json
+  "q":       {"en": "...", "hi": "..."},
+  "options": {"en": ["a","b","c","d"], "hi": ["…","…","…","…"]},   // same length in every language
+  "answer":  1,                        // 0-based index of the correct option
+  "explain": {"en": "...", "hi": "..."}
+}
+```
+If `hi` is missing, the UI falls back to `en`. Current id prefixes:
+- `cdp` — child development & pedagogy
+- `mc` — maths content
+- `mp` — maths pedagogy
+- `ec` — EVS content
+- `ep` — EVS pedagogy
+- `en` — English pedagogy
+- `x_` — extra pool items
+
+### Set file
+`{id, title{en,hi}, description{en,hi}, suggestedMinutes, questions:[...]}`. The `id` must match its entry in `index.json`, and `count` must equal the number of questions.
+
+### Attempt (saved locally and to `attempts`)
+```
+id/client_id, student, set_id, set_title, mode ('instant'|'exam'), score, total, duration_sec, created_at,
+answers: [{qid, choice|null, correct, concept, section}],
+concept_stats: {concept: {right, total}}, section_stats: {section: {right, total}}
+```
+`client_id` is unique in the database. A `409` on insert counts as already saved, which makes re-sync safe.
+
+### practice_event
+`{student, question_id, concept, correct, created_at}`
+
+## How the app behaves
+
+- **Home:** student name (saved in localStorage), mode toggle (instant feedback / exam mode), and set cards showing best %, number of attempts, and Start/Resume. It also lists weak concepts from the last 10 local attempts, plus a link to history.
+- **Quiz:** the in-progress run is saved in localStorage under `ctet_run_<student>_<setId>`, so it can be resumed. There is a timer, a progress bar and a question palette.
+  - In *instant* mode, an answer locks after one tap and the feedback panel shows the verdict, the correct answer, `explain`, and the concept note (`<details>`, open when wrong), plus a "Practise similar" button.
+  - In *exam* mode, answers can be changed and there is no feedback until the test is submitted.
+- **Practise similar:** a modal draws questions with the same `concept` from the practice pool, plus other sets' questions (never from the set currently being attempted). Each answer is logged with `Store.logPractice`.
+- **Results:** score, pass/fail against `passPercent`, feedback text by score band (≥80, ≥pass, ≥pass−15, lower), weakest and strongest section, section bars, weak concepts with notes and practice buttons, and a full answer review.
+- **History:** Supabase rows merged with local rows (deduplicated by id). If the database is not set up, it shows local rows only.
+
+## Storage rules (js/storage.js)
+
+- Every attempt is always written to localStorage first (`ctet_attempts`, capped at 200), then sent to Supabase if configured.
+- Inserts that fail are retried by `Store.syncPending()` on the next page load. Practice events that fail go to the queue `ctet_practice_queue`.
+- Headers: `apikey` always. `Authorization: Bearer` only if the key looks like a JWT (starts with `eyJ`). New `sb_publishable_` keys must not be sent as Bearer.
+
+## Common tasks
+
+**Add a new set**
+1. Copy `data/sets/_template.json` to `data/sets/set3.json`.
+2. Write the questions. Use existing concept ids where possible. Add new concepts to `concepts.json` with notes in both languages.
+3. Add an entry to `data/sets/index.json` with the correct `count`.
+4. Run `python3 tools/validate_sets.py`.
+5. Check that every new concept has at least one practice question (in the pool or in another set). Otherwise "Practise similar" shows the "no more questions" message.
+
+**Add UI text:** add the key to **both** `T.en` and `T.hi` in `js/app.js`.
+
+**Change the database:** edit `supabase/schema.sql` so that it stays idempotent (`if not exists`, `drop policy if exists`), and update `toRow`/`fromRow` in `storage.js`.
+
+## Testing
+
+No test framework is set up. Test manually or with Playwright:
+```bash
+python3 -m http.server 8000      # then open http://localhost:8000 at a 390x844 viewport
+python3 tools/validate_sets.py
+node --check js/app.js && node --check js/storage.js
+```
+Opening `index.html` from the file system won't work, because `fetch` of the JSON files is blocked.
+
+To smoke-test Supabase without a real project, intercept `https://<fake>.supabase.co/**` in Playwright and override `config.js`. This was the approach used during development.
+
+Check these flows:
+- start a set, answer one wrong, see the feedback, open "Practise similar", answer, close
+- finish all questions and reach the results page
+- switch language on the results page
+- in exam mode, submit with unanswered questions (the in-page confirm should appear)
+- open history and the home screen afterwards
+- confirm there are no console errors
+
+## Content notes
+
+- The questions are original practice items written around high-frequency CTET topics from the 2021–2026 exam analyses. They are not copies of official papers.
+- Topic priority, by how many of the last 7 sessions asked them:
+  - **Child Development:** Vygotsky, inclusion and learning disabilities, Piaget, development principles, Kohlberg
+  - **Maths:** geometry/symmetry, patterns, measurement, data handling
+  - **EVS:** maps/states, animals, art/culture
+  - **Trending:** assertion–reason items, assessment, ratio
+- Hindi uses standard CTET terms, for example समीपस्थ विकास का क्षेत्र, आत्मसातीकरण, समायोजन, रचनात्मक आकलन.
+
+## Known gaps / next ideas
+
+- Explanations say why the correct option is right, not why each wrong option is wrong. A possible addition is `explainOptions: {en:[], hi:[]}` per question, rendered when that option is chosen.
+- No sign-in. Students are identified by the name typed in. Supabase RLS allows anonymous insert and select on `attempts`.
+- There are no assertion–reason items in Set 1 or Set 2 yet. A larger Hindi bank with them exists outside this repo and could become Set 3.
+- No admin page. Results are viewed in the Supabase Table Editor (`attempts`, `concept_progress`).
+- Possible additions: a PWA manifest for an installable icon, a set timer with auto-submit in exam mode, and spaced repetition of wrongly answered questions.
