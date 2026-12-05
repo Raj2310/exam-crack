@@ -14,7 +14,8 @@
       instantHelp: "See right/wrong and the explanation after every question.",
       examHelp: "Answer all questions first, like the real exam. Feedback comes at the end.",
       sets: "Question sets", questions: "questions", start: "Start", resume: "Resume", again: "Try again",
-      best: "Best", attempts: "attempts", notTried: "Not attempted yet", history: "My results",
+      best: "Best", attempts: "attempts", notTried: "Not attempted yet", last: "Last", attemptOne: "attempt",
+      inProgress: "In progress", answeredN: "answered", seeResult: "All done! See your result", history: "My results",
       weakTitle: "Concepts to practise", weakHelp: "From your past attempts. Tap one to practise similar questions.",
       q: "Question", of: "of", next: "Next", prev: "Back", finish: "Finish", submit: "Submit test",
       correct: "Correct!", wrong: "Not quite", correctAns: "Correct answer", yourAns: "Your answer", why: "Why",
@@ -57,7 +58,8 @@
       instantHelp: "हर प्रश्न के बाद सही/गलत और व्याख्या देखें।",
       examHelp: "असली परीक्षा की तरह पहले सभी प्रश्न हल करें। फ़ीडबैक अंत में मिलेगा।",
       sets: "प्रश्न सेट", questions: "प्रश्न", start: "शुरू करें", resume: "जारी रखें", again: "फिर से करें",
-      best: "सर्वश्रेष्ठ", attempts: "प्रयास", notTried: "अभी तक प्रयास नहीं किया", history: "मेरे परिणाम",
+      best: "सर्वश्रेष्ठ", attempts: "प्रयास", notTried: "अभी तक प्रयास नहीं किया", last: "पिछला", attemptOne: "प्रयास",
+      inProgress: "जारी है", answeredN: "हल किए", seeResult: "सब हो गया! अपना परिणाम देखें", history: "मेरे परिणाम",
       weakTitle: "अभ्यास के लिए अवधारणाएँ", weakHelp: "आपके पिछले प्रयासों से। मिलते-जुलते प्रश्नों के अभ्यास के लिए किसी पर टैप करें।",
       q: "प्रश्न", of: "/", next: "अगला", prev: "पिछला", finish: "समाप्त करें", submit: "टेस्ट जमा करें",
       correct: "सही!", wrong: "गलत", correctAns: "सही उत्तर", yourAns: "आपका उत्तर", why: "कारण",
@@ -101,7 +103,8 @@
     mode: Store.local.get("ctet_mode", "instant"),
     student: Store.local.get("ctet_student", ""),
     user: Store.auth.user(),   // {id, email, name} when logged in (only possible when Supabase is configured)
-    index: null, concepts: null, pool: null, setCache: {}, run: null, timer: null
+    index: null, concepts: null, pool: null, setCache: {}, run: null, timer: null,
+    remote: null   // {userId, list}: this account's attempts from the database, for the home cards
   };
   const t = k => (T[S.lang] && T[S.lang][k]) || T.en[k] || k;
   const L = obj => (obj && typeof obj === "object") ? (obj[S.lang] || obj.en || "") : (obj || "");
@@ -259,23 +262,54 @@
   }
 
   // ---------- HOME ----------
-  function renderHome() {
-    const attempts = Store.localAttempts(who());
+  // Short date + time for the set cards, e.g. "5 Dec, 6:40 pm".
+  const fmtWhen = iso => {
+    const d = new Date(iso);
+    if (isNaN(d)) return "";
+    const loc = S.lang === "hi" ? "hi-IN" : "en-IN";
+    return d.toLocaleDateString(loc, { day: "numeric", month: "short" }) + ", " + d.toLocaleTimeString(loc, { hour: "numeric", minute: "2-digit" });
+  };
+  const modeName = m => t(m === "exam" ? "exam" : "instant");
+
+  // Finished attempts for the home cards: this browser's copies, plus the database rows
+  // (other devices) once they have loaded. Deduplicated by id, newest first.
+  function homeAttempts() {
+    const local = Store.localAttempts(who());
+    const remote = (S.remote && S.remote.userId === who().userId) ? S.remote.list : [];
+    const ids = new Set(local.map(a => a.id));
+    return local.concat(remote.filter(a => !ids.has(a.id)))
+      .sort((x, y) => String(y.created_at).localeCompare(String(x.created_at)));
+  }
+
+  function renderHome(fromDB) {
+    const attempts = homeAttempts();
     const setsHtml = S.index.sets.map(s => {
-      const mine = attempts.filter(a => a.set_id === s.id);
-      const best = mine.length ? Math.max(...mine.map(a => Math.round(100 * a.score / a.total))) : null;
+      const mine = attempts.filter(a => a.set_id === s.id && a.total > 0);
+      const pct = a => Math.round(100 * a.score / a.total);
+      const last = mine[0] || null;
+      const best = mine.length ? Math.max(...mine.map(pct)) : null;
       const run = Store.local.get(runKey(s.id), null);
-      const cls = best === null ? "" : best >= PASS ? "green" : "red";
+      const runN = run ? Object.keys(run.answers || {}).length : 0;
+      let status;
+      if (last) {
+        status = `<div class="set-status">
+          <span class="pill ${pct(last) >= PASS ? "green" : "red"}">${esc(t("last"))}: ${last.score}/${last.total} · ${pct(last)}%</span>
+          <span class="muted small">${esc(fmtWhen(last.created_at))} · ${esc(modeName(last.mode))}</span>
+        </div>
+        <div class="muted small">${esc(t("best"))} ${best}% · ${mine.length} ${esc(t(mine.length === 1 ? "attemptOne" : "attempts"))}</div>`;
+      } else if (runN) {
+        status = `<div class="set-status"><span class="pill amber">${esc(t("inProgress"))}: ${runN}/${s.count} ${esc(t("answeredN"))}</span>
+          <span class="muted small">${esc(modeName(run.mode))}</span></div>`;
+      } else {
+        status = `<div class="muted small">${esc(t("notTried"))}</div>`;
+      }
       return `<div class="card set-card">
         <div class="row"><span class="set-title">${esc(L(s.title))}</span><span class="pill">${s.count} ${esc(t("questions"))}</span></div>
         <div class="muted">${esc(L(s.description))}</div>
-        <div class="row small">
-          ${best === null ? `<span class="muted">${esc(t("notTried"))}</span>` :
-            `<span class="pill ${cls}">${esc(t("best"))}: ${best}%</span><span class="muted">${mine.length} ${esc(t("attempts"))}</span>`}
-        </div>
+        ${status}
         <div class="btn-row">
           ${run ? `<button class="btn" data-resume="${s.id}">${esc(t("resume"))} (${Object.keys(run.answers).length}/${s.count})</button>` : ""}
-          <button class="btn ${run ? "secondary" : ""}" data-start="${s.id}">${esc(best === null ? t("start") : t("again"))}</button>
+          <button class="btn ${run ? "secondary" : ""}" data-start="${s.id}">${esc(last ? t("again") : t("start"))}</button>
         </div>
       </div>`;
     }).join("");
@@ -323,6 +357,17 @@
       go(`#quiz-${b.dataset.resume}-${run ? run.pos || 0 : 0}`);
     });
     app.querySelectorAll("[data-practice]").forEach(b => b.onclick = () => openPractice(b.dataset.practice, []));
+
+    // Results saved from other devices live only in the database: load them, then redraw the cards.
+    if (!fromDB && Store.hasDB() && S.user) {
+      const userId = S.user.id;
+      Store.listAttempts(who()).then(r => {
+        if (r.source !== "db" || !S.user || S.user.id !== userId) return;
+        S.remote = { userId, list: r.list };
+        const h = location.hash.replace(/^#\/?/, "");
+        if ((h === "" || h === "home") && document.querySelector(".set-card")) renderHome(true);
+      }).catch(e => console.warn(e));
+    }
   }
 
   async function startSet(id) {
@@ -386,7 +431,7 @@
                : `<button class="btn" id="nextBtn">${esc(t("next"))} ›</button>`}
       </div></div>
     `;
-    if (locked) showFeedback(q, ans);
+    if (locked) showFeedback(q, ans, answered === qs.length, () => finishRun(set, run));
 
     // timer
     let tick = Date.now();
@@ -410,7 +455,7 @@
     const fin = document.getElementById("finishBtn"); if (fin) fin.onclick = () => finishRun(set, run);
   }
 
-  function showFeedback(q, ans) {
+  function showFeedback(q, ans, allDone, onDone) {
     const box = document.getElementById("fb");
     const c = S.concepts[q.concept];
     const opts = L(q.options);
@@ -422,8 +467,10 @@
         ${L(q.explain) ? `<div style="margin-top:6px"><span class="label">${esc(t("why"))}:</span> ${esc(L(q.explain))}</div>` : ""}
         ${c ? `<details class="concept" ${ans.correct ? "" : "open"}><summary>📘 ${esc(t("concept"))}: ${esc(L(c.name))}</summary><p>${esc(L(c.note))}</p></details>` : ""}
         <div style="margin-top:10px"><button class="btn secondary block" id="simBtn">🔁 ${esc(t("practiceSimilar"))}</button></div>
+        ${allDone ? `<div style="margin-top:10px"><button class="btn block" id="doneBtn">🏁 ${esc(t("seeResult"))}</button></div>` : ""}
       </div>`;
     document.getElementById("simBtn").onclick = () => openPractice(q.concept, [q.id]);
+    if (allDone) document.getElementById("doneBtn").onclick = onDone;
   }
 
   async function finishRun(set, run) {
