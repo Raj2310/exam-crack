@@ -140,6 +140,13 @@
     langBtn.textContent = S.lang === "hi" ? "English" : "हिंदी";
     document.documentElement.lang = S.lang;
   }
+  // Top bar: "Hello, <name> 👋" once we know who is practising, otherwise the site name.
+  const brand = document.querySelector(".brand");
+  function paintBrand() {
+    const name = needLogin() ? "" : ((S.user && S.user.name) || S.student);
+    brand.innerHTML = name ? `${esc(t("hello"))}, <span>${esc(name)}</span> 👋` : `CTET <span>Practice</span>`;
+    brand.title = "CTET Practice";
+  }
   langBtn.addEventListener("click", () => {
     S.lang = S.lang === "hi" ? "en" : "hi"; Store.local.set("ctet_lang", S.lang); paintLang(); route();
   });
@@ -150,6 +157,7 @@
   async function route() {
     stopTimer(); closeModal();
     S.user = Store.auth.user(); // the session can end (e.g. refresh token expired)
+    paintBrand();
     // Routes use plain names (#home, #history, #quiz-set1-3, #result-<id>) so they also work inside claude.ai previews.
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
     try {
@@ -322,11 +330,9 @@
         <span><span class="pill red">${v.right}/${v.total}</span> <button class="btn secondary" style="min-height:36px;padding:6px 12px" data-practice="${c}">${esc(t("practice"))}</button></span></div>`).join("")}</div>` : "";
 
     app.innerHTML = `
-      <h1>${esc(t("hello"))}${S.student ? ", " + esc(S.student) : ""} 👋</h1>
-      <div class="muted">${esc(t("sub"))}</div>
-      <div class="card">
+      <div class="card" style="margin-top:0">
         ${S.user ? `<div class="account-row"><span class="muted small">${esc(t("loggedInAs"))} <b>${esc(S.user.email)}</b></span>
-          <button class="btn ghost" id="logoutBtn" style="min-height:44px;padding:6px 14px">${esc(t("logout"))}</button></div>` :
+          <button class="btn ghost" id="logoutBtn" style="min-height:44px;padding:4px 12px;font-size:14px">${esc(t("logout"))}</button></div>` :
           `<div class="field"><input id="nameInput" value="${esc(S.student)}" placeholder="${esc(t("name"))}" aria-label="${esc(t("name"))}"><button class="btn secondary" id="saveName">${esc(t("save"))}</button></div>`}
         <div style="margin-top:12px" class="toggle">
           <button data-mode="instant" class="${S.mode === "instant" ? "on" : ""}">${esc(t("instant"))}</button>
@@ -344,7 +350,7 @@
     const saveName = app.querySelector("#saveName");
     if (saveName) saveName.onclick = () => {
       const v = app.querySelector("#nameInput").value.trim(); if (!v) return;
-      S.student = v; Store.local.set("ctet_student", v); renderHome();
+      S.student = v; Store.local.set("ctet_student", v); paintBrand(); renderHome();
     };
     const logoutBtn = app.querySelector("#logoutBtn");
     if (logoutBtn) logoutBtn.onclick = async () => {
