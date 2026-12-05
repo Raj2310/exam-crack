@@ -15,7 +15,8 @@
       examHelp: "Answer all questions first, like the real exam. Feedback comes at the end.",
       sets: "Question sets", questions: "questions", start: "Start", resume: "Resume", again: "Try again",
       best: "Best", attempts: "attempts", notTried: "Not attempted yet", last: "Last", attemptOne: "attempt",
-      inProgress: "In progress", answeredN: "answered", seeResult: "All done! See your result", history: "My results",
+      inProgress: "In progress", answeredN: "answered", restart: "Start over", confirmRestart: "Start over? Your answers in this attempt will be cleared.",
+      modesHelp: "⚡ Instant feedback: right/wrong and the reason after every question. 📝 Exam mode: answer everything first, feedback at the end.", seeResult: "All done! See your result", history: "My results",
       weakTitle: "Concepts to practise", weakHelp: "From your past attempts. Tap one to practise similar questions.",
       q: "Question", of: "of", next: "Next", prev: "Back", finish: "Finish", submit: "Submit test",
       correct: "Correct!", wrong: "Not quite", correctAns: "Correct answer", yourAns: "Your answer", why: "Why",
@@ -59,7 +60,8 @@
       examHelp: "असली परीक्षा की तरह पहले सभी प्रश्न हल करें। फ़ीडबैक अंत में मिलेगा।",
       sets: "प्रश्न सेट", questions: "प्रश्न", start: "शुरू करें", resume: "जारी रखें", again: "फिर से करें",
       best: "सर्वश्रेष्ठ", attempts: "प्रयास", notTried: "अभी तक प्रयास नहीं किया", last: "पिछला", attemptOne: "प्रयास",
-      inProgress: "जारी है", answeredN: "हल किए", seeResult: "सब हो गया! अपना परिणाम देखें", history: "मेरे परिणाम",
+      inProgress: "जारी है", answeredN: "हल किए", restart: "नए सिरे से शुरू करें", confirmRestart: "नए सिरे से शुरू करें? इस प्रयास के आपके उत्तर हट जाएँगे।",
+      modesHelp: "⚡ तुरंत फ़ीडबैक: हर प्रश्न के बाद सही/गलत और कारण। 📝 परीक्षा मोड: पहले सभी प्रश्न हल करें, फ़ीडबैक अंत में।", seeResult: "सब हो गया! अपना परिणाम देखें", history: "मेरे परिणाम",
       weakTitle: "अभ्यास के लिए अवधारणाएँ", weakHelp: "आपके पिछले प्रयासों से। मिलते-जुलते प्रश्नों के अभ्यास के लिए किसी पर टैप करें।",
       q: "प्रश्न", of: "/", next: "अगला", prev: "पिछला", finish: "समाप्त करें", submit: "टेस्ट जमा करें",
       correct: "सही!", wrong: "गलत", correctAns: "सही उत्तर", yourAns: "आपका उत्तर", why: "कारण",
@@ -181,7 +183,10 @@
   // Who is practising: the logged-in account, or (no database) the typed name.
   const who = () => S.user ? { userId: S.user.id, name: S.student } : { userId: null, name: S.student };
   const needLogin = () => Store.hasDB() && !S.user;
-  const runKey = id => "ctet_run_" + (S.user ? S.user.id : S.student) + "_" + id;
+  // One saved run per set and mode. Instant keeps the old key, so runs saved before modes were split still resume.
+  const runKey = (id, mode) => "ctet_run_" + (S.user ? S.user.id : S.student) + "_" + id + (mode === "exam" ? "_exam" : "");
+  const MODES = ["instant", "exam"];
+  const setMode = m => { S.mode = m === "exam" ? "exam" : "instant"; Store.local.set("ctet_mode", S.mode); };
   function weakConceptsFromHistory() {
     const agg = {};
     Store.localAttempts(who()).slice(0, 10).forEach(a => {
@@ -293,34 +298,33 @@
   function renderHome(fromDB) {
     const attempts = homeAttempts();
     const setsHtml = S.index.sets.map(s => {
-      const mine = attempts.filter(a => a.set_id === s.id && a.total > 0);
       const pct = a => Math.round(100 * a.score / a.total);
-      const last = mine[0] || null;
-      const best = mine.length ? Math.max(...mine.map(pct)) : null;
-      let run = Store.local.get(runKey(s.id), null);
-      if (run && run.saved) run = null;
-      const runN = run ? Object.keys(run.answers || {}).length : 0;
-      let status;
-      if (last) {
-        status = `<div class="set-status">
-          <span class="pill ${pct(last) >= PASS ? "green" : "red"}">${esc(t("last"))}: ${last.score}/${last.total} · ${pct(last)}%</span>
-          <span class="muted small">${esc(fmtWhen(last.created_at))} · ${esc(modeName(last.mode))}</span>
-        </div>
-        <div class="muted small">${esc(t("best"))} ${best}% · ${mine.length} ${esc(t(mine.length === 1 ? "attemptOne" : "attempts"))}</div>`;
-      } else if (runN) {
-        status = `<div class="set-status"><span class="pill amber">${esc(t("inProgress"))}: ${runN}/${s.count} ${esc(t("answeredN"))}</span>
-          <span class="muted small">${esc(modeName(run.mode))}</span></div>`;
-      } else {
-        status = `<div class="muted small">${esc(t("notTried"))}</div>`;
-      }
+      const modeRows = MODES.map(mode => {
+        const mine = attempts.filter(a => a.set_id === s.id && a.total > 0 && (a.mode === "exam" ? "exam" : "instant") === mode);
+        const last = mine[0] || null;
+        const best = mine.length ? Math.max(...mine.map(pct)) : null;
+        let run = Store.local.get(runKey(s.id, mode), null);
+        if (run && (run.saved || run.mode !== mode || !Object.keys(run.answers || {}).length)) run = null;
+        const runN = run ? Object.keys(run.answers || {}).length : 0;
+        const parts = [];
+        if (last) parts.push(`<span class="pill ${pct(last) >= PASS ? "green" : "red"}">${esc(t("last"))}: ${last.score}/${last.total} · ${pct(last)}%</span>
+          <span class="muted small">${esc(fmtWhen(last.created_at))}${mine.length > 1 ? ` · ${esc(t("best"))} ${best}% · ${mine.length} ${esc(t("attempts"))}` : ""}</span>`);
+        if (run) parts.push(`<span class="pill amber">${esc(t("inProgress"))}: ${runN}/${s.count}</span>`);
+        if (!parts.length) parts.push(`<span class="muted small">${esc(t("notTried"))}</span>`);
+        const icon = mode === "exam" ? "📝" : "⚡";
+        return `<div class="mode-row">
+          <div class="mode-info"><div class="mode-name">${icon} ${esc(modeName(mode))}</div><div class="set-status">${parts.join("")}</div></div>
+          <div class="mode-btns">
+            ${run ? `<button class="btn icon secondary" data-restart="${s.id}" data-m="${mode}" title="${esc(t("restart"))}" aria-label="${esc(t("restart"))}">↺</button>
+              <button class="btn" data-resume="${s.id}" data-m="${mode}">${esc(t("resume"))}</button>`
+              : `<button class="btn ${last ? "secondary" : ""}" data-start="${s.id}" data-m="${mode}">${esc(last ? t("again") : t("start"))}</button>`}
+          </div>
+        </div>`;
+      }).join("");
       return `<div class="card set-card">
         <div class="row"><span class="set-title">${esc(L(s.title))}</span><span class="pill">${s.count} ${esc(t("questions"))}</span></div>
         <div class="muted">${esc(L(s.description))}</div>
-        ${status}
-        <div class="btn-row">
-          ${run ? `<button class="btn" data-resume="${s.id}">${esc(t("resume"))} (${Object.keys(run.answers).length}/${s.count})</button>` : ""}
-          <button class="btn ${run ? "secondary" : ""}" data-start="${s.id}">${esc(last ? t("again") : t("start"))}</button>
-        </div>
+        ${modeRows}
       </div>`;
     }).join("");
 
@@ -334,19 +338,14 @@
         ${S.user ? `<div class="account-row"><span class="muted small">${esc(t("loggedInAs"))} <b>${esc(S.user.email)}</b></span>
           <button class="btn ghost" id="logoutBtn" style="min-height:44px;padding:4px 12px;font-size:14px">${esc(t("logout"))}</button></div>` :
           `<div class="field"><input id="nameInput" value="${esc(S.student)}" placeholder="${esc(t("name"))}" aria-label="${esc(t("name"))}"><button class="btn secondary" id="saveName">${esc(t("save"))}</button></div>`}
-        <div style="margin-top:12px" class="toggle">
-          <button data-mode="instant" class="${S.mode === "instant" ? "on" : ""}">${esc(t("instant"))}</button>
-          <button data-mode="exam" class="${S.mode === "exam" ? "on" : ""}">${esc(t("exam"))}</button>
-        </div>
-        <div class="muted small" style="margin-top:6px">${esc(S.mode === "instant" ? t("instantHelp") : t("examHelp"))}</div>
       </div>
       <h2>${esc(t("sets"))}</h2>
+      <div class="muted small">${esc(t("modesHelp"))}</div>
       ${setsHtml}
       ${weakHtml}
       <div style="margin-top:18px"><a class="btn ghost block" href="#history">${esc(t("history"))}</a></div>
       ${Store.hasDB() ? "" : `<div class="notice">${esc(t("dbOff"))}</div>`}
     `;
-    app.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => { S.mode = b.dataset.mode; Store.local.set("ctet_mode", S.mode); renderHome(); });
     const saveName = app.querySelector("#saveName");
     if (saveName) saveName.onclick = () => {
       const v = app.querySelector("#nameInput").value.trim(); if (!v) return;
@@ -359,9 +358,13 @@
       S.user = null;
       go("#login");
     };
-    app.querySelectorAll("[data-start]").forEach(b => b.onclick = () => startSet(b.dataset.start));
+    app.querySelectorAll("[data-start]").forEach(b => b.onclick = () => startSet(b.dataset.start, b.dataset.m));
+    app.querySelectorAll("[data-restart]").forEach(b => b.onclick = async () => {
+      if (await askConfirm(t("confirmRestart"))) startSet(b.dataset.restart, b.dataset.m);
+    });
     app.querySelectorAll("[data-resume]").forEach(b => b.onclick = () => {
-      const run = Store.local.get(runKey(b.dataset.resume), null);
+      setMode(b.dataset.m);
+      const run = Store.local.get(runKey(b.dataset.resume, S.mode), null);
       go(`#quiz-${b.dataset.resume}-${run ? run.pos || 0 : 0}`);
     });
     app.querySelectorAll("[data-practice]").forEach(b => b.onclick = () => openPractice(b.dataset.practice, []));
@@ -378,10 +381,11 @@
     }
   }
 
-  async function startSet(id) {
+  async function startSet(id, mode) {
+    if (mode) setMode(mode);
     const set = await loadSet(id);
     const run = { id: uid(), set_id: id, mode: S.mode, started: Date.now(), elapsed: 0, answers: {}, pos: 0, total: set.questions.length };
-    Store.local.set(runKey(id), run);
+    Store.local.set(runKey(id, S.mode), run);
     go(`#quiz-${id}-0`);
   }
 
@@ -391,12 +395,13 @@
   async function renderQuiz(setId, pos) {
     stopTimer();
     const set = await loadSet(setId);
-    let run = Store.local.get(runKey(setId), null);
-    if (!run) { await startSet(setId); return; }
+    let run = Store.local.get(runKey(setId, S.mode), null);
+    if (!run) { await startSet(setId, S.mode); return; }
+    const key = runKey(setId, run.mode);
     S.run = run;
     const qs = set.questions;
     pos = Math.min(Math.max(0, pos || 0), qs.length - 1);
-    run.pos = pos; Store.local.set(runKey(setId), run);
+    run.pos = pos; Store.local.set(key, run);
     const q = qs[pos];
     const ans = run.answers[q.id];
     const instant = run.mode === "instant";
@@ -446,7 +451,7 @@
     if (!run.saved) S.timer = setInterval(() => {
       const now = Date.now(); run.elapsed += (now - tick) / 1000; tick = now;
       const el = document.getElementById("clock"); if (el) el.textContent = fmtTime(run.elapsed);
-      Store.local.set(runKey(setId), run);
+      Store.local.set(key, run);
     }, 1000);
 
     app.querySelectorAll(".opt").forEach(b => b.onclick = () => {
@@ -454,12 +459,12 @@
       if (instant && run.answers[q.id] !== undefined) return;
       run.answers[q.id] = { choice: i, correct: i === q.answer };
       run.updated = Date.now();
-      Store.local.set(runKey(setId), run);
+      Store.local.set(key, run);
       // Instant mode: save the result as soon as every question is answered, so it counts
       // even if Finish is never tapped. The run stays so the last feedback can still be read.
       if (instant && !run.saved && qs.every(qq => run.answers[qq.id] !== undefined)) {
         run.saved = run.id;
-        Store.local.set(runKey(setId), run);
+        Store.local.set(key, run);
         saveRun(set, run).catch(e => console.warn(e));
       }
       renderQuiz(setId, pos);
@@ -490,13 +495,13 @@
   }
 
   async function finishRun(set, run) {
-    if (run.saved) { stopTimer(); Store.local.remove(runKey(set.id)); return go("#result-" + run.saved); }
+    if (run.saved) { stopTimer(); Store.local.remove(runKey(set.id, run.mode)); return go("#result-" + run.saved); }
     const qs = set.questions;
     const unanswered = qs.filter(q => run.answers[q.id] === undefined).length;
     if (unanswered && !(await askConfirm(t("confirmSubmit") + ` (${unanswered} ${t("unanswered")})`))) return;
     stopTimer();
     const attempt = await saveRun(set, run);
-    Store.local.remove(runKey(set.id));
+    Store.local.remove(runKey(set.id, run.mode));
     go("#result-" + attempt.id);
   }
 
@@ -527,11 +532,16 @@
   // Tests where every question was answered but Finish was never tapped (e.g. instant mode
   // before auto-save existed) are saved as finished. Runs already saved are cleared away.
   async function finalizeCompletedRuns() {
-    for (const s of S.index.sets) {
-      const key = runKey(s.id);
+    for (const s of S.index.sets) for (const mode of MODES) {
+      const key = runKey(s.id, mode);
       const run = Store.local.get(key, null);
       if (!run) continue;
       if (run.saved) { Store.local.remove(key); continue; }
+      if (run.mode === "exam" && mode !== "exam") {   // exam run saved before modes had their own key
+        if (!Store.local.get(runKey(s.id, "exam"), null)) Store.local.set(runKey(s.id, "exam"), run);
+        Store.local.remove(key); continue;
+      }
+      if (run.mode === "exam") continue;              // exam mode is only finished by Submit
       if (Object.keys(run.answers || {}).length < s.count) continue;
       try {
         const set = await loadSet(s.id);

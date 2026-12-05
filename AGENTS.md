@@ -82,8 +82,8 @@ concept_stats: {concept: {right, total}}, section_stats: {section: {right, total
 
 ## How the app behaves
 
-- **Home:** student name (saved in localStorage), mode toggle (instant feedback / exam mode), and set cards showing best %, number of attempts, and Start/Resume. It also lists weak concepts from the last 10 local attempts, plus a link to history.
-- **Quiz:** the in-progress run is saved in localStorage under `ctet_run_<student>_<setId>`, so it can be resumed. There is a timer, a progress bar and a question palette.
+- **Home:** greeting in the top bar, account row (or typed name), and set cards. Each card has one row per mode (⚡ instant feedback, 📝 exam mode) with that mode's last score/date (plus best and count when more than one), "in progress" for an unfinished run, and Start / Try again / Resume / ↺ start over. Results merge this browser's attempts with Supabase rows. It also lists weak concepts from the last 10 local attempts, plus a link to history.
+- **Quiz:** the in-progress run is saved in localStorage under `ctet_run_<student>_<setId>` (instant) or `..._<setId>_exam` (exam), so each mode can be resumed separately. `ctet_mode` holds the mode of the quiz being taken, so the `#quiz-` route stays mode-free. Instant runs are saved as attempts as soon as every question is answered (and on load if Finish was never tapped); exam runs only on Submit. There is a timer, a progress bar and a question palette.
   - In *instant* mode, an answer locks after one tap and the feedback panel shows the verdict, the correct answer, `explain`, and the concept note (`<details>`, open when wrong), plus a "Practise similar" button.
   - In *exam* mode, answers can be changed and there is no feedback until the test is submitted.
 - **Practise similar:** a modal draws questions with the same `concept` from the practice pool, plus other sets' questions (never from the set currently being attempted). Each answer is logged with `Store.logPractice`.
