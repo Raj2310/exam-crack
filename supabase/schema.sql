@@ -42,6 +42,13 @@ create index if not exists practice_student_idx on public.practice_events (stude
 create index if not exists attempts_user_idx on public.attempts (user_id, created_at desc);
 create index if not exists practice_user_idx on public.practice_events (user_id, created_at desc);
 
+-- Table permissions for logged-in users. Newer Supabase projects don't grant these automatically,
+-- and without them every save fails with "permission denied for table attempts".
+-- (anon gets nothing: visitors who are not logged in can't read or write.)
+grant usage on schema public to authenticated;
+grant select, insert on public.attempts to authenticated;
+grant select, insert on public.practice_events to authenticated;
+
 -- Row Level Security
 alter table public.attempts enable row level security;
 alter table public.practice_events enable row level security;
@@ -78,6 +85,7 @@ select a.user_id,
 from public.attempts a, jsonb_each(a.concept_stats) c
 group by a.user_id, a.student, c.key
 order by a.student, percent;
+grant select on public.concept_progress to authenticated;
 
 -- Optional: give old name-only results to an account after that person signs up.
 -- Replace the email and name, then run:
