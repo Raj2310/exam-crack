@@ -1,0 +1,682 @@
+{
+ "id": "set5",
+ "title": {
+  "en": "Set 5",
+  "hi": "सेट 5"
+ },
+ "description": {
+  "en": "25 more questions · all 5 sections incl. Hindi",
+  "hi": "25 और प्रश्न · हिंदी सहित सभी 5 खंड"
+ },
+ "suggestedMinutes": 25,
+ "questions": [
+  {
+   "id": "s5_01",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "According to Vygotsky, children's learning happens mainly through:",
+    "hi": "वाइगोत्स्की के अनुसार बच्चों का अधिगम मुख्यतः किसके माध्यम से होता है?"
+   },
+   "options": {
+    "en": [
+     "Individual discovery alone",
+     "Social interaction with others",
+     "Biological maturation only",
+     "Rewards and punishment"
+    ],
+    "hi": [
+     "केवल व्यक्तिगत खोज",
+     "दूसरों के साथ सामाजिक अंतःक्रिया",
+     "केवल जैविक परिपक्वता",
+     "पुरस्कार और दंड"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Vygotsky stressed that learning first happens between people (with a more knowledgeable other) and is then internalised.",
+    "hi": "वाइगोत्स्की ने बल दिया कि सीखना पहले लोगों के बीच (अधिक जानकार व्यक्ति के साथ) होता है और फिर आत्मसात होता है।"
+   }
+  },
+  {
+   "id": "s5_02",
+   "section": "cdp",
+   "concept": "piaget",
+   "q": {
+    "en": "Assertion (A): In the concrete operational stage, children can think logically about real objects and events.\nReason (R): Children in this stage can easily reason about abstract and hypothetical ideas.",
+    "hi": "अभिकथन (A): मूर्त संक्रियात्मक अवस्था में बच्चे वास्तविक वस्तुओं और घटनाओं के बारे में तार्किक रूप से सोच सकते हैं।\nकारण (R): इस अवस्था के बच्चे अमूर्त और काल्पनिक विचारों पर आसानी से तर्क कर सकते हैं।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A is true. R is false: abstract and hypothetical reasoning develops in the formal operational stage (about 11 years and above).",
+    "hi": "A सही है। R गलत है: अमूर्त और परिकल्पनात्मक तर्क औपचारिक संक्रियात्मक अवस्था (लगभग 11 वर्ष से आगे) में विकसित होता है।"
+   }
+  },
+  {
+   "id": "s5_03",
+   "section": "cdp",
+   "concept": "learning_theories",
+   "q": {
+    "en": "In Pavlov's experiment, after repeated pairing with food, the bell that makes the dog salivate is the:",
+    "hi": "पावलॉव के प्रयोग में भोजन के साथ बार-बार जोड़े जाने के बाद कुत्ते की लार टपकाने वाली घंटी क्या कहलाती है?"
+   },
+   "options": {
+    "en": [
+     "Unconditioned response",
+     "Negative reinforcement",
+     "Conditioned stimulus",
+     "Unconditioned stimulus"
+    ],
+    "hi": [
+     "अननुबंधित अनुक्रिया",
+     "नकारात्मक पुनर्बलन",
+     "अनुकूलित (अनुबंधित) उद्दीपक",
+     "अनुबंधित उद्दीपक"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The bell was neutral at first. After pairing with food it becomes a conditioned stimulus. Food is the unconditioned stimulus.",
+    "hi": "घंटी पहले तटस्थ थी। भोजन के साथ जुड़ने पर वह अनुबंधित उद्दीपक बन जाती है। भोजन अननुबंधित उद्दीपक है।"
+   }
+  },
+  {
+   "id": "s5_04",
+   "section": "cdp",
+   "concept": "intelligence",
+   "q": {
+    "en": "In Gardner's theory, a child who understands her own feelings and strengths well shows which intelligence?",
+    "hi": "गार्डनर के सिद्धांत में अपनी भावनाओं और क्षमताओं को अच्छी तरह समझने वाली बच्ची में कौन-सी बुद्धि दिखती है?"
+   },
+   "options": {
+    "en": [
+     "Intrapersonal",
+     "Naturalist",
+     "Logical-mathematical",
+     "Interpersonal"
+    ],
+    "hi": [
+     "अंतःवैयक्तिक (आत्म-बोध)",
+     "प्रकृतिवादी",
+     "तार्किक-गणितीय",
+     "अंतर्वैयक्तिक (पारस्परिक)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Intrapersonal intelligence is understanding oneself. Interpersonal intelligence is understanding other people.",
+    "hi": "अंतःवैयक्तिक बुद्धि स्वयं को समझना है। अंतर्वैयक्तिक (पारस्परिक) बुद्धि दूसरों को समझना है।"
+   }
+  },
+  {
+   "id": "s5_05",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "Assertion (A): A child with a visual impairment should study only in a special school.\nReason (R): Inclusive education means children with disabilities learn alongside others in regular schools, with suitable support.",
+    "hi": "अभिकथन (A): दृष्टिबाधित बच्चे को केवल विशेष विद्यालय में ही पढ़ना चाहिए।\nकारण (R): समावेशी शिक्षा का अर्थ है कि दिव्यांग बच्चे उपयुक्त सहायता के साथ नियमित विद्यालयों में अन्य बच्चों के साथ सीखें।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A is false: with Braille, audio material and support, the child can learn in a regular class. R correctly defines inclusive education.",
+    "hi": "A गलत है: ब्रेल, श्रव्य सामग्री और सहायता से बच्चा नियमित कक्षा में सीख सकता है। R समावेशी शिक्षा की सही परिभाषा है।"
+   }
+  },
+  {
+   "id": "s5_06",
+   "section": "cdp",
+   "concept": "policy",
+   "q": {
+    "en": "The RTE Act 2009 provides free and compulsory education to children of which age group?",
+    "hi": "RTE अधिनियम 2009 किस आयु वर्ग के बच्चों को निःशुल्क और अनिवार्य शिक्षा प्रदान करता है?"
+   },
+   "options": {
+    "en": [
+     "5 to 15 years",
+     "3 to 14 years",
+     "6 to 14 years",
+     "6 to 18 years"
+    ],
+    "hi": [
+     "5 से 15 वर्ष",
+     "3 से 14 वर्ष",
+     "6 से 14 वर्ष",
+     "6 से 18 वर्ष"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "RTE 2009 (Article 21A) guarantees free and compulsory elementary education for children aged 6 to 14.",
+    "hi": "RTE 2009 (अनुच्छेद 21A) 6 से 14 वर्ष के बच्चों को निःशुल्क और अनिवार्य प्रारंभिक शिक्षा की गारंटी देता है।"
+   }
+  },
+  {
+   "id": "s5_07",
+   "section": "maths",
+   "concept": "fractions",
+   "q": {
+    "en": "Which of these fractions is the largest?",
+    "hi": "इनमें से सबसे बड़ी भिन्न कौन-सी है?"
+   },
+   "options": {
+    "en": [
+     "5/8",
+     "2/3",
+     "3/4",
+     "7/12"
+    ],
+    "hi": [
+     "5/8",
+     "2/3",
+     "3/4",
+     "7/12"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "With a common denominator of 24: 2/3 = 16/24, 5/8 = 15/24, 3/4 = 18/24, 7/12 = 14/24. So 3/4 is the largest.",
+    "hi": "हर 24 लेने पर: 2/3 = 16/24, 5/8 = 15/24, 3/4 = 18/24, 7/12 = 14/24। अतः 3/4 सबसे बड़ी है।"
+   }
+  },
+  {
+   "id": "s5_08",
+   "section": "maths",
+   "concept": "ratio_profit",
+   "q": {
+    "en": "A shopkeeper buys a pen for ₹40 and sells it for ₹50. What is the profit percentage?",
+    "hi": "एक दुकानदार ₹40 में पेन खरीदकर ₹50 में बेचता है। लाभ प्रतिशत क्या है?"
+   },
+   "options": {
+    "en": [
+     "50%",
+     "25%",
+     "10%",
+     "20%"
+    ],
+    "hi": [
+     "50%",
+     "25%",
+     "10%",
+     "20%"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Profit = ₹10. Profit % = 10/40 × 100 = 25%. Profit is always worked out on the cost price, not the selling price (10/50 = 20% is the common mistake).",
+    "hi": "लाभ = ₹10। लाभ % = 10/40 × 100 = 25%। लाभ हमेशा क्रय मूल्य पर निकाला जाता है, विक्रय मूल्य पर नहीं (10/50 = 20% आम गलती है)।"
+   }
+  },
+  {
+   "id": "s5_09",
+   "section": "maths",
+   "concept": "m_prenumber",
+   "q": {
+    "en": "Assertion (A): Before counting, young children should do activities such as sorting and matching objects.\nReason (R): Classification and one-to-one correspondence are pre-number skills that build number sense.",
+    "hi": "अभिकथन (A): गिनती से पहले छोटे बच्चों को वस्तुओं को छाँटने और मिलान करने जैसी गतिविधियाँ करनी चाहिए।\nकारण (R): वर्गीकरण और एक-से-एक संगतता पूर्व-संख्या कौशल हैं जो संख्या-बोध विकसित करते हैं।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true, and R explains A: sorting and matching build the pre-number skills that counting depends on.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: छाँटना और मिलान करना वे पूर्व-संख्या कौशल बनाते हैं जिन पर गिनती निर्भर है।"
+   }
+  },
+  {
+   "id": "s5_10",
+   "section": "maths",
+   "concept": "m_aids",
+   "q": {
+    "en": "At Van Hiele's first level (visualisation), a child recognises shapes by:",
+    "hi": "वैन हील के पहले स्तर (दृश्यीकरण) पर बच्चा आकृतियों को किस आधार पर पहचानता है?"
+   },
+   "options": {
+    "en": [
+     "Formal proofs",
+     "Their properties",
+     "Their overall appearance",
+     "Relationships between properties"
+    ],
+    "hi": [
+     "औपचारिक उपपत्ति से",
+     "उनके गुणधर्मों से",
+     "उनके समग्र रूप (दिखावट) से",
+     "गुणधर्मों के आपसी संबंधों से"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "At the visualisation level a child says 'it is a square because it looks like one', without naming properties. Properties come at the next level (analysis).",
+    "hi": "दृश्यीकरण स्तर पर बच्चा कहता है 'यह वर्ग है क्योंकि वर्ग जैसा दिखता है', गुणधर्म बताए बिना। गुणधर्म अगले स्तर (विश्लेषण) पर आते हैं।"
+   }
+  },
+  {
+   "id": "s5_11",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "How many edges does a cube have?",
+    "hi": "एक घन के कितने किनारे होते हैं?"
+   },
+   "options": {
+    "en": [
+     "8",
+     "12",
+     "6",
+     "24"
+    ],
+    "hi": [
+     "8",
+     "12",
+     "6",
+     "24"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A cube has 6 faces, 8 vertices (corners) and 12 edges.",
+    "hi": "घन में 6 फलक, 8 शीर्ष (कोने) और 12 किनारे होते हैं।"
+   }
+  },
+  {
+   "id": "s5_12",
+   "section": "evs",
+   "concept": "evs_health",
+   "q": {
+    "en": "A lack of iron in the diet mainly causes:",
+    "hi": "भोजन में आयरन (लौह) की कमी से मुख्य रूप से कौन-सा रोग होता है?"
+   },
+   "options": {
+    "en": [
+     "Scurvy",
+     "Goitre",
+     "Rickets",
+     "Anaemia"
+    ],
+    "hi": [
+     "स्कर्वी",
+     "घेंघा",
+     "रिकेट्स",
+     "रक्ताल्पता (एनीमिया)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Iron is needed for haemoglobin, so its lack causes anaemia. Scurvy is vitamin C, rickets is vitamin D, goitre is iodine.",
+    "hi": "हीमोग्लोबिन के लिए आयरन आवश्यक है, इसलिए इसकी कमी से एनीमिया होता है। स्कर्वी विटामिन C, रिकेट्स विटामिन D और घेंघा आयोडीन की कमी से होता है।"
+   }
+  },
+  {
+   "id": "s5_13",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Which of these states does not have a coastline?",
+    "hi": "इनमें से किस राज्य की तटरेखा नहीं है?"
+   },
+   "options": {
+    "en": [
+     "Kerala",
+     "Madhya Pradesh",
+     "Gujarat",
+     "Odisha"
+    ],
+    "hi": [
+     "केरल",
+     "मध्य प्रदेश",
+     "गुजरात",
+     "ओडिशा"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Madhya Pradesh is landlocked. Gujarat and Kerala lie on the Arabian Sea and Odisha on the Bay of Bengal.",
+    "hi": "मध्य प्रदेश स्थलरुद्ध है। गुजरात और केरल अरब सागर पर तथा ओडिशा बंगाल की खाड़ी पर स्थित हैं।"
+   }
+  },
+  {
+   "id": "s5_14",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Assertion (A): Mosquitoes can be dangerous to people.\nReason (R): All mosquitoes feed only on plant juices.",
+    "hi": "अभिकथन (A): मच्छर मनुष्यों के लिए खतरनाक हो सकते हैं।\nकारण (R): सभी मच्छर केवल पौधों का रस पीते हैं।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A is true: mosquitoes spread malaria and dengue. R is false: female mosquitoes bite and feed on blood; only males feed just on plant juices.",
+    "hi": "A सही है: मच्छर मलेरिया और डेंगू फैलाते हैं। R गलत है: मादा मच्छर काटती है और खून पीती है; केवल नर मच्छर पौधों का रस पीते हैं।"
+   }
+  },
+  {
+   "id": "s5_15",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "Which is the best way to assess Class 3 children's understanding of 'leaves around us'?",
+    "hi": "कक्षा 3 के बच्चों की 'हमारे आस-पास की पत्तियाँ' की समझ का आकलन करने का सबसे अच्छा तरीका कौन-सा है?"
+   },
+   "options": {
+    "en": [
+     "Observing a leaf-collection activity and the discussion that follows",
+     "Oral recitation of the textbook",
+     "Ranking children by marks",
+     "A written test of definitions"
+    ],
+    "hi": [
+     "पत्ती-संग्रह गतिविधि और उसके बाद की चर्चा का अवलोकन",
+     "पाठ्यपुस्तक का मौखिक पाठ",
+     "अंकों के आधार पर बच्चों को रैंक देना",
+     "परिभाषाओं की लिखित परीक्षा"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "In EVS, assessment should be part of learning: observing children while they collect, sort and talk about leaves shows real understanding.",
+    "hi": "EVS में आकलन सीखने का हिस्सा होना चाहिए: पत्तियाँ इकट्ठा करते, छाँटते और उन पर बात करते बच्चों का अवलोकन वास्तविक समझ दिखाता है।"
+   }
+  },
+  {
+   "id": "s5_16",
+   "section": "evs",
+   "concept": "evs_inclusion",
+   "q": {
+    "en": "Assertion (A): An EVS teacher asks children to share what food is cooked in their homes.\nReason (R): This values the diversity of children's backgrounds and links learning to their own experience.",
+    "hi": "अभिकथन (A): एक EVS शिक्षिका बच्चों से पूछती है कि उनके घरों में क्या भोजन बनता है।\nकारण (R): इससे बच्चों की पृष्ठभूमि की विविधता को सम्मान मिलता है और सीखना उनके अपने अनुभव से जुड़ता है।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true, and R is why the teacher does it: valuing every child's home and food habits makes the class inclusive.",
+    "hi": "दोनों सही हैं, और R ही कारण है: हर बच्चे के घर और खान-पान को महत्व देने से कक्षा समावेशी बनती है।"
+   }
+  },
+  {
+   "id": "s5_17",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Assertion (A): Reading stories aloud to young learners helps them learn English.\nReason (R): Reading aloud models pronunciation and intonation and shows the pleasure of stories."
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true, and R explains A: listening to a teacher read builds sound patterns, vocabulary and a love of reading."
+   }
+  },
+  {
+   "id": "s5_18",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "According to Krashen, language acquisition differs from language learning because acquisition is:"
+   },
+   "options": {
+    "en": [
+     "Done through translation",
+     "Measured by tests",
+     "Conscious study of grammar rules",
+     "Subconscious picking up of language through meaningful exposure"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Krashen separates acquisition (subconscious, through comprehensible input) from learning (conscious knowledge of rules)."
+   }
+  },
+  {
+   "id": "s5_19",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "In Total Physical Response (TPR), learners:"
+   },
+   "options": {
+    "en": [
+     "Translate sentences",
+     "Read silently",
+     "Respond to spoken commands with actions",
+     "Write essays"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "TPR (James Asher) links language to movement: learners act out commands such as 'stand up' or 'touch your nose', which suits young beginners."
+   }
+  },
+  {
+   "id": "s5_20",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which is the best way to teach new words to Class 2 children?"
+   },
+   "options": {
+    "en": [
+     "Hold a spelling test",
+     "Give dictionary definitions",
+     "Make them write each word ten times",
+     "Use pictures, real objects and context"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Young learners understand words best through pictures, real objects (realia), actions and use in context."
+   }
+  },
+  {
+   "id": "s5_21",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "अभिकथन (A): कक्षा 1 में शिक्षक को बच्चों की घर की भाषा का प्रयोग करना चाहिए।\nकारण (R): घर की भाषा से जुड़कर बच्चा विद्यालय की भाषा अधिक आसानी से सीखता है।",
+    "hi": "अभिकथन (A): कक्षा 1 में शिक्षक को बच्चों की घर की भाषा का प्रयोग करना चाहिए।\nकारण (R): घर की भाषा से जुड़कर बच्चा विद्यालय की भाषा अधिक आसानी से सीखता है।"
+   },
+   "options": {
+    "en": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "दोनों सही हैं और R, A की सही व्याख्या है: घर की भाषा सेतु का काम करती है और बच्चे को आत्मविश्वास देती है।",
+    "hi": "दोनों सही हैं और R, A की सही व्याख्या है: घर की भाषा सेतु का काम करती है और बच्चे को आत्मविश्वास देती है।"
+   }
+  },
+  {
+   "id": "s5_22",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "'संपूर्ण भाषा दृष्टिकोण' (Whole Language Approach) के अनुसार भाषा सीखी जाती है:",
+    "hi": "'संपूर्ण भाषा दृष्टिकोण' (Whole Language Approach) के अनुसार भाषा सीखी जाती है:"
+   },
+   "options": {
+    "en": [
+     "केवल व्याकरण के नियमों से",
+     "भाषा को अलग-अलग टुकड़ों में तोड़कर",
+     "भाषा को समग्र रूप में, अर्थपूर्ण संदर्भ में",
+     "केवल वर्णमाला रटकर"
+    ],
+    "hi": [
+     "केवल व्याकरण के नियमों से",
+     "भाषा को अलग-अलग टुकड़ों में तोड़कर",
+     "भाषा को समग्र रूप में, अर्थपूर्ण संदर्भ में",
+     "केवल वर्णमाला रटकर"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "संपूर्ण भाषा दृष्टिकोण में भाषा को अर्थपूर्ण संदर्भ (कहानी, कविता, बातचीत) में समग्र रूप से सिखाया जाता है, टुकड़ों में नहीं।",
+    "hi": "संपूर्ण भाषा दृष्टिकोण में भाषा को अर्थपूर्ण संदर्भ (कहानी, कविता, बातचीत) में समग्र रूप से सिखाया जाता है, टुकड़ों में नहीं।"
+   }
+  },
+  {
+   "id": "s5_23",
+   "section": "hindi",
+   "concept": "hin_grammar",
+   "q": {
+    "en": "'चौराहा' शब्द में कौन-सा समास है?",
+    "hi": "'चौराहा' शब्द में कौन-सा समास है?"
+   },
+   "options": {
+    "en": [
+     "अव्ययीभाव",
+     "द्वंद्व",
+     "द्विगु",
+     "तत्पुरुष"
+    ],
+    "hi": [
+     "अव्ययीभाव",
+     "द्वंद्व",
+     "द्विगु",
+     "तत्पुरुष"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "चौराहा = चार राहों का समूह। जब पहला पद संख्यावाचक हो और समूह का बोध हो, तो द्विगु समास होता है।",
+    "hi": "चौराहा = चार राहों का समूह। जब पहला पद संख्यावाचक हो और समूह का बोध हो, तो द्विगु समास होता है।"
+   }
+  },
+  {
+   "id": "s5_24",
+   "section": "hindi",
+   "concept": "hin_teaching",
+   "q": {
+    "en": "प्राथमिक कक्षाओं में कहानी सुनाने का मुख्य उद्देश्य है:",
+    "hi": "प्राथमिक कक्षाओं में कहानी सुनाने का मुख्य उद्देश्य है:"
+   },
+   "options": {
+    "en": [
+     "समय बिताना",
+     "सुनने-बोलने की क्षमता और कल्पनाशीलता का विकास",
+     "केवल लेखन में सुधार",
+     "कक्षा में अनुशासन बनाए रखना"
+    ],
+    "hi": [
+     "समय बिताना",
+     "सुनने-बोलने की क्षमता और कल्पनाशीलता का विकास",
+     "केवल लेखन में सुधार",
+     "कक्षा में अनुशासन बनाए रखना"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "कहानी से बच्चे ध्यान से सुनना, अपनी बात कहना, नए शब्द और कल्पना करना सीखते हैं।",
+    "hi": "कहानी से बच्चे ध्यान से सुनना, अपनी बात कहना, नए शब्द और कल्पना करना सीखते हैं।"
+   }
+  },
+  {
+   "id": "s5_25",
+   "section": "hindi",
+   "concept": "hin_grammar",
+   "q": {
+    "en": "'उन्नति' का विलोम शब्द है:",
+    "hi": "'उन्नति' का विलोम शब्द है:"
+   },
+   "options": {
+    "en": [
+     "उत्थान",
+     "प्रगति",
+     "अवनति",
+     "विकास"
+    ],
+    "hi": [
+     "उत्थान",
+     "प्रगति",
+     "अवनति",
+     "विकास"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "उन्नति का विलोम अवनति है। प्रगति, विकास और उत्थान उन्नति के समानार्थी हैं।",
+    "hi": "उन्नति का विलोम अवनति है। प्रगति, विकास और उत्थान उन्नति के समानार्थी हैं।"
+   }
+  }
+ ]
+}

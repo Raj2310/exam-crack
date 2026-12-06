@@ -1,0 +1,682 @@
+{
+ "id": "set4",
+ "title": {
+  "en": "Set 4",
+  "hi": "सेट 4"
+ },
+ "description": {
+  "en": "25 questions · all 5 sections incl. Hindi",
+  "hi": "25 प्रश्न · हिंदी सहित सभी 5 खंड"
+ },
+ "suggestedMinutes": 25,
+ "questions": [
+  {
+   "id": "s4_01",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "Assertion (A): Young children often talk aloud to themselves while solving a task, and this private speech helps them guide their own thinking.\nReason (R): Vygotsky regarded private speech as egocentric talk that has no role in thinking and simply disappears.",
+    "hi": "अभिकथन (A): छोटे बच्चे कोई कार्य हल करते समय अक्सर ज़ोर से स्वयं से बात करते हैं, और यह निजी वाक् उनके चिंतन को दिशा देने में मदद करती है।\nकारण (R): वाइगोत्स्की निजी वाक् को आत्मकेंद्रित बोली मानते थे जिसकी चिंतन में कोई भूमिका नहीं होती और जो बस समाप्त हो जाती है।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A is true. R is false: that view of egocentric speech belongs to Piaget. Vygotsky saw private speech as a tool for self-regulation that later turns into inner speech.",
+    "hi": "A सही है। R गलत है: आत्मकेंद्रित वाक् का यह मत पियाजे का है। वाइगोत्स्की के अनुसार निजी वाक् आत्म-नियमन का साधन है जो आगे चलकर आंतरिक वाक् बन जाती है।"
+   }
+  },
+  {
+   "id": "s4_02",
+   "section": "cdp",
+   "concept": "piaget",
+   "q": {
+    "en": "According to Piaget, a baby starts to understand that objects continue to exist even when they cannot be seen during which stage?",
+    "hi": "पियाजे के अनुसार शिशु यह समझना किस अवस्था में शुरू करता है कि वस्तुएँ दिखाई न देने पर भी अस्तित्व में रहती हैं?"
+   },
+   "options": {
+    "en": [
+     "Concrete operational",
+     "Pre-operational",
+     "Formal operational",
+     "Sensorimotor"
+    ],
+    "hi": [
+     "मूर्त संक्रियात्मक",
+     "पूर्व-संक्रियात्मक",
+     "औपचारिक संक्रियात्मक",
+     "संवेदी-गामक"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Object permanence develops in the sensorimotor stage (birth to about 2 years).",
+    "hi": "वस्तु स्थायित्व संवेदी-गामक अवस्था (जन्म से लगभग 2 वर्ष) में विकसित होता है।"
+   }
+  },
+  {
+   "id": "s4_03",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "Dyscalculia is a learning disability mainly related to difficulty in:",
+    "hi": "डिस्कैलकुलिया मुख्य रूप से किस कठिनाई से संबंधित अधिगम अक्षमता है?"
+   },
+   "options": {
+    "en": [
+     "Mathematical calculation",
+     "Reading",
+     "Handwriting",
+     "Motor coordination"
+    ],
+    "hi": [
+     "गणितीय गणना",
+     "पढ़ना",
+     "लिखावट",
+     "गामक समन्वय"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Dyscalculia affects number sense and calculation. Dyslexia is reading, dysgraphia is writing, dyspraxia is motor coordination.",
+    "hi": "डिस्कैलकुलिया संख्या-बोध और गणना को प्रभावित करता है। डिस्लेक्सिया पढ़ने, डिस्ग्राफ़िया लिखने और डिस्प्रैक्सिया गामक समन्वय से जुड़ा है।"
+   }
+  },
+  {
+   "id": "s4_04",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "Assertion (A): Development is a continuous process that goes on throughout life.\nReason (R): All children develop at the same rate.",
+    "hi": "अभिकथन (A): विकास एक सतत प्रक्रिया है जो जीवन भर चलती रहती है।\nकारण (R): सभी बच्चों का विकास एक ही दर से होता है।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A is a principle of development. R is false: development follows a general sequence, but its rate differs from child to child (individual differences).",
+    "hi": "A विकास का एक सिद्धांत है। R गलत है: विकास का क्रम सामान्यतः एक जैसा होता है, पर उसकी दर हर बच्चे में अलग होती है (वैयक्तिक भिन्नता)।"
+   }
+  },
+  {
+   "id": "s4_05",
+   "section": "cdp",
+   "concept": "assessment",
+   "q": {
+    "en": "Formative assessment is best described as:",
+    "hi": "रचनात्मक आकलन का सबसे अच्छा वर्णन है:"
+   },
+   "options": {
+    "en": [
+     "Ongoing assessment during teaching to improve learning",
+     "A test used only to rank students",
+     "A standardised test set by the board",
+     "A test at the end of the year to give grades"
+    ],
+    "hi": [
+     "सीखने में सुधार के लिए शिक्षण के दौरान लगातार होने वाला आकलन",
+     "केवल विद्यार्थियों को रैंक देने वाली परीक्षा",
+     "बोर्ड द्वारा बनाई गई मानकीकृत परीक्षा",
+     "वर्ष के अंत में ग्रेड देने हेतु परीक्षा"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Formative assessment (assessment for learning) happens during teaching and gives feedback to improve learning. End-of-term grading is summative.",
+    "hi": "रचनात्मक आकलन (सीखने के लिए आकलन) शिक्षण के दौरान होता है और सीखने में सुधार हेतु प्रतिपुष्टि देता है। सत्रांत में ग्रेड देना योगात्मक आकलन है।"
+   }
+  },
+  {
+   "id": "s4_06",
+   "section": "cdp",
+   "concept": "gender",
+   "q": {
+    "en": "Assertion (A): Boys are naturally better at mathematics than girls.\nReason (R): Differences in achievement between boys and girls are largely shaped by social expectations and opportunities.",
+    "hi": "अभिकथन (A): लड़के स्वाभाविक रूप से गणित में लड़कियों से बेहतर होते हैं।\nकारण (R): लड़कों और लड़कियों की उपलब्धि में अंतर मुख्यतः सामाजिक अपेक्षाओं और अवसरों से बनते हैं।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A is a gender stereotype with no basis. R is true: expectations, encouragement and opportunities shape performance.",
+    "hi": "A एक लैंगिक रूढ़िवादिता है जिसका कोई आधार नहीं। R सही है: अपेक्षाएँ, प्रोत्साहन और अवसर प्रदर्शन को प्रभावित करते हैं।"
+   }
+  },
+  {
+   "id": "s4_07",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "What is the LCM of 12 and 18?",
+    "hi": "12 और 18 का ल.स.प. (LCM) क्या है?"
+   },
+   "options": {
+    "en": [
+     "6",
+     "36",
+     "72",
+     "216"
+    ],
+    "hi": [
+     "6",
+     "36",
+     "72",
+     "216"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "12 = 2×2×3 and 18 = 2×3×3, so LCM = 2×2×3×3 = 36. 6 is the HCF.",
+    "hi": "12 = 2×2×3 और 18 = 2×3×3, अतः ल.स.प. = 2×2×3×3 = 36। 6 म.स.प. है।"
+   }
+  },
+  {
+   "id": "s4_08",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "How many lines of symmetry does a square have?",
+    "hi": "एक वर्ग में सममिति की कितनी रेखाएँ होती हैं?"
+   },
+   "options": {
+    "en": [
+     "4",
+     "2",
+     "8",
+     "1"
+    ],
+    "hi": [
+     "4",
+     "2",
+     "8",
+     "1"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "A square has 4 lines of symmetry: 2 through the midpoints of opposite sides and 2 along the diagonals.",
+    "hi": "वर्ग में सममिति की 4 रेखाएँ होती हैं: 2 सम्मुख भुजाओं के मध्य-बिंदुओं से और 2 विकर्णों के अनुदिश।"
+   }
+  },
+  {
+   "id": "s4_09",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "A rectangle is 8 cm long and 5 cm wide. What is its perimeter?",
+    "hi": "एक आयत 8 सेमी लंबा और 5 सेमी चौड़ा है। इसका परिमाप क्या है?"
+   },
+   "options": {
+    "en": [
+     "26 cm",
+     "80 cm",
+     "13 cm",
+     "40 cm"
+    ],
+    "hi": [
+     "26 सेमी",
+     "80 सेमी",
+     "13 सेमी",
+     "40 सेमी"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Perimeter = 2 × (8 + 5) = 26 cm. 40 is the area in square cm.",
+    "hi": "परिमाप = 2 × (8 + 5) = 26 सेमी। 40 वर्ग सेमी क्षेत्रफल है।"
+   }
+  },
+  {
+   "id": "s4_10",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Assertion (A): Children should first add using concrete objects such as beads before writing number sentences like 3 + 4 = 7.\nReason (R): Mathematical understanding develops from concrete to pictorial to abstract.",
+    "hi": "अभिकथन (A): बच्चों को 3 + 4 = 7 जैसे संख्या वाक्य लिखने से पहले मोतियों जैसी मूर्त वस्तुओं से जोड़ना चाहिए।\nकारण (R): गणितीय समझ मूर्त से चित्रात्मक और फिर अमूर्त की ओर विकसित होती है।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true, and the concrete–pictorial–abstract sequence is exactly why concrete objects come first.",
+    "hi": "दोनों सही हैं, और मूर्त–चित्रात्मक–अमूर्त क्रम ही वह कारण है कि पहले मूर्त वस्तुओं का प्रयोग किया जाता है।"
+   }
+  },
+  {
+   "id": "s4_11",
+   "section": "maths",
+   "concept": "m_errors",
+   "q": {
+    "en": "A child writes 34 + 27 = 511. What is the most likely reason?",
+    "hi": "एक बच्चा लिखता है 34 + 27 = 511। इसका सबसे संभावित कारण क्या है?"
+   },
+   "options": {
+    "en": [
+     "The child adds each column separately and does not regroup (carry)",
+     "The child is careless",
+     "The child does not know addition facts",
+     "The child reverses the digits"
+    ],
+    "hi": [
+     "बच्चा हर स्तंभ अलग-अलग जोड़ता है और हासिल (पुनर्समूहन) नहीं करता",
+     "बच्चा लापरवाह है",
+     "बच्चे को जोड़ के तथ्य नहीं आते",
+     "बच्चा अंक उलट देता है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "4 + 7 = 11 and 3 + 2 = 5 are both correct, so the facts are known. The child writes 11 instead of carrying 1 ten: a place-value and regrouping error.",
+    "hi": "4 + 7 = 11 और 3 + 2 = 5 दोनों सही हैं, अतः तथ्य आते हैं। बच्चा 1 दहाई हासिल ले जाने के बजाय 11 लिख देता है: यह स्थानीय मान और पुनर्समूहन की त्रुटि है।"
+   }
+  },
+  {
+   "id": "s4_12",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Kathakali is a classical dance form of which state?",
+    "hi": "कथकली किस राज्य का शास्त्रीय नृत्य है?"
+   },
+   "options": {
+    "en": [
+     "Odisha",
+     "Karnataka",
+     "Kerala",
+     "Tamil Nadu"
+    ],
+    "hi": [
+     "ओडिशा",
+     "कर्नाटक",
+     "केरल",
+     "तमिलनाडु"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Kathakali is from Kerala. Bharatanatyam is from Tamil Nadu and Odissi from Odisha.",
+    "hi": "कथकली केरल का नृत्य है। भरतनाट्यम तमिलनाडु और ओडिसी ओडिशा का है।"
+   }
+  },
+  {
+   "id": "s4_13",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Which animal produces high-pitched sounds and uses their echoes to find its way and its food in the dark?",
+    "hi": "कौन-सा जंतु ऊँची आवृत्ति की ध्वनियाँ निकालकर उनकी प्रतिध्वनि से अंधेरे में रास्ता और भोजन ढूँढता है?"
+   },
+   "options": {
+    "en": [
+     "Owl",
+     "Cat",
+     "Earthworm",
+     "Bat"
+    ],
+    "hi": [
+     "उल्लू",
+     "बिल्ली",
+     "केंचुआ",
+     "चमगादड़"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Bats use echolocation. Owls hunt at night mainly with sharp eyesight and hearing, not echoes.",
+    "hi": "चमगादड़ प्रतिध्वनि (इकोलोकेशन) का उपयोग करते हैं। उल्लू रात में मुख्यतः तेज़ दृष्टि और सुनने की शक्ति से शिकार करता है, प्रतिध्वनि से नहीं।"
+   }
+  },
+  {
+   "id": "s4_14",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "Stepwells (baolis) found in Rajasthan, Gujarat and Delhi were built mainly to:",
+    "hi": "राजस्थान, गुजरात और दिल्ली में पाई जाने वाली बावड़ियाँ मुख्य रूप से किसलिए बनाई गई थीं?"
+   },
+   "options": {
+    "en": [
+     "Defend the town",
+     "Store grain",
+     "Store water",
+     "Keep animals"
+    ],
+    "hi": [
+     "नगर की रक्षा के लिए",
+     "अनाज रखने के लिए",
+     "पानी का संग्रह करने के लिए",
+     "पशु रखने के लिए"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Baolis are traditional water-harvesting structures that stored rainwater and groundwater for dry months.",
+    "hi": "बावड़ियाँ पारंपरिक जल-संग्रहण संरचनाएँ हैं जो सूखे महीनों के लिए वर्षा जल और भूजल को संचित करती थीं।"
+   }
+  },
+  {
+   "id": "s4_15",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Assertion (A): Taking Class 4 children to a local market to observe how things are bought and sold is a good EVS activity.\nReason (R): EVS learning should connect the classroom with children's immediate surroundings.",
+    "hi": "अभिकथन (A): कक्षा 4 के बच्चों को यह देखने के लिए स्थानीय बाज़ार ले जाना कि चीज़ें कैसे खरीदी-बेची जाती हैं, एक अच्छी EVS गतिविधि है।\nकारण (R): EVS के अधिगम को कक्षा को बच्चों के निकट परिवेश से जोड़ना चाहिए।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true, and linking learning to the child's surroundings is the reason field visits are valued in EVS.",
+    "hi": "दोनों सही हैं, और सीखने को बच्चे के परिवेश से जोड़ना ही वह कारण है जिससे EVS में क्षेत्र भ्रमण को महत्व दिया जाता है।"
+   }
+  },
+  {
+   "id": "s4_16",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "According to NCF 2005, EVS in Classes 3 to 5 integrates:",
+    "hi": "NCF 2005 के अनुसार कक्षा 3 से 5 में EVS किनका समन्वय करता है?"
+   },
+   "options": {
+    "en": [
+     "Science, social science and environmental education",
+     "Science and mathematics",
+     "History and geography only",
+     "Languages and art"
+    ],
+    "hi": [
+     "विज्ञान, सामाजिक विज्ञान और पर्यावरण शिक्षा",
+     "विज्ञान और गणित",
+     "केवल इतिहास और भूगोल",
+     "भाषाएँ और कला"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "EVS is an integrated subject that brings together science, social science and environmental education around themes from the child's life.",
+    "hi": "EVS एक समेकित विषय है जो बच्चे के जीवन से जुड़े विषयों के माध्यम से विज्ञान, सामाजिक विज्ञान और पर्यावरण शिक्षा को जोड़ता है।"
+   }
+  },
+  {
+   "id": "s4_17",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Assertion (A): A teacher should not correct every error while a young learner is speaking English.\nReason (R): Constant correction can make learners anxious and unwilling to speak."
+   },
+   "options": {
+    "en": [
+     "Both A and R are true, and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true, and R is the reason: fluency and confidence come first. Errors are a natural part of learning and can be addressed later."
+   }
+  },
+  {
+   "id": "s4_18",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which of these is a productive language skill?"
+   },
+   "options": {
+    "en": [
+     "Writing",
+     "Viewing",
+     "Listening",
+     "Reading"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Speaking and writing are productive skills: the learner produces language. Listening and reading are receptive."
+   }
+  },
+  {
+   "id": "s4_19",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "The phonics method of teaching reading focuses on:"
+   },
+   "options": {
+    "en": [
+     "Grammar rules",
+     "The relationship between letters and sounds",
+     "The meaning of the whole text",
+     "Memorising sight words"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Phonics teaches the link between letters (graphemes) and sounds (phonemes) so children can decode words."
+   }
+  },
+  {
+   "id": "s4_20",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "The communicative approach to teaching English mainly emphasises:"
+   },
+   "options": {
+    "en": [
+     "Memorising vocabulary lists",
+     "Translation into the mother tongue",
+     "Using language for real communication",
+     "Accurate grammar drills"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The communicative approach focuses on using language meaningfully in real situations, with fluency valued alongside accuracy."
+   }
+  },
+  {
+   "id": "s4_21",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "कक्षा में बहुभाषिकता को कैसे देखा जाना चाहिए?",
+    "hi": "कक्षा में बहुभाषिकता को कैसे देखा जाना चाहिए?"
+   },
+   "options": {
+    "en": [
+     "एक बाधा के रूप में",
+     "केवल हिंदी कक्षा के लिए उपयोगी",
+     "एक समस्या जिसे दूर करना चाहिए",
+     "एक संसाधन के रूप में"
+    ],
+    "hi": [
+     "एक बाधा के रूप में",
+     "केवल हिंदी कक्षा के लिए उपयोगी",
+     "एक समस्या जिसे दूर करना चाहिए",
+     "एक संसाधन के रूप में"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "NCF 2005 बहुभाषिकता को संसाधन मानती है: बच्चों की भाषाएँ सीखने और सोचने को समृद्ध करती हैं।",
+    "hi": "NCF 2005 बहुभाषिकता को संसाधन मानती है: बच्चों की भाषाएँ सीखने और सोचने को समृद्ध करती हैं।"
+   }
+  },
+  {
+   "id": "s4_22",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "अभिकथन (A): पढ़ना सीखने का अर्थ केवल अक्षरों को पहचानकर उन्हें बोल देना है।\nकारण (R): पढ़ना लिखित सामग्री से अर्थ ग्रहण करने की प्रक्रिया है।",
+    "hi": "अभिकथन (A): पढ़ना सीखने का अर्थ केवल अक्षरों को पहचानकर उन्हें बोल देना है।\nकारण (R): पढ़ना लिखित सामग्री से अर्थ ग्रहण करने की प्रक्रिया है।"
+   },
+   "options": {
+    "en": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सही है, परंतु R गलत है",
+     "A गलत है, परंतु R सही है"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A गलत है: केवल अक्षर बोल देना पढ़ना नहीं है। R सही है: पढ़ने का मूल उद्देश्य अर्थ समझना है।",
+    "hi": "A गलत है: केवल अक्षर बोल देना पढ़ना नहीं है। R सही है: पढ़ने का मूल उद्देश्य अर्थ समझना है।"
+   }
+  },
+  {
+   "id": "s4_23",
+   "section": "hindi",
+   "concept": "hin_grammar",
+   "q": {
+    "en": "'विद्यालय' का सही संधि-विच्छेद है:",
+    "hi": "'विद्यालय' का सही संधि-विच्छेद है:"
+   },
+   "options": {
+    "en": [
+     "विद्या + लय",
+     "विद् + यालय",
+     "विद्या + आलय",
+     "विद्य + आलय"
+    ],
+    "hi": [
+     "विद्या + लय",
+     "विद् + यालय",
+     "विद्या + आलय",
+     "विद्य + आलय"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "विद्या + आलय = विद्यालय (आ + आ = आ, दीर्घ संधि)।",
+    "hi": "विद्या + आलय = विद्यालय (आ + आ = आ, दीर्घ संधि)।"
+   }
+  },
+  {
+   "id": "s4_24",
+   "section": "hindi",
+   "concept": "hin_teaching",
+   "q": {
+    "en": "भाषा के आकलन में 'पोर्टफोलियो' का उपयोग किसलिए किया जाता है?",
+    "hi": "भाषा के आकलन में 'पोर्टफोलियो' का उपयोग किसलिए किया जाता है?"
+   },
+   "options": {
+    "en": [
+     "बच्चों को रैंक देने के लिए",
+     "केवल गलतियाँ गिनने के लिए",
+     "बच्चों के कार्यों का संग्रह करके उनकी प्रगति देखने के लिए",
+     "केवल अंतिम परीक्षा के अंक रखने के लिए"
+    ],
+    "hi": [
+     "बच्चों को रैंक देने के लिए",
+     "केवल गलतियाँ गिनने के लिए",
+     "बच्चों के कार्यों का संग्रह करके उनकी प्रगति देखने के लिए",
+     "केवल अंतिम परीक्षा के अंक रखने के लिए"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "पोर्टफोलियो में बच्चे के समय-समय पर किए गए कार्य रखे जाते हैं, जिससे उसकी प्रगति का सतत आकलन होता है।",
+    "hi": "पोर्टफोलियो में बच्चे के समय-समय पर किए गए कार्य रखे जाते हैं, जिससे उसकी प्रगति का सतत आकलन होता है।"
+   }
+  },
+  {
+   "id": "s4_25",
+   "section": "hindi",
+   "concept": "hin_grammar",
+   "q": {
+    "en": "इनमें से कौन-सा शब्द 'सूर्य' का पर्यायवाची नहीं है?",
+    "hi": "इनमें से कौन-सा शब्द 'सूर्य' का पर्यायवाची नहीं है?"
+   },
+   "options": {
+    "en": [
+     "भास्कर",
+     "सुधाकर",
+     "दिनकर",
+     "रवि"
+    ],
+    "hi": [
+     "भास्कर",
+     "सुधाकर",
+     "दिनकर",
+     "रवि"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "सुधाकर का अर्थ चंद्रमा है। दिनकर, भास्कर और रवि सूर्य के पर्यायवाची हैं।",
+    "hi": "सुधाकर का अर्थ चंद्रमा है। दिनकर, भास्कर और रवि सूर्य के पर्यायवाची हैं।"
+   }
+  }
+ ]
+}

@@ -38,6 +38,32 @@
     "hi": "25 प्रश्न · अभिकथन–कारण सहित"
    },
    "count": 25
+  },
+  {
+   "id": "set4",
+   "file": "set4.json",
+   "title": {
+    "en": "Set 4",
+    "hi": "सेट 4"
+   },
+   "description": {
+    "en": "25 questions · all 5 sections incl. Hindi",
+    "hi": "25 प्रश्न · हिंदी सहित सभी 5 खंड"
+   },
+   "count": 25
+  },
+  {
+   "id": "set5",
+   "file": "set5.json",
+   "title": {
+    "en": "Set 5",
+    "hi": "सेट 5"
+   },
+   "description": {
+    "en": "25 more questions · all 5 sections incl. Hindi",
+    "hi": "25 और प्रश्न · हिंदी सहित सभी 5 खंड"
+   },
+   "count": 25
   }
  ]
 }
