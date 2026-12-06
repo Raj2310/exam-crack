@@ -1,0 +1,826 @@
+{
+ "id": "pyq26f_lang",
+ "title": {
+  "en": "Past paper Feb 2026 · Language pedagogy",
+  "hi": "पिछला पेपर फ़र 2026 · भाषा शिक्षाशास्त्र"
+ },
+ "description": {
+  "en": "Official CBSE CTET Paper 1, 07 Feb 2026 (Set S); answers from the CBSE final answer key · Language I and II pedagogy questions (Q106–119, Q136–150; the English and Hindi papers ask the same questions; Q120 left out: two answers accepted); reading passages left out · 29 questions",
+  "hi": "आधिकारिक CBSE CTET पेपर 1, 07 फ़रवरी 2026 (सेट S); उत्तर CBSE की अंतिम उत्तर कुंजी से · भाषा I व II शिक्षाशास्त्र प्रश्न (प्रश्न 106–119, 136–150; अंग्रेज़ी और हिंदी प्रश्नपत्र में एक जैसे प्रश्न; प्रश्न 120 शामिल नहीं: दो उत्तर मान्य); गद्यांश वाले प्रश्न शामिल नहीं · 29 प्रश्न"
+ },
+ "suggestedMinutes": 29,
+ "questions": [
+  {
+   "id": "p26f106",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Chomsky propounded that an innate capacity to acquire language is the result of our uniquely human biological inheritance. This inheritance is known as",
+    "hi": "चॉमस्की ने प्रतिपादित किया कि भाषा अर्जित करने की सहजात क्षमता हमारे अद्वितीय मानवीय जैविक वंशानुक्रम का परिणाम है। इस वंशानुक्रम को किस रूप में जाना जाएगा?"
+   },
+   "options": {
+    "en": [
+     "language adaptation degree",
+     "language acquire domain",
+     "language acceptance desire",
+     "language acquisition device"
+    ],
+    "hi": [
+     "भाषा अनुकूलन पद",
+     "भाषा अर्जन क्षेत्र (डोमेन)",
+     "भाषा स्वीकृति इच्छा",
+     "भाषा अर्जन उपकरण"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Chomsky called this inborn capacity the Language Acquisition Device (LAD).",
+    "hi": "चॉम्स्की ने इस जन्मजात क्षमता को भाषा अर्जन उपकरण (LAD) कहा।"
+   }
+  },
+  {
+   "id": "p26f107",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "The term for the smallest meaningful unit of sound in a language is",
+    "hi": "भाषा में ध्वनि की सबसे छोटी सार्थक इकाई को क्या कहा जाएगा?"
+   },
+   "options": {
+    "en": [
+     "semantics",
+     "phoneme",
+     "morpheme",
+     "syntax"
+    ],
+    "hi": [
+     "अर्थतत्त्व",
+     "ध्वनिमूलक",
+     "आकृतिमूलक",
+     "वाक्यविन्यास"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The official key gives 'phoneme', the smallest unit of sound that can change meaning. A morpheme is the smallest unit of meaning.",
+    "hi": "आधिकारिक कुंजी के अनुसार उत्तर 'स्वनिम (फ़ोनीम)' है, ध्वनि की वह सबसे छोटी इकाई जो अर्थ बदल सकती है। रूपिम (मॉर्फ़ीम) अर्थ की सबसे छोटी इकाई है।"
+   }
+  },
+  {
+   "id": "p26f108",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Infants around 2 to 3 months of age are capable of producing open vowel sounds. These sounds are examples of",
+    "hi": "दो से तीन माह की आयु वाले शिशु मुक्त स्वर ध्वनियाँ बोलने लगते हैं। ये ध्वनियाँ किसका उदाहरण हैं?"
+   },
+   "options": {
+    "en": [
+     "cooing",
+     "babbling",
+     "shouting",
+     "one-word utterances"
+    ],
+    "hi": [
+     "कूजन",
+     "बबलाना",
+     "चीखना-चिल्लाना",
+     "एक-शब्दीय कथन"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "At 2 to 3 months babies make open vowel sounds, called cooing. Babbling (consonant-vowel strings like 'ba-ba') comes a few months later.",
+    "hi": "2-3 माह के शिशु खुली स्वर ध्वनियाँ निकालते हैं, जिसे कूजन कहते हैं। बबलाना ('बा-बा' जैसी ध्वनियाँ) कुछ महीने बाद आता है।"
+   }
+  },
+  {
+   "id": "p26f109",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Ankita can understand and speak six different languages. Her language ability makes her a",
+    "hi": "अंकिता छ: विभिन्न भाषाएँ समझ और बोल सकती है। उसकी भाषिक क्षमता के कारण उसे क्या कहा जाएगा?"
+   },
+   "options": {
+    "en": [
+     "monolingual speaker",
+     "linguist",
+     "multilingual speaker",
+     "bilingual speaker"
+    ],
+    "hi": [
+     "एकल-भाषिक वक्ता",
+     "भाषाविद्",
+     "बहुभाषिक वक्ता",
+     "द्विभाषिक वक्ता"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Someone who understands and speaks several languages is a multilingual speaker. A linguist studies language scientifically.",
+    "hi": "जो कई भाषाएँ समझता और बोलता है वह बहुभाषी वक्ता है। भाषाविद् भाषा का वैज्ञानिक अध्ययन करता है।"
+   }
+  },
+  {
+   "id": "p26f110",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "You are interested in studying topics such as code-mixing, code-switching, children’s language and secret languages. Which of the following disciplines you need to study for these?",
+    "hi": "आप कोड-मिश्रण, कोड-अंतरण, बच्चों की भाषा और गुप्त भाषाओं के अध्ययन में रुचि रखते हैं। इन विषयों के अध्ययन के लिए आपको किस मुख्य विषय का अध्ययन करना होगा?"
+   },
+   "options": {
+    "en": [
+     "Cultural psychology",
+     "Anthropology",
+     "Sociology",
+     "Sociolinguistics"
+    ],
+    "hi": [
+     "सांस्कृतिक मनोविज्ञान",
+     "मानवशास्त्र",
+     "समाजशास्त्र",
+     "सामाजिक-भाषिक"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Code-mixing, code-switching and secret languages are studied in sociolinguistics, the study of language in society.",
+    "hi": "कोड-मिश्रण, कोड-अंतरण और गुप्त भाषाएँ समाजभाषाविज्ञान में पढ़ी जाती हैं, जो समाज में भाषा का अध्ययन है।"
+   }
+  },
+  {
+   "id": "p26f111",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Which area is not a part of contrastive analysis?",
+    "hi": "निम्नलिखित में से कौन-सा तुलनात्मक विश्लेषण का भाग नहीं है?"
+   },
+   "options": {
+    "en": [
+     "Syntactic",
+     "Semantic",
+     "Lexical",
+     "Phonological"
+    ],
+    "hi": [
+     "वाक्यगत",
+     "अर्थगत",
+     "कोश-विषयक",
+     "ध्वन्यात्मक"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The official key gives 'semantic' as the area not covered by contrastive analysis, which compares the sound systems, structures and vocabulary of two languages.",
+    "hi": "आधिकारिक कुंजी के अनुसार 'अर्थगत' क्षेत्र व्यतिरेकी विश्लेषण का भाग नहीं है, जो दो भाषाओं की ध्वनि, संरचना और शब्दावली की तुलना करता है।"
+   }
+  },
+  {
+   "id": "p26f112",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "You find that an English language teacher is using freely mother tongue in the class. She is using _____ method.",
+    "hi": "आपने महसूस किया कि आपके विद्यालय की एक अध्यापिका कक्षा में स्वछन्द रूप से मातृभाषा का प्रयोग करती है। वह किस विधि का अनुपालन कर रही है?"
+   },
+   "options": {
+    "en": [
+     "audio-lingual",
+     "grammar-translation",
+     "structural oral situation",
+     "direct"
+    ],
+    "hi": [
+     "श्रव्य-भाषिक",
+     "व्याकरण-अनुवाद",
+     "संरचनात्मक मौखिक स्थिति",
+     "प्रत्यक्ष (डायरेक्ट)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Free use of the mother tongue (translation) in class is typical of the grammar-translation method. The direct method avoids it.",
+    "hi": "कक्षा में मातृभाषा (अनुवाद) का खुला प्रयोग व्याकरण-अनुवाद विधि की पहचान है। प्रत्यक्ष विधि इससे बचती है।"
+   }
+  },
+  {
+   "id": "p26f113",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "The ability to write concisely by not including any details that can be avoided to achieve precision is a skill which is known as",
+    "hi": "संक्षिप्त रूप से लिखने की योग्यता, जिसमें वे सब बारीक वर्णन शामिल नहीं हैं, जिनके माध्यम से सटीकता लाई जा सकती है, ऐसे कौशल को किस नाम से जाना जाएगा?"
+   },
+   "options": {
+    "en": [
+     "summarizing",
+     "process writing",
+     "note-taking",
+     "note-making"
+    ],
+    "hi": [
+     "सारांशीकरण",
+     "प्रक्रिया-लेखन",
+     "टिप्पण (नोट) लेना",
+     "टिप्पणी (नोट) बनाना"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Writing briefly by leaving out avoidable details is summarising.",
+    "hi": "अनावश्यक विवरण छोड़कर संक्षेप में लिखना सारांशीकरण है।"
+   }
+  },
+  {
+   "id": "p26f114",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Voice expressions can effectively be judged by",
+    "hi": "वाणी की अभिव्यक्तियों का मूल्यांकन किस माध्यम से प्रभावशाली तरीके से किया जा सकता है?"
+   },
+   "options": {
+    "en": [
+     "speed of voice",
+     "words selection",
+     "tone of voice",
+     "vocals"
+    ],
+    "hi": [
+     "वाणी की गति",
+     "शब्दों का चयन",
+     "वाणी की शैली",
+     "मुखरता (सवाक्)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Expression in the voice is best judged by its tone.",
+    "hi": "वाणी की अभिव्यक्ति का सबसे अच्छा मूल्यांकन उसकी शैली (टोन) से होता है।"
+   }
+  },
+  {
+   "id": "p26f115",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Seating arrangement in a classroom should be flexible. This is because",
+    "hi": "कक्षा में बैठने की व्यवस्था में लचीलापन होना चाहिए, क्योंकि"
+   },
+   "options": {
+    "en": [
+     "it would prevent children from forming permanent friendship groups",
+     "it would help conduct many group, pair and whole-class activities very easily",
+     "it would give the children freedom to move their seats wherever and whenever they want",
+     "it would help the teacher ensure equality in her classroom"
+    ],
+    "hi": [
+     "इससे बच्चों को स्थायी मित्र समूहों का गठन करने से बचाया जा सकता है",
+     "इस तरह से कक्षा में सरलतापूर्वक समूह, जोड़ीदार व समग्र कक्षा-गतिविधियाँ करवायी जा सकती हैं",
+     "इससे बच्चों को इस बात की स्वतंत्रता होगी कि वे अपनी सीट से जब भी और जहाँ भी चाहे आ-जा सकते हैं",
+     "इससे अध्यापक अपनी कक्षा में समानता का भाव सुनिश्चित कर सकते हैं"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Flexible seating lets the teacher switch easily between group, pair and whole-class activities.",
+    "hi": "लचीली बैठक व्यवस्था से शिक्षक आसानी से समूह, जोड़ी और पूरी कक्षा की गतिविधियाँ करा सकता है।"
+   }
+  },
+  {
+   "id": "p26f116",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "To assess reading skill at primary level, a language teacher should most importantly focus on",
+    "hi": "प्राथमिक स्तर पर पठन-कौशल का आकलन करने के लिए भाषा अध्यापक को मुख्य रूप से किस पर ध्यान केन्द्रित करना चाहिए?"
+   },
+   "options": {
+    "en": [
+     "identifying the letters of alphabet",
+     "use of punctuation mark",
+     "reading with fluency",
+     "reading with understanding"
+    ],
+    "hi": [
+     "वर्णमाला के अक्षरों की पहचान करने पर",
+     "विरामचिह्नों के प्रयोग पर",
+     "प्रवाह के साथ पठन पर",
+     "समझ के साथ पठन पर"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "At the primary level, reading is assessed mainly for understanding, not just letter recognition or fluency.",
+    "hi": "प्राथमिक स्तर पर पठन का आकलन मुख्यतः समझ के आधार पर होता है, केवल अक्षर पहचान या प्रवाह से नहीं।"
+   }
+  },
+  {
+   "id": "p26f117",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "To ensure effective communication, it is important to",
+    "hi": "प्रभावशाली सम्प्रेषण सुनिश्चित करने के लिए क्या महत्त्वपूर्ण है?"
+   },
+   "options": {
+    "en": [
+     "keep on intervening others at regular intervals",
+     "keep on moving and gesturing",
+     "keep on saying whatever comes to your mind",
+     "listen to others first"
+    ],
+    "hi": [
+     "नियमित अंतराल पर दूसरों को हस्तक्षेप करते रहना",
+     "बोलते जाना और हाव-भाव प्रदर्शित करना",
+     "मस्तिष्क में जो भी आए, वह कहते जाना",
+     "पहले दूसरों की बात सुनना"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Effective communication starts with listening to others first.",
+    "hi": "प्रभावी संप्रेषण की शुरुआत पहले दूसरों की बात सुनने से होती है।"
+   }
+  },
+  {
+   "id": "p26f118",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "A major objective of teaching English grammar is to",
+    "hi": "अंग्रेजी व्याकरण के शिक्षण का मुख्य उद्देश्य क्या है?"
+   },
+   "options": {
+    "en": [
+     "increase the originality of our ideas",
+     "develop the ability to express ideas logically and correctly in speech and writing",
+     "increase our ability to memorize rules",
+     "develop interest in studies"
+    ],
+    "hi": [
+     "अपने विचारों की मौलिकता में वृद्धि करना",
+     "वाक् और लेखन में विचारों को तार्किकता और सटीकता के साथ अभिव्यक्त कर पाने की योग्यता विकसित करना",
+     "नियमों को कंठस्थ करने की योग्यता में वृद्धि करना",
+     "अध्ययन में रुचि विकसित करना"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Grammar is taught so that learners can express ideas logically and correctly in speech and writing, not to memorise rules.",
+    "hi": "व्याकरण इसलिए पढ़ाया जाता है कि शिक्षार्थी बोलने और लिखने में विचार तार्किक और सही ढंग से व्यक्त कर सकें, नियम रटने के लिए नहीं।"
+   }
+  },
+  {
+   "id": "p26f119",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "While developing writing skill among the students at primary level, a teacher must encourage her students to write on topics related to",
+    "hi": "प्राथमिक स्तर पर विद्यार्थियों में लेखन-कौशल विकसित करने के लिए अध्यापक को अपने विद्यार्थियों को किन टॉपिकों पर लिखने के लिए प्रोत्साहित करना चाहिए?"
+   },
+   "options": {
+    "en": [
+     "national theme",
+     "religious beliefs",
+     "personal life",
+     "social issues"
+    ],
+    "hi": [
+     "राष्ट्रीय थीम",
+     "धार्मिक मत",
+     "व्यक्तिगत जीवन",
+     "सामाजिक मुद्दे"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Young children write best about their own lives and experiences.",
+    "hi": "छोटे बच्चे अपने जीवन और अनुभवों के बारे में सबसे अच्छा लिखते हैं।"
+   }
+  },
+  {
+   "id": "p26f136",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "_____ gave the terms acquisition, observation, natural, input, dominant hypothesis in the theory of Second Language learning.",
+    "hi": "द्वितीय भाषा-अधिगम के सिद्धांत में अर्जन, अवलोकन, स्वाभाविक, निवेश-प्रधान परिकल्पना जैसी शब्दावली किसने दी है?"
+   },
+   "options": {
+    "en": [
+     "Vygotsky",
+     "Steven Pinker",
+     "Chomsky",
+     "Stephen Krashen"
+    ],
+    "hi": [
+     "वायगोत्स्की",
+     "स्टीवन पिंकर",
+     "चॉमस्की",
+     "स्टीफ़न क्रेशन"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Stephen Krashen gave the acquisition-learning, monitor, natural order, input and affective filter hypotheses.",
+    "hi": "स्टीफ़न क्रेशन ने अर्जन-अधिगम, मॉनिटर, स्वाभाविक क्रम, निवेश और भावात्मक फ़िल्टर परिकल्पनाएँ दीं।"
+   }
+  },
+  {
+   "id": "p26f137",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which among the following involves the principle of grading and sequence?",
+    "hi": "निम्नलिखित में से कौन-सा सिद्धांत ग्रेडिंग और क्रम में अंतर्निहित है?"
+   },
+   "options": {
+    "en": [
+     "Controlled vocabulary",
+     "Gradation",
+     "Habit formation",
+     "Following the natural way"
+    ],
+    "hi": [
+     "नियंत्रित शब्दावली",
+     "श्रेणीकरण",
+     "आदत निर्माण",
+     "स्वाभाविक मार्ग का अनुपालन"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Grading and sequencing material from easy to hard is gradation.",
+    "hi": "सामग्री को सरल से कठिन क्रम में श्रेणीबद्ध करना श्रेणीकरण (ग्रेडेशन) है।"
+   }
+  },
+  {
+   "id": "p26f138",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "You observe that your students need to be exposed to samples of the target language and be encouraged to imitate and respond. Which of the following methods is most suitable for this purpose?",
+    "hi": "आपके संज्ञान में यह बात आयी कि आपके विद्यार्थियों को लक्ष्य भाषा के कुछ उदाहरण प्रस्तुत किए जाने चाहिए और उन्हें अनुकरण करने व प्रतिक्रिया देने के लिए प्रोत्साहित किया जाना चाहिए। इस उद्देश्य के लिए सर्वाधिक उपयुक्त गतिविधि कौन-सी है?"
+   },
+   "options": {
+    "en": [
+     "Direct method",
+     "Communicative language teaching",
+     "Audio-lingual method",
+     "Grammar-translation method"
+    ],
+    "hi": [
+     "प्रत्यक्ष (डायरेक्ट) विधि",
+     "सम्प्रेषणात्मक भाषा-शिक्षण",
+     "श्रव्य-भाषिक विधि",
+     "व्याकरण-अनुवाद विधि"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Exposure to model language followed by imitation and response is the audio-lingual method.",
+    "hi": "आदर्श भाषा सुनाकर अनुकरण और प्रतिक्रिया कराना श्रव्य-भाषिक विधि है।"
+   }
+  },
+  {
+   "id": "p26f139",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Learning of the mother tongue by a child is generally assumed to be :",
+    "hi": "बच्चों में मातृभाषा के विकास को सामान्यत: किस रूप में देखा जाता है?"
+   },
+   "options": {
+    "en": [
+     "Language acquisition",
+     "Language learning",
+     "Language assimilation",
+     "Abstract language development"
+    ],
+    "hi": [
+     "भाषा अर्जन",
+     "भाषा अधिगम",
+     "भाषा आत्मसातीकरण",
+     "अमूर्त भाषा विकास"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "A child picks up the mother tongue naturally, without formal teaching, so it is language acquisition.",
+    "hi": "बच्चा मातृभाषा बिना औपचारिक शिक्षण के स्वाभाविक रूप से ग्रहण करता है, इसलिए यह भाषा अर्जन है।"
+   }
+  },
+  {
+   "id": "p26f140",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "An active listener immediately understands",
+    "hi": "एक सक्रिय श्रोता तुरंत किस बारे में समझ बना लेता है?"
+   },
+   "options": {
+    "en": [
+     "logic behind what the speaker is saying",
+     "what the speaker is trying to say",
+     "what the other person is saying",
+     "what the speaker wants to say"
+    ],
+    "hi": [
+     "वक्ता के कथन में निहित तर्क",
+     "वक्ता क्या कहने का प्रयास कर रहा है",
+     "दूसरा व्यक्ति क्या कह रहा है",
+     "वक्ता क्या कहना चाहता है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The official key says an active listener immediately grasps the logic behind what the speaker says.",
+    "hi": "आधिकारिक कुंजी के अनुसार सक्रिय श्रोता वक्ता के कथन में निहित तर्क को तुरंत समझ लेता है।"
+   }
+  },
+  {
+   "id": "p26f141",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "To teach poetry in the class, the teacher first reads a poem, then involves the learners in group work. One group writes the theme of the poem, another draws a picture to depict the main character and yet another writes the summary of the poem. This activity aims at :",
+    "hi": "कक्षा में काव्य पढ़ाने के लिए, अध्यापक ने सबसे पहले कविता पाठ किया, तत्पश्चात् शिक्षार्थियों को समूह-कार्य में शामिल किया। एक समूह ने कविता की थीम लिखी, दूसरे समूह ने मुख्य पात्र को वर्णित करने के लिए चित्र बनाया और तीसरे समूह ने सारांश लिखा। इस गतिविधि का क्या उद्देश्य है?"
+   },
+   "options": {
+    "en": [
+     "Distracting the learners",
+     "Involving all students in the classroom",
+     "Catering to diverse abilities and interests of the learners",
+     "Preparing learners for assessment"
+    ],
+    "hi": [
+     "शिक्षार्थियों का ध्यान भंग करना",
+     "कक्षा में सभी विद्यार्थियों को शामिल करना",
+     "शिक्षार्थियों की विविध योग्यताओं और रुचियों को पोषित करना",
+     "शिक्षार्थियों को आकलन के लिए तैयार करना"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Giving groups different tasks (theme, drawing, summary) caters to the diverse abilities and interests of learners.",
+    "hi": "समूहों को अलग-अलग कार्य (थीम, चित्र, सारांश) देना शिक्षार्थियों की विविध योग्यताओं और रुचियों को पोषित करता है।"
+   }
+  },
+  {
+   "id": "p26f142",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "The Second Language classroom is usually a confluence of varied languages. The role of teachers in such a class is to give their students :",
+    "hi": "ऐसी कक्षा जिसमें द्वितीय भाषा का पठन होता है, एक प्रकार से बहुविध भाषाओं का जमावड़ा (सम्मिलन) है। इस प्रकार की कक्षा में अध्यापक की भूमिका क्या होगी?"
+   },
+   "options": {
+    "en": [
+     "Worksheets with a variety of tasks while covering the syllabus",
+     "A comfortable environment to develop requisite skills",
+     "Summaries and simplified versions of text",
+     "Adequate self-explanatory notes"
+    ],
+    "hi": [
+     "पाठ्यक्रम पूरा करने के लिए विद्यार्थियों को विविध प्रकार के कार्यों वाली वर्कशीट (कार्यपत्रक) देना",
+     "अपेक्षित कौशलों के विकास के लिए विद्यार्थियों को सुविधाजनक परिवेश देना",
+     "विद्यार्थियों को पाठ्यसामग्री का सारांश और सरलीकृत रूप देना",
+     "विद्यार्थियों को स्व-व्याख्यायित (टिप्पणियाँ) देना"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In a multilingual classroom the teacher's job is to give a comfortable environment where students can develop the skills they need.",
+    "hi": "बहुभाषी कक्षा में शिक्षक का काम ऐसा सहज परिवेश देना है जिसमें विद्यार्थी आवश्यक कौशल विकसित कर सकें।"
+   }
+  },
+  {
+   "id": "p26f143",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "You prepare a test item that expects the learners to use tense forms, connectors, prepositions, and adjectives accurately. The approach that you have used in this test item is :",
+    "hi": "आपने एक ऐसा परीक्षा-पत्र बनाया है जिसके द्वारा आप अपेक्षा करते हैं कि शिक्षार्थी काल-रूप, योजक, कारक और विशेषणों का सही प्रयोग बता पाएँ। आपने इस परीक्षा-पत्र में किस उपागम का प्रयोग किया है?"
+   },
+   "options": {
+    "en": [
+     "Direct grammar testing",
+     "Indirect grammar testing",
+     "Mixed grammar task",
+     "Integrated grammar testing"
+    ],
+    "hi": [
+     "प्रत्यक्ष व्याकरण परीक्षण",
+     "अप्रत्यक्ष व्याकरण परीक्षण",
+     "मिश्रित व्याकरण कार्य",
+     "समेकित व्याकरण परीक्षण"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A test item asking learners to use tenses, connectors, prepositions and adjectives together in context is integrated grammar testing.",
+    "hi": "काल, योजक, कारक और विशेषणों को संदर्भ में एक साथ प्रयोग करवाने वाला प्रश्न समेकित व्याकरण परीक्षण है।"
+   }
+  },
+  {
+   "id": "p26f144",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Children in their early years scribble on the wall, floor and in notebooks. This stage in language learning is called",
+    "hi": "बच्चे अपनी शुरुआती अवस्था में दीवार, फर्श और कॉपियों में आड़ी-तिरछी रेखाएँ बनाते हैं। भाषा अधिगम में इस चरण को क्या कहते हैं?"
+   },
+   "options": {
+    "en": [
+     "scribbling",
+     "emergent literacy",
+     "writing skills",
+     "graphic development"
+    ],
+    "hi": [
+     "कीरमकाँटे (स्क्रिबलिंग)",
+     "उद्गामी साक्षरता",
+     "लेखन-कौशल",
+     "लेखाचित्र विकास"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Scribbling on walls and notebooks is part of emergent literacy, the early stage before formal reading and writing.",
+    "hi": "दीवारों और कॉपियों पर आड़ी-तिरछी रेखाएँ बनाना उद्गामी साक्षरता का हिस्सा है, जो औपचारिक पढ़ने-लिखने से पहले का चरण है।"
+   }
+  },
+  {
+   "id": "p26f145",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Communicative language teaching stresses the interdependence of :",
+    "hi": "सम्प्रेषणात्मक भाषा-शिक्षण किसकी पारस्परिक निर्भरता पर बल देता है?"
+   },
+   "options": {
+    "en": [
+     "Language and communication",
+     "Language and conversation",
+     "Language and behaviour",
+     "Language and psychology"
+    ],
+    "hi": [
+     "भाषा और सम्प्रेषण",
+     "भाषा और संवाद",
+     "भाषा और व्यवहार",
+     "भाषा और मनोविज्ञान"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Communicative language teaching stresses that language and communication depend on each other.",
+    "hi": "संप्रेषणात्मक भाषा-शिक्षण इस पर बल देता है कि भाषा और संप्रेषण एक-दूसरे पर निर्भर हैं।"
+   }
+  },
+  {
+   "id": "p26f146",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "You have to keep anecdotal records of the learning process of the students of your class. For this, you need to use :",
+    "hi": "आप अपनी कक्षा के विद्यार्थियों की अधिगम-प्रक्रिया के उपाख्यानात्मक अभिलेख रखना चाहते हैं। इस उद्देश्य हेतु आपको किसका प्रयोग करना चाहिए?"
+   },
+   "options": {
+    "en": [
+     "Assignment technique",
+     "Project technique",
+     "Oral technique",
+     "Observation technique"
+    ],
+    "hi": [
+     "प्रदत्तकार्य तकनीक",
+     "परियोजना तकनीक",
+     "मौखिक तकनीक",
+     "अवलोकन तकनीक"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Anecdotal records are written from observing learners, so the observation technique is used.",
+    "hi": "उपाख्यानात्मक अभिलेख शिक्षार्थियों के अवलोकन से लिखे जाते हैं, इसलिए अवलोकन तकनीक का प्रयोग होता है।"
+   }
+  },
+  {
+   "id": "p26f147",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which of the following statements is true in the context of grammar?",
+    "hi": "व्याकरण के संदर्भ में कौन-सा कथन सही है?"
+   },
+   "options": {
+    "en": [
+     "Knowledge of grammar helps acquire fluency in speech.",
+     "Grammar provides a set of rules that should be memorized before being followed.",
+     "Grammar is a system of language which helps in polishing our speaking and writing skills.",
+     "Grammar has no role in the learning of a foreign language."
+    ],
+    "hi": [
+     "व्याकरण का ज्ञान वाक् में प्रवाह लाने में मदद करता है।",
+     "व्याकरण नियमों का समूह प्रस्तुत करता है जिन्हें व्यवहार में लाने से पहले कंठस्थ करना चाहिए।",
+     "व्याकरण भाषाओं की व्यवस्था है जो हमारे वाचन और लेखन कौशलों को परिष्कृत करती है।",
+     "विदेशी भाषा के अधिगम में व्याकरण की कोई भूमिका नहीं है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Grammar is a system of the language that helps polish speaking and writing. It need not be memorised first.",
+    "hi": "व्याकरण भाषा की व्यवस्था है जो बोलने और लिखने को परिष्कृत करती है। इसे पहले रटना आवश्यक नहीं।"
+   }
+  },
+  {
+   "id": "p26f148",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "When infants and very young children live in environments where they have no exposure or experience with language, their language development is severely impaired. This impairment is irreversible. Which of the following terms supports this explanation?",
+    "hi": "ऐसे शिशु और छोटी आयु के बच्चे जिनके परिवेश में आपस में संवाद करने यानी कि भाषा-संबंधी अनुभव के अवसर नहीं होते, उनका भाषायी विकास गंभीर रूप से बाधित होता है। ये बाधाएँ (कमी) अनुत्क्रमणीय हैं (जिन्हें पलटा न जा सके)। निम्नलिखित में से कौन-सी शब्दावली इस व्याख्या को समर्थित करती है?"
+   },
+   "options": {
+    "en": [
+     "Nativism",
+     "Sensitive periods of development",
+     "Sociolinguistics",
+     "Semantics"
+    ],
+    "hi": [
+     "सहजवाद (नेटीविज्म)",
+     "विकास की संवेदनशील अवस्था",
+     "सामाजिक भाषिक",
+     "अर्थतत्त्व (सीमेंटिक्स)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "If language exposure is missed during early critical years, the damage is lasting. This supports the idea of sensitive periods of development.",
+    "hi": "यदि शुरुआती महत्त्वपूर्ण वर्षों में भाषा का अनुभव न मिले तो नुकसान स्थायी होता है। यह विकास की संवेदनशील अवस्थाओं के विचार का समर्थन करता है।"
+   }
+  },
+  {
+   "id": "p26f149",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Grammar should be taught by :",
+    "hi": "व्याकरण-शिक्षण किस प्रकार होना चाहिए?"
+   },
+   "options": {
+    "en": [
+     "Enabling practice in context",
+     "Making learners do written assignments",
+     "Encouraging students to memorize rules",
+     "Giving adequate assignments to learners"
+    ],
+    "hi": [
+     "संदर्भ में अभ्यास करने के अवसर देकर",
+     "शिक्षार्थियों को लिखित प्रदत्तकार्य करवाकर",
+     "विद्यार्थियों को नियमों को कंठस्थ करने के लिए प्रोत्साहित करके",
+     "शिक्षार्थियों को पर्याप्त प्रदत्तकार्य देकर"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Grammar is best taught through practice in context.",
+    "hi": "व्याकरण संदर्भ में अभ्यास द्वारा सबसे अच्छी तरह सिखाया जाता है।"
+   }
+  },
+  {
+   "id": "p26f150",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "You want to create a language-rich environment in your class. For this, you should :",
+    "hi": "आप अपनी कक्षा में भाषा-समृद्ध परिवेश सृजित करना चाहते हैं। इसके लिए आप क्या करेंगे?"
+   },
+   "options": {
+    "en": [
+     "Encourage your learners to use only English while communicating in the class",
+     "Establish a language lab in your class",
+     "Motivate parents to buy language games and activities",
+     "Provide an opportunity where the language is seen, noticed and used by the learners"
+    ],
+    "hi": [
+     "शिक्षार्थियों को कक्षा में सम्प्रेषण के समय केवल अंग्रेजी का प्रयोग करने के लिए प्रोत्साहित करना चाहिए",
+     "अपनी कक्षा में भाषा प्रयोगशाला की स्थापना करनी चाहिए",
+     "अभिभावकों को भाषा-खेल व गतिविधियाँ खरीदने के लिए प्रोत्साहित करना चाहिए",
+     "ऐसे अवसर सृजित करने चाहिए जहाँ भाषा दिखाई दे, संज्ञान में आए और शिक्षार्थियों द्वारा प्रयोग की जाए"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A language-rich classroom gives chances for children to see, notice and use language.",
+    "hi": "भाषा-समृद्ध कक्षा बच्चों को भाषा देखने, उस पर ध्यान देने और उसका प्रयोग करने के अवसर देती है।"
+   }
+  }
+ ]
+}

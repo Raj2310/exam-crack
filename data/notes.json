@@ -1,0 +1,642 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "cdp",
+      "title": {
+        "en": "Child Development & Pedagogy",
+        "hi": "बाल विकास एवं शिक्षाशास्त्र"
+      },
+      "intro": {
+        "en": "30 questions. Most marks come from Piaget, Vygotsky, Kohlberg, inclusion, assessment and child-centred teaching.",
+        "hi": "30 प्रश्न। अधिकतर अंक पियाजे, वाइगोत्स्की, कोहलबर्ग, समावेशन, आकलन और बाल-केंद्रित शिक्षण से आते हैं।"
+      },
+      "blocks": [
+        {
+          "heading": {
+            "en": "Development principles",
+            "hi": "विकास के सिद्धांत"
+          },
+          "points": {
+            "en": [
+              "Development is continuous, sequential and predictable, but its rate differs from child to child.",
+              "Direction: cephalocaudal (head to toe) and proximodistal (centre to outside).",
+              "General to specific; heredity and environment both matter (interaction).",
+              "Domains (physical, cognitive, social, emotional) are interrelated."
+            ],
+            "hi": [
+              "विकास निरंतर, क्रमिक और पूर्वानुमेय है, पर उसकी गति हर बच्चे में अलग होती है।",
+              "दिशा: मस्तकाधोमुखी (सिर से पैर) और समीप-दूराभिमुख (केंद्र से बाहर)।",
+              "सामान्य से विशिष्ट की ओर; आनुवंशिकता और वातावरण दोनों महत्वपूर्ण हैं (अंतःक्रिया)।",
+              "शारीरिक, संज्ञानात्मक, सामाजिक और भावनात्मक पक्ष आपस में जुड़े हैं।"
+            ]
+          },
+          "concepts": [
+            "development"
+          ]
+        },
+        {
+          "heading": {
+            "en": "Piaget",
+            "hi": "पियाजे"
+          },
+          "points": {
+            "en": [
+              "Sensorimotor 0–2: object permanence.",
+              "Pre-operational 2–7: egocentrism, animism, centration, symbolic play; no conservation.",
+              "Concrete operational 7–11: conservation, reversibility, classification, seriation.",
+              "Formal operational 11+: abstract and hypothetical thinking.",
+              "Schema, assimilation (fit into old schema), accommodation (change schema), equilibration. Child = 'little scientist'."
+            ],
+            "hi": [
+              "संवेदी-गामक 0–2: वस्तु स्थायित्व।",
+              "पूर्व-संक्रियात्मक 2–7: अहंकेंद्रितता, जीववाद, केंद्रीकरण, प्रतीकात्मक खेल; संरक्षण नहीं।",
+              "मूर्त संक्रियात्मक 7–11: संरक्षण, उत्क्रमणीयता, वर्गीकरण, क्रमबद्धता।",
+              "औपचारिक संक्रियात्मक 11+: अमूर्त और परिकल्पनात्मक चिंतन।",
+              "स्कीमा, आत्मसातीकरण (पुराने स्कीमा में जोड़ना), समायोजन (स्कीमा बदलना), साम्यधारण। बच्चा = 'नन्हा वैज्ञानिक'।"
+            ]
+          },
+          "concepts": [
+            "piaget"
+          ],
+          "tip": {
+            "en": "'Conservation' points to concrete operational; 'egocentrism' or 'animism' points to pre-operational.",
+            "hi": "'संरक्षण' मूर्त संक्रियात्मक की ओर, 'अहंकेंद्रितता' या 'जीववाद' पूर्व-संक्रियात्मक की ओर संकेत करते हैं।"
+          }
+        },
+        {
+          "heading": {
+            "en": "Vygotsky",
+            "hi": "वाइगोत्स्की"
+          },
+          "points": {
+            "en": [
+              "Learning is social and cultural; it leads development.",
+              "ZPD: gap between what a child does alone and with help of a more knowledgeable other (MKO).",
+              "Scaffolding: temporary support, withdrawn gradually.",
+              "Private speech guides thinking; language is the key tool. Supports peer and group work."
+            ],
+            "hi": [
+              "सीखना सामाजिक-सांस्कृतिक है; यह विकास को आगे ले जाता है।",
+              "ZPD: बच्चा अकेले क्या करता है और अधिक जानकार (MKO) की मदद से क्या करता है, इसके बीच का अंतर।",
+              "पाड़ (स्कैफोल्डिंग): अस्थायी सहायता, जो धीरे-धीरे हटाई जाती है।",
+              "निजी वाक् चिंतन को दिशा देता है; भाषा मुख्य उपकरण है। सहपाठी और समूह कार्य का समर्थन।"
+            ]
+          },
+          "concepts": [
+            "vygotsky"
+          ],
+          "tip": {
+            "en": "If an option says 'help that is gradually withdrawn', the answer is scaffolding.",
+            "hi": "यदि विकल्प में 'धीरे-धीरे हटाई जाने वाली सहायता' हो, तो उत्तर पाड़ (स्कैफोल्डिंग) है।"
+          }
+        },
+        {
+          "heading": {
+            "en": "Kohlberg and other theories",
+            "hi": "कोहलबर्ग और अन्य सिद्धांत"
+          },
+          "points": {
+            "en": [
+              "Kohlberg: pre-conventional (punishment, self-interest), conventional (good boy/girl, law and order), post-conventional (social contract, universal ethics). Method: moral dilemmas (Heinz). Gilligan criticised gender bias (ethics of care).",
+              "Behaviourism: Pavlov (classical), Skinner (operant, reinforcement), Thorndike (trial and error, laws of readiness, exercise, effect).",
+              "Bandura: observational learning and modelling. Gestalt: insight, whole before parts.",
+              "Gardner: multiple intelligences (8). Sternberg: triarchic. Intrinsic motivation is better than rewards."
+            ],
+            "hi": [
+              "कोहलबर्ग: पूर्व-परंपरागत (दंड, स्वार्थ), परंपरागत (अच्छा लड़का/लड़की, कानून व्यवस्था), उत्तर-परंपरागत (सामाजिक अनुबंध, सार्वभौमिक नैतिकता)। विधि: नैतिक दुविधाएँ (हाइन्ज़)। गिलिगन ने लिंग-पक्षपात की आलोचना की (देखभाल की नैतिकता)।",
+              "व्यवहारवाद: पावलोव (शास्त्रीय), स्किनर (क्रियाप्रसूत, पुनर्बलन), थॉर्नडाइक (प्रयास और त्रुटि; तत्परता, अभ्यास, प्रभाव के नियम)।",
+              "बंडुरा: अवलोकन द्वारा सीखना और मॉडलिंग। गेस्टाल्ट: अंतर्दृष्टि, अंश से पहले पूर्ण।",
+              "गार्डनर: बहु-बुद्धि (8)। स्टर्नबर्ग: त्रितंत्र। आंतरिक अभिप्रेरणा पुरस्कार से बेहतर है।"
+            ]
+          },
+          "concepts": [
+            "kohlberg",
+            "learning_theories",
+            "intelligence",
+            "motivation"
+          ]
+        },
+        {
+          "heading": {
+            "en": "Inclusion, gender, assessment",
+            "hi": "समावेशन, जेंडर, आकलन"
+          },
+          "points": {
+            "en": [
+              "Inclusion: all children learn together in regular classes; adapt teaching, not the child. Dyslexia = reading, dysgraphia = writing, dyscalculia = maths, ADHD = attention.",
+              "Gender is a social construct; avoid stereotypes in roles, examples and textbooks.",
+              "Assessment for learning (formative) improves teaching; assessment of learning is summative. CCE = continuous and comprehensive. Use portfolios, observation, rubrics.",
+              "Errors are windows into children's thinking, not something to punish."
+            ],
+            "hi": [
+              "समावेशन: सभी बच्चे सामान्य कक्षा में साथ सीखें; बच्चे को नहीं, शिक्षण को बदलें। डिस्लेक्सिया = पढ़ना, डिस्ग्राफिया = लिखना, डिस्कैलकुलिया = गणित, ADHD = ध्यान।",
+              "जेंडर सामाजिक रचना है; भूमिकाओं, उदाहरणों और पाठ्यपुस्तकों में रूढ़ियों से बचें।",
+              "सीखने के लिए आकलन (रचनात्मक) शिक्षण सुधारता है; सीखने का आकलन योगात्मक है। CCE = सतत और व्यापक। पोर्टफोलियो, अवलोकन, रूब्रिक का उपयोग करें।",
+              "त्रुटियाँ बच्चों के चिंतन की झलक हैं, दंड की चीज़ नहीं।"
+            ]
+          },
+          "concepts": [
+            "inclusion",
+            "gender",
+            "assessment"
+          ],
+          "tip": {
+            "en": "Choose the option that includes every child; avoid 'separate school' or 'separate class' answers.",
+            "hi": "वह विकल्प चुनें जो हर बच्चे को शामिल करे; 'अलग स्कूल' या 'अलग कक्षा' वाले उत्तरों से बचें।"
+          }
+        },
+        {
+          "heading": {
+            "en": "Policies and child-centred teaching",
+            "hi": "नीतियाँ और बाल-केंद्रित शिक्षण"
+          },
+          "points": {
+            "en": [
+              "NCF 2005: connect knowledge to life outside school, learning without burden, move away from rote.",
+              "RTE 2009: free and compulsory education for 6–14; no physical punishment, no detention, no screening.",
+              "NEP 2020: 5+3+3+4 structure, foundational literacy and numeracy, mother tongue up to Class 5 where possible.",
+              "Constructivism: children build knowledge actively; teacher is a facilitator."
+            ],
+            "hi": [
+              "NCF 2005: ज्ञान को स्कूल के बाहर के जीवन से जोड़ना, बोझ रहित शिक्षा, रटने से दूर।",
+              "RTE 2009: 6–14 वर्ष के लिए निःशुल्क और अनिवार्य शिक्षा; शारीरिक दंड, रोकना (डिटेंशन) और स्क्रीनिंग नहीं।",
+              "NEP 2020: 5+3+3+4 ढाँचा, बुनियादी साक्षरता और संख्या ज्ञान, जहाँ संभव हो कक्षा 5 तक मातृभाषा।",
+              "रचनावाद: बच्चे सक्रिय रूप से ज्ञान बनाते हैं; शिक्षक सुगमकर्ता है।"
+            ]
+          },
+          "concepts": [
+            "policy",
+            "constructivism",
+            "language_dev"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evs",
+      "title": {
+        "en": "Environmental Studies (EVS)",
+        "hi": "पर्यावरण अध्ययन (EVS)"
+      },
+      "intro": {
+        "en": "30 questions: about 15 content and 15 pedagogy. Pedagogy questions repeat ideas from NCF 2005.",
+        "hi": "30 प्रश्न: लगभग 15 विषयवस्तु और 15 शिक्षाशास्त्र। शिक्षाशास्त्र के प्रश्न NCF 2005 के विचार दोहराते हैं।"
+      },
+      "blocks": [
+        {
+          "heading": {
+            "en": "Nature of EVS",
+            "hi": "EVS की प्रकृति"
+          },
+          "points": {
+            "en": [
+              "Integrated subject for Classes 3–5: science, social science and environmental education together.",
+              "Six NCERT themes: family and friends, food, shelter, water, travel, things we make and do.",
+              "Starts from the child's own surroundings and experience; aims at awareness and sensitivity."
+            ],
+            "hi": [
+              "कक्षा 3–5 के लिए एकीकृत विषय: विज्ञान, सामाजिक विज्ञान और पर्यावरण शिक्षा एक साथ।",
+              "NCERT के छह विषय: परिवार और मित्र, भोजन, आवास, पानी, यात्रा, चीज़ें जो हम बनाते और करते हैं।",
+              "बच्चे के अपने परिवेश और अनुभव से शुरू होता है; उद्देश्य जागरूकता और संवेदनशीलता है।"
+            ]
+          },
+          "concepts": [
+            "evs_nature"
+          ]
+        },
+        {
+          "heading": {
+            "en": "Teaching methods",
+            "hi": "शिक्षण विधियाँ"
+          },
+          "points": {
+            "en": [
+              "Best: field trips, observation, activities, experiments, projects, surveys, discussion, storytelling.",
+              "Use children's questions and local examples; relate to daily life.",
+              "Avoid rote learning of definitions and lecture-only teaching.",
+              "Use local resources and community (elders, farmers) as learning sources."
+            ],
+            "hi": [
+              "सर्वश्रेष्ठ: क्षेत्र भ्रमण, अवलोकन, गतिविधियाँ, प्रयोग, परियोजना, सर्वेक्षण, चर्चा, कहानी।",
+              "बच्चों के प्रश्नों और स्थानीय उदाहरणों का उपयोग करें; दैनिक जीवन से जोड़ें।",
+              "परिभाषाएँ रटाने और केवल व्याख्यान से बचें।",
+              "स्थानीय संसाधनों और समुदाय (बुज़ुर्ग, किसान) को सीखने के स्रोत बनाएँ।"
+            ]
+          },
+          "concepts": [
+            "evs_methods"
+          ],
+          "tip": {
+            "en": "Pick the option with hands-on, local, child-led activity over lecture or memorising.",
+            "hi": "व्याख्यान या रटने की जगह स्थानीय, बच्चों द्वारा की जाने वाली गतिविधि वाला विकल्प चुनें।"
+          }
+        },
+        {
+          "heading": {
+            "en": "Assessment and inclusion",
+            "hi": "आकलन और समावेशन"
+          },
+          "points": {
+            "en": [
+              "Assess through observation, drawings, oral answers, projects, portfolios, not only written tests.",
+              "Indicators: observation and recording, discussion, expression, explanation, classification, questioning, analysis, experimentation, concern for justice and equality, cooperation.",
+              "Respect diversity of food, clothing, homes and languages; avoid gender and caste stereotypes; adapt activities for children with disabilities."
+            ],
+            "hi": [
+              "अवलोकन, चित्र, मौखिक उत्तर, परियोजना और पोर्टफोलियो से आकलन करें, केवल लिखित परीक्षा से नहीं।",
+              "संकेतक: अवलोकन और दर्ज करना, चर्चा, अभिव्यक्ति, व्याख्या, वर्गीकरण, प्रश्न पूछना, विश्लेषण, प्रयोग, न्याय और समानता की चिंता, सहयोग।",
+              "भोजन, कपड़े, घर और भाषा की विविधता का सम्मान करें; जेंडर और जाति की रूढ़ियों से बचें; दिव्यांग बच्चों के लिए गतिविधियाँ अनुकूल करें।"
+            ]
+          },
+          "concepts": [
+            "evs_assessment",
+            "evs_inclusion"
+          ]
+        },
+        {
+          "heading": {
+            "en": "Body, health and animals",
+            "hi": "शरीर, स्वास्थ्य और जीव"
+          },
+          "points": {
+            "en": [
+              "Vitamin deficiencies: A night blindness, B1 beriberi, C scurvy, D rickets; iron anaemia, iodine goitre.",
+              "Mosquito diseases: malaria (Anopheles), dengue and chikungunya (Aedes). Water-borne: cholera, typhoid, jaundice.",
+              "Animals: bats use echolocation; owls see at night; dogs have a strong sense of smell; snakes sense vibration; elephants live in herds led by the oldest female.",
+              "Mammals with special features: dolphin and whale breathe air; penguin is a bird that cannot fly."
+            ],
+            "hi": [
+              "विटामिन की कमी: A रतौंधी, B1 बेरी-बेरी, C स्कर्वी, D रिकेट्स; आयरन से एनीमिया, आयोडीन से घेंघा।",
+              "मच्छर जनित रोग: मलेरिया (एनोफ़िलीज़), डेंगू और चिकनगुनिया (एडीज़)। जल जनित: हैज़ा, टाइफ़ाइड, पीलिया।",
+              "जीव: चमगादड़ प्रतिध्वनि से रास्ता खोजता है; उल्लू रात में देखता है; कुत्ते की सूंघने की शक्ति तेज़ है; साँप कंपन महसूस करता है; हाथी झुंड में रहते हैं, जिसकी मुखिया सबसे बड़ी हथिनी होती है।",
+              "विशेष: डॉल्फ़िन और व्हेल हवा में साँस लेती हैं; पेंगुइन पक्षी है जो उड़ नहीं सकता।"
+            ]
+          },
+          "concepts": [
+            "evs_health",
+            "evs_animals"
+          ]
+        },
+        {
+          "heading": {
+            "en": "Places, plants and water",
+            "hi": "स्थान, पौधे और पानी"
+          },
+          "points": {
+            "en": [
+              "Know state capitals, famous dances, monuments and stepwells (baoli); Kerala: backwaters, Rajasthan: desert, Ladakh: cold desert.",
+              "Plants: photosynthesis needs sunlight, water, CO₂ and chlorophyll; seeds spread by wind, water, animals, explosion.",
+              "Water conservation: rainwater harvesting, johad, kul (Himachal), stepwells. Reduce, reuse, recycle."
+            ],
+            "hi": [
+              "राज्यों की राजधानियाँ, प्रसिद्ध नृत्य, स्मारक और बावड़ी जानें; केरल: बैकवॉटर, राजस्थान: मरुस्थल, लद्दाख: ठंडा मरुस्थल।",
+              "पौधे: प्रकाश संश्लेषण के लिए धूप, पानी, CO₂ और क्लोरोफ़िल चाहिए; बीज हवा, पानी, जानवरों और फटकर फैलते हैं।",
+              "जल संरक्षण: वर्षा जल संचयन, जोहड़, कूल (हिमाचल), बावड़ी। कम करें, दोबारा उपयोग करें, पुनर्चक्रण करें।"
+            ]
+          },
+          "concepts": [
+            "evs_geo",
+            "evs_environment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths",
+      "title": {
+        "en": "Mathematics & its pedagogy",
+        "hi": "गणित एवं उसका शिक्षाशास्त्र"
+      },
+      "intro": {
+        "en": "30 questions: about 15 content (Class 1–5 level) and 15 pedagogy.",
+        "hi": "30 प्रश्न: लगभग 15 विषयवस्तु (कक्षा 1–5 स्तर) और 15 शिक्षाशास्त्र।"
+      },
+      "blocks": [
+        {
+          "heading": {
+            "en": "Nature of maths and NCF 2005",
+            "hi": "गणित की प्रकृति और NCF 2005"
+          },
+          "points": {
+            "en": [
+              "Maths is abstract, logical and about patterns; aim is to 'mathematise' the child's thinking.",
+              "NCF 2005: children should enjoy maths, pose and solve meaningful problems, see maths in daily life.",
+              "Move concrete → pictorial → abstract (CPA). Use the child's language and context."
+            ],
+            "hi": [
+              "गणित अमूर्त, तार्किक और पैटर्न से जुड़ा है; उद्देश्य बच्चे के चिंतन का 'गणितीकरण' है।",
+              "NCF 2005: बच्चे गणित का आनंद लें, सार्थक प्रश्न बनाएँ और हल करें, दैनिक जीवन में गणित देखें।",
+              "मूर्त → चित्रात्मक → अमूर्त (CPA) क्रम में चलें। बच्चे की भाषा और संदर्भ का उपयोग करें।"
+            ]
+          },
+          "concepts": [
+            "m_methods"
+          ]
+        },
+        {
+          "heading": {
+            "en": "Methods and early number",
+            "hi": "विधियाँ और आरंभिक संख्या"
+          },
+          "points": {
+            "en": [
+              "Inductive (examples → rule) suits primary classes; deductive goes rule → examples.",
+              "Others: play-way, problem solving, discovery, project method, analytic (unknown to known) and synthetic (known to unknown).",
+              "Pre-number skills: matching, sorting, classification, seriation, one-to-one correspondence, conservation.",
+              "Subitizing: knowing small quantities at a glance without counting."
+            ],
+            "hi": [
+              "आगमन विधि (उदाहरण → नियम) प्राथमिक कक्षाओं के लिए उपयुक्त; निगमन नियम → उदाहरण।",
+              "अन्य: खेल विधि, समस्या समाधान, खोज, परियोजना विधि, विश्लेषण (अज्ञात से ज्ञात) और संश्लेषण (ज्ञात से अज्ञात)।",
+              "पूर्व-संख्या कौशल: मिलान, छँटाई, वर्गीकरण, क्रमबद्धता, एक-से-एक संगति, संरक्षण।",
+              "सबिटाइज़िंग: छोटी संख्या को बिना गिने एक नज़र में पहचानना।"
+            ]
+          },
+          "concepts": [
+            "m_prenumber"
+          ],
+          "tip": {
+            "en": "For Classes 1–5, prefer concrete objects and the inductive method.",
+            "hi": "कक्षा 1–5 के लिए मूर्त वस्तुएँ और आगमन विधि को प्राथमिकता दें।"
+          }
+        },
+        {
+          "heading": {
+            "en": "Errors, remedies and aids",
+            "hi": "त्रुटियाँ, उपचार और सहायक सामग्री"
+          },
+          "points": {
+            "en": [
+              "Errors show how children think; analyse the pattern, then do remedial teaching (e.g. place-value errors → use bundles and sticks, abacus).",
+              "Van Hiele levels in geometry: 0 visualisation, 1 analysis, 2 informal deduction, 3 deduction, 4 rigour. Primary children are at levels 0–1.",
+              "Aids: tangram (shapes), geoboard (area, perimeter), Dienes blocks and abacus (place value), number line, fraction strips.",
+              "Assessment: open-ended questions, oral work, portfolios; check understanding, not just the answer."
+            ],
+            "hi": [
+              "त्रुटियाँ बताती हैं कि बच्चे कैसे सोचते हैं; पैटर्न का विश्लेषण करें, फिर उपचारात्मक शिक्षण करें (जैसे स्थानीय मान की त्रुटि → बंडल-तीलियाँ, गिनतारा)।",
+              "ज्यामिति में वैन हील स्तर: 0 दृश्यीकरण, 1 विश्लेषण, 2 अनौपचारिक निगमन, 3 निगमन, 4 परिशुद्धता। प्राथमिक बच्चे स्तर 0–1 पर होते हैं।",
+              "सामग्री: टेनग्राम (आकृतियाँ), जियोबोर्ड (क्षेत्रफल, परिमाप), डीन्स ब्लॉक और गिनतारा (स्थानीय मान), संख्या रेखा, भिन्न पट्टियाँ।",
+              "आकलन: मुक्त-उत्तरीय प्रश्न, मौखिक कार्य, पोर्टफोलियो; केवल उत्तर नहीं, समझ जाँचें।"
+            ]
+          },
+          "concepts": [
+            "m_errors",
+            "m_aids"
+          ],
+          "tip": {
+            "en": "A repeated mistake is a 'misconception'; the remedy is to find its cause, not more drill.",
+            "hi": "बार-बार होने वाली गलती 'भ्रांति' है; उपाय उसका कारण खोजना है, अधिक अभ्यास नहीं।"
+          }
+        },
+        {
+          "heading": {
+            "en": "Content quick facts",
+            "hi": "विषयवस्तु के त्वरित तथ्य"
+          },
+          "points": {
+            "en": [
+              "Smallest prime is 2; 1 is neither prime nor composite. LCM × HCF = product of two numbers.",
+              "Divisibility: 3 if digit sum divisible by 3; 4 if last two digits; 11 if difference of alternate digit sums is 0 or 11.",
+              "Perimeter of rectangle = 2(l+b), area = l×b; square: 4a and a². 1 m = 100 cm, 1 km = 1000 m, 1 L = 1000 mL.",
+              "Profit % = profit ÷ CP × 100. Angles: right 90°, straight 180°, full turn 360°. Square has 4 lines of symmetry, circle infinite."
+            ],
+            "hi": [
+              "सबसे छोटी अभाज्य संख्या 2 है; 1 न अभाज्य न भाज्य। LCM × HCF = दोनों संख्याओं का गुणनफल।",
+              "विभाज्यता: 3 से यदि अंकों का योग 3 से विभाज्य; 4 से यदि अंतिम दो अंक; 11 से यदि एकांतर अंकों के योग का अंतर 0 या 11।",
+              "आयत का परिमाप = 2(l+b), क्षेत्रफल = l×b; वर्ग: 4a और a²। 1 मी = 100 सेमी, 1 किमी = 1000 मी, 1 ली = 1000 मिली।",
+              "लाभ % = लाभ ÷ क्रय मूल्य × 100। कोण: समकोण 90°, सरल 180°, पूर्ण 360°। वर्ग में 4 सममित रेखाएँ, वृत्त में अनंत।"
+            ]
+          },
+          "concepts": [
+            "numbers",
+            "geometry",
+            "measurement",
+            "fractions",
+            "ratio_profit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "title": {
+        "en": "English: language pedagogy",
+        "hi": "English: language pedagogy"
+      },
+      "intro": {
+        "en": "30 questions: comprehension passages plus language pedagogy. Pedagogy terms are asked in English.",
+        "hi": "30 questions: comprehension passages plus language pedagogy. Pedagogy terms are asked in English."
+      },
+      "blocks": [
+        {
+          "heading": {
+            "en": "Language acquisition",
+            "hi": "Language acquisition"
+          },
+          "points": {
+            "en": [
+              "Acquisition is natural and subconscious (mother tongue); learning is conscious and formal.",
+              "Chomsky: LAD, children are born with the ability to learn language. Krashen: comprehensible input (i+1), low affective filter.",
+              "Vygotsky: language develops through social interaction. Skinner: imitation and reinforcement.",
+              "Multilingualism is a resource; the child's home language supports learning English."
+            ],
+            "hi": [
+              "Acquisition is natural and subconscious (mother tongue); learning is conscious and formal.",
+              "Chomsky: LAD, children are born with the ability to learn language. Krashen: comprehensible input (i+1), low affective filter.",
+              "Vygotsky: language develops through social interaction. Skinner: imitation and reinforcement.",
+              "Multilingualism is a resource; the child's home language supports learning English."
+            ]
+          },
+          "concepts": [
+            "eng_acquisition",
+            "language_dev"
+          ]
+        },
+        {
+          "heading": {
+            "en": "Teaching reading and writing",
+            "hi": "Teaching reading and writing"
+          },
+          "points": {
+            "en": [
+              "Skill order: Listening → Speaking → Reading → Writing (LSRW).",
+              "Skimming = for the main idea; scanning = for specific information; extensive reading = for pleasure; intensive = for detail.",
+              "Reading means making meaning, not decoding only. Use pre-, while- and post-reading tasks; print-rich classroom.",
+              "Writing is a process: brainstorm, draft, revise, edit, publish."
+            ],
+            "hi": [
+              "Skill order: Listening → Speaking → Reading → Writing (LSRW).",
+              "Skimming = for the main idea; scanning = for specific information; extensive reading = for pleasure; intensive = for detail.",
+              "Reading means making meaning, not decoding only. Use pre-, while- and post-reading tasks; print-rich classroom.",
+              "Writing is a process: brainstorm, draft, revise, edit, publish."
+            ]
+          },
+          "concepts": [
+            "eng_reading"
+          ]
+        },
+        {
+          "heading": {
+            "en": "Methods and approaches",
+            "hi": "Methods and approaches"
+          },
+          "points": {
+            "en": [
+              "Communicative approach: language for real communication; fluency before accuracy.",
+              "Grammar-translation: uses mother tongue, focus on rules (old). Direct method: no mother tongue, oral first.",
+              "Teach grammar in context, not by rote rules. Use stories, rhymes, role play, games.",
+              "Errors are a natural part of learning; correct gently and indirectly."
+            ],
+            "hi": [
+              "Communicative approach: language for real communication; fluency before accuracy.",
+              "Grammar-translation: uses mother tongue, focus on rules (old). Direct method: no mother tongue, oral first.",
+              "Teach grammar in context, not by rote rules. Use stories, rhymes, role play, games.",
+              "Errors are a natural part of learning; correct gently and indirectly."
+            ]
+          },
+          "concepts": [
+            "eng_teaching"
+          ],
+          "tip": {
+            "en": "Prefer options about meaningful context and communication over drills and rules.",
+            "hi": "Prefer options about meaningful context and communication over drills and rules."
+          }
+        },
+        {
+          "heading": {
+            "en": "Assessment and remedial teaching",
+            "hi": "Assessment and remedial teaching"
+          },
+          "points": {
+            "en": [
+              "Formative assessment through observation, portfolios, peer and self-assessment.",
+              "Remedial teaching follows diagnosis of specific difficulties.",
+              "Phonemic awareness and phonics help early readers; dyslexia affects reading.",
+              "Test language use in context, not memorised answers."
+            ],
+            "hi": [
+              "Formative assessment through observation, portfolios, peer and self-assessment.",
+              "Remedial teaching follows diagnosis of specific difficulties.",
+              "Phonemic awareness and phonics help early readers; dyslexia affects reading.",
+              "Test language use in context, not memorised answers."
+            ]
+          },
+          "concepts": [
+            "eng_teaching",
+            "eng_reading"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hindi",
+      "title": {
+        "en": "हिंदी: भाषा शिक्षाशास्त्र",
+        "hi": "हिंदी: भाषा शिक्षाशास्त्र"
+      },
+      "intro": {
+        "en": "30 प्रश्न: अपठित गद्यांश/पद्यांश और भाषा शिक्षाशास्त्र।",
+        "hi": "30 प्रश्न: अपठित गद्यांश/पद्यांश और भाषा शिक्षाशास्त्र।"
+      },
+      "blocks": [
+        {
+          "heading": {
+            "en": "भाषा अर्जन और बहुभाषिकता",
+            "hi": "भाषा अर्जन और बहुभाषिकता"
+          },
+          "points": {
+            "en": [
+              "अर्जन स्वाभाविक और अचेतन होता है (मातृभाषा); अधिगम सचेत और औपचारिक।",
+              "चॉम्स्की: भाषा अर्जन यंत्र (LAD), भाषा सीखने की क्षमता जन्मजात है। वाइगोत्स्की: भाषा सामाजिक अंतःक्रिया से विकसित होती है।",
+              "बहुभाषिकता कक्षा के लिए संसाधन है, बाधा नहीं (NCF 2005)।",
+              "बच्चे की घर की भाषा का सम्मान करें; उसे स्कूल की भाषा से जोड़ें।"
+            ],
+            "hi": [
+              "अर्जन स्वाभाविक और अचेतन होता है (मातृभाषा); अधिगम सचेत और औपचारिक।",
+              "चॉम्स्की: भाषा अर्जन यंत्र (LAD), भाषा सीखने की क्षमता जन्मजात है। वाइगोत्स्की: भाषा सामाजिक अंतःक्रिया से विकसित होती है।",
+              "बहुभाषिकता कक्षा के लिए संसाधन है, बाधा नहीं (NCF 2005)।",
+              "बच्चे की घर की भाषा का सम्मान करें; उसे स्कूल की भाषा से जोड़ें।"
+            ]
+          },
+          "concepts": [
+            "hin_acquisition"
+          ],
+          "tip": {
+            "en": "जिस विकल्प में बच्चे की मातृभाषा को संसाधन माना गया हो, वही प्रायः सही होता है।",
+            "hi": "जिस विकल्प में बच्चे की मातृभाषा को संसाधन माना गया हो, वही प्रायः सही होता है।"
+          }
+        },
+        {
+          "heading": {
+            "en": "पढ़ना और लिखना",
+            "hi": "पढ़ना और लिखना"
+          },
+          "points": {
+            "en": [
+              "कौशल का क्रम: सुनना → बोलना → पढ़ना → लिखना।",
+              "पढ़ना = अर्थ ग्रहण करना, केवल अक्षर पहचानना नहीं। समझ के साथ पढ़ना मुख्य उद्देश्य है।",
+              "सस्वर वाचन से उच्चारण, मौन वाचन से गति और समझ बढ़ती है।",
+              "समृद्ध प्रिंट परिवेश, बाल साहित्य और पुस्तकालय पढ़ने की आदत डालते हैं। लेखन एक प्रक्रिया है: विचार, मसौदा, सुधार।"
+            ],
+            "hi": [
+              "कौशल का क्रम: सुनना → बोलना → पढ़ना → लिखना।",
+              "पढ़ना = अर्थ ग्रहण करना, केवल अक्षर पहचानना नहीं। समझ के साथ पढ़ना मुख्य उद्देश्य है।",
+              "सस्वर वाचन से उच्चारण, मौन वाचन से गति और समझ बढ़ती है।",
+              "समृद्ध प्रिंट परिवेश, बाल साहित्य और पुस्तकालय पढ़ने की आदत डालते हैं। लेखन एक प्रक्रिया है: विचार, मसौदा, सुधार।"
+            ]
+          },
+          "concepts": [
+            "hin_reading"
+          ]
+        },
+        {
+          "heading": {
+            "en": "शिक्षण विधियाँ और आकलन",
+            "hi": "शिक्षण विधियाँ और आकलन"
+          },
+          "points": {
+            "en": [
+              "व्याकरण संदर्भ में पढ़ाएँ (आगमन विधि), नियम रटाकर नहीं।",
+              "कहानी, कविता, नाटक, भूमिका-निर्वाह और बातचीत से भाषा सिखाएँ।",
+              "त्रुटियाँ सीखने का स्वाभाविक हिस्सा हैं; उपचारात्मक शिक्षण निदान के बाद।",
+              "आकलन सतत और व्यापक हो: मौखिक, लिखित, पोर्टफोलियो, स्व-आकलन; भाषा प्रयोग की क्षमता जाँचें।"
+            ],
+            "hi": [
+              "व्याकरण संदर्भ में पढ़ाएँ (आगमन विधि), नियम रटाकर नहीं।",
+              "कहानी, कविता, नाटक, भूमिका-निर्वाह और बातचीत से भाषा सिखाएँ।",
+              "त्रुटियाँ सीखने का स्वाभाविक हिस्सा हैं; उपचारात्मक शिक्षण निदान के बाद।",
+              "आकलन सतत और व्यापक हो: मौखिक, लिखित, पोर्टफोलियो, स्व-आकलन; भाषा प्रयोग की क्षमता जाँचें।"
+            ]
+          },
+          "concepts": [
+            "hin_teaching"
+          ]
+        },
+        {
+          "heading": {
+            "en": "व्याकरण के त्वरित तथ्य",
+            "hi": "व्याकरण के त्वरित तथ्य"
+          },
+          "points": {
+            "en": [
+              "संज्ञा के भेद: व्यक्तिवाचक, जातिवाचक, भाववाचक (+ समूहवाचक, द्रव्यवाचक)।",
+              "संधि के भेद: स्वर, व्यंजन, विसर्ग। समास: अव्ययीभाव, तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि।",
+              "उपसर्ग शब्द के आगे, प्रत्यय शब्द के पीछे लगता है (जैसे अ + ज्ञान, मीठा + आस)।",
+              "पर्यायवाची, विलोम, मुहावरे और लोकोक्तियाँ अर्थ के साथ याद करें।"
+            ],
+            "hi": [
+              "संज्ञा के भेद: व्यक्तिवाचक, जातिवाचक, भाववाचक (+ समूहवाचक, द्रव्यवाचक)।",
+              "संधि के भेद: स्वर, व्यंजन, विसर्ग। समास: अव्ययीभाव, तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि।",
+              "उपसर्ग शब्द के आगे, प्रत्यय शब्द के पीछे लगता है (जैसे अ + ज्ञान, मीठा + आस)।",
+              "पर्यायवाची, विलोम, मुहावरे और लोकोक्तियाँ अर्थ के साथ याद करें।"
+            ]
+          },
+          "concepts": [
+            "hin_grammar"
+          ]
+        }
+      ]
+    }
+  ]
+}

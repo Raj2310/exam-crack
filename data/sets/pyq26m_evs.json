@@ -1,0 +1,854 @@
+{
+ "id": "pyq26m_evs",
+ "title": {
+  "en": "Past paper Mar 2026 · EVS",
+  "hi": "पिछला पेपर मार्च 2026 · पर्यावरण"
+ },
+ "description": {
+  "en": "Official CBSE CTET Paper 1, 01 Mar 2026 (Set K); answers from the CBSE final answer key · Environmental Studies, Q61–90 · 30 questions",
+  "hi": "आधिकारिक CBSE CTET पेपर 1, 01 मार्च 2026 (सेट K); उत्तर CBSE की अंतिम उत्तर कुंजी से · पर्यावरण अध्ययन, प्रश्न 61–90 · 30 प्रश्न"
+ },
+ "suggestedMinutes": 30,
+ "questions": [
+  {
+   "id": "p26v61",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Which of the following are used for “Cheraw”, a special dance form of Mizoram ?",
+    "hi": "निम्नलिखित में से कौन-से मिज़ोरम के विशेष नृत्य रूप “चेरॉ” में इस्तेमाल होते हैं ?"
+   },
+   "options": {
+    "en": [
+     "Clay pots, Wooden clubs",
+     "Bamboo sticks , Drums",
+     "Whistle, Dhol",
+     "Bamboo sticks, Flute"
+    ],
+    "hi": [
+     "मिट्टी के घड़े, लकड़ी की डंडियाँ",
+     "बाँस की डंडियाँ, ढोल",
+     "सीटी, ढोल",
+     "बाँस की डंडियाँ, बाँसुरी"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Cheraw, Mizoram's bamboo dance, is performed with dancers stepping between clapping bamboo sticks to the beat of drums.",
+    "hi": "मिज़ोरम का चेराव (बाँस नृत्य) बाँस की डंडियों के बीच कदम रखते हुए ढोल की थाप पर किया जाता है।"
+   }
+  },
+  {
+   "id": "p26v62",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "Which one of the following products is not obtained from Petroleum ?",
+    "hi": "निम्नलिखित में से कौन-से एक उत्पाद पेट्रोलियम से प्राप्त नहीं होता है ?"
+   },
+   "options": {
+    "en": [
+     "Kerosene oil",
+     "Wax",
+     "Grease",
+     "Jatropa oil"
+    ],
+    "hi": [
+     "के रोसिन तेल",
+     "मोम",
+     "ग्रीज़",
+     "जैट्रोपा तेल"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Kerosene, wax and grease come from petroleum. Jatropha oil comes from the seeds of a plant.",
+    "hi": "मिट्टी का तेल, मोम और ग्रीस पेट्रोलियम से मिलते हैं। जट्रोफा तेल एक पौधे के बीजों से मिलता है।"
+   }
+  },
+  {
+   "id": "p26v63",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Which of the following statements is true about weaver birds ?",
+    "hi": "वीवर पक्षी के बारे में निम्नलिखित में से कौन-सा कथन सही है ?"
+   },
+   "options": {
+    "en": [
+     "They are only found in South America.",
+     "They are nocturnal birds.",
+     "The male and female weaver birds together make beautifully woven nests.",
+     "The female bird chooses the nest she likes the most and decides to lay her eggs there."
+    ],
+    "hi": [
+     "ये केवल दक्षिण अमेरिका में पाए जाते हैं।",
+     "ये निशाचर (रात के ) पक्षी हैं।",
+     "मादा और नर वीवर पक्षी दोनों मिलकर खूबसूरत घोंसला बनाते हैं।",
+     "मादा वीवर पक्षी को जो घोंसला सबसे अच्छा लगता है, उसमें ही वह अंडे देती है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The male weaver bird builds several nests and the female chooses the one she likes to lay her eggs in.",
+    "hi": "नर बया कई घोंसले बनाता है और मादा जो घोंसला पसंद करती है उसी में अंडे देती है।"
+   }
+  },
+  {
+   "id": "p26v64",
+   "section": "evs",
+   "concept": "evs_health",
+   "q": {
+    "en": "When moist bread is kept in a closed container for 3 – 4 days, greenish black patches grow on bread. The greenish black patches growing on it is ___________.",
+    "hi": "अगर गीली ब्रेड को किसी बंद डिब्बे में 3 – 4 दिन के लिए रखा जाए, ब्रेड पर कुछ हरे-काले धब्बे दिखते हैं। उस पर हरे-काले धब्बे हैं :"
+   },
+   "options": {
+    "en": [
+     "Mushroom",
+     "Bacteria",
+     "Yeast",
+     "Bread Mold"
+    ],
+    "hi": [
+     "मशरूम (कुकुरमुत्ता)",
+     "जीवाणु",
+     "खमीर",
+     "ब्रेड मोल्ड"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Greenish-black patches on moist bread are bread mould, a fungus.",
+    "hi": "नम ब्रेड पर हरे-काले धब्बे ब्रेड मोल्ड (फफूँद) होते हैं।"
+   }
+  },
+  {
+   "id": "p26v65",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Match the Classical dances with the States associated :\nClassical Dance State\nA. Bharatanatyam i. Andhra Pradesh\nB. Kathak ii. Kerala\nC. Mohiniattam iii. Uttar Pradesh\nD. Kuchipudi iv. Tamil Nadu\nChoose the correct option from the following :",
+    "hi": "निम्नलिखित शास्त्रीय नृत्यों का संबंधित राज्यों से मिलान कीजिए :\nशास्त्रीय नृत्य राज्य\nA. भरतनाट्यम i. आँध्र प्रदेश\nB. कथक ii. केरल\nC. मोहिनिअट्टम iii. उत्तर प्रदेश\nD. कुचिपुड़ी iv. तमिलनाडु\nनिम्नलिखित में से सही विकल्प चुनिए :"
+   },
+   "options": {
+    "en": [
+     "A-i, B-iii, C-ii, D-iv",
+     "A-iii, B-iv, C-i, D-ii",
+     "A-ii, B-i, C-iv, D-iii",
+     "A-iv, B-iii, C-ii, D-i"
+    ],
+    "hi": [
+     "A-i, B-iii, C-ii, D-iv",
+     "A-iii, B-iv, C-i, D-ii",
+     "A-ii, B-i, C-iv, D-iii",
+     "A-iv, B-iii, C-ii, D-i"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Bharatanatyam: Tamil Nadu; Kathak: Uttar Pradesh; Mohiniattam: Kerala; Kuchipudi: Andhra Pradesh.",
+    "hi": "भरतनाट्यम: तमिलनाडु; कथक: उत्तर प्रदेश; मोहिनीअट्टम: केरल; कुचिपुड़ी: आंध्र प्रदेश।"
+   }
+  },
+  {
+   "id": "p26v66",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "The bordering states of Madhya Pradesh are :",
+    "hi": "मध्य प्रदेश के सीमान्तवर्ती राज्य हैं :"
+   },
+   "options": {
+    "en": [
+     "Gujarat, Chhattisgarh, Bihar",
+     "Rajasthan, Gujarat, Haryana",
+     "Uttar Pradesh, Maharashtra, Gujarat",
+     "Gujarat, Maharashtra, Jharkhand"
+    ],
+    "hi": [
+     "गुजरात, छत्तीसगढ़, बिहार",
+     "राजस्थान, गुजरात, हरियाणा",
+     "उत्तर प्रदेश, महाराष्ट्र, गुजरात",
+     "गुजरात, महाराष्ट्र, झारखंड"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Madhya Pradesh borders Uttar Pradesh, Maharashtra, Gujarat, Rajasthan and Chhattisgarh. It does not border Bihar, Haryana or Jharkhand.",
+    "hi": "मध्य प्रदेश की सीमा उत्तर प्रदेश, महाराष्ट्र, गुजरात, राजस्थान और छत्तीसगढ़ से लगती है। बिहार, हरियाणा या झारखंड से नहीं।"
+   }
+  },
+  {
+   "id": "p26v67",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Consider the following description of the common houses built in a part of our country :\n“Houses made of stones or wood with slanting roofs”.\nThis part is :",
+    "hi": "हमारे देश के किसी भाग में बने सामान्य घरों के नीचे दिए गए विवरण पर विचार कीजिए :\n“ढालू छतों वाले पत्थर अथवा लकड़ी से बने घर”\nयह भाग है :"
+   },
+   "options": {
+    "en": [
+     "Assam",
+     "Ladakh",
+     "Rajasthan",
+     "Himachal Pradesh"
+    ],
+    "hi": [
+     "असम",
+     "लद्दाख",
+     "राजस्थान",
+     "हिमाचल प्रदेश"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "In hilly Himachal Pradesh houses are made of stone or wood with slanting roofs so that rain and snow slide off.",
+    "hi": "पहाड़ी हिमाचल प्रदेश में घर पत्थर या लकड़ी के और ढलवाँ छत वाले होते हैं ताकि बारिश और बर्फ़ फिसल जाए।"
+   }
+  },
+  {
+   "id": "p26v68",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : Bhimbetka is famous for caves and shelters.\nReason (R) : These rock shelters are close to the Narmada Valley.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : भीमबेटका गुफाओं और शरण के लिए प्रसिद्ध है।\nकारण (R) : यह चट्टानी शरण नर्मदा घाटी के समीप हैं।"
+   },
+   "options": {
+    "en": [
+     "(A) is true, but (R) is false.",
+     "(A) is false, but (R) is true.",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) सही है, लेकिन (R) ग़लत है।",
+     "(A) ग़लत है, लेकिन (R) सही है।",
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Both are true: Bhimbetka is famous for its rock shelters and cave paintings, and it lies near the Narmada valley. Being near the river does not explain why it is famous.",
+    "hi": "दोनों सही हैं: भीमबेटका अपने शैलाश्रयों और गुफा चित्रों के लिए प्रसिद्ध है, और यह नर्मदा घाटी के पास है। नदी के पास होना इसकी प्रसिद्धि का कारण नहीं है।"
+   }
+  },
+  {
+   "id": "p26v69",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "A doctor is located at X and his clinic is located at Y. Since there is no straight road between the two locations, the doctor first goes to A which is about 250 m due South of X, then goes to B which is about\n400 m due East of A, then to C which is about 125 m South of B, and finally reaches the clinic at Y which is about 650 m due West of C. With respect to the clinic at Y, the actual direction of the doctor’s house at X is :",
+    "hi": "कोई डॉक्टर X पर स्थित है और उसका क्लिनिक Y पर स्थित है। चूँकि इन दोनों स्थितियों के बीच कोई सीधा सड़क नहीं है अत:\nडॉक्टर पहले X से A पर जाते हैं जो X के ठीक दक्षिण में लगभग 250 मीटर की दूरी पर है, फिर B पर जाते हैं जो A के ठीक पूर्व में लगभग 400 मीटर की दूरी पर है, फिर C पर जाते हैं जो B के ठीक दक्षिण में लगभग 125 मीटर की दूरी पर है, और अन्त में वह Y पर अपने क्लिनिक पहुँचते हैं जो C के ठीक पश्चिम में लगभग 650 मीटर की दूरी पर है। Y पर क्लिनिक के सापेक्ष, X पर डॉक्टर के घर की सही दिशा क्या है ?"
+   },
+   "options": {
+    "en": [
+     "South-West",
+     "North-East",
+     "South-East",
+     "North-West"
+    ],
+    "hi": [
+     "दक्षिण-पश्चिम",
+     "उत्तर-पूर्व",
+     "दक्षिण-पूर्व",
+     "उत्तर-पश्चिम"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "From X the doctor ends 250 m West and 375 m South (400 – 650 = –250 east-west; 250 + 125 = 375 south). So from Y, X lies to the North-East.",
+    "hi": "X से डॉक्टर अंत में 250 m पश्चिम और 375 m दक्षिण पहुँचता है (400 – 650 = –250; 250 + 125 = 375)। अतः Y से X उत्तर-पूर्व दिशा में है।"
+   }
+  },
+  {
+   "id": "p26v70",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Which of the following look after and guard the ants’ nest ?",
+    "hi": "चींटियों के बिल की देख-भाल और सुरक्षा निम्नलिखित में से कौन करता है ?"
+   },
+   "options": {
+    "en": [
+     "Soldier Ants",
+     "Pharaoh Ant",
+     "Queen Ant",
+     "Worker Ants"
+    ],
+    "hi": [
+     "सिपाही चींटियाँ",
+     "फे रो (राजा) चींटी",
+     "रानी चींटी",
+     "काम करने वाली चींटियाँ"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Soldier ants guard the nest. Worker ants collect food and the queen lays eggs.",
+    "hi": "सैनिक चींटियाँ घोंसले की रक्षा करती हैं। श्रमिक चींटियाँ भोजन लाती हैं और रानी अंडे देती है।"
+   }
+  },
+  {
+   "id": "p26v71",
+   "section": "evs",
+   "concept": "evs_health",
+   "q": {
+    "en": "Consider the following statements :\n(i) Dr. Beaumont is the person who on the basis of his experiments found many secrets about digestion of food.\n(ii) He found that a stomach churns the food to digest it with the help of digestive juices secreted by it.\n(iii) He also found that the juice in our stomach is basic.\n(iv) Dr. Beaumont did experiments on the stomach of the same person for nineteen years.\nThe correct statements are :",
+    "hi": "निम्नलिखित कथनों पर विचार कीजिए :\n(i) डॉ. ब्यूमोंट वह व्यक्ति हैं जिन्होंने अपने प्रयोगों से भोजन के पाचन के कई रहस्य खोले।\n(ii) उन्होंने यह पाया कि पाचक रसों का स्रावण करके हमारा पेट भोजन को बिलोता और पचाता है।\n(iii) उन्होंने यह भी पाया कि हमारे पेट में पाचक रस क्षारीय होता है।\n(iv) डॉ. ब्यूमोंट ने एक ही व्यक्ति के पेट पर उन्नीस वर्ष तक प्रयोग किए।\nसही कथन हैं :"
+   },
+   "options": {
+    "en": [
+     "(ii) and (iv)",
+     "(i) and (iii)",
+     "(i) and (iv)",
+     "(i) and (ii)"
+    ],
+    "hi": [
+     "(ii) और (iv)",
+     "(i) और (iii)",
+     "(i) और (iv)",
+     "(i) और (ii)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Dr Beaumont found that the stomach churns food and digests it with its own juices. Stomach juice is acidic, not basic, and the experiments on Alexis St. Martin did not run for nineteen years.",
+    "hi": "डॉ. ब्यूमोंट ने पाया कि आमाशय भोजन को मथता है और अपने रसों से पचाता है। आमाशय का रस अम्लीय होता है, क्षारीय नहीं, और प्रयोग उन्नीस वर्ष तक नहीं चले।"
+   }
+  },
+  {
+   "id": "p26v72",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Consider the following statements and select which one of the statements is not correct.",
+    "hi": "निम्नलिखित कथनों पर विचार कीजिए एवं उस कथन को चुनिए जो सही नहीं है।"
+   },
+   "options": {
+    "en": [
+     "A herd usually has 10 to 12 female elephants and young ones.",
+     "Oldest female elephant is the leader of the herd.",
+     "An elephant herd has only females and baby elephants.",
+     "Male elephants leave the herd when they are 24-25 years old."
+    ],
+    "hi": [
+     "एक झुंड में सामान्यतया 10 से 12 हथिनियाँ और बच्चे होते हैं।",
+     "झुंड की सबसे बुजुर्ग हथिनी ही पूरे झुंड की नेता होती है।",
+     "हाथियों के झुंड में केवल हथिनियाँ और बच्चे ही रहते हैं।",
+     "हाथी 24-25 वर्ष की आयु तक ही इस झुंड में रहते हैं।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Male elephants leave the herd at about 14 to 15 years, not 24 to 25. The other statements are true.",
+    "hi": "नर हाथी लगभग 14-15 वर्ष की उम्र में झुंड छोड़ देते हैं, 24-25 में नहीं। बाकी कथन सही हैं।"
+   }
+  },
+  {
+   "id": "p26v73",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Gandhiji went on a long march called ‘Dandi March’ in 1930 to break the Salt law imposed by the British.\nHis march (yatra) was from ___________ to ___________ in Gujarat.",
+    "hi": "गांधीजी अंग्रेजों द्वारा लगाए गए नमक कानून को तोड़ने के लिए 1930 में ‘दांडी मार्च’ नामक एक लंबी यात्रा पर निकले। उन्होंने अपनी गुजरात में ___________ से ___________ तक अपनी यात्रा की।"
+   },
+   "options": {
+    "en": [
+     "Dandi seashore, Ahmedabad",
+     "Ahmedabad, Dandi seashore",
+     "Ahmedabad, Gandhi Nagar",
+     "Gandhi Nagar, Sabarmati"
+    ],
+    "hi": [
+     "दांडी समुद्रतट, अहमदाबाद",
+     "अहमदाबाद, दांडी समुद्रतट",
+     "अहमदाबाद, गांधी नगर",
+     "गांधी नगर, साबरमती"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The Dandi March of 1930 went from Sabarmati Ashram in Ahmedabad to the seashore at Dandi.",
+    "hi": "1930 की दांडी यात्रा अहमदाबाद के साबरमती आश्रम से दांडी के समुद्र तट तक गई।"
+   }
+  },
+  {
+   "id": "p26v74",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : Sometimes, kings got their orders inscribed so that people could see, read and obey them.\nReason (R) : There are other kinds of inscriptions as well where kings and queens recorded what they did.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : कभी-कभी शासक अपने आदेशों को इस तरह उत्कीर्ण करवाते थे ताकि लोग उन्हें देख सकें , पढ़ सकें और उनका पालन कर सकें।\nकारण (A) : कुछ अन्य प्रकार के अभिलेख भी मिलते हैं जिनमें राजाओं और रानियों ने अपने कार्यों के विवरण अभिलिखित करवाए हैं।"
+   },
+   "options": {
+    "en": [
+     "(A) is true, but (R) is false.",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "(A) is false, but (R) is true.",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) सही है, लेकिन (R) ग़लत है।",
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) ग़लत है, लेकिन (R) सही है।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Both are true but separate: some inscriptions are royal orders, and others record what kings and queens did. The second does not explain the first.",
+    "hi": "दोनों सही हैं पर अलग: कुछ अभिलेख राजकीय आदेश हैं, और कुछ में राजाओं-रानियों के कार्य दर्ज हैं। दूसरा कथन पहले की व्याख्या नहीं करता।"
+   }
+  },
+  {
+   "id": "p26v75",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : Solar energy and Tidal energy are called renewable energy sources.\nReason (R) : Non-renewable energy sources take thousands of years to be renewed.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : सौर ऊर्जा और ज्वारीय ऊर्जा नवीकरणीय ऊर्जा स्रोत कहलाते हैं।\nकारण (R) : अनवीकरणीय ऊर्जा स्रोतों के नवीकरण के लिए हजारों वर्ष लगते हैं।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+     "(A) is true, but (R) is false.",
+     "(A) is false, but (R) is true."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।",
+     "(A) सही है, लेकिन (R) ग़लत है।",
+     "(A) ग़लत है, लेकिन (R) सही है।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The official key accepts R as explaining A: solar and tidal energy are renewable because they do not run out, unlike non-renewable sources that take thousands of years to form.",
+    "hi": "आधिकारिक कुंजी R को A की व्याख्या मानती है: सौर और ज्वारीय ऊर्जा नवीकरणीय हैं क्योंकि ये समाप्त नहीं होतीं, जबकि अनवीकरणीय स्रोतों को बनने में हज़ारों वर्ष लगते हैं।"
+   }
+  },
+  {
+   "id": "p26v76",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "Dev is teaching environmental issues to class V children. He takes the children of his class for field trips.\nFor assessment of children, he seeks to use an assessment tool that clearly indicates achievement criteria in all components of children’s work of any kind, from written to oral. Which of the following is an assessment tool ?",
+    "hi": "देव कक्षा V के बच्चों को पर्यावरणीय मुद्दे सिखा रहा है। वह अपनी कक्षा के बच्चों को क्षेत्र भ्रमण के लिए लेकर जाता है। बच्चों के आकलन के लिए वह एक ऐसे आकलन के उपकरण को उपयोग में लाना चाहता है जो स्पष्ट रूप से लिखित से मौखिक तक किसी भी प्रकार के बच्चों के काम के सभी घटकों में उपलब्धि मानदंड को इंगित करे। निम्नलिखित में से वह कौन-सा आकलन का उपकरण है ?"
+   },
+   "options": {
+    "en": [
+     "Rating Scale",
+     "Rubrics",
+     "Narratives of teachers",
+     "Check-list"
+    ],
+    "hi": [
+     "रेटिंग स्केल",
+     "रुब्रिक्स",
+     "शिक्षकों के आख्यान",
+     "चेक लिस्ट"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A rubric lays out clear achievement criteria for every component of a piece of work, written or oral.",
+    "hi": "रूब्रिक किसी भी कार्य (लिखित या मौखिक) के हर घटक के लिए उपलब्धि के स्पष्ट मानदंड बताता है।"
+   }
+  },
+  {
+   "id": "p26v77",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "For studying environmental issues, a teacher tells the story of the stomach of the mosquito in the words of a scientist. Which of the following is the most appropriate reason to have this story in the textbook ?",
+    "hi": "पर्यावरणीय मुद्दों के अध्ययन के लिए, एक शिक्षक मच्छर के पेट की कहानी एक वैज्ञानिक की जुबानी बच्चों को सुनाता है।\nनिम्नलिखित में से इस कहानी को पाठ्यपुस्तक में रखने का सबसे उपयुक्त कारण क्या है ?"
+   },
+   "options": {
+    "en": [
+     "Telling children what the scientific process is and after which tireless efforts the scientists complete their discovery.",
+     "Very small bacteria are seen with a microscope.",
+     "Malaria spreads only through mosquitoes.",
+     "Ronald Ross got a big prize in the field of medicine in 1902."
+    ],
+    "hi": [
+     "बच्चों को यह बताना की वैज्ञानिक प्रक्रिया क्या है तथा वैज्ञानिक किस अथक प्रयास के उपरांत अपनी खोज को पूरा करते हैं।",
+     "माइक्रोस्कोप से बहुत छोटे-छोटे जीवाणु देखे जाते हैं।",
+     "मच्छरों से ही मलेरिया फै लता है।",
+     "रोनाल्ड रॉस को 1902 में चिकित्सा के क्षेत्र में बड़ा पुरस्कार मिला।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Ronald Ross's story shows children how science works and how much patient effort a discovery takes.",
+    "hi": "रोनाल्ड रॉस की कहानी बच्चों को दिखाती है कि वैज्ञानिक प्रक्रिया कैसे चलती है और किसी खोज में कितना धैर्यपूर्ण प्रयास लगता है।"
+   }
+  },
+  {
+   "id": "p26v78",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Which of the following should not be the most appropriate while studying the world around us ?",
+    "hi": "निम्नलिखित में से क्या अपने आस-पास की दुनिया के अध्ययन के लिए सबसे उपयुक्त नहीं होना चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "Teacher centered approach",
+     "Development of qualities like problem solving",
+     "Development of positive attitude and values",
+     "Child centered approach"
+    ],
+    "hi": [
+     "शिक्षक केन्द्रित उपागम",
+     "समस्या समाधान जैसे गुणों का विकास",
+     "सकारात्मक अभिवृत्ति एवं मूल्यों का विकास",
+     "बाल केन्द्रित उपागम"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "EVS should be child-centred. A teacher-centred approach does not suit the study of the world around us.",
+    "hi": "पर्यावरण अध्ययन बाल-केंद्रित होना चाहिए। शिक्षक-केंद्रित उपागम आसपास की दुनिया के अध्ययन के लिए उपयुक्त नहीं है।"
+   }
+  },
+  {
+   "id": "p26v79",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : Conversations with people with different understanding on the same subject make us feel the need to think more critically so that our knowledge is refined.\nReason (R) : According to constructivism, the process of knowledge creation is basically a social process, in which the views and beliefs of others play an important role.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : एक ही विषय पर अलग समझ रखने वालों से वार्तालाप हमें ज्यादा आलोचनात्मक दृष्टि से सोच पाने की जरूरत महसूस कराता है जिससे कि हमारा ज्ञान परिष्कृत होता है।\nकारण (R) : रचनावाद के अनुसार ज्ञान निर्माण की प्रक्रिया मूलत: एक सामाजिक प्रक्रिया है, जिसमें दूसरों के विचार और मान्यताएँ एक अहम किरदार निभाती हैं।"
+   },
+   "options": {
+    "en": [
+     "(A) is true, but (R) is false.",
+     "(A) is false, but (R) is true.",
+     "Both (A) and (R) are correct, but (R) is not the correct explanation of (A).",
+     "Both (A) and (R) are correct and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) सही है, लेकिन (R) ग़लत है।",
+     "(A) ग़लत है, लेकिन (R) सही है।",
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Both are true and R explains A: in social constructivism others' views shape knowledge, so differing views push us to think critically.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: सामाजिक रचनावाद में दूसरों के विचार ज्ञान को आकार देते हैं, इसलिए अलग विचार हमें आलोचनात्मक सोचने को प्रेरित करते हैं।"
+   }
+  },
+  {
+   "id": "p26v80",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "Which of the following should be an objective of studying the environment by children ? Fill in the blanks given in this objective by choosing the appropriate options given below in the correct order :\nTo enhance the child’s ____________ understanding and efficiency so that curiosity about ____________ facts is awakened in him, which is helpful in moving from ____________ environment to ____________ environment.",
+    "hi": "निम्नलिखित में से क्या बच्चों के द्वारा पर्यावरण के अध्ययन का एक उद्देश्य होना चाहिए ? नीचे दिए गए उचित विकल्पों को चुनकर इस उद्देश्य में दिए गए रिक्त स्थानों को सही क्रम में भरिए :\nबच्चे की ____________ समझ व दक्षता में संवर्धन करना जिससे कि उसमें ____________ तथ्यों के प्रति जिज्ञासा जागरूक हो, जो कि ____________ परिवेश से शुरू करके ____________ परिवेश की ओर ले जाने में सहायक हो।"
+   },
+   "options": {
+    "en": [
+     "Psychodynamic, Familial, Social, Natural",
+     "Cognitive, Social, Familial, Extended",
+     "Social, Cognitive, Extended, Familial",
+     "Emotional, Natural, Cultural, Social"
+    ],
+    "hi": [
+     "मनोगत्यात्मक, पारिवारिक, सामाजिक, प्राकृतिक",
+     "संज्ञानात्मक, सामाजिक, पारिवारिक, विस्तारित",
+     "सामाजिक, संज्ञानात्मक, विस्तारित, पारिवारिक",
+     "भावात्मक, प्राकृतिक, सांस्कृतिक, सामाजिक"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "EVS aims to build cognitive understanding and curiosity about social facts, moving the child from the familiar (family) environment to the wider one.",
+    "hi": "पर्यावरण अध्ययन का उद्देश्य संज्ञानात्मक समझ और सामाजिक तथ्यों के प्रति जिज्ञासा जगाना है, ताकि बच्चा परिचित (पारिवारिक) परिवेश से विस्तृत परिवेश की ओर बढ़े।"
+   }
+  },
+  {
+   "id": "p26v81",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "Which of the following is not the appropriate indicator for assessment in studying environmental issues ?",
+    "hi": "निम्नलिखित में से कौन-सा संकेतक पर्यावरण मुद्दों के अध्ययन में आकलन के लिए उपयुक्त नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "Discussion",
+     "Observation",
+     "Analysis",
+     "Remembering"
+    ],
+    "hi": [
+     "चर्चा",
+     "अवलोकन",
+     "विश्लेषण",
+     "याद करना"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Discussion, observation and analysis are EVS assessment indicators. Plain remembering is not.",
+    "hi": "चर्चा, अवलोकन और विश्लेषण पर्यावरण अध्ययन के आकलन संकेतक हैं। केवल याद रखना नहीं।"
+   }
+  },
+  {
+   "id": "p26v82",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "A good EVS teacher always talks about environmental issues by taking examples from the children’s environment. This environment of children helps a lot in their learning. This environment of the child is ____________.",
+    "hi": "एक अच्छा पर्यावरण अध्ययन का शिक्षक हमेशा बच्चों के परिवेश से उदाहरण लेकर पर्यावरण के मुद्दों पर बात करता है। बच्चों का यह परिवेश उनके सीखने में बहुत मदद करता है। बच्चे का यह परिवेश ____________ है।"
+   },
+   "options": {
+    "en": [
+     "Tertiary context",
+     "Secondary context",
+     "Natural context",
+     "Primary context"
+    ],
+    "hi": [
+     "तृतीयक संदर्भ",
+     "द्वितीयक संदर्भ",
+     "प्राकृतिक संदर्भ",
+     "प्राथमिक संदर्भ"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The child's own immediate surroundings are the primary context for learning EVS.",
+    "hi": "बच्चे का अपना निकट परिवेश पर्यावरण अध्ययन सीखने का प्राथमिक संदर्भ है।"
+   }
+  },
+  {
+   "id": "p26v83",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Many messages related to the environment can be given through puppets, but for this, the teacher should train the children and develop special skills. Which of the following strategies by the teacher for making puppets in the classroom can motivate the children to make puppets ?\n(i) Make small groups of children so that fear and hesitation can be removed from among them.\n(ii) Promote the development of children’s self-confidence and positive thinking skills.\n(iii) Create a structured environment for the children in the classroom.\n(iv) Create a competitive environment for puppet making in the class.\nChoose the correct option :",
+    "hi": "कठपुतलियों के द्वारा पर्यावरण से जुड़े बहुत सारे संदेश दिए जा सकते हैं, लेकिन इसके लिए शिक्षक को चाहिए कि वह बच्चों को प्रशिक्षण दें एवं विशेष कौशल का विकास करें। कक्षा में कठपुतलियों के निर्माण के लिए शिक्षक के द्वारा निम्नलिखित में से कौन-सी युक्तियाँ बच्चों को प्रेरित कर सकती हैं ?\n(i) बच्चों के छोटे-छोटे समूह बनाएँ जिससे कि उनके बीच में से डर एवं हिचक बाहर निकल जाए।\n(ii) बच्चों के आत्मविश्वास को बढ़ाने तथा सकारात्मक सोच के कौशलों के विकास को बढ़ावा दें।\n(iii) कक्षा में बच्चों के लिए संरचित वातावरण का निर्माण करें।\n(iv) कक्षा में कठपुतली निर्माण के लिए प्रतिस्पर्धी वातावरण का निर्माण करें।\nसही विकल्प चुनिए :"
+   },
+   "options": {
+    "en": [
+     "(i) and (iv)",
+     "(ii) and (iii)",
+     "(i) and (ii)",
+     "(iii) and (iv)"
+    ],
+    "hi": [
+     "(i) और (iv)",
+     "(ii) और (iii)",
+     "(i) और (ii)",
+     "(iii) और (iv)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Small groups reduce fear and hesitation, and building self-confidence motivates children. A rigid structure or competition does not.",
+    "hi": "छोटे समूह भय और झिझक दूर करते हैं, और आत्मविश्वास बढ़ाना बच्चों को प्रेरित करता है। कठोर संरचना या प्रतिस्पर्धा नहीं।"
+   }
+  },
+  {
+   "id": "p26v84",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "As per the theme “Travel” given in NCERT textbook, children are made to understand the technology, design, use of metals, etc. of the olden times through historical buildings. Which general objective of studying the environment is being achieved through this theme ?",
+    "hi": "एनसीईआरटी की पाठ्यपुस्तक में दिए गए थीम “यात्रा” अनुसार, ऐतिहासिक इमारतों के माध्यम से बच्चों में पुराने समय की तकनीकी, डिज़ाइन, धातुओं का प्रयोग आदि के प्रति समझ बनाई गई है। इस थीम के द्वारा पर्यावरण के अध्ययन के कौन-से सामान्य उद्देश्य को प्राप्त किया जा रहा है ?"
+   },
+   "options": {
+    "en": [
+     "Making a report on how the survey of the buildings is done",
+     "Estimating and measuring work as a preparatory step, keeping in view the development of quantitative skills in later stages",
+     "Filling out the map of historical buildings",
+     "Connecting children with the experiences of identifying directions"
+    ],
+    "hi": [
+     "इमारतों का सर्वे कैसे किया जाता है इसका प्रतिवेदन बनाना",
+     "बाद की अवस्थाओं में मात्रात्मक कौशलों के विकास को ध्यान में रखते हुए अनुमान लगाने व मापन करने जैसे काम को एक प्रारंभिक चरण के रूप में सीखना",
+     "ऐतिहासिक इमारतों के नक्शे को भरना",
+     "बच्चों को दिशाओं की पहचान कराने के अनुभवों से जोड़ना"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The official key links this theme to estimating and measuring, as groundwork for quantitative skills later.",
+    "hi": "आधिकारिक कुंजी इस थीम को अनुमान लगाने और मापने से जोड़ती है, जो आगे के मात्रात्मक कौशलों की तैयारी है।"
+   }
+  },
+  {
+   "id": "p26v85",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "The curriculum of EVS can be made much richer and more creative only if it is based on the principle of moving from the concrete to the abstract. Which of the following is indicating the principle of concrete to abstract in the context of learning EVS ?\n(i) The knowledge of the class should be linked to the children’s own life experience.\n(ii) The natural and social environment of the child should be explained first.\n(iii) Emphasis should be placed on the need to protect the child’s natural environment.\n(iv) Emphasis should be given on the participation of children in the knowledge construction of children.\nChoose the correct option :",
+    "hi": "पर्यावरण अध्ययन की पाठ्यचर्या को बहुत अधिक समृद्ध और रचनात्मक केवल तभी बनाया जा सकता है जब यह मूर्त से अमूर्त की ओर के सिद्धांत पर आधारित हो। निम्नलिखित में से क्या पर्यावरण अध्ययन को सीखने के संदर्भ में मूर्त से अमूर्त के सिद्धांत को इंगित कर रहा है ?\n(i) कक्षा के ज्ञान को बच्चों के अपने जीवन अनुभव से जोड़ा जाए।\n(ii) सबसे पहले बच्चे के प्राकृतिक और सामाजिक वातावरण की व्याख्या की जानी चाहिए।\n(iii) बच्चे के प्राकृतिक वातावरण के संरक्षण की आवश्यकता पर ज़ोर दिया जाए।\n(iv) बच्चों के ज्ञान निर्माण में बच्चों की सहभागिता पर बल दिया जाए।\nसही विकल्प चुनिए :"
+   },
+   "options": {
+    "en": [
+     "(i) and (iv)",
+     "(i) only",
+     "(ii) only",
+     "(ii) and (iii)"
+    ],
+    "hi": [
+     "(i) और (iv)",
+     "केवल (i)",
+     "केवल (ii)",
+     "(ii) और (iii)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Linking class knowledge to children's own experience and letting them take part in building knowledge reflect moving from concrete to abstract.",
+    "hi": "कक्षा के ज्ञान को बच्चों के अपने अनुभव से जोड़ना और ज्ञान-निर्माण में उनकी भागीदारी, मूर्त से अमूर्त की ओर बढ़ने को दर्शाते हैं।"
+   }
+  },
+  {
+   "id": "p26v86",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "Which one of the following learning indicators is related to the “expression” area of assessment ?",
+    "hi": "निम्नलिखित में से कौन-सा सीखने का सूचक, आकलन के क्षेत्र “अभिव्यक्ति” से संबंधित है ?"
+   },
+   "options": {
+    "en": [
+     "Expressing ideas through pictures",
+     "Participation",
+     "Hypothesising",
+     "Prediction"
+    ],
+    "hi": [
+     "चित्रों द्वारा विचार व्यक्त करना",
+     "सहभागिता",
+     "परिकल्पना करना",
+     "अनुमान लगाना"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Expressing ideas through pictures is an indicator of the 'expression' area.",
+    "hi": "चित्रों के माध्यम से विचार व्यक्त करना 'अभिव्यक्ति' क्षेत्र का संकेतक है।"
+   }
+  },
+  {
+   "id": "p26v87",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : In environmental studies, the actions of children are not to be judged as right/wrong.\nChildren should get a chance to express their views, report observations and express their own experiences.\nSuch a recommendation has been made by the National Curriculum Framework 2005 and 2023.\nReason (R) : The National Curriculum Framework 2005 and 2023 recommend qualitative assessment of children.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : पर्यावरण अध्ययन में बच्चों के कार्यों को सही/गलत के रूप में आकलन नहीं करना है। बच्चों को अपने विचार, अवलोकन की रिपोर्ट और अपने स्वयं के अनुभवों को अभिव्यक्त करने का मौका मिलना चाहिए। ऐसी अनुशंसा राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005 और 2023 के द्वारा की गई है।\nकारण (R) : राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005 और 2023, बच्चों की गुणात्मक आकलन की सिफारिश करती है।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+     "(A) is false, but (R) is true.",
+     "Both (A) and (R) are correct, but (R) is not the correct explanation of (A).",
+     "(A) is true, but (R) is false."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।",
+     "(A) ग़लत है, लेकिन (R) सही है।",
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) ग़लत है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true and R explains A: because NCF 2005 and 2023 favour qualitative assessment, children's answers are not judged simply right or wrong.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: NCF 2005 और 2023 गुणात्मक आकलन की सिफ़ारिश करते हैं, इसलिए बच्चों के उत्तरों को केवल सही-गलत में नहीं आँका जाता।"
+   }
+  },
+  {
+   "id": "p26v88",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Experiments with water develop various process skills in children. Which one of the following is not a process skill ?",
+    "hi": "पानी के साथ प्रयोग से बच्चों में विभिन्न प्रक्रिया कौशल का विकास होता है। निम्नलिखित में से कौन-सी एक प्रक्रिया कौशल नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "Retrieving facts",
+     "Analyzing",
+     "Discussion",
+     "Drawing conclusions"
+    ],
+    "hi": [
+     "तथ्यों को पुन: प्राप्त करना",
+     "विश्लेषण करना",
+     "चर्चा करना",
+     "निष्कर्ष निकालना"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Analysing, discussing and drawing conclusions are process skills. Retrieving facts is not.",
+    "hi": "विश्लेषण, चर्चा और निष्कर्ष निकालना प्रक्रिया कौशल हैं। तथ्य याद करना नहीं।"
+   }
+  },
+  {
+   "id": "p26v89",
+   "section": "evs",
+   "concept": "evs_health",
+   "q": {
+    "en": "Which one of the following sub-themes related to “Food” should be most suitable for class III children ?",
+    "hi": "निम्नलिखित में से कौन-सा “भोजन” से संबंधित उप-प्रकरण, कक्षा III के बच्चों के लिए सबसे अधिक उपयुक्त होना चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "Cooking food and eating with family",
+     "What carnivorous animals eat ?",
+     "When food gets spoiled",
+     "From farm to market"
+    ],
+    "hi": [
+     "भोजन पकाना तथा परिवार के संग भोजन करना",
+     "मांसाहारी जानवर क्या खाते हैं ?",
+     "जब भोजन खराब हो जाता है",
+     "खेत से मंडी तक"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "For Class III, cooking and eating with the family is close to children's own lives.",
+    "hi": "कक्षा III के लिए परिवार के साथ खाना बनाना और खाना बच्चों के अपने जीवन के निकट है।"
+   }
+  },
+  {
+   "id": "p26v90",
+   "section": "evs",
+   "concept": "evs_inclusion",
+   "q": {
+    "en": "Many social issues have been kept in the NCERT Environmental Studies textbooks like who does the cleaning in the school/house, with whom the children share water/food. For such social issues, what should be the pedagogy of studying environment ?\n(i) The teacher should not impose his/her views on the children about what is right and what is wrong.\n(ii) Allow free sharing of children’s experiences and ideas.\n(iii) Such social issues should definitely be discussed in the class but should not be discussed too much.\n(iv) Children feel that such experiences have happened not only to them.\nChoose the correct option :",
+    "hi": "एनसीईआरटी के पर्यावरण अध्ययन की पाठ्यपुस्तकों में कई सामाजिक मुद्दों को रखा गया है जैसे विद्यालय/घर में कौन सफाई करता है, बच्चे पानी/खाना किसके साथ बाँटते हैं। ऐसे सामाजिक मुद्दों के लिए, पर्यावरण के अध्ययन का शिक्षणशास्त्र कैसा होना चाहिए ?\n(i) शिक्षक को क्या सही है और क्या ग़लत के बारे में अपने विचार बच्चों पर नहीं लादने चाहिए।\n(ii) बच्चों के अनुभव एवं विचारों की मुक्त भागीदारी होने देना चाहिए।\n(iii) ऐसे सामाजिक मुद्दों पर कक्षा में ज़रूर चर्चा होनी चाहिए परंतु बहुत अधिक नहीं होनी चाहिए।\n(iv) बच्चे यह महसूस करते हैं कि ऐसे अनुभव केवल उन्हीं के साथ ही नहीं हुए हैं।\nसही विकल्प चुनिए :"
+   },
+   "options": {
+    "en": [
+     "(i), (ii) and (iv)",
+     "(ii), (iii) and (iv)",
+     "(i), (ii) and (iii)",
+     "(i), (iii) and (iv)"
+    ],
+    "hi": [
+     "(i), (ii) और (iv)",
+     "(ii), (iii) और (iv)",
+     "(i), (ii) और (iii)",
+     "(i), (iii) और (iv)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "On social issues the teacher should not impose views, should let children share freely, and help them see they are not alone. Limiting discussion is not advised.",
+    "hi": "सामाजिक मुद्दों पर शिक्षक अपने विचार न थोपे, बच्चों को खुलकर साझा करने दे, और उन्हें महसूस कराए कि ऐसे अनुभव केवल उनके साथ नहीं हुए। चर्चा सीमित करना उचित नहीं।"
+   }
+  }
+ ]
+}

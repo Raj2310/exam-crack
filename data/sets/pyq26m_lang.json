@@ -1,0 +1,826 @@
+{
+ "id": "pyq26m_lang",
+ "title": {
+  "en": "Past paper Mar 2026 · Language pedagogy",
+  "hi": "पिछला पेपर मार्च 2026 · भाषा शिक्षाशास्त्र"
+ },
+ "description": {
+  "en": "Official CBSE CTET Paper 1, 01 Mar 2026 (Set K); answers from the CBSE final answer key · Language I and II pedagogy questions (Q91–105, Q129–143; the English and Hindi papers ask the same questions); reading passages left out (Q142 left out: answer key doubtful) · 29 questions",
+  "hi": "आधिकारिक CBSE CTET पेपर 1, 01 मार्च 2026 (सेट K); उत्तर CBSE की अंतिम उत्तर कुंजी से · भाषा I व II शिक्षाशास्त्र प्रश्न (प्रश्न 91–105, 129–143; अंग्रेज़ी और हिंदी प्रश्नपत्र में एक जैसे प्रश्न); गद्यांश वाले प्रश्न शामिल नहीं (प्रश्न 142 शामिल नहीं: उत्तर कुंजी संदिग्ध) · 29 प्रश्न"
+ },
+ "suggestedMinutes": 29,
+ "questions": [
+  {
+   "id": "p26l91",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "A teacher of class III gives her sudents unseen passage worksheets, writing tasks, picture description activities, recitation and storytelling by them across the term. She has recorded the performance of the learners to include in the overall performance assessment of the learners. This record of assessment is known as :",
+    "hi": "कक्षा-तीन की अध्यापिका पूरे सत्र के दौरान अपने विद्यार्थियों से अपठित अनुच्छे द, कार्यपत्रक, लेखन कार्य, चित्र वर्णन गतिविधियाँ, कविता पाठ व कथा वाचन करवाती है। उसने सभी शिक्षार्थियों के प्रदर्शन उपलब्धि के सभी रिकॉर्ड रखे हैं और उन्हें उनकी समग्र उपलब्धि प्रदर्शन में शामिल करेगी। आकलन के इस प्रकार के रिकॉर्ड को क्या कहेंगे ?"
+   },
+   "options": {
+    "en": [
+     "Portfolio",
+     "Summative assessment",
+     "Formative assessment",
+     "Performance"
+    ],
+    "hi": [
+     "पोर्ट फोलियो",
+     "योगात्मक आकलन",
+     "रचनात्मक आकलन",
+     "प्रदर्शन"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Recording varied tasks across the term to use in the learner's overall assessment is formative (continuous) assessment, per the official key.",
+    "hi": "सत्र भर विभिन्न कार्यों का रिकॉर्ड रखकर उसे समग्र आकलन में शामिल करना रचनात्मक (सतत) आकलन है, आधिकारिक कुंजी के अनुसार।"
+   }
+  },
+  {
+   "id": "p26l92",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "A child reads a storybook of her interest. This type of reading is referred to as :",
+    "hi": "एक बालिका अपनी रुचि की कहानी की पुस्तक पढ़ती है। इस प्रकार के पठन को क्या कहेंगे ?"
+   },
+   "options": {
+    "en": [
+     "Extensive reading",
+     "Intensive reading",
+     "Skimming",
+     "Scanning"
+    ],
+    "hi": [
+     "विस्तृत पठन (एक्सटैंसिव)",
+     "गहन पठन (इंटैन्सिव)",
+     "सरसरी तौर पर पठन (स्किमिंग)",
+     "बारीकी से पठन (स्केनिंग)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Reading a book of one's own interest, for pleasure and at length, is extensive reading.",
+    "hi": "अपनी रुचि की पुस्तक आनंद के लिए और विस्तार से पढ़ना विस्तृत (एक्सटेंसिव) पठन है।"
+   }
+  },
+  {
+   "id": "p26l93",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Which of the following should not be the objective of reading stories at foundational stage ?",
+    "hi": "निम्नलिखित में से कौन-सा बुनियादी चरण में कहानी पठन का उद्देश्य नहीं होना चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "Explicitly tell moral values",
+     "Enhance reading skills",
+     "Develop culture of reading",
+     "Enhance vocabulary"
+    ],
+    "hi": [
+     "प्रत्यक्ष रूप से नैतिक मूल्य बताना",
+     "पठन कौशलों का संवर्धन करना",
+     "पठन की संस्कृति विकसित करना",
+     "शब्द संपदा का संवर्धन करना"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "At the foundational stage, stories are read to build reading skills, vocabulary and a love of reading. Spelling out the moral is not the aim.",
+    "hi": "बुनियादी चरण में कहानियाँ पठन कौशल, शब्द-भंडार और पढ़ने की रुचि बढ़ाने के लिए पढ़ी जाती हैं। नैतिक शिक्षा सीधे बताना उद्देश्य नहीं है।"
+   }
+  },
+  {
+   "id": "p26l94",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "A child reads an unseen passage. He is expected to answer the questions that follow. This type of reading is referred to as :",
+    "hi": "एक बालिका एक अपठित अनुच्छे द पढ़ती है। उसे इस अपठित अनुच्छे द के बाद दिए गए प्रश्नों के उत्तर देने हैं। इस प्रकार के पठन को क्या कहेंगे ?"
+   },
+   "options": {
+    "en": [
+     "Skimming",
+     "Scanning",
+     "Exclusive reading",
+     "Extensive reading"
+    ],
+    "hi": [
+     "सरसरी तौर पर पठन (स्किमिंग)",
+     "बारीकी से पठन (स्कैनिंग)",
+     "विशिष्ट पठन (एक्सक्लूसिव)",
+     "विस्तृत पठन (एक्सटैन्सिव)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Reading a passage to find specific answers to questions is scanning, per the official key.",
+    "hi": "प्रश्नों के विशिष्ट उत्तर खोजने के लिए अनुच्छेद पढ़ना स्कैनिंग (बारीकी से पठन) है, आधिकारिक कुंजी के अनुसार।"
+   }
+  },
+  {
+   "id": "p26l95",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Read the following statements about reading skills.\nA. Reading is just the ability to decode.\nB. Children learn to read through involvement in the act of reading.\nWhich of the above statements is/are True/False ?",
+    "hi": "पठन कौशलों पर दिए गए कथन पढ़िए :\nA. पठन केवल डिकोड करने की योग्यता भर है।\nB. बच्चे पठन की क्रिया में संलग्न होकर पठन सीखते हैं।\nउपयुक्त विकल्प का चयन कीजिए :"
+   },
+   "options": {
+    "en": [
+     "Only B is true.",
+     "Only A is true.",
+     "Both A and B are true.",
+     "Both A and B are false."
+    ],
+    "hi": [
+     "केवल B सही है।",
+     "केवल A सही है।",
+     "A और B दोनों सही हैं।",
+     "A और B दोनों ग़लत हैं।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Reading is making meaning, not just decoding, so A is false. Children learn to read by actually reading, so B is true.",
+    "hi": "पठन अर्थ ग्रहण करना है, केवल डिकोड करना नहीं, इसलिए A गलत है। बच्चे पढ़ने की क्रिया में लगकर ही पढ़ना सीखते हैं, इसलिए B सही है।"
+   }
+  },
+  {
+   "id": "p26l96",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "In process writing approach, pre-writing is :",
+    "hi": "प्रक्रिया लेखन उपागम में पूर्व-लेखन क्या है ?"
+   },
+   "options": {
+    "en": [
+     "One element of the writing process during which writers consider what they have written and make changes in the content.",
+     "One element of the writing process during which writers generate potential topics and writing ideas.",
+     "One element of the writing process during which writers formally share their work with a wider audience.",
+     "One element of the writing process during which writers capture preliminary ideas."
+    ],
+    "hi": [
+     "लेखन प्रक्रिया का वह तत्त्व है जिसके दौरान लेखक समझ बनाते हैं कि उन्होंने क्या लिखा है और विषय-वस्तु में परिवर्तन करते हैं।",
+     "लेखन प्रक्रिया का वह तत्त्व है जिसमें लेखक संभाव्य टॉपिक और लेखन विचारों की उत्पत्ति करते हैं।",
+     "लेखन प्रक्रिया का वह तत्त्व जिसके दौरान लेखक औपचारिक रूप से अपना कार्य पाठकों तक साझा करते हैं।",
+     "लेखन प्रक्रिया का वह तत्त्व है जिसके दौरान लेखक प्रारंभिक विचारों की पहचान करते हैं।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Pre-writing is the stage where writers generate topics and ideas. Revising and publishing come later.",
+    "hi": "पूर्व-लेखन वह चरण है जिसमें लेखक विषय और विचार उत्पन्न करते हैं। संशोधन और प्रकाशन बाद में आते हैं।"
+   }
+  },
+  {
+   "id": "p26l97",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "A classroom makes the learners notice language through various means, viz. on the wall, class library, audio and videos. This can be described as :",
+    "hi": "एक कक्षा में यह प्रयास किया जाता है कि बच्चों का ध्यान भाषा के स्वरूप पर जाए। इसके लिए दीवारों, कक्षा पुस्तकालय, ऑडियो व वीडियो सभी का प्रयोग किया जाता है। इसे किस रूप में वर्णित करेंगे ?"
+   },
+   "options": {
+    "en": [
+     "Language comprehension",
+     "Input-rich environment",
+     "Language practice through senses",
+     "Language acquisition"
+    ],
+    "hi": [
+     "भाषा बोधगम्यता",
+     "निवेश समृद्ध परिवेश",
+     "इन्द्रियों के माध्यम से भाषा अभ्यास",
+     "भाषा अर्जन"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Surrounding learners with language on walls, in a class library and through audio and video creates an input-rich (print-rich) environment.",
+    "hi": "दीवारों, कक्षा पुस्तकालय, ऑडियो और वीडियो के माध्यम से भाषा से घिरा माहौल निवेश-समृद्ध (प्रिंट-समृद्ध) परिवेश है।"
+   }
+  },
+  {
+   "id": "p26l98",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : Language is an effective tool for communication.\nReason (R) : Language helps to convey social messages.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : भाषा सम्प्रेषण के लिए एक प्रभावशाली उपकरण है।\nकारण (R) : भाषा सामाजिक संदेश सम्प्रेषित करने में मदद करती है।"
+   },
+   "options": {
+    "en": [
+     "(A) is true, but (R) false.",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+     "(R) is true, but (A) is false."
+    ],
+    "hi": [
+     "(A) सही है, लेकिन (R) ग़लत है।",
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।",
+     "(R) सही है, लेकिन (A) ग़लत है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Both are true and R explains A: language is a strong communication tool because it carries social messages.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: भाषा संप्रेषण का प्रभावी साधन है क्योंकि यह सामाजिक संदेश पहुँचाती है।"
+   }
+  },
+  {
+   "id": "p26l99",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "A teacher does actions which learners follow as directed and learners are not expected to speak or use language. What is this method known as ?",
+    "hi": "एक अध्यापक कुछ क्रियाएँ (एक्शन) करता है, शिक्षार्थियों को निर्देशानुसार उनका अनुपालन करना है। शिक्षार्थियों से अपेक्षा है कि वे किसी भी प्रकार का भाषिक व्यवहार न करें। इस विधि को क्या कहा जाएगा ?"
+   },
+   "options": {
+    "en": [
+     "Dramatics",
+     "Total Physical Response",
+     "Communicative approach",
+     "Imitation method"
+    ],
+    "hi": [
+     "ड्रामा",
+     "कुल भौतिक प्रतिक्रिया",
+     "सम्प्रेषणात्मक उपागम",
+     "अनुकरण विधि"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In Total Physical Response learners respond to commands with actions and are not required to speak.",
+    "hi": "संपूर्ण शारीरिक प्रतिक्रिया (TPR) में शिक्षार्थी निर्देशों का पालन क्रियाओं से करते हैं और उन्हें बोलना आवश्यक नहीं होता।"
+   }
+  },
+  {
+   "id": "p26l100",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "A teacher believes that free writing will help her students to strengthen their language skills. Free writing can be understood as writing that :",
+    "hi": "एक अध्यापक का यह मानना है कि मुक्त लेखन द्वारा उसके विद्यार्थियों को अपने भाषायी कौशल पुष्ट करने में मदद मिलेगी। मुक्त लेखन को लेखन के किस रूप में जाना जा सकता है ?"
+   },
+   "options": {
+    "en": [
+     "is taken from any free source.",
+     "is based on noting down everything that comes to the mind, without concern for form, style or grammar.",
+     "is based on free drawing.",
+     "is planned and written for a free source, with focus on grammatically correct sentences."
+    ],
+    "hi": [
+     "वह लेखन जो किसी भी नि:शुल्क स्रोत से लिया गया हो।",
+     "वह लेखन जो इस बात पर आधारित है कि जो भी मस्तिष्क में आए उसे नियमों पर ध्यान दिए बगैर नोट किया जाए।",
+     "वह लेखन जो मुक्त चित्रकारी पर निर्भर करता हो।",
+     "वह लेखन जो किसी स्वच्छन्द स्रोत के लिए योजित व लिखा जाए, जिसमें व्याकरणिक रूप से सही वाक्यों पर ध्यान दिया जाए।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Free writing means writing down whatever comes to mind without worrying about form, style or grammar.",
+    "hi": "मुक्त लेखन का अर्थ है जो भी मन में आए उसे रूप, शैली या व्याकरण की चिंता किए बिना लिखते जाना।"
+   }
+  },
+  {
+   "id": "p26l101",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which approach makes use of carefully selected and graded items ?",
+    "hi": "कौन-सा उपागम सावधानीपूर्वक चयनित और स्तरवार सामग्री का प्रयोग करता है ?"
+   },
+   "options": {
+    "en": [
+     "Structural approach",
+     "Constructivism approach",
+     "Skill-based approach",
+     "Communicative approach"
+    ],
+    "hi": [
+     "संरचनात्मक उपागम",
+     "रचनावादी उपागम",
+     "कौशल आधारित उपागम",
+     "सम्प्रेषणात्मक उपागम"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The structural approach teaches carefully selected and graded language items (structures) step by step.",
+    "hi": "संरचनात्मक उपागम सावधानी से चुनी गई और स्तरवार क्रमबद्ध भाषायी संरचनाओं को क्रम से सिखाता है।"
+   }
+  },
+  {
+   "id": "p26l102",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Which one of the following is a characteristic of the language disorder ‘Dyslexia’ ?",
+    "hi": "निम्नलिखित में से कौन-सा भाषायी विकार डिस्लेक्सिया (पठन वैकल्य) का लक्षण है ?"
+   },
+   "options": {
+    "en": [
+     "Inconsistent spacing between letters/words",
+     "Reversals in reading",
+     "Difficulty forming letter shapes",
+     "Students have good verbal but poor writing skills"
+    ],
+    "hi": [
+     "अक्षरों/शब्दों के मध्य असंगत स्पेस",
+     "पठन में उलटाव",
+     "अक्षरों की आकृति बनाने में कठिनाई",
+     "विद्यार्थी मौखिक कौशलों में तो अच्छे हैं परन्तु लेखन कौशलों में कमज़ोर हैं"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Reversals in reading (b/d, was/saw) are typical of dyslexia. Letter-forming and spacing problems point to dysgraphia.",
+    "hi": "पठन में उलटाव (b/d, was/saw) डिस्लेक्सिया का लक्षण है। अक्षर बनाने और स्पेस की समस्या डिस्ग्राफिया की ओर संकेत करती है।"
+   }
+  },
+  {
+   "id": "p26l103",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Which of the following principles of emerging literacy is not supported by Vygotsky ?",
+    "hi": "उद्गामी साक्षरता के किस सिद्धान्त को वायगोत्सकी का समर्थन नहीं मिला है ?"
+   },
+   "options": {
+    "en": [
+     "Child-directed exploration",
+     "Cooperative learning",
+     "Adult-guided learning",
+     "Drill and practice"
+    ],
+    "hi": [
+     "बालक निर्देशित खोजबीन",
+     "सहयोगात्मक अधिगम",
+     "वयस्क निर्देशित अधिगम",
+     "ड्रिल और अभ्यास"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Vygotsky supports exploration, cooperative learning and adult guidance. Mechanical drill and practice is not his idea.",
+    "hi": "वायगोत्स्की खोजबीन, सहयोगात्मक अधिगम और वयस्क मार्गदर्शन का समर्थन करते हैं। यांत्रिक ड्रिल और अभ्यास उनका विचार नहीं है।"
+   }
+  },
+  {
+   "id": "p26l104",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Comprehensible input includes :",
+    "hi": "बोधगम्य निवेश में क्या शामिल है ?"
+   },
+   "options": {
+    "en": [
+     "Using a variety of techniques such as gestures, body language, pictures, and objects.",
+     "Objectives displayed in the classroom.",
+     "Grouping students appropriately.",
+     "The syllabus and language objectives displayed for the parents to ensure what is being taught to their children."
+    ],
+    "hi": [
+     "विभिन्न प्रकार की तकनीकों का प्रयोग जैसे कि हाव-भाव, देह-भाषा, चित्र और वस्तुएँ",
+     "कक्षा में उद्देश्यों की लिखित प्रस्तुति",
+     "विद्यार्थियों का उपयुक्त रूप से समूहीकरण",
+     "अभिभावकों के लिए पाठ्यक्रम और भाषा उद्देश्यों की लिखित प्रस्तुति जिससे कि उन्हें पता रहे कि उनके बच्चों को क्या पढ़ाया जाता है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Comprehensible input is language made understandable with gestures, body language, pictures and objects.",
+    "hi": "बोधगम्य निवेश वह भाषा है जिसे हाव-भाव, देह-भाषा, चित्रों और वस्तुओं की मदद से समझने योग्य बनाया जाता है।"
+   }
+  },
+  {
+   "id": "p26l105",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "The deductive approach to teaching grammar says we should first ___________.",
+    "hi": "व्याकरण शिक्षण का निगमनात्मक उपागम कहता है कि हमें पहले ___________।"
+   },
+   "options": {
+    "en": [
+     "present rules",
+     "provide practice in communication",
+     "provide practice through drills",
+     "present examples"
+    ],
+    "hi": [
+     "नियम प्रस्तुत करने चाहिए",
+     "सम्प्रेषण हेतु अभ्यास के अवसर देने चाहिए",
+     "ड्रिल के माध्यम से अभ्यास करवाना चाहिए",
+     "उदाहरण प्रस्तुत करने चाहिए"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The deductive approach gives the rule first and then examples and practice. The inductive approach starts from examples.",
+    "hi": "निगमनात्मक उपागम में पहले नियम और फिर उदाहरण व अभ्यास दिए जाते हैं। आगमनात्मक उपागम उदाहरणों से शुरू होता है।"
+   }
+  },
+  {
+   "id": "p26l129",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Read the following statements.\nA. Writing experiences promote reading comprehension.\nB. Writing helps in developing vocabulary knowledge.\nWhich of the above statements is/are true for importance of writing in early years ?",
+    "hi": "निम्नलिखित कथन पढ़िए :\nA. लेखन अनुभव पठन बोध को समुन्नत करते हैं।\nB. लेखन शब्द संपदा के ज्ञान को विकसित करने में मदद करते हैं।\nशुरूआती वर्षों में लेखन के महत्त्व के बारे में कौन-से कथन सही हैं ?"
+   },
+   "options": {
+    "en": [
+     "Both A and B are true.",
+     "Only B is true.",
+     "Both A and B are false.",
+     "Only A is true."
+    ],
+    "hi": [
+     "A और B दोनों सही हैं।",
+     "केवल B सही है।",
+     "A और B दोनों ही ग़लत हैं।",
+     "केवल A सही है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true: writing in the early years supports reading comprehension and builds vocabulary.",
+    "hi": "दोनों सही हैं: शुरुआती वर्षों में लेखन पठन-बोध को बढ़ाता है और शब्द-भंडार विकसित करता है।"
+   }
+  },
+  {
+   "id": "p26l130",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "A teacher of class III wants to conduct a pre-writing activity as a part of the writing task assigned to students. Which of the following activity cannot be conducted as a pre-writing activity ?",
+    "hi": "कक्षा III की अध्यापिका विद्यार्थियों को दिए गए लेखन कार्य के रूप में पूर्व-लेखन गतिविधि आयोजित करना चाहती है। निम्नलिखित में से किस गतिविधि को पूर्व-लेखन गतिविधि के रूप में आयोजित नहीं किया जा सकता ?"
+   },
+   "options": {
+    "en": [
+     "Revising the drafts of their partners",
+     "Talking to their partner on ideas related to the topic",
+     "Brainstorming ideas, and jotting them on the board",
+     "Giving reading material related to the topic"
+    ],
+    "hi": [
+     "अपने सहपाठी के प्रारूप को संशोधित करना",
+     "टॉपिक से संबंधित विचार बिन्दुओं पर अपने सहपाठी से बात करना",
+     "विचार बिंदुओं पर मानस मंथन करना और बिन्दुओं को बोर्ड पर लिखना",
+     "टॉपिक से संबंधित पठन सामग्री देना"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Revising a partner's draft happens after a draft exists, so it is not a pre-writing activity. Talking, brainstorming and reading are.",
+    "hi": "साथी के प्रारूप का संशोधन प्रारूप बनने के बाद होता है, इसलिए यह पूर्व-लेखन गतिविधि नहीं है। बातचीत, विचार-मंथन और पठन पूर्व-लेखन हैं।"
+   }
+  },
+  {
+   "id": "p26l131",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "A reading activity in which learners hear or read different parts of a text, then exchange information with others in order to complete a task, is referred to as :",
+    "hi": "पठन की ऐसी गतिविधि जिसमें शिक्षार्थी किसी पाठ्य-सामग्री के विभिन्न भागों को सुनते या पढ़ते हैं, उसके बाद कार्य को पूरा करने के लिए एक दूसरे के साथ जानकारी साझा करते हैं, इसे किस रूप में जाना जाएगा ?"
+   },
+   "options": {
+    "en": [
+     "Running dictation",
+     "Jigsaw dictation",
+     "Running text",
+     "Dumb charades"
+    ],
+    "hi": [
+     "जारी (रनिंग) श्रुतलेख",
+     "जिगसॉ श्रुतलेख",
+     "जारी (रनिंग) पाठ्य-सामग्री",
+     "मूक अभिनय (डम्ब शराड)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In a jigsaw activity each learner gets a different part of the text and they share information to complete the task.",
+    "hi": "जिगसॉ गतिविधि में हर शिक्षार्थी को पाठ का अलग भाग मिलता है और वे कार्य पूरा करने के लिए जानकारी साझा करते हैं।"
+   }
+  },
+  {
+   "id": "p26l132",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Navomita, a teacher of class II, has maintained a classroom library and she encourages the students to read stories.\nThis practice should be followed to _____________.",
+    "hi": "कक्षा II की अध्यापिका नवोमिता ने कक्षा पुस्तकालय का बहुत अच्छी तरह से प्रबंध किया है और वह विद्यार्थियों को कहानियाँ पढ़ने के लिए प्रेरित करती है।\nइस अभ्यास के साथ और किसका अनुपालन होना चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "explicitly discuss and memorize moral values of the stories",
+     "develop a culture of reading",
+     "make students memorize more stories",
+     "keep students busy for a long time while the teacher completes her pending work"
+    ],
+    "hi": [
+     "कहानियों में निहित नैतिक मूल्यों पर प्रत्यक्ष रूप से चर्चा करना और उन्हें कंठस्थ करना।",
+     "पठन की संस्कृति का विकास करना।",
+     "विद्यार्थियों को और अधिक कहानियाँ कंठस्थ करने के लिए कहना चाहिए।",
+     "विद्यार्थियों को लंबे समय तक व्यस्त रखना चाहिए, जिससे कि अध्यापक अपने लंबित कार्य को पूरा कर सके।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A class library and encouragement to read stories build a culture of reading, not memorisation of morals or stories.",
+    "hi": "कक्षा पुस्तकालय और कहानियाँ पढ़ने का प्रोत्साहन पढ़ने की संस्कृति विकसित करता है, नैतिक मूल्य या कहानियाँ रटवाना नहीं।"
+   }
+  },
+  {
+   "id": "p26l133",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Which of the following is true for emergent literacy ?",
+    "hi": "उद्गामी साक्षरता के संदर्भ में कौन-सा कथन सही है ?"
+   },
+   "options": {
+    "en": [
+     "Literacy begins with memorizing of rhymes.",
+     "Literacy begins with writing of alphabets.",
+     "Literacy comes as naturally as crawling and jumping.",
+     "Literacy emerges before children are formally taught to read."
+    ],
+    "hi": [
+     "साक्षरता शिशु गीतों को कंठस्थ करने के साथ आरंभ होती है।",
+     "साक्षरता अक्षरों को लिखने के साथ आरंभ होती है।",
+     "साक्षरता घुटने चलने (क्रालिंग) और कूदने के समान स्वाभाविक रूप से आरंभ होती है।",
+     "साक्षरता बच्चों को औपचारिक रूप से पठन सिखाने से पहले आरंभ हो जाती है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Emergent literacy means children's understanding of print begins before they are formally taught to read.",
+    "hi": "उद्गामी साक्षरता का अर्थ है कि छपी सामग्री की समझ औपचारिक रूप से पढ़ना सिखाने से पहले ही शुरू हो जाती है।"
+   }
+  },
+  {
+   "id": "p26l134",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "‘Peer review’ is understood as an important strategy for improving students’ writing process. The purpose of ‘peer review’ is to :",
+    "hi": "‘सहपाठी समीक्षा’ को विद्यार्थियों की लेखन प्रक्रिया में सुधार लाने के लिए एक महत्त्वपूर्ण युक्ति माना जाता है। ‘सहपाठी समीक्षा’ का क्या उद्देश्य है ?"
+   },
+   "options": {
+    "en": [
+     "connect ideas and build paragraphs for writing.",
+     "help the teacher in evaluation of writing of students.",
+     "offer formative feedback to their peers, which further helps them to improve their drafts.",
+     "encourage in finding faults of their peers."
+    ],
+    "hi": [
+     "विचारों को सम्बद्ध करना और लेखन हेतु अनुच्छे द तैयार करना।",
+     "विद्यार्थियों के लेखन के मूल्यांकन में अध्यापक की मदद करना।",
+     "अपने सहपाठियों को रचनात्मक पृष्ठपोषण देना, जिसके माध्यम से उन्हें अपने प्रारूप में सुधार लाने के लिए मदद मिलेगी।",
+     "अपने सहपाठियों की गलतियों को निकालने के लिए प्रोत्साहित करना।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Peer review lets students give each other formative feedback to improve their drafts, not to find faults.",
+    "hi": "सहपाठी समीक्षा में विद्यार्थी एक-दूसरे को प्रारूप सुधारने के लिए रचनात्मक प्रतिपुष्टि देते हैं, गलतियाँ निकालने के लिए नहीं।"
+   }
+  },
+  {
+   "id": "p26l135",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Read the following statements :\nA. Dialect is a variety of a language, spoken in one part of a country.\nB. Languages have written literature but dialects have oral tradition.\nWhich of these statements is/are linguistically correct about language and dialect ?",
+    "hi": "निम्नलिखित कथन पढ़िए :\nA. बोली किसी देश के एक हिस्से में बोली जा रही भाषा का प्रकार है।\nB. भाषा में लिखित साहित्य उपलब्ध है, लेकिन बोली की वाचिक परम्परा है।\nभाषा और बोली के बारे में भाषिक रूप से कौन-सा कथन सही हैं ?"
+   },
+   "options": {
+    "en": [
+     "Only A is true.",
+     "Both A and B are true.",
+     "Both A and B are false.",
+     "Only B is true."
+    ],
+    "hi": [
+     "केवल A सही है।",
+     "A और B दोनों सही हैं।",
+     "A और B दोनों ही ग़लत हैं।",
+     "केवल B सही है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "A dialect is a regional variety of a language, so A is true. Many dialects also have written literature, so B is not linguistically correct.",
+    "hi": "बोली किसी भाषा का क्षेत्रीय रूप है, इसलिए A सही है। कई बोलियों में भी लिखित साहित्य है, इसलिए B भाषिक रूप से सही नहीं है।"
+   }
+  },
+  {
+   "id": "p26l136",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "“Understands and uses new words” can be a rubric for assessing :",
+    "hi": "‘नए शब्द समझते हैं और प्रयोग में लाते हैं’ यह किसके आकलन का रूबरिक है ?"
+   },
+   "options": {
+    "en": [
+     "Pronunciation",
+     "Grammar",
+     "Fluency",
+     "Vocabulary"
+    ],
+    "hi": [
+     "उच्चारण",
+     "व्याकरण",
+     "प्रवाह",
+     "शब्द संपदा"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "'Understands and uses new words' is a rubric for vocabulary.",
+    "hi": "'नए शब्द समझते हैं और प्रयोग करते हैं' शब्द-भंडार का रूब्रिक है।"
+   }
+  },
+  {
+   "id": "p26l137",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "A teacher of class III asks the children to draw a story as she narrates it. Through this activity, which language skill can be assessed ?",
+    "hi": "कक्षा III की अध्यापिका अपने बच्चों को कहती है कि मैं आपको एक कहानी सुना रही हूँ, आप इस पर आधारित चित्र बनाएँ। इस गतिविधि के माध्यम से किस भाषा कौशल का आकलन किया जा सकता है ?"
+   },
+   "options": {
+    "en": [
+     "Reading Skill",
+     "Speaking Skill",
+     "Listening Skill",
+     "Writing Skill"
+    ],
+    "hi": [
+     "पठन कौशल",
+     "बोलने का कौशल",
+     "श्रवण कौशल",
+     "लेखन कौशल"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Drawing a story while the teacher narrates it shows how well the child has listened, so it assesses listening.",
+    "hi": "शिक्षक की सुनाई कहानी का चित्र बनाना दिखाता है कि बच्चे ने कितनी अच्छी तरह सुना, इसलिए इससे श्रवण कौशल का आकलन होता है।"
+   }
+  },
+  {
+   "id": "p26l138",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Which of the following about language development is supported by Piaget ?",
+    "hi": "भाषा विकास के बारे में किस कथन को पियाज़े का समर्थन मिला है ?"
+   },
+   "options": {
+    "en": [
+     "The development of language is a cause, not a consequence of cognitive development.",
+     "Certain language concepts must be taught when the child has reached the appropriate stage of cognitive maturity.",
+     "Children need to memorize grammatical rules in order to learn a language.",
+     "Language development is just like habit formation."
+    ],
+    "hi": [
+     "भाषा का विकास संज्ञानात्मक विकास का कारण है न कि परिणाम।",
+     "कुछ भाषायी अवधारणाओं को तभी सिखाना चाहिए, जब बच्चे संज्ञानात्मक परिपक्वता की उपयुक्त अवस्था में पहुँच जाए।",
+     "बच्चों को भाषा सीखने के लिए व्याकरणिक नियमों को कंठस्थ करने की ज़रूरत है।",
+     "भाषा विकास आदत निर्माण के समान ही है।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Piaget held that thought comes first, so some language concepts can only be taught once the child reaches the right cognitive stage.",
+    "hi": "पियाजे के अनुसार चिंतन पहले आता है, इसलिए कुछ भाषायी अवधारणाएँ तभी सिखाई जा सकती हैं जब बच्चा उपयुक्त संज्ञानात्मक अवस्था में पहुँच जाए।"
+   }
+  },
+  {
+   "id": "p26l139",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "The basic premise of Vygotskian principles does not include :",
+    "hi": "वायगोत्सकी के सिद्धान्तों के मूल आधारवाक्य में क्या शामिल नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "Zone of proximal development",
+     "Enculturation",
+     "Scaffolding",
+     "Assimilation"
+    ],
+    "hi": [
+     "निकटस्थ विकास का क्षेत्र",
+     "सांस्कृतिकरण (एनकल्चरेशन)",
+     "सहारा देना (स्काफोल्डिंग)",
+     "आत्मसात्करण (एसीमिलेशन)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "ZPD, enculturation and scaffolding are Vygotsky's ideas. Assimilation is Piaget's.",
+    "hi": "ZPD, संस्कृतिकरण और आलम्बन वायगोत्स्की के विचार हैं। आत्मसात्करण पियाजे का है।"
+   }
+  },
+  {
+   "id": "p26l140",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "The idea that ‘The language provides the framework for our thoughts’ is supported by :",
+    "hi": "यह विचार कि ‘भाषा हमारे विचारों को ढाँचा प्रदान करती है’ किसके द्वारा समर्थित है ?"
+   },
+   "options": {
+    "en": [
+     "Jean Piaget",
+     "Jerome Bruner",
+     "Sapir-Whorf Hypothesis",
+     "Noam Chomsky"
+    ],
+    "hi": [
+     "जीन पियाज़े",
+     "जिरोम ब्रूनर",
+     "सपिर-वॉर्फ परिकल्पना",
+     "नॉम चॉमस्की"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The Sapir-Whorf hypothesis says the language we speak shapes how we think.",
+    "hi": "सपीर-व्हॉर्फ परिकल्पना कहती है कि हमारी भाषा हमारे सोचने के ढंग को आकार देती है।"
+   }
+  },
+  {
+   "id": "p26l141",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Which of the following is the characteristic of the learning disorder ‘Dysgraphia’ ?",
+    "hi": "निम्नलिखित में से कौन-सा ‘डिस्ग्राफिया (लेखन वैकल्य)’ का लक्षण है ?"
+   },
+   "options": {
+    "en": [
+     "Difficulty forming letter shapes",
+     "Reversals in writing",
+     "Delays in speaking and acquiring language",
+     "Difficulty in learning the names of the letters and sounds of the alphabet"
+    ],
+    "hi": [
+     "अक्षरों की आकृति बनाने में कठिनाई",
+     "लेखन में उलटाव (रिवर्सल)",
+     "वाचन और भाषा अर्जन में विलम्ब",
+     "अक्षरों के नाम और वर्णमाला की ध्वनियों को सीखने में कठिनाई"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Difficulty forming letter shapes is a sign of dysgraphia, a writing disorder.",
+    "hi": "अक्षरों की आकृति बनाने में कठिनाई डिस्ग्राफिया (लेखन विकार) का लक्षण है।"
+   }
+  },
+  {
+   "id": "p26l143",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Which of the following is true for nature of reading ?",
+    "hi": "पठन की प्रकृति के बारे में कौन-सा सही है ?"
+   },
+   "options": {
+    "en": [
+     "Children learn to read through involvement in the act of reading.",
+     "We need to understand all the words in order to understand the meaning of the text.",
+     "Maturation in sensorimotor skills is assumed to transfer to reading skills.",
+     "Reading is just the ability to decode."
+    ],
+    "hi": [
+     "बच्चे पठन की क्रिया में संलग्न होकर पठन सीखते हैं।",
+     "पाठ्य-सामग्री के अर्थ को समझने के लिए सभी शब्दों को समझने की आवश्यकता है।",
+     "संवेदी-गत्यात्मक कौशलों में परिपक्वता को पठन कौशलों में अंतरण के रूप में पूर्वानुमानित किया जाता है।",
+     "पठन केवल डिकोड करने की योग्यता भर है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Children learn to read by taking part in reading. We do not need every word to get the meaning, and reading is more than decoding.",
+    "hi": "बच्चे पढ़ने की क्रिया में भाग लेकर पढ़ना सीखते हैं। अर्थ समझने के लिए हर शब्द जानना आवश्यक नहीं, और पठन केवल डिकोड करना नहीं है।"
+   }
+  }
+ ]
+}

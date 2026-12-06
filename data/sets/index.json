@@ -50,7 +50,8 @@
     "en": "25 questions · all 5 sections incl. Hindi",
     "hi": "25 प्रश्न · हिंदी सहित सभी 5 खंड"
    },
-   "count": 25
+   "count": 25,
+   "recommended": true
   },
   {
    "id": "set5",
@@ -128,7 +129,8 @@
     "en": "Official CBSE CTET Paper 1, 07 Feb 2026 (Set S); answers from the CBSE final answer key · Child Development & Pedagogy, Q1–30 (Q16 left out: figure/table lost or more than one answer accepted) · 29 questions",
     "hi": "आधिकारिक CBSE CTET पेपर 1, 07 फ़रवरी 2026 (सेट S); उत्तर CBSE की अंतिम उत्तर कुंजी से · बाल विकास व शिक्षाशास्त्र, प्रश्न 1–30 (प्रश्न 16 शामिल नहीं: चित्र/तालिका या एक से अधिक मान्य उत्तर) · 29 प्रश्न"
    },
-   "count": 29
+   "count": 29,
+   "recommended": true
   },
   {
    "id": "pyq26f_maths",
@@ -141,7 +143,8 @@
     "en": "Official CBSE CTET Paper 1, 07 Feb 2026 (Set S); answers from the CBSE final answer key · Mathematics, Q31–60 (Q32, 35, 36, 44, 53 left out: figure/table lost or more than one answer accepted) · 25 questions",
     "hi": "आधिकारिक CBSE CTET पेपर 1, 07 फ़रवरी 2026 (सेट S); उत्तर CBSE की अंतिम उत्तर कुंजी से · गणित, प्रश्न 31–60 (प्रश्न 32, 35, 36, 44, 53 शामिल नहीं: चित्र/तालिका या एक से अधिक मान्य उत्तर) · 25 प्रश्न"
    },
-   "count": 25
+   "count": 25,
+   "recommended": true
   },
   {
    "id": "pyq26f_evs",
@@ -154,7 +157,73 @@
     "en": "Official CBSE CTET Paper 1, 07 Feb 2026 (Set S); answers from the CBSE final answer key · Environmental Studies, Q61–90 · 30 questions",
     "hi": "आधिकारिक CBSE CTET पेपर 1, 07 फ़रवरी 2026 (सेट S); उत्तर CBSE की अंतिम उत्तर कुंजी से · पर्यावरण अध्ययन, प्रश्न 61–90 · 30 प्रश्न"
    },
+   "count": 30,
+   "recommended": true
+  },
+  {
+   "id": "pyq26f_lang",
+   "file": "pyq26f_lang.json",
+   "title": {
+    "en": "Past paper Feb 2026 · Language pedagogy",
+    "hi": "पिछला पेपर फ़र 2026 · भाषा शिक्षाशास्त्र"
+   },
+   "description": {
+    "en": "Official CBSE CTET Paper 1, 07 Feb 2026 (Set S); answers from the CBSE final answer key · Language I and II pedagogy questions (Q106–119, Q136–150; the English and Hindi papers ask the same questions; Q120 left out: two answers accepted); reading passages left out · 29 questions",
+    "hi": "आधिकारिक CBSE CTET पेपर 1, 07 फ़रवरी 2026 (सेट S); उत्तर CBSE की अंतिम उत्तर कुंजी से · भाषा I व II शिक्षाशास्त्र प्रश्न (प्रश्न 106–119, 136–150; अंग्रेज़ी और हिंदी प्रश्नपत्र में एक जैसे प्रश्न; प्रश्न 120 शामिल नहीं: दो उत्तर मान्य); गद्यांश वाले प्रश्न शामिल नहीं · 29 प्रश्न"
+   },
+   "count": 29
+  },
+  {
+   "id": "pyq26m_cdp",
+   "file": "pyq26m_cdp.json",
+   "title": {
+    "en": "Past paper Mar 2026 · Child Development",
+    "hi": "पिछला पेपर मार्च 2026 · बाल विकास"
+   },
+   "description": {
+    "en": "Official CBSE CTET Paper 1, 01 Mar 2026 (Set K); answers from the CBSE final answer key · Child Development & Pedagogy, Q1–30 · 30 questions",
+    "hi": "आधिकारिक CBSE CTET पेपर 1, 01 मार्च 2026 (सेट K); उत्तर CBSE की अंतिम उत्तर कुंजी से · बाल विकास व शिक्षाशास्त्र, प्रश्न 1–30 · 30 प्रश्न"
+   },
    "count": 30
+  },
+  {
+   "id": "pyq26m_maths",
+   "file": "pyq26m_maths.json",
+   "title": {
+    "en": "Past paper Mar 2026 · Maths",
+    "hi": "पिछला पेपर मार्च 2026 · गणित"
+   },
+   "description": {
+    "en": "Official CBSE CTET Paper 1, 01 Mar 2026 (Set K); answers from the CBSE final answer key · Mathematics, Q31–60 (Q41, 45, 53 left out: fractions lost in the PDF text, or answer key doubtful) · 27 questions",
+    "hi": "आधिकारिक CBSE CTET पेपर 1, 01 मार्च 2026 (सेट K); उत्तर CBSE की अंतिम उत्तर कुंजी से · गणित, प्रश्न 31–60 (प्रश्न 41, 45, 53 शामिल नहीं: भिन्न PDF पाठ में नहीं आए, या उत्तर कुंजी संदिग्ध) · 27 प्रश्न"
+   },
+   "count": 27
+  },
+  {
+   "id": "pyq26m_evs",
+   "file": "pyq26m_evs.json",
+   "title": {
+    "en": "Past paper Mar 2026 · EVS",
+    "hi": "पिछला पेपर मार्च 2026 · पर्यावरण"
+   },
+   "description": {
+    "en": "Official CBSE CTET Paper 1, 01 Mar 2026 (Set K); answers from the CBSE final answer key · Environmental Studies, Q61–90 · 30 questions",
+    "hi": "आधिकारिक CBSE CTET पेपर 1, 01 मार्च 2026 (सेट K); उत्तर CBSE की अंतिम उत्तर कुंजी से · पर्यावरण अध्ययन, प्रश्न 61–90 · 30 प्रश्न"
+   },
+   "count": 30
+  },
+  {
+   "id": "pyq26m_lang",
+   "file": "pyq26m_lang.json",
+   "title": {
+    "en": "Past paper Mar 2026 · Language pedagogy",
+    "hi": "पिछला पेपर मार्च 2026 · भाषा शिक्षाशास्त्र"
+   },
+   "description": {
+    "en": "Official CBSE CTET Paper 1, 01 Mar 2026 (Set K); answers from the CBSE final answer key · Language I and II pedagogy questions (Q91–105, Q129–143; the English and Hindi papers ask the same questions); reading passages left out (Q142 left out: answer key doubtful) · 29 questions",
+    "hi": "आधिकारिक CBSE CTET पेपर 1, 01 मार्च 2026 (सेट K); उत्तर CBSE की अंतिम उत्तर कुंजी से · भाषा I व II शिक्षाशास्त्र प्रश्न (प्रश्न 91–105, 129–143; अंग्रेज़ी और हिंदी प्रश्नपत्र में एक जैसे प्रश्न); गद्यांश वाले प्रश्न शामिल नहीं (प्रश्न 142 शामिल नहीं: उत्तर कुंजी संदिग्ध) · 29 प्रश्न"
+   },
+   "count": 29
   }
  ]
 }

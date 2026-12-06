@@ -1,0 +1,854 @@
+{
+ "id": "pyq26m_cdp",
+ "title": {
+  "en": "Past paper Mar 2026 · Child Development",
+  "hi": "पिछला पेपर मार्च 2026 · बाल विकास"
+ },
+ "description": {
+  "en": "Official CBSE CTET Paper 1, 01 Mar 2026 (Set K); answers from the CBSE final answer key · Child Development & Pedagogy, Q1–30 · 30 questions",
+  "hi": "आधिकारिक CBSE CTET पेपर 1, 01 मार्च 2026 (सेट K); उत्तर CBSE की अंतिम उत्तर कुंजी से · बाल विकास व शिक्षाशास्त्र, प्रश्न 1–30 · 30 प्रश्न"
+ },
+ "suggestedMinutes": 30,
+ "questions": [
+  {
+   "id": "p26k01",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : At any age, the teacher should focus on what the child cannot do rather than what they can do with help or support.\nReason (R) : Lev Vygotsky proposed that learning should include only those behaviours that the child can do independently.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : किसी भी उम्र में, शिक्षकों को इस बात पर ध्यान देना चाहिए कि बच्चा क्या नहीं कर सकता है, बजाय इसके कि वे मदद या समर्थन से क्या कर सकते हैं।\nकारण (R) : लेव वायगोत्स्की ने प्रस्तावित किया है कि सीखने में केवल उन व्यवहारों को शामिल किया जाना चाहिए जो बच्चा स्वतंत्र रूप से कर सकता है।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "(A) is true, but (R) false.",
+     "Both (A) and (R) are false.",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) ग़लत है।",
+     "(A) और (R) दोनों ग़लत हैं।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Both are false. Vygotsky asks teachers to focus on what a child can do with help (the zone of proximal development), and he did not limit learning to what a child can do alone.",
+    "hi": "दोनों गलत हैं। वायगोत्स्की के अनुसार शिक्षक को उस पर ध्यान देना चाहिए जो बच्चा मदद से कर सकता है (समीपस्थ विकास का क्षेत्र), और उन्होंने सीखने को केवल स्वतंत्र रूप से किए जाने वाले व्यवहार तक सीमित नहीं किया।"
+   }
+  },
+  {
+   "id": "p26k02",
+   "section": "cdp",
+   "concept": "intelligence",
+   "q": {
+    "en": "Which of the following statements about gifted children is correct ?",
+    "hi": "प्रतिभाशाली बच्चों के बारे में निम्नलिखित में से कौन-सा कथन सही है ?"
+   },
+   "options": {
+    "en": [
+     "Gifted children have superior academic, social as well as emotional skills.",
+     "Gifted children excel in all areas of academics as well as in extra-curricular activities.",
+     "Gifted children have a high degree of mental ability in specific domain of knowledge.",
+     "Gifted children come up with novel and original solutions to given problems."
+    ],
+    "hi": [
+     "प्रतिभाशाली बच्चों में बेहतर शैक्षणिक, सामाजिक और भावनात्मक कौशल होते हैं।",
+     "प्रतिभाशाली बच्चे शिक्षा के सभी क्षेत्रों के साथ-साथ अतिरिक्त पाठ्यक्रम गतिविधियों में भी उत्कृष्ट प्रदर्शन करते हैं।",
+     "प्रतिभाशाली बच्चों में ज्ञान के विशिष्ट क्षेत्र में उच्च स्तर की मानसिक क्षमता होती है।",
+     "प्रतिभाशाली बच्चे दी गई समस्याओं के लिए नए और मूल समाधान लेकर आते हैं। (3)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Giftedness usually means a high level of mental ability in a specific domain. Gifted children are not automatically better in every academic, social or emotional area.",
+    "hi": "प्रतिभाशाली होने का अर्थ सामान्यतः किसी विशिष्ट क्षेत्र में उच्च मानसिक क्षमता है। ऐसे बच्चे हर शैक्षणिक, सामाजिक या भावनात्मक क्षेत्र में अपने-आप बेहतर नहीं होते।"
+   }
+  },
+  {
+   "id": "p26k03",
+   "section": "cdp",
+   "concept": "kohlberg",
+   "q": {
+    "en": "At which level of Kohlberg’s moral reasoning, children typically do not fully understand rules set down by others and society ?",
+    "hi": "कोहलबर्ग के नैतिक तर्क के किस स्तर पर बच्चे आमतौर पर दूसरों व समाज द्वारा निर्धारित नियमों को पूरी तरह से नहीं समझते हैं ?"
+   },
+   "options": {
+    "en": [
+     "Post-operational level",
+     "Pre-conventional level",
+     "Conventional level",
+     "Pre-operational level"
+    ],
+    "hi": [
+     "उत्तर-संक्रियात्मक स्तर",
+     "पूर्व-पारंपरिक स्तर",
+     "पारंपरिक स्तर",
+     "पूर्व-संक्रियात्मक स्तर"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "At Kohlberg's pre-conventional level, children judge right and wrong by punishment and reward, and do not yet understand rules made by others and society. 'Pre-operational' is a Piaget stage, not Kohlberg.",
+    "hi": "कोहलबर्ग के पूर्व-पारंपरिक स्तर पर बच्चे सही-गलत को दंड और पुरस्कार से आँकते हैं और समाज के बनाए नियमों को अभी नहीं समझते। 'पूर्व-संक्रियात्मक' पियाजे की अवस्था है, कोहलबर्ग की नहीं।"
+   }
+  },
+  {
+   "id": "p26k04",
+   "section": "cdp",
+   "concept": "assessment",
+   "q": {
+    "en": "What should be the purposes of assessement ?\n(i) To analyze students’ responses to find out what they know and understand\n(ii) To identify gaps in knowledge\n(iii) To identify effective learning activities\n(iv) To assign comparative marks to students\nChoose the correct option :",
+    "hi": "आकलन के उद्देश्य क्या होने चाहिए ?\n(i) विद्यार्थियों की प्रतिक्रियाओं का विश्लेषण यह पता लगाने के लिए कि वे क्या जानते और समझते हैं\n(ii) ज्ञान में अंतर पता लगाने के लिए\n(iii) प्रभावी शिक्षण गतिविधियों की पहचान करने के लिए\n(iv) विद्यार्थियों को तुलनात्मक अंक देने के लिए\nसही विकल्प चुनिए :"
+   },
+   "options": {
+    "en": [
+     "(ii) (iii) and (iv)",
+     "(i) and (ii)",
+     "(i) (ii) and (iii)",
+     "(i) (iii) and (iv)"
+    ],
+    "hi": [
+     "(ii) (iii) और (iv)",
+     "(i) और (ii)",
+     "(i) (ii) और (iii)",
+     "(i) (iii) और (iv)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Assessment should show what students know, reveal gaps and identify which learning activities work. Comparing students by marks is not a purpose of good assessment.",
+    "hi": "आकलन से पता चलना चाहिए कि विद्यार्थी क्या जानते हैं, कहाँ कमी है और कौन-सी गतिविधियाँ प्रभावी हैं। अंकों से विद्यार्थियों की तुलना करना अच्छे आकलन का उद्देश्य नहीं है।"
+   }
+  },
+  {
+   "id": "p26k05",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "According to Lev Vygotsky’s theory, what is meant by the term ‘scaffolding’ ?",
+    "hi": "लेव वायगोत्स्की के सिद्धांत के अनुसार, ‘आलम्बन’ (स्कैफोल्डिंग) शब्द का तात्पर्य क्या है ?"
+   },
+   "options": {
+    "en": [
+     "A resource material that aids in better recall of concepts.",
+     "A measurement tool used to assess a student’s cognitive development.",
+     "A metaphorical term for when students are left to learn on their own.",
+     "A strategy in which a more knowledgeable person provides support and guidance to help a less knowledgeable person learn a new skill or concept."
+    ],
+    "hi": [
+     "एक संसाधन सामग्री जो अवधारणाओं को बेहतर ढंग से याद रखने में सहायता करती है।",
+     "एक ऐसा मापन उपकरण जिसका उपयोग विद्यार्थी के संज्ञानात्मक विकास के आकलन करने के लिए किया जाता है।",
+     "यह एक लाक्षणिक शब्द है जिसका अर्थ है जब विद्यार्थियों को स्वयं सीखने के लिए छोड़ दिया जाता है।",
+     "एक ऐसी रणनीति जिसमें अधिक जानकार व्यक्ति कम जानकार व्यक्ति को कोई नया कौशल या अवधारणा सीखने में सहायता और मार्गदर्शन प्रदान करता है। (4)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Scaffolding is temporary support and guidance from a more knowledgeable person, withdrawn as the learner gains the skill.",
+    "hi": "आलम्बन (स्कैफोल्डिंग) अधिक जानकार व्यक्ति द्वारा दी गई अस्थायी सहायता और मार्गदर्शन है, जिसे सीखने वाले के सक्षम होते ही धीरे-धीरे हटा लिया जाता है।"
+   }
+  },
+  {
+   "id": "p26k06",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "Which of the following factors contribute to growth and development during early childhood ?\n(i) Cultural practices\n(ii) Nutrition\n(iii) Play opportunities\n(iv) Quality of education\nChoose the correct option :",
+    "hi": "निम्नलिखित में से कौन-से कारक प्रारंभिक बाल्यावस्था के दौरान वृद्धिऔर विकास में योगदान देते हैं ?\n(i) सांस्कृतिक प्रथाएँ\n(ii) पोषण\n(iii) खेल के अवसर\n(iv) शिक्षा की गुणवत्ता\nसही विकल्प चुनिए :"
+   },
+   "options": {
+    "en": [
+     "(i), (ii), (iii) and (iv)",
+     "(ii), (iii) and (iv) only",
+     "(i) and (ii) only",
+     "(ii) and (iii) only"
+    ],
+    "hi": [
+     "(i), (ii), (iii) और (iv)",
+     "केवल (ii), (iii) और (iv)",
+     "केवल (i) और (ii)",
+     "केवल (ii) और (iii)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "All four matter in early childhood: culture, nutrition, chances to play and the quality of education all shape growth and development.",
+    "hi": "प्रारंभिक बाल्यावस्था में चारों कारक महत्त्वपूर्ण हैं: सांस्कृतिक प्रथाएँ, पोषण, खेल के अवसर और शिक्षा की गुणवत्ता, सभी वृद्धि और विकास को प्रभावित करते हैं।"
+   }
+  },
+  {
+   "id": "p26k07",
+   "section": "cdp",
+   "concept": "piaget",
+   "q": {
+    "en": "Children demonstrate ___________ when they add the new schema for recognizing ‘horses’ to their other systems for identifying animals.",
+    "hi": "बच्चे ___________ प्रदर्शित करते हैं जब वे जानवरों की पहचान करने के लिए अपनी मानसिक संरचना में ‘घोड़ों’ को पहचानने के लिए नया स्कीमा जोड़ते हैं।"
+   },
+   "options": {
+    "en": [
+     "Scaffolding",
+     "Accommodation",
+     "Metacognition",
+     "Assimilation"
+    ],
+    "hi": [
+     "आलम्बन",
+     "समायोजन",
+     "अधिसंज्ञान",
+     "समावेशन"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Creating a new schema (for horses) and fitting it among existing ones is accommodation. Assimilation would be fitting the horse into an existing schema without changing it.",
+    "hi": "नया स्कीमा (घोड़े के लिए) बनाकर उसे मौजूदा तंत्र में जोड़ना समायोजन है। आत्मसात्करण में नई जानकारी को बिना बदले पुराने स्कीमा में फिट किया जाता है।"
+   }
+  },
+  {
+   "id": "p26k08",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "Lev Vygotsky’s theory has been criticized for :",
+    "hi": "लेव वायगोत्स्की के सिद्धांत की आलोचना :"
+   },
+   "options": {
+    "en": [
+     "Considering prominence of emotional factors in forming motivation for learning.",
+     "Emphasizing biological influences in the process of development at the expense of socio-cultural factors.",
+     "Giving importance to students instead of teachers in the process of learning.",
+     "Overlooking the role of genetics and biology in the course of learning."
+    ],
+    "hi": [
+     "अधिगम के लिए अभिप्रेरणा को विकसित करने में भावनात्मक कारकों की प्रमुखता पर विचार करने के लिए की गई है।",
+     "सामाजिक-सांस्कृतिक कारकों की कीमत पर विकास की प्रक्रिया में जैविक प्रभावों पर ज़ोर देने के लिए की गई है।",
+     "अधिगम की प्रक्रिया में शिक्षकों के बजाय विद्यार्थियों को महत्त्व देने के लिए की गई है।",
+     "अधिगम की प्रक्रिया में आनुवंशिकता और जीवविज्ञान की भूमिका को अनदेखा करने के लिए की गई है। (5)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Vygotsky stressed social and cultural factors, so a common criticism is that he overlooked the role of genetics and biology.",
+    "hi": "वायगोत्स्की ने सामाजिक-सांस्कृतिक कारकों पर ज़ोर दिया, इसलिए उनकी एक आम आलोचना यह है कि उन्होंने आनुवंशिकता और जैविक कारकों की भूमिका को नज़रअंदाज़ किया।"
+   }
+  },
+  {
+   "id": "p26k09",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "Growth of the body and brain, sensory capabilities and motor skills are a part of :",
+    "hi": "शरीर और मस्तिष्क की वृद्धि, संवेदी क्षमताएँ और गतिक कौशल किसके हिस्से हैं ?"
+   },
+   "options": {
+    "en": [
+     "Sensory motor development",
+     "Physical development",
+     "Cognitive development",
+     "Social development"
+    ],
+    "hi": [
+     "संवेदी चालक विकास",
+     "शारीरिक विकास",
+     "संज्ञानात्मक विकास",
+     "सामाजिक विकास"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Growth of the body and brain, the senses and motor skills all fall under physical development.",
+    "hi": "शरीर और मस्तिष्क की वृद्धि, संवेदी क्षमताएँ और गतिक कौशल, ये सब शारीरिक विकास के अंतर्गत आते हैं।"
+   }
+  },
+  {
+   "id": "p26k10",
+   "section": "cdp",
+   "concept": "learning_theories",
+   "q": {
+    "en": "The processes of problem-solving are hindered by :",
+    "hi": "समस्या-समाधान की प्रक्रियाएँ किससे बाधित होती हैं ?"
+   },
+   "options": {
+    "en": [
+     "Use of algorithms",
+     "Heuristics",
+     "Functional fixedness",
+     "Analogical thinking"
+    ],
+    "hi": [
+     "कलन-विधि के उपयोग से",
+     "अन्वेषण से",
+     "प्रकार्यात्मक स्थिरता से",
+     "सादृश्य सोच से"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Functional fixedness, seeing an object only in its usual use, blocks problem-solving. Algorithms, heuristics and analogies are problem-solving strategies.",
+    "hi": "प्रकार्यात्मक स्थिरता (किसी वस्तु को केवल उसके सामान्य उपयोग में देखना) समस्या-समाधान में बाधा है। कलन-विधि, अनुमानी तरीके और सादृश्य समस्या-समाधान की रणनीतियाँ हैं।"
+   }
+  },
+  {
+   "id": "p26k11",
+   "section": "cdp",
+   "concept": "motivation",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : Self-regulation and impulse control should be a vital component of school curriculum.\nReason (R) : Socio-emotional skills help students to regulate their own learning.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : स्व-विनियमन और आवेग नियंत्रण विद्यालयी पाठ्यक्रम का एक महत्त्वपूर्ण घटक होना चाहिए।\nकारण (R) : सामाजिक-भावनात्मक कौशल विद्यार्थियों को अपने स्वयं के सीखने को विनियमित करने में मदद करते हैं।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "(A) is true, but (R) false.",
+     "Both (A) and (R) are false."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।",
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) ग़लत है।",
+     "(A) और (R) दोनों ग़लत हैं।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true and R explains A: socio-emotional skills such as self-regulation help students manage their own learning, so they belong in the curriculum.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: आत्म-नियमन जैसे सामाजिक-भावनात्मक कौशल विद्यार्थियों को अपना सीखना संभालने में मदद करते हैं, इसलिए इन्हें पाठ्यचर्या में होना चाहिए।"
+   }
+  },
+  {
+   "id": "p26k12",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "Which of the following age-group corresponds to middle childhood ?",
+    "hi": "निम्नलिखित में से कौन-सा आयु-समूह मध्य बाल्यावस्था के अंतर्गत आता है ?"
+   },
+   "options": {
+    "en": [
+     "6 – 11 years",
+     "12 – 16 years",
+     "3 – 5 years",
+     "Birth to 2 years"
+    ],
+    "hi": [
+     "6 – 11 वर्ष",
+     "12 – 16 वर्ष",
+     "3 – 5 वर्ष",
+     "जन्म से 2 वर्ष तक (6)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Middle childhood is roughly 6 to 11 years. 3 to 5 years is early childhood and 12 onwards is adolescence.",
+    "hi": "मध्य बाल्यावस्था लगभग 6 से 11 वर्ष है। 3 से 5 वर्ष प्रारंभिक बाल्यावस्था है और 12 वर्ष से किशोरावस्था शुरू होती है।"
+   }
+  },
+  {
+   "id": "p26k13",
+   "section": "cdp",
+   "concept": "assessment",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : To ensure assessment for learning, teacher-made tasks should be included for providing feedback to support student learning rather than the use of standardised outcome performances.\nReason (R) : Standardized tests are more aligned with the assessment of learning rather than assessment for learning.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : अधिगम के लिए मूल्यांकन सुनिश्चित करने के लिए मानकीकृत परिणाम प्रदर्शन के उपयोग के बजाय विद्यार्थी सीखने का समर्थन करने के लिए प्रतिपुष्टि प्रदान करने के लिए शिक्षक द्वारा किए गए कार्यों को शामिल किया जाना चाहिए।\nकारण (R) : मानकीकृत परीक्षण अधिगम के लिए आकलन के बजाय अधिगम के आकलन के साथ अधिक संरेखित होते हैं।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "Both (A) and (R) are false.",
+     "(A) is true, but (R) false."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।",
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) और (R) दोनों ग़लत है।",
+     "(A) सही है, लेकिन (R) ग़लत है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The official key says A is true but R is false. Teacher-made tasks with feedback support assessment for learning; the key does not accept R as stated.",
+    "hi": "आधिकारिक कुंजी के अनुसार A सही है लेकिन R गलत है। प्रतिपुष्टि वाले शिक्षक-निर्मित कार्य सीखने के लिए आकलन में सहायक हैं; कुंजी R को दिए गए रूप में सही नहीं मानती।"
+   }
+  },
+  {
+   "id": "p26k14",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : Children’s development is a direct result of unfolding of genetic codes.\nReason (R) : Childhood is a natural biological stage of development.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : बच्चों का विकास आनुवंशिक कोडों के प्रकट होने का प्रत्यक्ष परिणाम है।\nकारण (R) : बाल्यावस्था विकास का एक प्राकृतिक जैविक चरण है।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+     "Both (A) and (R) are false.",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "(A) is true, but (R) false."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।",
+     "(A) और (R) दोनों ग़लत हैं।",
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) ग़लत है। (7)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Both are false. Development comes from the interaction of heredity and environment, not just genetic unfolding, and childhood is shaped socially and culturally, not only biologically.",
+    "hi": "दोनों गलत हैं। विकास आनुवंशिकता और पर्यावरण की अंतःक्रिया से होता है, केवल आनुवंशिक कूट के खुलने से नहीं, और बाल्यावस्था सामाजिक-सांस्कृतिक रूप से भी गढ़ी जाती है, केवल जैविक रूप से नहीं।"
+   }
+  },
+  {
+   "id": "p26k15",
+   "section": "cdp",
+   "concept": "motivation",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : Teachers should not associate learning with strict discipline because children do not learn effectively in an environment of fear and stress.\nReason (R) : Early childhood is a sensitive period for the development of language.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : शिक्षकों को अधिगम को सख्त अनुशासन से नहीं जोड़ना चाहिए क्योंकि बच्चे डर और तनाव के माहौल में प्रभावी ढंग से नहीं सीखते हैं।\nकारण (R) : प्रारंभिक बाल्यावस्था भाषा के विकास के लिए एक संवेदनशील अवधि है।"
+   },
+   "options": {
+    "en": [
+     "(A) is true, but (R) false.",
+     "Both (A) and (R) are false.",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) सही है, लेकिन (R) ग़लत है।",
+     "(A) और (R) दोनों ग़लत हैं।",
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Both are true but unrelated: fear and stress hurt learning, and early childhood is a sensitive period for language, but the second does not explain the first.",
+    "hi": "दोनों सही हैं पर आपस में संबंधित नहीं: भय और तनाव सीखने में बाधा हैं, और प्रारंभिक बाल्यावस्था भाषा के लिए संवेदनशील अवधि है, पर दूसरा कथन पहले की व्याख्या नहीं करता।"
+   }
+  },
+  {
+   "id": "p26k16",
+   "section": "cdp",
+   "concept": "gender",
+   "q": {
+    "en": "Learned patterns of culturally approved masculine and feminine behaviours are referred to as ‘Gender ____________’.",
+    "hi": "सांस्कृतिक रूप से स्वीकृत पुल्लिंग और स्त्रीलिंग व्यवहार के सीखे हुए पैटर्न को ‘जेंडर ____________’ कहा जाता है।"
+   },
+   "options": {
+    "en": [
+     "stereotypes",
+     "roles",
+     "bias",
+     "constancy"
+    ],
+    "hi": [
+     "रूढ़िवादिता",
+     "भूमिका",
+     "पूर्वाग्रह",
+     "स्थिरता"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Culturally approved patterns of masculine and feminine behaviour that are learned are called gender roles.",
+    "hi": "संस्कृति द्वारा स्वीकृत पुरुषोचित और स्त्रियोचित व्यवहार के सीखे गए प्रतिमान जेंडर भूमिकाएँ कहलाते हैं।"
+   }
+  },
+  {
+   "id": "p26k17",
+   "section": "cdp",
+   "concept": "motivation",
+   "q": {
+    "en": "How should a teacher deal with students who are distracted in her class ?",
+    "hi": "एक शिक्षक को अपनी कक्षा में विचलित होने वाले विद्यार्थियों के साथ कैसा व्यवहार करना चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "Offer material rewards for every class that they are attentive in",
+     "Give them severe punishment",
+     "Call the parents and threaten to give severe punishment to the children",
+     "Divide the class into manageable groups and let them learn cooperatively"
+    ],
+    "hi": [
+     "प्रत्येक कक्षा के लिए भौतिक पुरस्कार प्रदान करने चाहिए जिसमें वे ध्यान दें",
+     "उन्हें कड़ी-से-कड़ी सजा देनी चाहिए",
+     "अभिभावकों को फोन कर बच्चों को कड़ी सजा देने की धमकी देनी चाहिए",
+     "कक्षा को प्रबंधनीय समूहों में विभाजित करके उन्हें सहयोगात्मक रूप से सीखने के मौके देने चाहिए (8)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Small groups and cooperative learning keep distracted students engaged. Punishment, threats and material rewards do not build real attention.",
+    "hi": "छोटे समूह और सहयोगात्मक अधिगम ध्यान भटकने वाले विद्यार्थियों को जोड़े रखते हैं। दंड, धमकी और भौतिक पुरस्कार वास्तविक ध्यान विकसित नहीं करते।"
+   }
+  },
+  {
+   "id": "p26k18",
+   "section": "cdp",
+   "concept": "gender",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : Teachers in middle classes often have different expectations from boys and girls.\nReason (R) : Beliefs about ‘sex’ differences inform stereotypes, which often leads to just two labels — boys and girls.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : माध्यमिक कक्षाओं में शिक्षकों को अकसर लड़कों और लड़कियों से अलग-अलग उम्मीदें होती हैं।\nकारण (R) : ‘लैंगिक’ मतभेदों के बारे में विश्वास रूढ़िवादिता को सूचित करते हैं, जो अकसर केवल दो नामीकरण — लड़के और लड़कियों में वर्गीकृत करते हैं।"
+   },
+   "options": {
+    "en": [
+     "(A) is true, but (R) false.",
+     "Both (A) and (R) are false.",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) सही है, लेकिन (R) ग़लत है।",
+     "(A) और (R) दोनों ग़लत हैं।",
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Both are true and R explains A: stereotypes built on 'sex' differences lead teachers to hold different expectations of boys and girls.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: 'लिंग' अंतर पर बनी रूढ़ियों के कारण शिक्षक लड़कों और लड़कियों से अलग-अलग अपेक्षाएँ रखते हैं।"
+   }
+  },
+  {
+   "id": "p26k19",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : Inclusion incorporates acceptance of differences and ensuring that all forms of exclusion are removed.\nReason (R) : Diversity should be valued rather than looking at it as an obstacle.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : समावेशन में विभिन्नताओं की स्वीकृति होती है एवं यह सुनिश्चित करता है कि बहिष्करण के सभी रूप हटा दिए जाएँ।\nकारण (R) : विविधता को एक बाधा के रूप में देखने के बजाय उसे महत्त्वपूर्ण मानना चाहिए।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+     "Both (A) and (R) are false.",
+     "(A) is true, but (R) false."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।",
+     "(A) और (R) दोनों ग़लत हैं।",
+     "(A) सही है, लेकिन (R) ग़लत है। (9)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Both are true and R explains A: inclusion means accepting differences and removing exclusion, which follows from valuing diversity instead of seeing it as an obstacle.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: समावेशन का अर्थ विविधता को स्वीकारना और बहिष्कार हटाना है, जो विविधता को बाधा नहीं बल्कि मूल्यवान मानने से आता है।"
+   }
+  },
+  {
+   "id": "p26k20",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "In order to nurture critical thinking skills among students, a teacher should design and deliver activities which demand :\n(i) Logical reasoning and analysis.\n(ii) Mere retrieval of previously learnt concepts.\n(iii) Rote rehearsal and memorization.\n(iv) Synthesis and evaluation of information.\nChoose the correct option :",
+    "hi": "विद्यार्थियों में समालोचनात्मक चिंतन के कौशलों को विकसित करने के लिए, एक शिक्षिका को ऐसी गतिविधियाँ तैयार और करवानी चाहिए जो :\n(i) तार्कि क तर्क शक्तिऔर विश्लेषण की माँग करें।\n(ii) पहले सीखी हुई अवधारणाओं की केवल पुन:प्राप्ति की माँग करें।\n(iii) यंत्रवत् याद करने और रटने की माँग करें।\n(iv) जानकारी के संश्लेषण और मूल्यांकन की माँग करें।\nसही विकल्प चुनिए :"
+   },
+   "options": {
+    "en": [
+     "(ii) and (iv)",
+     "(ii) and (iii)",
+     "(i) and (iv)",
+     "(i) and (ii)"
+    ],
+    "hi": [
+     "(ii) और (iv)",
+     "(ii) और (iii)",
+     "(i) और (iv)",
+     "(i) और (ii)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Critical thinking needs logical reasoning, analysis, synthesis and evaluation. Mere recall and rote memorisation do not build it.",
+    "hi": "आलोचनात्मक चिंतन के लिए तार्किक विवेचन, विश्लेषण, संश्लेषण और मूल्यांकन आवश्यक हैं। केवल पुनःस्मरण और रटना इसे विकसित नहीं करते।"
+   }
+  },
+  {
+   "id": "p26k21",
+   "section": "cdp",
+   "concept": "piaget",
+   "q": {
+    "en": "According to Jean Piaget, intelligence is the ability to make changes in __________, the basic building blocks for learning.",
+    "hi": "जीन पियाज़े के अनुसार बुद्धि, __________ (सीखने के लिए बुनियादी नींव) में परिवर्तन करने की क्षमता है।"
+   },
+   "options": {
+    "en": [
+     "Concepts",
+     "Cognitive maps",
+     "Schemas",
+     "Associations"
+    ],
+    "hi": [
+     "अवधारणाओं",
+     "संज्ञानात्मक मानचित्र",
+     "स्कीमा",
+     "संघों"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "For Piaget, schemas are the basic building blocks of thinking, and intelligence is the ability to adapt by changing them.",
+    "hi": "पियाजे के अनुसार स्कीमा चिंतन की मूल इकाइयाँ हैं, और बुद्धि उन्हें बदलकर अनुकूलन करने की क्षमता है।"
+   }
+  },
+  {
+   "id": "p26k22",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "A constructivist classroom implies :",
+    "hi": "एक रचनावादी कक्षा का तात्पर्य है :"
+   },
+   "options": {
+    "en": [
+     "Focus on reproduction of knowledge.",
+     "Viewing learning as a passive process.",
+     "Using multiple pedagogical strategies.",
+     "Emphasis on the role of teacher as an instructor."
+    ],
+    "hi": [
+     "ज्ञान के पुनरुत्पादन पर ध्यान देना",
+     "सीखने को एक निष्क्रिय प्रक्रिया के रूप में देखना",
+     "कई शैक्षणिक रणनीतियों का उपयोग करना",
+     "एक प्रशिक्षक के रूप में शिक्षक की भूमिका पर ज़ोर देना"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A constructivist classroom uses many teaching strategies so that children actively build knowledge, rather than reproducing it passively.",
+    "hi": "रचनावादी कक्षा में अनेक शिक्षण रणनीतियाँ अपनाई जाती हैं ताकि बच्चे सक्रिय रूप से ज्ञान का निर्माण करें, न कि उसे निष्क्रिय रूप से दोहराएँ।"
+   }
+  },
+  {
+   "id": "p26k23",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "Dyslexia is a ___________.",
+    "hi": "पठनवैकल्य (डिस्लेक्सिया) एक ___________ है।"
+   },
+   "options": {
+    "en": [
+     "Developmental writing disorder",
+     "Developmental reading disorder",
+     "Developmental motor disorder",
+     "Developmental autoimmune disorder"
+    ],
+    "hi": [
+     "विकासात्मक लेखन विकार",
+     "विकासात्मक पठन विकार",
+     "विकासात्मक गतिक विकार",
+     "विकासात्मक स्व-प्रतिरक्षित विकार"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Dyslexia is a developmental reading disorder. Difficulty with writing is dysgraphia.",
+    "hi": "डिस्लेक्सिया एक विकासात्मक पठन विकार है। लेखन संबंधी कठिनाई डिस्ग्राफिया कहलाती है।"
+   }
+  },
+  {
+   "id": "p26k24",
+   "section": "cdp",
+   "concept": "learning_theories",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : Effective teaching involves presenting information to students in an organized manner and provide opportunities for discussion.\nReason (R) : Learning is primarily a process of memorization and reproduction of information.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : प्रभावी शिक्षण में विद्यार्थियों को एक संगठित तरीके से जानकारी प्रस्तुत करना और चर्चा के अवसर प्रदान करना शामिल है।\nकारण (R) : अधिगम प्राथमिक रूप से सूचना को याद रखने और पुनरुत्पादित करने की एक प्रक्रिया है।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are false.",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "(A) is true, but (R) false.",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) और (R) दोनों ग़लत हैं।",
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) ग़लत है।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A is true: organised presentation with discussion makes teaching effective. R is false: learning is about building understanding, not mainly memorising and reproducing.",
+    "hi": "A सही है: व्यवस्थित प्रस्तुति और चर्चा से शिक्षण प्रभावी होता है। R गलत है: सीखना समझ बनाने की प्रक्रिया है, मुख्यतः रटने और दोहराने की नहीं।"
+   }
+  },
+  {
+   "id": "p26k25",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "Which of the following is an effective teaching strategy for children with Attention Deficit Hyperactivity Disorder ?",
+    "hi": "ध्यान न्यूनता अतिक्रियाशीलता विकार वाले बच्चों के लिए निम्नलिखित में से कौन-सी एक प्रभावी शिक्षण रणनीति है ?"
+   },
+   "options": {
+    "en": [
+     "Scheduling long and non-stop lectures",
+     "Providing constant critical verbal feedback",
+     "Giving tasks that require multi-tasking",
+     "Using visual aids and hands-on activities"
+    ],
+    "hi": [
+     "लंबे और बिना-रुके व्याख्यान करना",
+     "निरं तर महत्त्वपूर्ण मौखिक प्रतिक्रिया प्रदान करना",
+     "ऐसे कार्य देना जिनमें बहु-कार्य की आवश्यकता हो",
+     "दृश्यक सामग्री और हाथों से करने वाली गतिविधियों का उपयोग करना"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Children with ADHD learn better with visual aids and hands-on activities. Long lectures, constant criticism and multi-tasking make it harder.",
+    "hi": "ADHD वाले बच्चे दृश्य सामग्री और करके सीखने वाली गतिविधियों से बेहतर सीखते हैं। लंबे व्याख्यान, लगातार आलोचना और एक साथ कई काम कठिनाई बढ़ाते हैं।"
+   }
+  },
+  {
+   "id": "p26k26",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "Early symptoms of cerebral palsy can be identified by long delay in _____________.",
+    "hi": "प्रमस्तिष्क घात के प्रारंभिक लक्षणों को _____________ में लंबे विलंब से पहचाना जा सकता है।"
+   },
+   "options": {
+    "en": [
+     "understanding and comprehension",
+     "fine motor and gross motor skills",
+     "reading and writing",
+     "visual recognition of objects"
+    ],
+    "hi": [
+     "समझ और बुझने की क्षमता",
+     "सूक्ष्म गतिक और स्थूल गतिक कौशल",
+     "पढ़ने और लिखने",
+     "वस्तुओं की दृश्यक पहचान"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Cerebral palsy affects movement, so an early sign is a long delay in fine and gross motor skills.",
+    "hi": "प्रमस्तिष्कीय पक्षाघात गति को प्रभावित करता है, इसलिए इसका प्रारंभिक लक्षण सूक्ष्म और स्थूल गतिक कौशल में लंबी देरी है।"
+   }
+  },
+  {
+   "id": "p26k27",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "Development of children is :",
+    "hi": "बच्चों का विकास :"
+   },
+   "options": {
+    "en": [
+     "accurately predictable",
+     "a simple unitary process",
+     "disorderly and erratic",
+     "a unified process"
+    ],
+    "hi": [
+     "का सटीक अनुमान लगाया जा सकता है",
+     "एक सरल एकात्मक प्रक्रिया है",
+     "अस्त-व्यस्त और अव्यवस्थित है",
+     "एक एकीकृत प्रक्रिया है"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Development is a unified process: physical, cognitive, social and emotional domains are linked. It is not precisely predictable or disorderly.",
+    "hi": "विकास एक एकीकृत प्रक्रिया है: शारीरिक, संज्ञानात्मक, सामाजिक और भावनात्मक पक्ष आपस में जुड़े हैं। यह न तो सटीक रूप से पूर्वानुमेय है, न अव्यवस्थित।"
+   }
+  },
+  {
+   "id": "p26k28",
+   "section": "cdp",
+   "concept": "piaget",
+   "q": {
+    "en": "In Jean Piaget’s theory, intelligence is about the development of :",
+    "hi": "जीन पियाज़े के सिद्धांत में, बुद्धिमत्ता किसके विकास के बारे में है ?"
+   },
+   "options": {
+    "en": [
+     "Ability to use cultural tools",
+     "Control over one’s basic instincts",
+     "Emotional maturity",
+     "Cognitive schemas"
+    ],
+    "hi": [
+     "सांस्कृतिक उपकरणों का उपयोग करने की क्षमता",
+     "अपनी मूल प्रवृत्ति पर नियंत्रण रखना",
+     "भावनात्मक परिपक्वता",
+     "संज्ञानात्मक स्कीमा"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Piaget saw intelligence as the development of cognitive schemas through adaptation. Cultural tools are Vygotsky's idea.",
+    "hi": "पियाजे के अनुसार बुद्धि अनुकूलन द्वारा संज्ञानात्मक स्कीमा का विकास है। सांस्कृतिक उपकरण वायगोत्स्की का विचार है।"
+   }
+  },
+  {
+   "id": "p26k29",
+   "section": "cdp",
+   "concept": "learning_theories",
+   "q": {
+    "en": "Which of the following order of presenting the concepts favours effective learning ?",
+    "hi": "अवधारणाओं को प्रस्तुत करने का निम्नलिखित में से कौन-सा क्रम प्रभावी अधिगम के पक्ष में है ?"
+   },
+   "options": {
+    "en": [
+     "Known to unknown",
+     "Complex to simple",
+     "Iconic to symbolic",
+     "Abstract to concrete"
+    ],
+    "hi": [
+     "ज्ञात से अज्ञात",
+     "जटिल से सरल",
+     "प्रतिष्ठित से प्रतीकात्मक",
+     "अमूर्त से मूर्त"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The official key gives 'iconic to symbolic' (Bruner: pictures before abstract symbols). Complex-to-simple and abstract-to-concrete are the wrong way round.",
+    "hi": "आधिकारिक कुंजी के अनुसार उत्तर 'प्रतीकात्मक (चित्र) से सांकेतिक' है (ब्रूनर: अमूर्त संकेतों से पहले चित्र)। जटिल से सरल और अमूर्त से मूर्त उलटे क्रम हैं।"
+   }
+  },
+  {
+   "id": "p26k30",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "Constructivist approaches of knowledge construction encourage students to :",
+    "hi": "ज्ञान निर्माण के संरचनावादी दृष्टिकोण विद्यार्थियों को प्रोत्साहित करते हैं कि वे :"
+   },
+   "options": {
+    "en": [
+     "Rote-memorize the content.",
+     "Interact and collaborate with peers.",
+     "Follow singular way of solving a problem.",
+     "Cast-off their cultural understandings."
+    ],
+    "hi": [
+     "विषय-वस्तु को यंत्रवत् रटें।",
+     "अपने सहपाठियों के साथ बातचीत और सहयोग करने में शामिल हों।",
+     "एक समस्या का समाधान करने के लिए केवल एक ही तरीका अपनाएँ।",
+     "अपनी सांस्कृतिक समझ को त्याग दें।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Constructivist approaches encourage students to interact and collaborate with peers, building on their own cultural understanding rather than rote memorising.",
+    "hi": "रचनावादी उपागम विद्यार्थियों को साथियों के साथ अंतःक्रिया और सहयोग के लिए प्रेरित करते हैं, और रटने के बजाय उनकी अपनी सांस्कृतिक समझ पर आधारित होते हैं।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,770 @@
+{
+ "id": "pyq26m_maths",
+ "title": {
+  "en": "Past paper Mar 2026 · Maths",
+  "hi": "पिछला पेपर मार्च 2026 · गणित"
+ },
+ "description": {
+  "en": "Official CBSE CTET Paper 1, 01 Mar 2026 (Set K); answers from the CBSE final answer key · Mathematics, Q31–60 (Q41, 45, 53 left out: fractions lost in the PDF text, or answer key doubtful) · 27 questions",
+  "hi": "आधिकारिक CBSE CTET पेपर 1, 01 मार्च 2026 (सेट K); उत्तर CBSE की अंतिम उत्तर कुंजी से · गणित, प्रश्न 31–60 (प्रश्न 41, 45, 53 शामिल नहीं: भिन्न PDF पाठ में नहीं आए, या उत्तर कुंजी संदिग्ध) · 27 प्रश्न"
+ },
+ "suggestedMinutes": 27,
+ "questions": [
+  {
+   "id": "p26n31",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "What is the sum of the next two numbers in the following pattern ?\n13, 17, 19, 23, 29, ____, ____",
+    "hi": "निम्न पैटर्न में अगली दो संख्याओं का योग क्या है ?\n13, 17, 19, 23, 29, ____, ____"
+   },
+   "options": {
+    "en": [
+     "68",
+     "71",
+     "69",
+     "67"
+    ],
+    "hi": [
+     "68",
+     "71",
+     "69",
+     "67"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The pattern is consecutive prime numbers. After 29 come 31 and 37, and 31 + 37 = 68.",
+    "hi": "यह क्रमागत अभाज्य संख्याओं का पैटर्न है। 29 के बाद 31 और 37 आते हैं, और 31 + 37 = 68।"
+   }
+  },
+  {
+   "id": "p26n32",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "In ∆ ABC, sides BC and BA are produced to D and E, respectively. If ∠ ACD = 120° and ∠ CAE = 130°, then what is the measure of ∠ ABC ?",
+    "hi": "∆ ABC में, भुजा BC और BA को क्रमशः D और E तक बढ़ाया गया है। यदि ∠ ACD = 120° और ∠ CAE = 130° है, तो ∠ ABC की माप क्या है ?"
+   },
+   "options": {
+    "en": [
+     "65°",
+     "70°",
+     "75°",
+     "80°"
+    ],
+    "hi": [
+     "65°",
+     "70°",
+     "75°",
+     "80°"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Exterior angle at C: ∠A + ∠B = 120°. Exterior angle at A: ∠B + ∠C = 130°. Adding gives 180° + ∠B = 250°, so ∠B = 70°.",
+    "hi": "C पर बहिष्कोण: ∠A + ∠B = 120°। A पर बहिष्कोण: ∠B + ∠C = 130°। जोड़ने पर 180° + ∠B = 250°, अतः ∠B = 70°।"
+   }
+  },
+  {
+   "id": "p26n33",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "If 1001 × 121 = 11 × 12111 – 275 ×___________, then what is the number at the blank space ?",
+    "hi": "यदि 1001 × 121 = 11 × 12111 – 275 × ___________ है, तो रिक्त स्थान पर कौन-सी संख्या होगी ?"
+   },
+   "options": {
+    "en": [
+     "42",
+     "88",
+     "44",
+     "22"
+    ],
+    "hi": [
+     "42",
+     "88",
+     "44",
+     "22"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "1001 × 121 = 121121 and 11 × 12111 = 133221. The difference is 12100, and 12100 ÷ 275 = 44.",
+    "hi": "1001 × 121 = 121121 और 11 × 12111 = 133221। अंतर 12100 है, और 12100 ÷ 275 = 44।"
+   }
+  },
+  {
+   "id": "p26n34",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "If 3024 = p⁴ × q³ × r, where p, q and r are prime numbers, then what is the value of (3p – 5q + r) ?",
+    "hi": "यदि 3024 = p⁴ × q³ × r है, जहाँ p, q तथा r अभाज्य संख्याएँ हैं, तो (3p – 5q + r) का मान क्या है ?"
+   },
+   "options": {
+    "en": [
+     "– 4",
+     "– 2",
+     "0",
+     "2"
+    ],
+    "hi": [
+     "– 4",
+     "– 2",
+     "0",
+     "2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "3024 = 2⁴ × 3³ × 7, so p = 2, q = 3, r = 7. Then 3p – 5q + r = 6 – 15 + 7 = –2.",
+    "hi": "3024 = 2⁴ × 3³ × 7, अतः p = 2, q = 3, r = 7। तब 3p – 5q + r = 6 – 15 + 7 = –2।"
+   }
+  },
+  {
+   "id": "p26n35",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "If the number of faces and edges of a polyhedron is 5 and 8 respectively, then the number of its vertices is :",
+    "hi": "यदि किसी बहुफलकी के फलकों और किनारों की संख्याएँ क्रमशः 5 और 8 हैं, तो उसके शीर्षों की संख्या है :"
+   },
+   "options": {
+    "en": [
+     "8",
+     "5",
+     "10",
+     "15"
+    ],
+    "hi": [
+     "8",
+     "5",
+     "10",
+     "15"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Euler's formula F + V – E = 2 gives 5 + V – 8 = 2, so V = 5 (a square pyramid).",
+    "hi": "ऑयलर सूत्र F + V – E = 2 से 5 + V – 8 = 2, अतः V = 5 (वर्ग आधार वाला पिरामिड)।"
+   }
+  },
+  {
+   "id": "p26n36",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "If 112 ones + 12 thousands – 11012 = □ × 25, then the number in the place of □ is :",
+    "hi": "यदि 112 इकाई + 12 हजार – 11012 = □ × 25 है, तो □ के स्थान पर संख्या है :"
+   },
+   "options": {
+    "en": [
+     "54",
+     "42",
+     "52",
+     "44"
+    ],
+    "hi": [
+     "54",
+     "42",
+     "52",
+     "44"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "112 + 12000 – 11012 = 1100, and 1100 ÷ 25 = 44.",
+    "hi": "112 + 12000 – 11012 = 1100, और 1100 ÷ 25 = 44।"
+   }
+  },
+  {
+   "id": "p26n37",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The LCM of 21, 36, and 66 is not a multiple of :",
+    "hi": "21, 36 और 66 का LCM निम्न में से किसका गुणज नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "42",
+     "28",
+     "72",
+     "44"
+    ],
+    "hi": [
+     "42",
+     "28",
+     "72",
+     "44"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "LCM of 21, 36 and 66 = 2² × 3² × 7 × 11 = 2772. 42, 28 and 44 divide it, but 72 = 2³ × 3² does not.",
+    "hi": "21, 36 और 66 का LCM = 2² × 3² × 7 × 11 = 2772। 42, 28 और 44 इसके गुणनखंड हैं, पर 72 = 2³ × 3² नहीं।"
+   }
+  },
+  {
+   "id": "p26n38",
+   "section": "maths",
+   "concept": "ratio_profit",
+   "q": {
+    "en": "The cost of 8 pens is ₹ 116 and the cost of 15 pencils is ₹ 67·50. Surbhi has one ₹ 200 note. If she buys\n6 pens and 8 pencils, then how many rupees are left with her ?",
+    "hi": "8 पेनों का मूल्य ₹ 116 है और 15 पेंसिलों का मूल्य ₹ 67·50 है। सुरभि के पास एक ₹ 200 का नोट है। यदि वह 6 पेन तथा\n8 पेंसिल खरीदती है, तो उसके पास अब कितने रुपये बचेंगे ?"
+   },
+   "options": {
+    "en": [
+     "₹ 70",
+     "₹ 77",
+     "₹ 80",
+     "₹ 74"
+    ],
+    "hi": [
+     "₹ 70",
+     "₹ 77",
+     "₹ 80",
+     "₹ 74"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "One pen costs ₹14.50 and one pencil ₹4.50. 6 pens + 8 pencils = ₹87 + ₹36 = ₹123, so ₹200 – ₹123 = ₹77 is left.",
+    "hi": "एक पेन ₹14.50 और एक पेंसिल ₹4.50 की है। 6 पेन + 8 पेंसिल = ₹87 + ₹36 = ₹123, अतः ₹200 – ₹123 = ₹77 बचे।"
+   }
+  },
+  {
+   "id": "p26n39",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "The internal length, breadth and height of a rectangular box are 12 cm, 10 cm and 7 cm, respectively. How many such boxes are needed to pack 6720 centimetre cubes ?",
+    "hi": "किसी आयताकार डिब्बे की आंतरिक लंबाई, चौड़ाई और ऊँ चाई क्रमशः 12 cm, 10 cm तथा 7 cm हैं। 6720 सेंटीमीटर घनों को पैक करने के लिए, ऐसे कितने डिब्बों की आवश्यकता है ?"
+   },
+   "options": {
+    "en": [
+     "7",
+     "6",
+     "9",
+     "8"
+    ],
+    "hi": [
+     "7",
+     "6",
+     "9",
+     "8"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "One box holds 12 × 10 × 7 = 840 cubes, so 6720 ÷ 840 = 8 boxes.",
+    "hi": "एक डिब्बे में 12 × 10 × 7 = 840 घन आते हैं, अतः 6720 ÷ 840 = 8 डिब्बे।"
+   }
+  },
+  {
+   "id": "p26n40",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "Which of the following statements is not true ?",
+    "hi": "निम्न में से कौन-सा कथन सत्य नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "Sum of two acute angles can be equal to a straight angle.",
+     "Sum of two acute angles can be equal to a right angle.",
+     "Sum of two acute angles can be equal to an obtuse angle.",
+     "Sum of an acute angle and an obtuse angle can be equal to a straight angle."
+    ],
+    "hi": [
+     "दो न्यून कोणों का योग एक ॠजु कोण के बराबर हो सकता है।",
+     "दो न्यून कोणों का योग एक समकोण के बराबर हो सकता है।",
+     "दो न्यून कोणों का योग एक अधिक कोण के बराबर हो सकता है।",
+     "एक न्यून कोण और एक अधिक कोण का योग एक ॠजु कोण के बराबर हो सकता है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Each acute angle is less than 90°, so two of them add to less than 180°. They can never make a straight angle.",
+    "hi": "प्रत्येक न्यून कोण 90° से कम होता है, इसलिए दो न्यून कोणों का योग 180° से कम होगा। वे कभी ऋजु कोण नहीं बना सकते।"
+   }
+  },
+  {
+   "id": "p26n42",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The following table shows the number of students in School ABC, present on different days of a week.\nStudy the table and answer the question :\nDays Number of students present\nMonday 382\nTuesday 390\nWednesday 405\nThursday 411\nFriday 388\nThe total number of students present on Tuesday and Thursday exceeds the total number of students present on Monday and Friday by :",
+    "hi": "निम्न सारणी, विद्यालय ABC में एक सप्ताह के भिन्न-भिन्न दिनों में उपस्थित विद्यार्थियों की संख्या को प्रदर्शित करती है। सारणी का अध्ययन कीजिए और प्रश्न का उत्तर दीजिए :\nदिन उपस्थित विद्यार्थियों की संख्या\nसोमवार 382\nमंगलवार 390\nबुधवार 405\nबृहस्पतिवार 411\nशुक्रवार 388\nमंगलवार और बृहस्पतिवार को उपस्थित कुल विद्यार्थियों की संख्या, सोमवार और शुक्रवार को उपस्थित कुल विद्यार्थियों की संख्या से कितनी अधिक है ?"
+   },
+   "options": {
+    "en": [
+     "37",
+     "31",
+     "32",
+     "33"
+    ],
+    "hi": [
+     "37",
+     "31",
+     "32",
+     "33"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Tuesday + Thursday = 390 + 411 = 801. Monday + Friday = 382 + 388 = 770. 801 – 770 = 31.",
+    "hi": "मंगलवार + गुरुवार = 390 + 411 = 801। सोमवार + शुक्रवार = 382 + 388 = 770। 801 – 770 = 31।"
+   }
+  },
+  {
+   "id": "p26n43",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The difference between the remainder obtained on dividing 2002 by 101 and dividing 2201 by 102 lies between :",
+    "hi": "2002 को 101 से भाग देने पर प्राप्त शेषफल और 2201 को 102 से भाग देने पर प्राप्त शेषफल में अंतर निम्न के बीच स्थित है :"
+   },
+   "options": {
+    "en": [
+     "25 and 30",
+     "20 and 25",
+     "15 and 20",
+     "30 and 35"
+    ],
+    "hi": [
+     "25 और 30",
+     "20 और 25",
+     "15 और 20",
+     "30 और 35"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "2002 ÷ 101 leaves 83 and 2201 ÷ 102 leaves 59. The difference is 24, which lies between 20 and 25.",
+    "hi": "2002 ÷ 101 का शेषफल 83 और 2201 ÷ 102 का शेषफल 59 है। अंतर 24 है, जो 20 और 25 के बीच है।"
+   }
+  },
+  {
+   "id": "p26n44",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "The weight of 20 laddoos is 1 kg. If 8 laddoos can be packed in one box, then how many boxes are required to pack 50 kg laddoos ?",
+    "hi": "20 लड्डुओं का भार 1 kg है। यदि एक डिब्बे में 8 लड्डू पैक किए जा सकते हों, तो 50 kg लड्डुओं को पैक करने के लिए कितने डिब्बों की आवश्यकता होगी ?"
+   },
+   "options": {
+    "en": [
+     "150",
+     "100",
+     "120",
+     "125"
+    ],
+    "hi": [
+     "150",
+     "100",
+     "120",
+     "125"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "20 laddoos weigh 1 kg, so 50 kg is 1000 laddoos. 1000 ÷ 8 = 125 boxes.",
+    "hi": "20 लड्डू 1 kg के हैं, अतः 50 kg में 1000 लड्डू। 1000 ÷ 8 = 125 डिब्बे।"
+   }
+  },
+  {
+   "id": "p26n46",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "A primary class mathematics teacher gave his students the following problem to solve :\n“If the price of one toy car is ₹ 50, then what would be the cost of 25 such toy cars ?”\nOne of the students responded, “Ten cars will be ₹ 500; twenty cars will be ₹ 1,000; five cars will be ₹ 250; so the total cost is ₹ 1,250.”\nWhat are the heuristics used by the student in the above algorithm ?",
+    "hi": "प्राथमिक कक्षा के गणित के एक शिक्षक ने अपने विद्यार्थियों को निम्नलिखित समस्या हल करने के लिए दी :\n“यदि एक खिलौना गाड़ी की कीमत ₹ 50 है, तो ऐसी 25 खिलौना गाड़ियों की कीमत क्या होगी ?”\nएक विद्यार्थी ने जवाब दिया, “दस गाड़ियाँ होंगी ₹ 500 की; बीस गाड़ियाँ होंगी ₹ 1,000 की; पाँच गाड़ियाँ होंगी ₹ 250 की; तो इसलिए कुल कीमत हुई ₹ 1,250।”\nऊपर दी गई कलनविधि में विद्यार्थी द्वारा किस स्वत:शोध प्रणाली (ह्यूरिस्टिक्स) का उपयोग किया गया है ?"
+   },
+   "options": {
+    "en": [
+     "The commutative law of addition",
+     "Decomposition and associative law",
+     "Decomposition and repeated groupings",
+     "The associative law of multipliation"
+    ],
+    "hi": [
+     "योग का क्रमविनिमेय नियम",
+     "अपघटन और साहचर्य नियम",
+     "अपघटन और पुनरावर्ती समूहीकरण",
+     "गुणन का साहचर्य नियम"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The student split 25 into 10 + 10 + 5 (decomposition) and added the cost of each group (repeated grouping).",
+    "hi": "विद्यार्थी ने 25 को 10 + 10 + 5 में तोड़ा (विघटन) और हर समूह का मूल्य जोड़ा (बार-बार समूह बनाना)।"
+   }
+  },
+  {
+   "id": "p26n47",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "‘Each prime number has only two factors.’ Which method is most appropriate to be followed to prove it in Class VI ?",
+    "hi": "‘प्रत्येक अभाज्य संख्या के केवल दो गुणनखंड होते हैं।’ कक्षा VI में यह सिद्ध करने के लिए किस विधि का पालन करना सबसे उपयुक्त है ?"
+   },
+   "options": {
+    "en": [
+     "Deductive method",
+     "Synthesis method",
+     "Inductive method",
+     "Analysis method"
+    ],
+    "hi": [
+     "निगमनात्मक विधि",
+     "संश्लेषण विधि",
+     "आगमनात्मक विधि",
+     "विश्लेषण विधि"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "In Class VI children check many primes and see each has only two factors, then generalise. Moving from examples to a rule is the inductive method.",
+    "hi": "कक्षा VI में बच्चे कई अभाज्य संख्याएँ जाँचकर देखते हैं कि हर एक के केवल दो गुणनखंड हैं, फिर सामान्यीकरण करते हैं। उदाहरणों से नियम तक जाना आगमन विधि है।"
+   }
+  },
+  {
+   "id": "p26n48",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "If a line is transversal to three lines, then how many angles will be formed ?",
+    "hi": "यदि एक रेखा, तीन रेखाओं के अनुप्रस्थ है, तब कितने कोण बनेंगे ?"
+   },
+   "options": {
+    "en": [
+     "3",
+     "12",
+     "9",
+     "6"
+    ],
+    "hi": [
+     "3",
+     "12",
+     "9",
+     "6"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A transversal makes 4 angles at each line it crosses, so 3 lines give 3 × 4 = 12 angles.",
+    "hi": "तिर्यक रेखा जिस भी रेखा को काटती है वहाँ 4 कोण बनते हैं, अतः 3 रेखाओं पर 3 × 4 = 12 कोण।"
+   }
+  },
+  {
+   "id": "p26n49",
+   "section": "maths",
+   "concept": "m_aids",
+   "q": {
+    "en": "Who is the inventor of Multi-base Arithmetic Blocks (MAB) — mathematical manipulatives that can be used by students to build number sense, understand addition, place value and counting ?",
+    "hi": "मल्टी-बेस अंकगणित ब्लॉक (MAB) — गणितीय हस्त-कौशल सामग्री का आविष्कार किसने किया, जिनका उपयोग विद्यार्थियों द्वारा संख्या बोध निर्माण, जोड़, स्थानीय मान और गिनती को समझने के लिए किया जा सकता है ?"
+   },
+   "options": {
+    "en": [
+     "Zoltán Dienes",
+     "Van Hiele",
+     "Hans Freudenthal",
+     "Magdalene Lampert"
+    ],
+    "hi": [
+     "ज़ोल्टन डीन्स",
+     "वैन हील",
+     "हंस फ्रॉयडेंथल",
+     "मैग्डलीन लैम्पर्ट"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Multi-base Arithmetic Blocks (Dienes blocks) were developed by Zoltán Dienes.",
+    "hi": "मल्टी-बेस अरिथमेटिक ब्लॉक (डीन्स ब्लॉक) ज़ोल्टन डीन्स ने विकसित किए।"
+   }
+  },
+  {
+   "id": "p26n50",
+   "section": "maths",
+   "concept": "m_errors",
+   "q": {
+    "en": "A student has solved the problem on subtraction in the following way :\n604 – 86 = 524\nChoose the most appropriate option in the light of solution given by the student :",
+    "hi": "एक विद्यार्थी व्यवकलन पर दी गई समस्या को निम्नलिखित तरीके से हल करता है :\n604 – 86 = 524\nविद्यार्थी द्वारा दिए गए समाधान के आलोक में सबसे उपयुक्त विकल्प चुनिए :"
+   },
+   "options": {
+    "en": [
+     "The student has done a careless mistake.",
+     "The student has extended the algorithm of addition to subtraction.",
+     "The student does not know how to do subtraction of two numbers.",
+     "The student has regrouped both the places of tens and ones as ‘10’."
+    ],
+    "hi": [
+     "विद्यार्थी ने असावधानीवश एक त्रुटि की है।",
+     "विद्यार्थी ने योग की कलनविधि को व्यवकलन तक अति विस्तारित किया है।",
+     "विद्यार्थी नहीं जानता की दो संख्याओं का व्यवकलन कैसे करना है।",
+     "विद्यार्थी ने इकाई और दहाई दोनों स्थानों को ‘10’ की तरह पुन:समूहित किया है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "604 – 86 = 518, but the student wrote 524: 10 – 6 = 4 in ones and 10 – 8 = 2 in tens. The student put '10' in both places instead of 14 in the ones place.",
+    "hi": "604 – 86 = 518 है, पर विद्यार्थी ने 524 लिखा: इकाई में 10 – 6 = 4 और दहाई में 10 – 8 = 2। उसने इकाई में 14 के बजाय दोनों स्थानों पर '10' रखा।"
+   }
+  },
+  {
+   "id": "p26n51",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "‘Infinite series of π’ was invented by __________.",
+    "hi": "‘π की अनंत श्रृंखला’ की खोज ___________ द्वारा की गई।"
+   },
+   "options": {
+    "en": [
+     "Mahavira",
+     "Aryabhata",
+     "Ramanujan",
+     "Bhaskara I"
+    ],
+    "hi": [
+     "महावीर",
+     "आर्यभट्ट",
+     "रामानुजन",
+     "भास्कर I"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Srinivasa Ramanujan gave famous infinite series for π.",
+    "hi": "श्रीनिवास रामानुजन ने π के लिए प्रसिद्ध अनंत श्रेणियाँ दीं।"
+   }
+  },
+  {
+   "id": "p26n52",
+   "section": "maths",
+   "concept": "assessment",
+   "q": {
+    "en": "Which of the following are the misconceptions regarding Comprehensive and Continuous Evaluation\n(CCE) ?\n(i) CCE is nothing but converts marks into grades.\n(ii) Teachers have to give home assignment every day to assess children’s learning.\n(iii) It helps in reducing stress and anxiety in mathematics.\n(iv) In CCE, assessment is a part of teaching and learning.\nChoose the correct option :",
+    "hi": "निम्नलिखित में से कौन-सी व्यापक और निरंतर मूल्यांकन (CCE) के बारे में भ्रांतियाँ हैं ?\n(i) CCE प्राप्तांकों को ग्रेड में परिवर्तित करने के अलावा और कुछ नहीं है।\n(ii) बच्चों के अधिगम के आकलन के लिए शिक्षकों को प्रतिदिन गृहकार्य देना पड़ता है।\n(iii) यह गणित में तनाव और चिंता को कम करने में सहायक होता है।\n(iv) CCE में, आकलन शिक्षण और अधिगम का हिस्सा होता है।\nसही विकल्प चुनिए :"
+   },
+   "options": {
+    "en": [
+     "(iii) and (iv)",
+     "(i), (ii) and (iii)",
+     "(i) and (ii)",
+     "(iv) only"
+    ],
+    "hi": [
+     "(iii) और (iv)",
+     "(i), (ii) और (iii)",
+     "(i) और (ii)",
+     "केवल (iv)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "CCE is not just converting marks to grades, and it does not require daily homework. Reducing stress and making assessment part of teaching are genuine features.",
+    "hi": "CCE केवल अंकों को ग्रेड में बदलना नहीं है, और इसमें रोज़ गृहकार्य देना आवश्यक नहीं। तनाव कम करना और आकलन को शिक्षण का हिस्सा बनाना इसकी वास्तविक विशेषताएँ हैं।"
+   }
+  },
+  {
+   "id": "p26n54",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "“If the price of a shirt is ₹ 800 and the shopkeeper sells it at a discount of 16% , what will be the selling price ?”\nTwo of the students of Class VI, answered it in the following ways :\nStudent I : Selling price = ₹ 800 – 16% of ₹ 800\n= ₹ 800 – ₹ (80 + 48)\n= ₹ 800 – ₹ 128 = ₹ 672\nStudent II : Selling price = ₹ 800 – 16% of ₹ 800\n= ₹ 800 – ₹ (800 × 16)/100\n= ₹ 800 – ₹ 8 × 16\n= ₹ 800 – ₹ 128 = ₹ 672\nWhich of the following is most appropriate for the above situation ?",
+    "hi": "“यदि एक कमीज का मूल्य ₹ 800 है और दुकानदार उसे कटौती दर 16% पर बेचता है, तो उसका विक्रय मूल्य क्या होगा ?”\nकक्षा VI के दो विद्यार्थियों ने, इसे निम्नलिखित तरीकों से हल किया :\nविद्यार्थी I : विक्रय मूल्य = ₹ 800 – ₹ 800 का 16%\n= ₹ 800 – ₹ (80 + 48)\n= ₹ 800 – ₹ 128 = ₹ 672\nविद्यार्थी II : विक्रय मूल्य = ₹ 800 – ₹ 800 का 16%\n= ₹ 800 – ₹ (800 × 16)/100\n= ₹ 800 – ₹ 8 × 16\n= ₹ 800 – ₹ 128 = ₹ 672\nउपर्युक्त स्थिति के लिए निम्नलिखित में से कौन-सा सबसे उपयुक्त है ?"
+   },
+   "options": {
+    "en": [
+     "Mathematical processes used by both student I and student II are correct, but process used by student I cannot be used in the examination.",
+     "Mathematical process used by student I is incorrect.",
+     "Mathematical processes used by both student I and student II are correct.",
+     "Mathematical process used by only student II is correct."
+    ],
+    "hi": [
+     "विद्यार्थी I और विद्यार्थी II, दोनों द्वारा उपयोग की गई गणितीय प्रक्रियाएँ सही हैं, परन्तु विद्यार्थी I द्वारा उपयोग की गई प्रक्रिया को परीक्षा में उपयोग नहीं किया जा सकता है।",
+     "विद्यार्थी I द्वारा उपयोग की गई गणितीय प्रक्रिया ग़लत है।",
+     "विद्यार्थी I और विद्यार्थी II, दोनों द्वारा उपयोग की गई गणितीय प्रक्रियाएँ सही हैं।",
+     "केवल विद्यार्थी II द्वारा उपयोग की गई गणितीय प्रक्रिया सही है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Both work: 16% of 800 is 80 + 48 (10% + 6%) or 800 × 16/100 = 128. Different correct methods should be accepted.",
+    "hi": "दोनों सही हैं: 800 का 16% = 80 + 48 (10% + 6%) या 800 × 16/100 = 128। अलग-अलग सही विधियों को स्वीकार करना चाहिए।"
+   }
+  },
+  {
+   "id": "p26n55",
+   "section": "maths",
+   "concept": "assessment",
+   "q": {
+    "en": "Which of the following is not true for anecdotal records as a tool for assessment ?",
+    "hi": "निम्नलिखित में से क्या, आकलन के एक साधन के रूप में, उपाख्यानात्मक रिकॉर्ड के लिए सही नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "Refers to written descriptions of a child’s progress that a teacher keeps on a daily basis",
+     "Includes many interesting classroom events",
+     "It is a collection of a child’s selected best pieces of work",
+     "Provides observational narrative records of significant incidents in a child’s life"
+    ],
+    "hi": [
+     "एक बच्चे की प्रगति की लिखित टिप्पणियों को संदर्भित करता है जो एक शिक्षक/शिक्षिका दैनिक आधार पर रखता/रखती है",
+     "अनेक मनोरंजक कक्षायी घटनाओं को सम्मिलित करता है",
+     "यह एक बच्चे के चुने हुए सर्वश्रेष्ठ कार्यों का संग्रह होता है",
+     "एक बच्चे के जीवन में महत्त्वपूर्ण घटनाओं के अवलोकन संबंधी वर्णनात्मक रिकॉर्ड प्रदान करता है"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A collection of a child's best work is a portfolio. Anecdotal records are written notes of notable incidents and daily progress.",
+    "hi": "बच्चे के श्रेष्ठ कार्यों का संग्रह पोर्टफोलियो है। उपाख्यानात्मक अभिलेख उल्लेखनीय घटनाओं और दैनिक प्रगति के लिखित विवरण होते हैं।"
+   }
+  },
+  {
+   "id": "p26n56",
+   "section": "maths",
+   "concept": "policy",
+   "q": {
+    "en": "National Education Policy, 2020 (NEP 2020) does not lay emphasis on ____________.",
+    "hi": "राष्ट्रीय शिक्षा नीति, 2020 (NEP 2020) ___________ पर बल नहीं देती।"
+   },
+   "options": {
+    "en": [
+     "Conceptual understanding",
+     "Experiential learning",
+     "Learning through activities",
+     "Rote learning"
+    ],
+    "hi": [
+     "अवधारणात्मक समझ",
+     "अनुभव-आधारित अधिगम",
+     "क्रियाकलापों द्वारा सीखने",
+     "रटकर याद करने"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "NEP 2020 stresses conceptual understanding and experiential, activity-based learning, and moves away from rote learning.",
+    "hi": "NEP 2020 संकल्पनात्मक समझ और अनुभवात्मक, गतिविधि-आधारित अधिगम पर ज़ोर देती है और रटने से दूर जाती है।"
+   }
+  },
+  {
+   "id": "p26n57",
+   "section": "maths",
+   "concept": "m_prenumber",
+   "q": {
+    "en": "Which of the following statements is not true ?",
+    "hi": "निम्नलिखित में से कौन-सा कथन सही नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "The Hindu-Arabic numeration system is based on the concept of place value that uses ten as a ‘base’.",
+     "There is no distinction between a ‘number’ and a ‘numeral’.",
+     "One-to-one correspondence is a pre-number concept.",
+     "In Hindu-Arabic numeration system, all numbers can be represented using a finite set of digits."
+    ],
+    "hi": [
+     "हिंदू-अरबी संख्यान (न्यूमरेशन) प्रणाली स्थानीय मान की अवधारणा पर आधारित है जो कि दस को एक ‘आधार (बेस)’ के रूप में उपयोग करती है।",
+     "एक ‘संख्या’ और एक ‘संख्यांक’ (न्यूमरल) के बीच कोई अंतर नहीं होता है।",
+     "एकैकी संगति एक संख्या-पूर्व (प्री-नंबर) अवधारणा है।",
+     "हिंदू-अरबी संख्यान (न्यूमरेशन) प्रणाली में, सभी संख्याओं को एक परिमित अंकों के समूह द्वारा निरूपित किया जा सकता है।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A number is the idea of a quantity and a numeral is the symbol that writes it, so they are different. The other statements are true.",
+    "hi": "संख्या मात्रा का विचार है और अंक (संख्यांक) उसे लिखने का प्रतीक, इसलिए दोनों अलग हैं। बाकी कथन सही हैं।"
+   }
+  },
+  {
+   "id": "p26n58",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Identify the most appropriate strategy to introduce the concept of multiplication at primary level.",
+    "hi": "प्राथमिक स्तर पर गुणन की अवधारणा का परिचय कराने की सबसे उपयुक्त कार्यनीति को पहचानिए।"
+   },
+   "options": {
+    "en": [
+     "They should be introduced to multiplication symbol.",
+     "They should be told to practice at least 10 multiplication problems every day.",
+     "Children should be told to memorize multiplication tables till 20.",
+     "Children need to be given ample day-to-day examples of multiplication as repetitive addition."
+    ],
+    "hi": [
+     "उन्हें गुणन चिह्न से परिचित कराया जाना चाहिए।",
+     "उन्हें प्रतिदिन कम-से-कम 10 गुणा की समस्याओं का अभ्यास करने के लिए कहा जाना चाहिए।",
+     "बच्चों को 20 तक पहाड़े याद करने के लिए कहा जाना चाहिए।",
+     "बच्चों को पुनरावृत्त योग के रूप में गुणन के दैनिक जीवन से संबंधित पर्याप्त उदाहरण दिए जाने चाहिए।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Multiplication is best introduced through many everyday examples of repeated addition, before symbols and tables.",
+    "hi": "गुणा का परिचय प्रतीकों और पहाड़ों से पहले रोज़मर्रा के बार-बार जोड़ के उदाहरणों से करना सबसे अच्छा है।"
+   }
+  },
+  {
+   "id": "p26n59",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Identify the statement which is not correct among the following :",
+    "hi": "निम्नलिखित में से जो कथन सही नहीं है उसे पहचानिए :"
+   },
+   "options": {
+    "en": [
+     "Mathematics is not the study of algorithms only.",
+     "Mathematics is the study of patterns.",
+     "Estimation is not a mathematical skill.",
+     "Mathematics helps in solving problems."
+    ],
+    "hi": [
+     "गणित केवल ऐल्गोरिथ्म का अध्ययन नहीं है।",
+     "गणित, पैटर्न का अध्ययन है।",
+     "अनुमान लगाना एक गणितीय कौशल नहीं है।",
+     "गणित, समस्याओं को हल करने में मदद करता है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Estimation is an important mathematical skill, so that statement is wrong.",
+    "hi": "आकलन (अनुमान लगाना) एक महत्त्वपूर्ण गणितीय कौशल है, इसलिए यह कथन गलत है।"
+   }
+  },
+  {
+   "id": "p26n60",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Which of the following represents a non-traditional view of mathematics education at primary level ?",
+    "hi": "निम्नलिखित में से कौन-सा प्राथमिक स्तर पर गणित शिक्षा के एक ग़ैर-पारंपरिक दृष्टिकोण का प्रतिनिधित्व करता है ?"
+   },
+   "options": {
+    "en": [
+     "It is to prepare learners for higher mathematics.",
+     "It is about making sense of mathematical objects, data, spatial forms and patterns.",
+     "It is about rules and methods of solving problems.",
+     "It is a set of problems to be solved in a prescribed manner."
+    ],
+    "hi": [
+     "यह शिक्षार्थियों को उच्च गणित के लिए तैयार करता है।",
+     "यह गणितीय वस्तुओं, आँकड़ों, दिक्स्थान रूपों और पैटर्न का बोध कराता है।",
+     "यह समस्याओं को हल करने के नियमों और तरीकों के बारे में है।",
+     "यह निर्धारित तरीके से हल करने के लिए समस्याओं का एक समूह है।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The modern view sees primary maths as making sense of objects, data, shapes and patterns, not following rules in a prescribed way.",
+    "hi": "आधुनिक दृष्टिकोण में प्राथमिक गणित वस्तुओं, आँकड़ों, आकृतियों और पैटर्नों को समझना है, न कि तय तरीके से नियम अपनाना।"
+   }
+  }
+ ]
+}
