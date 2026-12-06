@@ -1,10 +1,14 @@
-// CTET Practice — single-page app (no build step). Works on GitHub Pages.
+// Exam practice — single-page app (no build step). Works on GitHub Pages.
+// Each exam lives in data/exams/<examId>/ (exam.json + concepts, notes, pool, sets); data/exams.json lists them.
 (function () {
   const CFG = window.CTET_CONFIG || {};
   const Store = window.Store;
   const app = document.getElementById("app");
   const modal = document.getElementById("modal");
-  const PASS = CFG.passPercent || 60;
+  let PASS = CFG.passPercent || 60;   // replaced by the current exam's passPercent once exam.json loads
+  const SITE = CFG.siteName || "Exam Crack";
+  // Results and runs saved before exams existed belong to CTET Paper 1, and keep their old storage keys.
+  const LEGACY_EXAM = "ctet-p1";
 
   // ---------- text ----------
   const T = {
@@ -22,7 +26,7 @@
       correct: "Correct!", wrong: "Not quite", correctAns: "Correct answer", yourAns: "Your answer", why: "Why",
       concept: "Concept", practiceSimilar: "Practise similar questions", time: "Time",
       unanswered: "unanswered", confirmSubmit: "Submit now? Unanswered questions will be marked wrong.",
-      result: "Result", score: "Score", passMsg: "Above the CTET pass mark", failMsg: "Below the CTET pass mark",
+      result: "Result", score: "Score", passMsg: "Above the {exam} pass mark", failMsg: "Below the {exam} pass mark",
       bySection: "By section", feedback: "Feedback", review: "Review answers", home: "Home",
       practice: "Practise", skipped: "Skipped", noMore: "No more practice questions for this concept right now.",
       anotherQ: "Another question", close: "Close", similarFor: "Practice", savedDB: "Result saved to the database.",
@@ -34,7 +38,6 @@
       fbLow: "This needs more practice. Read the concept notes below, practise similar questions, then retry the set.",
       fbWeakest: "Weakest section", fbStrongest: "Strongest section",
       allRight: "No weak concepts in this set — well done!",
-      sections: { cdp: "Child Development & Pedagogy", maths: "Mathematics", evs: "EVS", english: "English", hindi: "Hindi" },
       loadErr: "Could not load the questions. If you opened index.html directly, run it from a web server or GitHub Pages.",
       login: "Log in", signup: "Sign up", logout: "Log out", email: "Email", password: "Password",
       loginTitle: "Log in to practise", signupTitle: "Create your account",
@@ -52,13 +55,16 @@
       err_rateLimit: "Too many tries. Please wait a few minutes and try again.",
       err_network: "No internet connection. Please check it and try again.",
       err_unknown: "Something went wrong. Please try again.",
-      tools: "Exam practice", mockTitle: "Full mock test", mockDesc: "150 questions · 150 minutes · like the real Paper 1",
+      tools: "Exam practice", mockTitle: "Full mock test", mockDesc: "{n} questions · {m} minutes",
       left: "left", timeUp: "Time is up. Your test was submitted automatically.", allQs: "All questions",
       weakQuiz: "Daily weak-area quiz", weakQuizDesc: "10 quick questions on the concepts you miss most",
       weakNeedData: "Finish a set first. Then this quiz picks your weak concepts.", doneToday: "Done today",
       notes: "Revision notes", notesDesc: "One-page summaries for every section", open: "Open",
       notesMissing: "The revision notes are not ready yet. Please check back soon.", allNotes: "All notes", examTip: "Exam tip",
-      topicsN: "topics", recommended: "Recommended"
+      topicsN: "topics", recommended: "Recommended",
+      changeExam: "Change exam", chooseExam: "Choose your exam", chooseHelp: "Your sets, mock tests, notes and results are kept separately for each exam.",
+      comingSoon: "Coming soon", current: "Current", daysLeft: "{n} days to the exam", dayLeft: "1 day to the exam", examToday: "Exam day today. Best of luck!",
+      marks: "Marks", negInfo: "{w} mark cut for each wrong answer"
     },
     hi: {
       hello: "नमस्ते", sub: "एक सेट चुनें। हर उत्तर तुरंत जाँचा जाएगा, साथ में कारण और उससे जुड़ी अवधारणा भी।",
@@ -74,7 +80,7 @@
       correct: "सही!", wrong: "गलत", correctAns: "सही उत्तर", yourAns: "आपका उत्तर", why: "कारण",
       concept: "अवधारणा", practiceSimilar: "मिलते-जुलते प्रश्नों का अभ्यास", time: "समय",
       unanswered: "बिना उत्तर", confirmSubmit: "अभी जमा करें? बिना उत्तर वाले प्रश्न गलत माने जाएँगे।",
-      result: "परिणाम", score: "अंक", passMsg: "CTET उत्तीर्ण अंक से ऊपर", failMsg: "CTET उत्तीर्ण अंक से नीचे",
+      result: "परिणाम", score: "अंक", passMsg: "{exam} उत्तीर्ण अंक से ऊपर", failMsg: "{exam} उत्तीर्ण अंक से नीचे",
       bySection: "खंड के अनुसार", feedback: "फ़ीडबैक", review: "उत्तरों की समीक्षा", home: "होम",
       practice: "अभ्यास", skipped: "छोड़ा गया", noMore: "इस अवधारणा के और अभ्यास प्रश्न अभी उपलब्ध नहीं हैं।",
       anotherQ: "एक और प्रश्न", close: "बंद करें", similarFor: "अभ्यास", savedDB: "परिणाम डेटाबेस में सेव हो गया।",
@@ -86,7 +92,6 @@
       fbLow: "इसमें और अभ्यास चाहिए। नीचे अवधारणा नोट्स पढ़ें, मिलते-जुलते प्रश्नों का अभ्यास करें, फिर सेट दोबारा करें।",
       fbWeakest: "सबसे कमज़ोर खंड", fbStrongest: "सबसे मज़बूत खंड",
       allRight: "इस सेट में कोई कमज़ोर अवधारणा नहीं — शाबाश!",
-      sections: { cdp: "बाल विकास एवं शिक्षाशास्त्र", maths: "गणित", evs: "पर्यावरण अध्ययन", english: "अंग्रेज़ी", hindi: "हिंदी" },
       loadErr: "प्रश्न लोड नहीं हो सके। यदि आपने index.html सीधे खोला है, तो इसे वेब सर्वर या GitHub Pages से चलाएँ।",
       login: "लॉग इन", signup: "साइन अप", logout: "लॉग आउट", email: "ईमेल", password: "पासवर्ड",
       loginTitle: "अभ्यास के लिए लॉग इन करें", signupTitle: "अपना खाता बनाएँ",
@@ -104,13 +109,16 @@
       err_rateLimit: "बहुत अधिक प्रयास हो गए। कुछ मिनट रुककर फिर से कोशिश करें।",
       err_network: "इंटरनेट कनेक्शन नहीं है। कृपया जाँचें और फिर से कोशिश करें।",
       err_unknown: "कुछ गड़बड़ हो गई। कृपया फिर से कोशिश करें।",
-      tools: "परीक्षा अभ्यास", mockTitle: "पूर्ण मॉक टेस्ट", mockDesc: "150 प्रश्न · 150 मिनट · असली पेपर 1 की तरह",
+      tools: "परीक्षा अभ्यास", mockTitle: "पूर्ण मॉक टेस्ट", mockDesc: "{n} प्रश्न · {m} मिनट",
       left: "बाकी", timeUp: "समय समाप्त। आपका टेस्ट अपने-आप जमा हो गया।", allQs: "सभी प्रश्न",
       weakQuiz: "दैनिक कमज़ोर-क्षेत्र क्विज़", weakQuizDesc: "जिन अवधारणाओं में सबसे ज़्यादा गलती होती है, उन पर 10 छोटे प्रश्न",
       weakNeedData: "पहले कोई सेट पूरा करें। फिर यह क्विज़ आपकी कमज़ोर अवधारणाएँ चुनेगा।", doneToday: "आज हो गया",
       notes: "रिवीज़न नोट्स", notesDesc: "हर खंड का एक पेज का सारांश", open: "खोलें",
       notesMissing: "रिवीज़न नोट्स अभी तैयार नहीं हैं। कृपया थोड़ी देर बाद देखें।", allNotes: "सभी नोट्स", examTip: "परीक्षा टिप",
-      topicsN: "विषय", recommended: "सुझाया गया"
+      topicsN: "विषय", recommended: "सुझाया गया",
+      changeExam: "परीक्षा बदलें", chooseExam: "अपनी परीक्षा चुनें", chooseHelp: "हर परीक्षा के सेट, मॉक टेस्ट, नोट्स और परिणाम अलग-अलग रखे जाते हैं।",
+      comingSoon: "जल्द आ रहा है", current: "चालू", daysLeft: "परीक्षा में {n} दिन बाकी", dayLeft: "परीक्षा में 1 दिन बाकी", examToday: "आज परीक्षा है। शुभकामनाएँ!",
+      marks: "अंक", negInfo: "हर गलत उत्तर पर {w} अंक कटेगा"
     }
   };
 
@@ -121,12 +129,18 @@
     user: Store.auth.user(),   // {id, email, name} when logged in (only possible when Supabase is configured)
     index: null, concepts: null, pool: null, setCache: {}, run: null, timer: null,
     remote: null,   // {userId, list}: this account's attempts from the database, for the home cards
-    flags: Store.cachedSetFlags ? Store.cachedSetFlags() : null   // set_flags rows from the database (last good copy)
+    flags: Store.cachedSetFlags ? Store.cachedSetFlags() : null,   // set_flags rows from the database (last good copy)
+    exams: null,     // data/exams.json
+    examId: Store.local.get("ctet_exam", null),   // the exam the user last used (also kept on the account)
+    exam: null       // data/exams/<examId>/exam.json
   };
   const t = k => (T[S.lang] && T[S.lang][k]) || T.en[k] || k;
   const L = obj => (obj && typeof obj === "object") ? (obj[S.lang] || obj.en || "") : (obj || "");
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const secName = id => (T[S.lang].sections[id] || T.en.sections[id] || id);
+  const secName = id => { const s = S.exam && (S.exam.sections || []).find(x => x.id === id); return s ? L(s.name) : id; };
+  const fill = (str, vals) => String(str).replace(/\{(\w+)\}/g, (m, k) => (k in vals ? vals[k] : m));
+  const examShort = () => S.exam ? L(S.exam.short || S.exam.name) : "";
+  const examOf = a => (a && a.exam_id) || LEGACY_EXAM;
   const uid = () => (crypto.randomUUID ? crypto.randomUUID() : "a" + Date.now() + Math.random().toString(16).slice(2));
   const fmtTime = s => { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -136,11 +150,39 @@
     if (!res.ok) throw new Error(path + " " + res.status);
     return res.json();
   }
-  async function loadBase() {
-    if (!S.index) S.index = await getJSON("data/sets/index.json");
-    if (!S.concepts) S.concepts = await getJSON("data/concepts.json");
+  // ---------- exams ----------
+  const examPath = file => "data/exams/" + S.examId + "/" + file;
+  const liveExams = () => ((S.exams && S.exams.exams) || []).filter(e => e && e.id && e.live !== false);
+  // Pick the exam to show: the one asked for, else the last one used, else the default in exams.json.
+  async function loadExams() {
+    if (!S.exams) S.exams = await getJSON("data/exams.json");
+    const live = liveExams();
+    const ok = id => live.some(e => e.id === id);
+    // Logged in: the account's last exam wins, so every device opens the same one.
+    const fromAccount = S.user && S.user.exam;
+    const id = [fromAccount, S.examId, S.exams.defaultExam, live[0] && live[0].id].find(ok);
+    if (!id) throw new Error("No exam is listed in data/exams.json");
+    if (id !== S.examId || !S.exam) await useExam(id);
   }
-  async function loadPool() { if (!S.pool) S.pool = (await getJSON("data/practice-pool.json")).questions; return S.pool; }
+  // Switch to an exam: load its exam.json and forget the previous exam's questions.
+  async function useExam(id) {
+    const exam = await getJSON("data/exams/" + id + "/exam.json");
+    S.examId = id; S.exam = exam;
+    Store.local.set("ctet_exam", id);
+    S.index = S.concepts = S.pool = S.allQ = S.notes = null; S.setCache = {};
+    PASS = Number(exam.passPercent) || CFG.passPercent || 60;
+    const langs = Array.isArray(exam.languages) && exam.languages.length ? exam.languages : ["hi", "en"];
+    // The language the user picked wins when this exam has it; otherwise the exam's default.
+    const pref = Store.local.get("ctet_lang", CFG.defaultLanguage || "hi");
+    S.lang = langs.includes(pref) ? pref : (exam.defaultLanguage && langs.includes(exam.defaultLanguage) ? exam.defaultLanguage : langs[0]);
+    paintLang();
+  }
+  async function loadBase() {
+    await loadExams();
+    if (!S.index) S.index = await getJSON(examPath("sets/index.json"));
+    if (!S.concepts) S.concepts = await getJSON(examPath("concepts.json"));
+  }
+  async function loadPool() { if (!S.pool) S.pool = (await getJSON(examPath("practice-pool.json"))).questions; return S.pool; }
   async function loadSet(id) {
     if (VIRTUAL[id]) {   // mock test / weak-area quiz: the question list lives in the saved run
       const run = Store.local.get(runKey(id, VIRTUAL[id].mode), null);
@@ -150,7 +192,7 @@
     await loadBase();
     const meta = S.index.sets.find(s => s.id === id);
     if (!meta) throw new Error("Unknown set " + id);
-    const data = await getJSON("data/sets/" + meta.file);
+    const data = await getJSON(examPath("sets/" + meta.file));
     S.setCache[id] = data;
     return data;
   }
@@ -159,11 +201,19 @@
   // They are not files in data/sets: questions are drawn from every set and the practice pool when
   // the test starts, and the chosen ids are kept in the run (run.qids) and in the attempt's answers.
   const VIRTUAL = {
-    mock: { mode: "exam", minutes: 150, title: { en: "Full mock test", hi: "पूर्ण मॉक टेस्ट" } },
+    mock: { mode: "exam", title: { en: "Full mock test", hi: "पूर्ण मॉक टेस्ट" } },   // length and time come from exam.json
     weak: { mode: "instant", title: { en: "Daily weak-area quiz", hi: "दैनिक कमज़ोर-क्षेत्र क्विज़" } }
   };
-  const MOCK_ORDER = ["cdp", "hindi", "english", "maths", "evs"];   // CDP, Language I, Language II, Maths, EVS
-  const MOCK_PER_SECTION = 30, WEAK_COUNT = 10;
+  const WEAK_COUNT = 10;
+  // The exam's mock pattern: [{section, count}] in paper order, and the time in minutes.
+  // Without a "mock" block in exam.json: 30 per section, one minute per question.
+  function mockPattern() {
+    const m = (S.exam && S.exam.mock) || {};
+    const pattern = (Array.isArray(m.pattern) && m.pattern.length ? m.pattern : (S.exam.sections || []).map(x => ({ section: x.id, count: 30 })))
+      .filter(p => p && p.section && p.count > 0);
+    const total = pattern.reduce((n, p) => n + p.count, 0);
+    return { pattern, total, minutes: Number(m.minutes) || total };
+  }
 
   // Every question in the listed sets plus the practice pool, by id.
   async function allQuestions() {
@@ -186,21 +236,23 @@
     homeAttempts().forEach(a => (a.answers || []).forEach(r => { if (!(r.qid in seen)) seen[r.qid] = Boolean(r.correct); }));
     return seen;
   }
-  // 30 per section in exam order, questions not seen before first. If a section is short, the gap
-  // is filled from the other sections so the paper still has 150 questions when the bank allows it.
+  // The exam's pattern (e.g. CTET: 30 per section in paper order), questions not seen before first. If a
+  // section is short, the gap is filled from the other sections so the paper keeps its length when the bank allows it.
   async function pickMock() {
     const all = Object.values(await allQuestions());
     const seen = lastAnswers();
     const fresh = qs => shuffle(qs).sort((x, y) => (x.id in seen) - (y.id in seen));
+    const { pattern } = mockPattern();
+    const order = pattern.map(p => p.section);
     const bySec = {}, picked = {};
-    MOCK_ORDER.forEach(s => { bySec[s] = fresh(all.filter(q => q.section === s)); picked[s] = bySec[s].splice(0, MOCK_PER_SECTION); });
-    let gap = MOCK_ORDER.reduce((n, s) => n + MOCK_PER_SECTION - picked[s].length, 0);
+    pattern.forEach(p => { bySec[p.section] = fresh(all.filter(q => q.section === p.section)); picked[p.section] = bySec[p.section].splice(0, p.count); });
+    let gap = pattern.reduce((n, p) => n + p.count - picked[p.section].length, 0);
     while (gap > 0) {
-      const donor = MOCK_ORDER.filter(s => bySec[s].length).sort((x, y) => bySec[y].length - bySec[x].length)[0];
+      const donor = order.filter(s => bySec[s].length).sort((x, y) => bySec[y].length - bySec[x].length)[0];
       if (!donor) break;
       picked[donor].push(bySec[donor].shift()); gap--;
     }
-    return MOCK_ORDER.flatMap(s => picked[s].map(q => q.id));
+    return order.flatMap(s => picked[s].map(q => q.id));
   }
   // Concepts missed most in the last 20 attempts (worst accuracy first), then up to 2 questions each:
   // questions last answered wrong, then ones never seen, then the rest.
@@ -231,16 +283,20 @@
 
   // ---------- language button ----------
   const langBtn = document.getElementById("langBtn");
+  // The exam lists the languages its content has; with only one, the button is hidden.
+  const examLangs = () => (S.exam && Array.isArray(S.exam.languages) && S.exam.languages.length ? S.exam.languages : ["hi", "en"]);
   function paintLang() {
     langBtn.textContent = S.lang === "hi" ? "English" : "हिंदी";
+    langBtn.classList.toggle("hidden", examLangs().length < 2);
     document.documentElement.lang = S.lang;
   }
   // Top bar: "Hello, <name> 👋" once we know who is practising, otherwise the site name.
   const brand = document.querySelector(".brand");
   function paintBrand() {
     const name = needLogin() ? "" : ((S.user && S.user.name) || S.student);
-    brand.innerHTML = name ? `${esc(t("hello"))}, <span>${esc(name)}</span> 👋` : `CTET <span>Practice</span>`;
-    brand.title = "CTET Practice";
+    const [first, ...rest] = SITE.split(" ");
+    brand.innerHTML = name ? `${esc(t("hello"))}, <span>${esc(name)}</span> 👋` : `${esc(first)}${rest.length ? ` <span>${esc(rest.join(" "))}</span>` : ""}`;
+    brand.title = SITE;
   }
   // Profile icon (top right, only when logged in). Tapping it opens a small menu with the email and Log out.
   const actions = document.createElement("div");
@@ -282,7 +338,8 @@
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
 
   langBtn.addEventListener("click", () => {
-    S.lang = S.lang === "hi" ? "en" : "hi"; Store.local.set("ctet_lang", S.lang); paintLang(); route();
+    const langs = examLangs();
+    S.lang = langs[(langs.indexOf(S.lang) + 1) % langs.length] || "hi"; Store.local.set("ctet_lang", S.lang); paintLang(); route();
   });
 
   // ---------- routing ----------
@@ -298,10 +355,17 @@
       // With a database, every page needs a login. Without one, the site works as before with a typed name.
       if (needLogin()) return renderAuth(h === "signup" ? "signup" : "login");
       if (h === "login" || h === "signup") { history.replaceState(null, "", "#home"); }
-      await loadBase();
       let m;
+      // #exam-<id>: open that exam's home page (a link that can be shared for one exam).
+      if ((m = h.match(/^exam-([A-Za-z0-9_-]+)$/))) {
+        await loadExams();
+        if (liveExams().some(e => e.id === m[1]) && m[1] !== S.examId) await chooseExam(m[1]);
+        history.replaceState(null, "", "#home");
+      }
+      await loadBase();
       if ((m = h.match(/^quiz-([A-Za-z0-9_]+)-(\d+)$/))) return renderQuiz(m[1], parseInt(m[2], 10));
       if (h.startsWith("result-")) return renderResult(h.slice(7));
+      if (h === "exams") return openExamPicker(true);
       if (h === "history") return renderHistory();
       if (h === "notes") return renderNotes(null);
       if ((m = h.match(/^notes-([A-Za-z0-9_]+)$/))) return renderNotes(m[1]);
@@ -318,7 +382,8 @@
   const who = () => S.user ? { userId: S.user.id, name: S.student } : { userId: null, name: S.student };
   const needLogin = () => Store.hasDB() && !S.user;
   // One saved run per set and mode. Instant keeps the old key, so runs saved before modes were split still resume.
-  const runKey = (id, mode) => "ctet_run_" + (S.user ? S.user.id : S.student) + "_" + id + (mode === "exam" ? "_exam" : "");
+  // CTET Paper 1 keeps the key it had before exams existed; other exams add their id.
+  const runKey = (id, mode) => "ctet_run_" + (S.examId && S.examId !== LEGACY_EXAM ? S.examId + "_" : "") + (S.user ? S.user.id : S.student) + "_" + id + (mode === "exam" ? "_exam" : "");
   const MODES = ["instant", "exam"];
   const setMode = m => { S.mode = m === "exam" ? "exam" : "instant"; Store.local.set("ctet_mode", S.mode); };
   // Uses the same merged list as the set cards (this browser + database), so a phone also
@@ -428,6 +493,7 @@
     const remote = (S.remote && S.remote.userId === who().userId) ? S.remote.list : [];
     const ids = new Set(local.map(a => a.id));
     return local.concat(remote.filter(a => !ids.has(a.id)))
+      .filter(a => examOf(a) === S.examId)
       .sort((x, y) => String(y.created_at).localeCompare(String(x.created_at)));
   }
 
@@ -454,15 +520,72 @@
 
   // Recommended sets: a set_flags row in the database wins; sets without a row use
   // "recommended": true in index.json. Recommended sets come first (by sort_order, then file order).
+  const examFlags = () => (S.flags && S.flags[S.examId]) || null;
   function isRecommended(s) {
-    const f = S.flags && S.flags[s.id];
+    const f = examFlags() && examFlags()[s.id];
     return f ? f.recommended : Boolean(s.recommended);
   }
   function orderedSets() {
-    const order = s => { const f = S.flags && S.flags[s.id]; return f && f.sort_order != null ? f.sort_order : 1e6; };
+    const order = s => { const f = examFlags() && examFlags()[s.id]; return f && f.sort_order != null ? f.sort_order : 1e6; };
     return S.index.sets.map((s, i) => ({ s, i, rec: isRecommended(s) }))
       .sort((x, y) => (y.rec - x.rec) || (x.rec ? order(x.s) - order(y.s) : 0) || (x.i - y.i))
       .map(x => x.s);
+  }
+
+  // "120 questions · 60 minutes · like the real paper" from the exam's mock pattern.
+  function mockDesc() {
+    const m = mockPattern();
+    const note = S.exam.mock && L(S.exam.mock.note);
+    return fill(t("mockDesc"), { n: m.total, m: m.minutes }) + (note ? " · " + note : "");
+  }
+  // Days left until examDate (local calendar days); null when there is no date or it has passed.
+  function daysToExam() {
+    const d = S.exam && S.exam.examDate && new Date(S.exam.examDate + "T00:00:00");
+    if (!d || isNaN(d)) return null;
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const n = Math.round((d - today) / 86400000);
+    return n >= 0 ? n : null;
+  }
+  // Top of home: the current exam, a countdown and the "Change exam" button.
+  function examBar() {
+    const n = daysToExam();
+    const count = n === null ? "" : n === 0 ? t("examToday") : n === 1 ? t("dayLeft") : fill(t("daysLeft"), { n });
+    return `<div class="exam-bar">
+      <div class="exam-info"><div class="exam-name">📚 ${esc(L(S.exam.name))}</div>
+        ${count ? `<div class="exam-count">⏳ ${esc(count)}</div>` : ""}</div>
+      <button class="btn secondary exam-change" id="changeExam" type="button">${esc(t("changeExam"))}</button>
+    </div>`;
+  }
+  // Exam list (a sheet over home). Every exam in data/exams.json; ones with "live": false show as coming soon.
+  async function openExamPicker(fromRoute) {
+    await loadExams();
+    if (fromRoute) { history.replaceState(null, "", "#home"); await finalizeCompletedRuns(); renderHome(); }
+    const list = (S.exams.exams || []).filter(e => e && e.id);
+    modal.classList.remove("hidden");
+    modal.innerHTML = `<div class="sheet">
+      <div class="sheet-head"><b>${esc(t("chooseExam"))}</b><button class="close" aria-label="${esc(t("close"))}">×</button></div>
+      <div class="muted small" style="margin-bottom:10px">${esc(t("chooseHelp"))}</div>
+      <div class="exam-list">${list.map(e => {
+        const cur = e.id === S.examId, live = e.live !== false;
+        return `<button type="button" class="exam-opt${cur ? " cur" : ""}" data-exam="${esc(e.id)}" ${live ? "" : "disabled"}>
+          <span class="eo-text"><b>${esc(L(e.name) || e.id)}</b>${L(e.description) ? `<span class="muted small">${esc(L(e.description))}</span>` : ""}</span>
+          <span class="eo-tag">${cur ? `✓ ${esc(t("current"))}` : live ? "›" : esc(t("comingSoon"))}</span>
+        </button>`;
+      }).join("")}</div></div>`;
+    modal.querySelector(".close").onclick = closeModal;
+    modal.querySelectorAll("[data-exam]").forEach(b => b.onclick = async () => {
+      const id = b.dataset.exam;
+      closeModal();
+      if (id === S.examId) return;
+      await chooseExam(id);
+      go("#home");
+    });
+  }
+  // Switch exam and remember it on this device and on the account (so another phone opens the same exam).
+  async function chooseExam(id) {
+    await useExam(id);
+    S.remote = null;
+    if (S.user && Store.auth.setExam) Store.auth.setExam(id).catch(e => console.warn(e));
   }
 
   function renderHome(fromDB) {
@@ -523,7 +646,7 @@
     const hasWeak = attempts.some(a => Object.values(a.concept_stats || {}).some(v => v.right < v.total));
     const toolsHtml = `<div class="sets-head"><h2>${esc(t("tools"))}</h2></div>
       <div class="card set-card tools-card">
-        ${toolRow("mock", "⏱️", t("mockTitle"), t("mockDesc"))}
+        ${toolRow("mock", "⏱️", t("mockTitle"), mockDesc())}
         ${toolRow("weak", "🎯", t("weakQuiz"), hasWeak ? t("weakQuizDesc") : t("weakNeedData"),
           { disabled: !hasWeak, today: attempts.some(a => a.set_id === "weak" && isToday(a.created_at)) })}
         <div class="mode-row">
@@ -538,6 +661,7 @@
         <span><span class="pill red">${v.right}/${v.total}</span> <button class="btn secondary" style="min-height:36px;padding:6px 12px" data-practice="${c}">${esc(t("practice"))}</button></span></div>`).join("")}</div>` : "";
 
     app.innerHTML = `
+      ${examBar()}
       ${S.user ? "" : `<div class="home-top">
           <div class="field"><input id="nameInput" value="${esc(S.student)}" placeholder="${esc(t("name"))}" aria-label="${esc(t("name"))}"><button class="btn secondary" id="saveName">${esc(t("save"))}</button></div>
       </div>`}
@@ -564,6 +688,7 @@
       go(`#quiz-${b.dataset.resume}-${run ? run.pos || 0 : 0}`);
     });
     app.querySelectorAll("[data-practice]").forEach(b => b.onclick = () => openPractice(b.dataset.practice, []));
+    const ce = app.querySelector("#changeExam"); if (ce) ce.onclick = () => openExamPicker(false);
 
     // Recommended flags can change in the database at any time: fetch them, redraw if they changed.
     if (!fromDB && Store.hasDB() && Store.setFlags) {
@@ -595,7 +720,7 @@
     if (v) {
       const qids = id === "mock" ? await pickMock() : await pickWeak();
       if (!qids.length) return go("#home");
-      extra = { qids, limit: v.minutes ? v.minutes * 60 : 0 };
+      extra = { qids, limit: id === "mock" ? mockPattern().minutes * 60 : 0 };
       set = { questions: qids };
     } else set = await loadSet(id);
     const run = { id: uid(), set_id: id, mode: S.mode, started: Date.now(), elapsed: 0, answers: {}, pos: 0, total: set.questions.length, ...extra };
@@ -748,7 +873,7 @@
       if (a.correct) { concept_stats[a.concept].right++; section_stats[a.section].right++; }
     });
     const attempt = {
-      id: run.id, user_id: S.user ? S.user.id : null, student: S.student, set_id: set.id, set_title: set.title.en || set.id, mode: run.mode,
+      id: run.id, exam_id: S.examId, user_id: S.user ? S.user.id : null, student: S.student, set_id: set.id, set_title: set.title.en || set.id, mode: run.mode,
       score: answers.filter(a => a.correct).length, total: qs.length, duration_sec: Math.round(run.elapsed),
       created_at: new Date(run.updated || Date.now()).toISOString(), answers, concept_stats, section_stats
     };
@@ -809,9 +934,20 @@
       <div class="track"><div class="fill" style="width:${pct}%;background:${color}"></div></div></div>`;
   }
 
+  // Marks under the exam's marking scheme (e.g. +2 right, -0.5 wrong, 0 skipped). null when it is 1 per right answer.
+  function marksOf(a) {
+    const mk = (S.exam && S.exam.marking) || {};
+    const c = Number(mk.correct) || 1, w = Math.abs(Number(mk.wrong) || 0);
+    if (c === 1 && !w) return null;
+    const wrong = (a.answers || []).filter(r => r.choice !== null && r.choice !== undefined && !r.correct).length;
+    return { got: Math.round((a.score * c - wrong * w) * 100) / 100, max: a.total * c, w };
+  }
+
   async function renderResult(id) {
     const a = await findAttempt(id);
     if (!a) return renderHome();
+    // A result from another exam (e.g. an old link): show it with that exam's sets and sections.
+    if (examOf(a) !== S.examId && liveExams().some(e => e.id === examOf(a))) { await chooseExam(examOf(a)); await loadBase(); }
     const set = VIRTUAL[a.set_id] ? await buildVirtual(a.set_id, a.answers.map(x => x.qid)) : await loadSet(a.set_id);
     const byId = Object.fromEntries(set.questions.map(q => [q.id, q]));
     const pct = Math.round(100 * a.score / a.total);
@@ -822,6 +958,7 @@
       .sort((x, y) => (x[1].right / x[1].total) - (y[1].right / y[1].total));
     const lastSave = Store.local.get("ctet_last_save", null);
     const timedOut = Store.local.get("ctet_timeup", null) === a.id;
+    const mk = marksOf(a);
 
     const review = a.answers.map((r, i) => {
       const q = byId[r.qid]; if (!q) return "";
@@ -843,7 +980,8 @@
       <div class="card score">
         <div class="big">${a.score}/${a.total}</div>
         <div class="pct">${pct}% · ${esc(t("dur"))} ${Math.max(1, Math.round(a.duration_sec / 60))} ${esc(t("min"))}</div>
-        <div style="margin-top:8px"><span class="pill ${pct >= PASS ? "green" : "red"}">${esc(pct >= PASS ? t("passMsg") : t("failMsg"))} (${PASS}%)</span></div>
+        ${mk ? `<div class="pct">${esc(t("marks"))}: <b>${mk.got}/${mk.max}</b>${mk.w ? ` · ${esc(fill(t("negInfo"), { w: mk.w }))}` : ""}</div>` : ""}
+        <div style="margin-top:8px"><span class="pill ${pct >= PASS ? "green" : "red"}">${esc(fill(pct >= PASS ? t("passMsg") : t("failMsg"), { exam: examShort() }))} (${PASS}%)</span></div>
       </div>
       <div class="card"><b>${esc(t("feedback"))}</b><p style="margin:6px 0 0">${esc(fb)}</p>
         ${ranked.length > 1 ? `<p class="small" style="margin:8px 0 0">📉 ${esc(t("fbWeakest"))}: <b>${esc(secName(ranked[0][0]))}</b> · 📈 ${esc(t("fbStrongest"))}: <b>${esc(secName(ranked[ranked.length - 1][0]))}</b></p>` : ""}
@@ -878,7 +1016,7 @@
   async function renderHistory() {
     app.innerHTML = `<h1>${esc(t("history"))}</h1><div class="loading">…</div>`;
     const r = await Store.listAttempts(who());
-    const rows = r.list.map(a => {
+    const rows = r.list.filter(a => examOf(a) === S.examId).map(a => {
       const pct = Math.round(100 * a.score / a.total);
       const d = new Date(a.created_at);
       const setMeta = S.index.sets.find(s => s.id === a.set_id);
@@ -888,6 +1026,7 @@
         <a href="#result-${encodeURIComponent(a.id)}" class="small">${esc(t("view"))}</a></div></div>`;
     }).join("");
     app.innerHTML = `<h1>${esc(t("history"))}${S.student ? " · " + esc(S.student) : ""}</h1>
+      <div class="muted small">📚 ${esc(L(S.exam.name))}</div>
       <div class="card">${rows || esc(t("historyEmpty"))}</div>
       ${r.source === "local" ? `<div class="notice">${esc(Store.hasDB() ? t("savedLocal") : t("dbOff"))}</div>` : ""}
       <a class="btn ghost block" href="#home">${esc(t("home"))}</a>`;
@@ -897,7 +1036,7 @@
   async function loadNotes() {
     if (S.notes) return S.notes;
     try {
-      const d = await getJSON("data/notes.json");
+      const d = await getJSON(examPath("notes.json"));
       const list = (d && Array.isArray(d.sections)) ? d.sections.filter(x => x && x.id) : [];
       if (list.length) S.notes = list;
       return list;
@@ -983,7 +1122,7 @@
           x.disabled = true;
           x.classList.add(j === q.answer ? "correct" : j === k ? "wrong" : "dim");
         });
-        Store.logPractice({ user_id: S.user ? S.user.id : null, student: S.student, question_id: q.id, concept: q.concept, correct: ok, created_at: new Date().toISOString() });
+        Store.logPractice({ exam_id: S.examId, user_id: S.user ? S.user.id : null, student: S.student, question_id: q.id, concept: q.concept, correct: ok, created_at: new Date().toISOString() });
         modal.querySelector("#pfb").innerHTML = `<div class="feedback ${ok ? "ok" : "bad"}">
           <div class="verdict">${ok ? "✅ " + esc(t("correct")) : "❌ " + esc(t("wrong"))}</div>
           ${ok ? "" : `<div><span class="label">${esc(t("correctAns"))}:</span> (${q.answer + 1}) ${esc(opts[q.answer])}</div>`}
@@ -1001,6 +1140,7 @@
 
   // ---------- start ----------
   paintLang();
+  document.title = SITE;
   if (S.user) S.student = S.user.name || String(S.user.email).split("@")[0] || S.student;
   Store.syncPending();
   route();

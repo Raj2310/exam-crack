@@ -3,7 +3,10 @@ window.CTET_CONFIG = {
   // Default language: "hi" (Hindi) or "en" (English)
   defaultLanguage: "hi",
 
-  // Pass mark used for feedback (CTET general category = 60%)
+  // Site name in the top bar and browser tab
+  siteName: "Exam Crack",
+
+  // Fallback pass mark. Each exam sets its own in data/exams/<exam>/exam.json (passPercent).
   passPercent: 60,
 
   // Phone number shown by the "Contact us" button (password reset help on the login page)

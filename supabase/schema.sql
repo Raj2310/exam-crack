@@ -1,4 +1,4 @@
--- CTET Practice: database tables for Supabase.
+-- Exam Crack: database tables for Supabase.
 -- Run this in Supabase → SQL Editor → New query → Run. Safe to run again (idempotent).
 --
 -- Login: the site uses Supabase Auth with email + password. Each result row belongs to
@@ -93,7 +93,8 @@ grant select on public.concept_progress to authenticated;
 --   where user_id is null and student = 'Student Name';
 
 -- ---------------------------------------------------------------------------------------------
--- Recommended sets. One row per set you want to control (set_id = the id in data/sets/index.json).
+-- Recommended sets. One row per set you want to control (set_id = the id in data/exams/<exam>/sets/index.json;
+-- exam_id, added below, says which exam).
 -- recommended = true shows a "Recommended" tag and puts the set first on the home page;
 -- sort_order (optional) orders the recommended sets, smallest first.
 -- Change rows in Table Editor → set_flags. The site only reads this table.
@@ -110,7 +111,28 @@ drop policy if exists "anyone reads set flags" on public.set_flags;
 create policy "anyone reads set flags" on public.set_flags
   for select to anon, authenticated using (true);
 
--- Starting picks: the latest real paper (Feb 2026), Set 4 and Set 3. Existing rows are left alone.
-insert into public.set_flags (set_id, recommended, sort_order) values
-  ('pyq26f_cdp', true, 1), ('pyq26f_maths', true, 2), ('pyq26f_evs', true, 3), ('set4', true, 4), ('set3', true, 5)
-on conflict (set_id) do nothing;
+-- ---------------------------------------------------------------------------------------------
+-- Several exams. Each row says which exam it belongs to (the folder name in data/exams/, e.g. 'ctet-p1').
+-- Existing rows and the CTET pages count as 'ctet-p1' through the default, so nothing else changes.
+alter table public.attempts        add column if not exists exam_id text not null default 'ctet-p1';
+alter table public.practice_events add column if not exists exam_id text not null default 'ctet-p1';
+alter table public.set_flags       add column if not exists exam_id text not null default 'ctet-p1';
+create index if not exists attempts_user_exam_idx on public.attempts (user_id, exam_id, created_at desc);
+
+-- The same set id may be used by two exams, so set_flags is keyed by (exam_id, set_id).
+do $$
+begin
+  if not exists (
+    select 1 from pg_constraint
+    where conrelid = 'public.set_flags'::regclass and contype = 'p' and array_length(conkey, 1) = 2
+  ) then
+    alter table public.set_flags drop constraint if exists set_flags_pkey;
+    alter table public.set_flags add primary key (exam_id, set_id);
+  end if;
+end $$;
+
+-- Starting picks for CTET Paper 1: the latest real paper (Feb 2026), Set 4 and Set 3. Existing rows are left alone.
+insert into public.set_flags (exam_id, set_id, recommended, sort_order) values
+  ('ctet-p1', 'pyq26f_cdp', true, 1), ('ctet-p1', 'pyq26f_maths', true, 2), ('ctet-p1', 'pyq26f_evs', true, 3),
+  ('ctet-p1', 'set4', true, 4), ('ctet-p1', 'set3', true, 5)
+on conflict (exam_id, set_id) do nothing;

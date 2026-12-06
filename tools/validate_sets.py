@@ -1,25 +1,30 @@
 #!/usr/bin/env python3
-"""Check question-set files before publishing.
+"""Check every exam's data before publishing.
 
 Usage (from the project folder):
-    python3 tools/validate_sets.py
+    python3 tools/validate_sets.py            # all exams in data/exams.json
+    python3 tools/validate_sets.py ctet-p1    # one exam
+
+Layout: data/exams.json lists the exams; each one lives in data/exams/<id>/ with
+exam.json, concepts.json, practice-pool.json, notes.json (optional) and sets/.
 """
 import json, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-SECTIONS = {"cdp", "maths", "evs", "english", "hindi"}
+RESERVED_SET_IDS = {"mock", "weak"}
 errors = []
 
 def err(msg): errors.append(msg)
+def load(path): return json.loads(path.read_text(encoding="utf-8"))
 
-def check_question(q, where, concepts, seen):
+def check_question(q, where, concepts, sections, seen):
     qid = q.get("id")
     if not qid: err(f"{where}: question without id"); return
     if qid in seen: err(f"{where}: duplicate id {qid} (also in {seen[qid]})")
     seen[qid] = where
-    if q.get("section") not in SECTIONS: err(f"{where}/{qid}: section must be one of {sorted(SECTIONS)}")
-    if q.get("concept") not in concepts: err(f"{where}/{qid}: concept '{q.get('concept')}' is not in data/concepts.json")
+    if q.get("section") not in sections: err(f"{where}/{qid}: section must be one of {sorted(sections)} (from exam.json)")
+    if q.get("concept") not in concepts: err(f"{where}/{qid}: concept '{q.get('concept')}' is not in concepts.json")
     for k in ("q", "options", "explain"):
         if not isinstance(q.get(k), dict) or "en" not in q[k]:
             err(f"{where}/{qid}: '{k}' needs at least an 'en' value (and ideally 'hi')")
@@ -31,22 +36,42 @@ def check_question(q, where, concepts, seen):
     a = q.get("answer")
     if not isinstance(a, int) or not (0 <= a < n): err(f"{where}/{qid}: 'answer' must be the 0-based index of the right option")
 
-def main():
-    concepts = json.loads((DATA / "concepts.json").read_text(encoding="utf-8"))
-    index = json.loads((DATA / "sets" / "index.json").read_text(encoding="utf-8"))
+def check_exam(exam_id):
+    d = DATA / "exams" / exam_id
+    tag = f"[{exam_id}]"
+    if not (d / "exam.json").exists(): err(f"{tag} data/exams/{exam_id}/exam.json is missing"); return None
+    exam = load(d / "exam.json")
+    if exam.get("id") != exam_id: err(f"{tag} exam.json id '{exam.get('id')}' does not match its folder")
+    sections = {s.get("id") for s in exam.get("sections", []) if isinstance(s, dict)}
+    if not sections: err(f"{tag} exam.json needs a 'sections' list"); return None
+    for p in (exam.get("mock") or {}).get("pattern", []):
+        if p.get("section") not in sections: err(f"{tag} mock pattern uses unknown section '{p.get('section')}'")
+    concepts = load(d / "concepts.json")
+    for cid, c in concepts.items():
+        if c.get("section") not in sections: err(f"{tag} concept '{cid}' has section '{c.get('section')}' not in exam.json")
+    index = load(d / "sets" / "index.json")
     seen = {}
     for meta in index["sets"]:
-        f = DATA / "sets" / meta["file"]
-        if not f.exists(): err(f"index.json lists {meta['file']} but the file is missing"); continue
-        s = json.loads(f.read_text(encoding="utf-8"))
-        if s.get("id") != meta["id"]: err(f"{meta['file']}: id '{s.get('id')}' does not match index.json '{meta['id']}'")
-        if len(s.get("questions", [])) != meta.get("count"): err(f"{meta['file']}: has {len(s.get('questions', []))} questions but index.json says {meta.get('count')}")
-        for q in s.get("questions", []): check_question(q, meta["file"], concepts, seen)
-    pool = json.loads((DATA / "practice-pool.json").read_text(encoding="utf-8"))
-    for q in pool["questions"]: check_question(q, "practice-pool.json", concepts, seen)
+        if meta["id"] in RESERVED_SET_IDS: err(f"{tag} set id '{meta['id']}' is reserved")
+        f = d / "sets" / meta["file"]
+        if not f.exists(): err(f"{tag} index.json lists {meta['file']} but the file is missing"); continue
+        s = load(f)
+        if s.get("id") != meta["id"]: err(f"{tag} {meta['file']}: id '{s.get('id')}' does not match index.json '{meta['id']}'")
+        if len(s.get("questions", [])) != meta.get("count"): err(f"{tag} {meta['file']}: has {len(s.get('questions', []))} questions but index.json says {meta.get('count')}")
+        for q in s.get("questions", []): check_question(q, f"{tag} {meta['file']}", concepts, sections, seen)
+    pool = load(d / "practice-pool.json")
+    for q in pool["questions"]: check_question(q, f"{tag} practice-pool.json", concepts, sections, seen)
+    return f"{exam_id}: {len(index['sets'])} sets, {len(seen)} questions, {len(concepts)} concepts"
+
+def main():
+    exams = load(DATA / "exams.json")
+    ids = [e["id"] for e in exams.get("exams", [])]
+    if exams.get("defaultExam") not in ids: err(f"exams.json defaultExam '{exams.get('defaultExam')}' is not in its list")
+    wanted = sys.argv[1:] or [e["id"] for e in exams.get("exams", []) if e.get("live", True)]
+    summary = [s for s in (check_exam(i) for i in wanted) if s]
     if errors:
         print("Problems found:"); [print(" -", e) for e in errors]; sys.exit(1)
-    print(f"OK: {len(index['sets'])} sets, {len(seen)} questions, {len(concepts)} concepts.")
+    print("OK: " + "; ".join(summary))
 
 if __name__ == "__main__":
     main()

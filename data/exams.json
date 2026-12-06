@@ -1,0 +1,17 @@
+{
+ "defaultExam": "ctet-p1",
+ "exams": [
+  {
+   "id": "ctet-p1",
+   "name": {
+    "en": "CTET Paper 1",
+    "hi": "सीटेट पेपर 1"
+   },
+   "description": {
+    "en": "Central Teacher Eligibility Test · Classes 1–5",
+    "hi": "केंद्रीय शिक्षक पात्रता परीक्षा · कक्षा 1–5"
+   },
+   "live": true
+  }
+ ]
+}

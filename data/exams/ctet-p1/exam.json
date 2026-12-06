@@ -1,0 +1,92 @@
+{
+ "id": "ctet-p1",
+ "name": {
+  "en": "CTET Paper 1",
+  "hi": "सीटेट पेपर 1"
+ },
+ "short": {
+  "en": "CTET",
+  "hi": "CTET"
+ },
+ "description": {
+  "en": "Central Teacher Eligibility Test · Classes 1–5",
+  "hi": "केंद्रीय शिक्षक पात्रता परीक्षा · कक्षा 1–5"
+ },
+ "languages": [
+  "hi",
+  "en"
+ ],
+ "defaultLanguage": "hi",
+ "examDate": "2026-12-12",
+ "passPercent": 60,
+ "marking": {
+  "correct": 1,
+  "wrong": 0
+ },
+ "sections": [
+  {
+   "id": "cdp",
+   "name": {
+    "en": "Child Development & Pedagogy",
+    "hi": "बाल विकास एवं शिक्षाशास्त्र"
+   }
+  },
+  {
+   "id": "hindi",
+   "name": {
+    "en": "Hindi",
+    "hi": "हिंदी"
+   }
+  },
+  {
+   "id": "english",
+   "name": {
+    "en": "English",
+    "hi": "अंग्रेज़ी"
+   }
+  },
+  {
+   "id": "maths",
+   "name": {
+    "en": "Mathematics",
+    "hi": "गणित"
+   }
+  },
+  {
+   "id": "evs",
+   "name": {
+    "en": "EVS",
+    "hi": "पर्यावरण अध्ययन"
+   }
+  }
+ ],
+ "mock": {
+  "minutes": 150,
+  "pattern": [
+   {
+    "section": "cdp",
+    "count": 30
+   },
+   {
+    "section": "hindi",
+    "count": 30
+   },
+   {
+    "section": "english",
+    "count": 30
+   },
+   {
+    "section": "maths",
+    "count": 30
+   },
+   {
+    "section": "evs",
+    "count": 30
+   }
+  ],
+  "note": {
+   "en": "like the real Paper 1",
+   "hi": "असली पेपर 1 की तरह"
+  }
+ }
+}
