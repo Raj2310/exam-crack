@@ -110,7 +110,7 @@ drop policy if exists "anyone reads set flags" on public.set_flags;
 create policy "anyone reads set flags" on public.set_flags
   for select to anon, authenticated using (true);
 
--- Starting picks: the latest real paper (Feb 2026) and Set 4. Existing rows are left alone.
+-- Starting picks: the latest real paper (Feb 2026), Set 4 and Set 3. Existing rows are left alone.
 insert into public.set_flags (set_id, recommended, sort_order) values
-  ('pyq26f_cdp', true, 1), ('pyq26f_maths', true, 2), ('pyq26f_evs', true, 3), ('set4', true, 4)
+  ('pyq26f_cdp', true, 1), ('pyq26f_maths', true, 2), ('pyq26f_evs', true, 3), ('set4', true, 4), ('set3', true, 5)
 on conflict (set_id) do nothing;

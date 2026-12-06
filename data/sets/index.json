@@ -37,7 +37,8 @@
     "en": "25 questions · includes assertion–reason",
     "hi": "25 प्रश्न · अभिकथन–कारण सहित"
    },
-   "count": 25
+   "count": 25,
+   "recommended": true
   },
   {
    "id": "set4",
