@@ -91,3 +91,26 @@ grant select on public.concept_progress to authenticated;
 -- Replace the email and name, then run:
 --   update public.attempts set user_id = (select id from auth.users where email = 'student@example.com')
 --   where user_id is null and student = 'Student Name';
+
+-- ---------------------------------------------------------------------------------------------
+-- Recommended sets. One row per set you want to control (set_id = the id in data/sets/index.json).
+-- recommended = true shows a "Recommended" tag and puts the set first on the home page;
+-- sort_order (optional) orders the recommended sets, smallest first.
+-- Change rows in Table Editor → set_flags. The site only reads this table.
+create table if not exists public.set_flags (
+  set_id      text primary key,
+  recommended boolean not null default false,
+  sort_order  int,
+  updated_at  timestamptz not null default now()
+);
+grant usage on schema public to anon, authenticated;
+grant select on public.set_flags to anon, authenticated;
+alter table public.set_flags enable row level security;
+drop policy if exists "anyone reads set flags" on public.set_flags;
+create policy "anyone reads set flags" on public.set_flags
+  for select to anon, authenticated using (true);
+
+-- Starting picks: the latest real paper (Feb 2026) and Set 4. Existing rows are left alone.
+insert into public.set_flags (set_id, recommended, sort_order) values
+  ('pyq26f_cdp', true, 1), ('pyq26f_maths', true, 2), ('pyq26f_evs', true, 3), ('set4', true, 4)
+on conflict (set_id) do nothing;

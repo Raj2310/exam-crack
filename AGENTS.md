@@ -32,7 +32,7 @@ config.js                  window.CTET_CONFIG: defaultLanguage ('hi'|'en'), pass
 css/style.css              all styles (CSS variables at top)
 js/storage.js              window.Store: localStorage + Supabase Auth (email/password) + REST (attempts, practice_events, offline queue/sync)
 js/app.js                  the whole SPA: i18n strings (T), routing, home, quiz, feedback, results, history, practice modal
-data/sets/index.json       list of sets shown on home: [{id, file, title{en,hi}, description{en,hi}, count}]
+data/sets/index.json       list of sets shown on home: [{id, file, title{en,hi}, description{en,hi}, count, recommended?}]
 data/sets/set1.json        Set 1 (25 questions)
 data/sets/set2.json        Set 2 (25 questions)
 data/sets/_template.json   template for a new set (not listed in index.json)
@@ -100,6 +100,9 @@ concept_stats: {concept: {right, total}}, section_stats: {section: {right, total
 }
 ```
 Plain text only (no HTML or Markdown); everything is rendered with `esc()`. If `hi` is missing the page falls back to `en`. The `english` section keeps English text in both fields and `hindi` keeps Hindi in both, as in the exam. Unknown concept ids are ignored.
+
+### Recommended sets (`set_flags` table)
+`{set_id (primary key), recommended boolean, sort_order int|null, updated_at}`, readable by `anon` and `authenticated` (RLS select-only; the owner edits rows in the Supabase Table Editor). A row overrides the optional `"recommended": true` in `index.json`; sets without a row use the file. Recommended sets get a ⭐ tag and come first on home (by `sort_order`, then file order). `Store.setFlags()` fetches the rows and caches the last good copy in localStorage `ctet_set_flags`; home redraws if they changed.
 
 ### practice_event
 `{student, question_id, concept, correct, created_at}`

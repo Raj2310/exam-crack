@@ -58,7 +58,7 @@
       weakNeedData: "Finish a set first. Then this quiz picks your weak concepts.", doneToday: "Done today",
       notes: "Revision notes", notesDesc: "One-page summaries for every section", open: "Open",
       notesMissing: "The revision notes are not ready yet. Please check back soon.", allNotes: "All notes", examTip: "Exam tip",
-      topicsN: "topics"
+      topicsN: "topics", recommended: "Recommended"
     },
     hi: {
       hello: "नमस्ते", sub: "एक सेट चुनें। हर उत्तर तुरंत जाँचा जाएगा, साथ में कारण और उससे जुड़ी अवधारणा भी।",
@@ -110,7 +110,7 @@
       weakNeedData: "पहले कोई सेट पूरा करें। फिर यह क्विज़ आपकी कमज़ोर अवधारणाएँ चुनेगा।", doneToday: "आज हो गया",
       notes: "रिवीज़न नोट्स", notesDesc: "हर खंड का एक पेज का सारांश", open: "खोलें",
       notesMissing: "रिवीज़न नोट्स अभी तैयार नहीं हैं। कृपया थोड़ी देर बाद देखें।", allNotes: "सभी नोट्स", examTip: "परीक्षा टिप",
-      topicsN: "विषय"
+      topicsN: "विषय", recommended: "सुझाया गया"
     }
   };
 
@@ -120,7 +120,8 @@
     student: Store.local.get("ctet_student", ""),
     user: Store.auth.user(),   // {id, email, name} when logged in (only possible when Supabase is configured)
     index: null, concepts: null, pool: null, setCache: {}, run: null, timer: null,
-    remote: null   // {userId, list}: this account's attempts from the database, for the home cards
+    remote: null,   // {userId, list}: this account's attempts from the database, for the home cards
+    flags: Store.cachedSetFlags ? Store.cachedSetFlags() : null   // set_flags rows from the database (last good copy)
   };
   const t = k => (T[S.lang] && T[S.lang][k]) || T.en[k] || k;
   const L = obj => (obj && typeof obj === "object") ? (obj[S.lang] || obj.en || "") : (obj || "");
@@ -451,9 +452,22 @@
     </a>`;
   }
 
+  // Recommended sets: a set_flags row in the database wins; sets without a row use
+  // "recommended": true in index.json. Recommended sets come first (by sort_order, then file order).
+  function isRecommended(s) {
+    const f = S.flags && S.flags[s.id];
+    return f ? f.recommended : Boolean(s.recommended);
+  }
+  function orderedSets() {
+    const order = s => { const f = S.flags && S.flags[s.id]; return f && f.sort_order != null ? f.sort_order : 1e6; };
+    return S.index.sets.map((s, i) => ({ s, i, rec: isRecommended(s) }))
+      .sort((x, y) => (y.rec - x.rec) || (x.rec ? order(x.s) - order(y.s) : 0) || (x.i - y.i))
+      .map(x => x.s);
+  }
+
   function renderHome(fromDB) {
     const attempts = homeAttempts();
-    const setsHtml = S.index.sets.map(s => {
+    const setsHtml = orderedSets().map(s => {
       const pct = a => Math.round(100 * a.score / a.total);
       const modeRows = MODES.map(mode => {
         const mine = attempts.filter(a => a.set_id === s.id && a.total > 0 && (a.mode === "exam" ? "exam" : "instant") === mode);
@@ -476,8 +490,9 @@
           </div>
         </div>`;
       }).join("");
-      return `<div class="card set-card">
-        <div class="set-head"><span class="set-title">${esc(L(s.title))}</span><span class="set-desc">${esc(L(s.description))}</span></div>
+      const rec = isRecommended(s);
+      return `<div class="card set-card${rec ? " rec" : ""}">
+        <div class="set-head"><span class="set-title">${esc(L(s.title))}</span>${rec ? `<span class="rec-tag">⭐ ${esc(t("recommended"))}</span>` : ""}<span class="set-desc">${esc(L(s.description))}</span></div>
         ${modeRows}
       </div>`;
     }).join("");
@@ -549,6 +564,16 @@
       go(`#quiz-${b.dataset.resume}-${run ? run.pos || 0 : 0}`);
     });
     app.querySelectorAll("[data-practice]").forEach(b => b.onclick = () => openPractice(b.dataset.practice, []));
+
+    // Recommended flags can change in the database at any time: fetch them, redraw if they changed.
+    if (!fromDB && Store.hasDB() && Store.setFlags) {
+      Store.setFlags().then(f => {
+        if (!f || JSON.stringify(f) === JSON.stringify(S.flags)) return;
+        S.flags = f;
+        const h = location.hash.replace(/^#\/?/, "");
+        if ((h === "" || h === "home") && document.querySelector(".set-card")) renderHome(true);
+      });
+    }
 
     // Results saved from other devices live only in the database: load them, then redraw the cards.
     if (!fromDB && Store.hasDB() && S.user) {
@@ -804,7 +829,7 @@
       const cls = r.choice === null ? "skip" : r.correct ? "ok" : "bad";
       return `<div class="review-item ${cls}">
         <div class="small muted">${i + 1}. ${esc(secName(q.section))}</div>
-        <div style="font-weight:600">${esc(L(q.q))}</div>
+        <div style="font-weight:600;white-space:pre-line">${esc(L(q.q))}</div>
         <div class="small">${r.choice === null ? `<span class="pill amber">${esc(t("skipped"))}</span>` :
           `${esc(t("yourAns"))}: (${r.choice + 1}) ${esc(opts[r.choice])} ${r.correct ? "✅" : "❌"}`}</div>
         ${r.correct ? "" : `<div class="small"><b>${esc(t("correctAns"))}:</b> (${q.answer + 1}) ${esc(opts[q.answer])}</div>`}

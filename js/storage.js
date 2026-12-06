@@ -206,6 +206,22 @@
 
     // All attempts for the current person: database (if logged in) merged with this browser's copies.
     // The database only returns the logged-in user's own rows (Row Level Security).
+    // Set flags from the set_flags table ({setId: {recommended, sort_order}}), so the owner can mark
+    // sets as recommended in Supabase without a code change. The last good copy is kept in
+    // localStorage for a fast first paint and for when the database can't be reached.
+    cachedSetFlags() { return local.get("ctet_set_flags", null); },
+    async setFlags() {
+      if (!hasDB()) return null;
+      try {
+        const res = await fetch(base() + "set_flags?select=set_id,recommended,sort_order", { headers: await headers() });
+        if (!res.ok) throw new Error("set_flags " + res.status);
+        const map = {};
+        (await res.json()).forEach(r => { if (r && r.set_id) map[r.set_id] = { recommended: Boolean(r.recommended), sort_order: r.sort_order == null ? null : Number(r.sort_order) }; });
+        local.set("ctet_set_flags", map);
+        return map;
+      } catch (e) { console.warn(e); return this.cachedSetFlags(); }
+    },
+
     async listAttempts(who) {
       const mine = this.localAttempts(who);
       if (!hasDB() || !who.userId) return { list: mine, source: "local" };
