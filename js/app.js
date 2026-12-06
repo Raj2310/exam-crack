@@ -16,7 +16,7 @@
       sets: "Question sets", questions: "questions", start: "Start", resume: "Resume", again: "Try again",
       best: "Best", attempts: "attempts", notTried: "Not attempted yet", last: "Last", attemptOne: "attempt",
       inProgress: "In progress", answeredN: "answered", restart: "Start over", confirmRestart: "Start over? Your answers in this attempt will be cleared.",
-      modesHelp: "⚡ Instant feedback: right/wrong and the reason after every question. 📝 Exam mode: answer everything first, feedback at the end.", seeResult: "All done! See your result", history: "My results",
+      modesHelp: "⚡ feedback after each question · 📝 feedback at the end", seeResult: "All done! See your result", history: "My results",
       weakTitle: "Concepts to practise", weakHelp: "From your past attempts. Tap one to practise similar questions.",
       q: "Question", of: "of", next: "Next", prev: "Back", finish: "Finish", submit: "Submit test",
       correct: "Correct!", wrong: "Not quite", correctAns: "Correct answer", yourAns: "Your answer", why: "Why",
@@ -42,7 +42,7 @@
       noAccount: "New here?", haveAccount: "Already have an account?", createAcc: "Create an account", toLogin: "Log in",
       pwHelp: "At least 6 characters.", forgot: "Forgot your password?",
       forgotHelp: "Call or WhatsApp us and we will reset it for you.", contactUs: "Contact us", call: "Call",
-      loggedInAs: "Logged in as", wait: "Please wait…",
+      loggedInAs: "Logged in as", profile: "Profile", wait: "Please wait…",
       errFill: "Please fill in all the fields.", errBadEmail: "Please enter a valid email address.",
       errShortPw: "The password must have at least 6 characters.",
       err_badLogin: "Wrong email or password.", err_exists: "An account with this email already exists. Please log in.",
@@ -61,7 +61,7 @@
       sets: "प्रश्न सेट", questions: "प्रश्न", start: "शुरू करें", resume: "जारी रखें", again: "फिर से करें",
       best: "सर्वश्रेष्ठ", attempts: "प्रयास", notTried: "अभी तक प्रयास नहीं किया", last: "पिछला", attemptOne: "प्रयास",
       inProgress: "जारी है", answeredN: "हल किए", restart: "नए सिरे से शुरू करें", confirmRestart: "नए सिरे से शुरू करें? इस प्रयास के आपके उत्तर हट जाएँगे।",
-      modesHelp: "⚡ तुरंत फ़ीडबैक: हर प्रश्न के बाद सही/गलत और कारण। 📝 परीक्षा मोड: पहले सभी प्रश्न हल करें, फ़ीडबैक अंत में।", seeResult: "सब हो गया! अपना परिणाम देखें", history: "मेरे परिणाम",
+      modesHelp: "⚡ हर प्रश्न के बाद फ़ीडबैक · 📝 अंत में फ़ीडबैक", seeResult: "सब हो गया! अपना परिणाम देखें", history: "मेरे परिणाम",
       weakTitle: "अभ्यास के लिए अवधारणाएँ", weakHelp: "आपके पिछले प्रयासों से। मिलते-जुलते प्रश्नों के अभ्यास के लिए किसी पर टैप करें।",
       q: "प्रश्न", of: "/", next: "अगला", prev: "पिछला", finish: "समाप्त करें", submit: "टेस्ट जमा करें",
       correct: "सही!", wrong: "गलत", correctAns: "सही उत्तर", yourAns: "आपका उत्तर", why: "कारण",
@@ -87,7 +87,7 @@
       noAccount: "नए हैं?", haveAccount: "पहले से खाता है?", createAcc: "खाता बनाएँ", toLogin: "लॉग इन करें",
       pwHelp: "कम से कम 6 अक्षर।", forgot: "पासवर्ड भूल गए?",
       forgotHelp: "हमें कॉल या WhatsApp करें, हम आपका पासवर्ड रीसेट कर देंगे।", contactUs: "संपर्क करें", call: "कॉल करें",
-      loggedInAs: "लॉग इन:", wait: "कृपया प्रतीक्षा करें…",
+      loggedInAs: "लॉग इन:", profile: "प्रोफ़ाइल", wait: "कृपया प्रतीक्षा करें…",
       errFill: "कृपया सभी जानकारी भरें।", errBadEmail: "कृपया सही ईमेल पता लिखें।",
       errShortPw: "पासवर्ड में कम से कम 6 अक्षर होने चाहिए।",
       err_badLogin: "ईमेल या पासवर्ड गलत है।", err_exists: "इस ईमेल से पहले ही खाता बना हुआ है। कृपया लॉग इन करें।",
@@ -149,6 +149,43 @@
     brand.innerHTML = name ? `${esc(t("hello"))}, <span>${esc(name)}</span> 👋` : `CTET <span>Practice</span>`;
     brand.title = "CTET Practice";
   }
+  // Profile icon (top right, only when logged in). Tapping it opens a small menu with the email and Log out.
+  const actions = document.createElement("div");
+  actions.className = "top-actions";
+  langBtn.replaceWith(actions);
+  const profileBtn = document.createElement("button");
+  profileBtn.type = "button"; profileBtn.className = "avatar hidden"; profileBtn.setAttribute("aria-haspopup", "menu");
+  actions.append(langBtn, profileBtn);
+  const menu = document.createElement("div");
+  menu.className = "profile-menu hidden"; menu.setAttribute("role", "menu");
+  document.body.appendChild(menu);
+  function closeMenu() { menu.classList.add("hidden"); profileBtn.setAttribute("aria-expanded", "false"); }
+  function paintProfile() {
+    closeMenu();
+    const show = Boolean(S.user) && !needLogin();
+    profileBtn.classList.toggle("hidden", !show);
+    if (!show) return;
+    const name = S.user.name || S.student || S.user.email || "";
+    profileBtn.textContent = (name.trim()[0] || "👤").toUpperCase();
+    profileBtn.setAttribute("aria-label", t("profile"));
+    profileBtn.title = t("profile");
+  }
+  profileBtn.addEventListener("click", e => {
+    e.stopPropagation();
+    if (!menu.classList.contains("hidden")) return closeMenu();
+    menu.innerHTML = `<div class="pm-who">${S.user.name ? `<b>${esc(S.user.name)}</b>` : ""}<span>${esc(S.user.email || "")}</span></div>
+      <button type="button" role="menuitem" class="pm-item" id="pmLogout">${esc(t("logout"))}</button>`;
+    menu.classList.remove("hidden"); profileBtn.setAttribute("aria-expanded", "true");
+    menu.querySelector("#pmLogout").onclick = async ev => {
+      ev.currentTarget.disabled = true;
+      await Store.auth.signOut();
+      S.user = null; closeMenu();
+      go("#login");
+    };
+  });
+  document.addEventListener("click", e => { if (!menu.contains(e.target)) closeMenu(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
+
   langBtn.addEventListener("click", () => {
     S.lang = S.lang === "hi" ? "en" : "hi"; Store.local.set("ctet_lang", S.lang); paintLang(); route();
   });
@@ -159,7 +196,7 @@
   async function route() {
     stopTimer(); closeModal();
     S.user = Store.auth.user(); // the session can end (e.g. refresh token expired)
-    paintBrand();
+    paintBrand(); paintProfile();
     // Routes use plain names (#home, #history, #quiz-set1-3, #result-<id>) so they also work inside claude.ai previews.
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
     try {
@@ -307,23 +344,21 @@
         if (run && (run.saved || run.mode !== mode || !Object.keys(run.answers || {}).length)) run = null;
         const runN = run ? Object.keys(run.answers || {}).length : 0;
         const parts = [];
-        if (last) parts.push(`<span class="pill ${pct(last) >= PASS ? "green" : "red"}">${esc(t("last"))}: ${last.score}/${last.total} · ${pct(last)}%</span>
-          <span class="muted small">${esc(fmtWhen(last.created_at))}${mine.length > 1 ? ` · ${esc(t("best"))} ${best}% · ${mine.length} ${esc(t("attempts"))}` : ""}</span>`);
-        if (run) parts.push(`<span class="pill amber">${esc(t("inProgress"))}: ${runN}/${s.count}</span>`);
-        if (!parts.length) parts.push(`<span class="muted small">${esc(t("notTried"))}</span>`);
+        if (last) parts.push(`<b class="${pct(last) >= PASS ? "ok" : "low"}">${last.score}/${last.total} · ${pct(last)}%</b> · ${esc(fmtWhen(last.created_at))}${mine.length > 1 ? ` · ${esc(t("best"))} ${best}%` : ""}`);
+        if (run) parts.push(`<b class="wip">${esc(t("inProgress"))} ${runN}/${s.count}</b>`);
+        if (!parts.length) parts.push(esc(t("notTried")));
         const icon = mode === "exam" ? "📝" : "⚡";
         return `<div class="mode-row">
-          <div class="mode-info"><div class="mode-name">${icon} ${esc(modeName(mode))}</div><div class="set-status">${parts.join("")}</div></div>
+          <div class="mode-info"><div class="mode-name">${icon} ${esc(modeName(mode))}</div><div class="mode-status">${parts.join(" · ")}</div></div>
           <div class="mode-btns">
-            ${run ? `<button class="btn icon secondary" data-restart="${s.id}" data-m="${mode}" title="${esc(t("restart"))}" aria-label="${esc(t("restart"))}">↺</button>
-              <button class="btn" data-resume="${s.id}" data-m="${mode}">${esc(t("resume"))}</button>`
-              : `<button class="btn ${last ? "secondary" : ""}" data-start="${s.id}" data-m="${mode}">${esc(last ? t("again") : t("start"))}</button>`}
+            ${run ? `<button class="btn icon" data-restart="${s.id}" data-m="${mode}" title="${esc(t("restart"))}" aria-label="${esc(t("restart"))}">↺</button>
+              <button class="btn primary" data-resume="${s.id}" data-m="${mode}">${esc(t("resume"))}</button>`
+              : `<button class="btn" data-start="${s.id}" data-m="${mode}">${esc(last ? t("again") : t("start"))}</button>`}
           </div>
         </div>`;
       }).join("");
       return `<div class="card set-card">
-        <div class="row"><span class="set-title">${esc(L(s.title))}</span><span class="pill">${s.count} ${esc(t("questions"))}</span></div>
-        <div class="muted">${esc(L(s.description))}</div>
+        <div class="set-head"><span class="set-title">${esc(L(s.title))}</span><span class="set-desc">${esc(L(s.description))}</span></div>
         ${modeRows}
       </div>`;
     }).join("");
@@ -334,13 +369,10 @@
         <span><span class="pill red">${v.right}/${v.total}</span> <button class="btn secondary" style="min-height:36px;padding:6px 12px" data-practice="${c}">${esc(t("practice"))}</button></span></div>`).join("")}</div>` : "";
 
     app.innerHTML = `
-      <div class="card" style="margin-top:0">
-        ${S.user ? `<div class="account-row"><span class="muted small">${esc(t("loggedInAs"))} <b>${esc(S.user.email)}</b></span>
-          <button class="btn ghost" id="logoutBtn" style="min-height:44px;padding:4px 12px;font-size:14px">${esc(t("logout"))}</button></div>` :
-          `<div class="field"><input id="nameInput" value="${esc(S.student)}" placeholder="${esc(t("name"))}" aria-label="${esc(t("name"))}"><button class="btn secondary" id="saveName">${esc(t("save"))}</button></div>`}
-      </div>
-      <h2>${esc(t("sets"))}</h2>
-      <div class="muted small">${esc(t("modesHelp"))}</div>
+      ${S.user ? "" : `<div class="home-top">
+          <div class="field"><input id="nameInput" value="${esc(S.student)}" placeholder="${esc(t("name"))}" aria-label="${esc(t("name"))}"><button class="btn secondary" id="saveName">${esc(t("save"))}</button></div>
+      </div>`}
+      <div class="sets-head"><h2>${esc(t("sets"))}</h2><span class="muted small">${esc(t("modesHelp"))}</span></div>
       ${setsHtml}
       ${weakHtml}
       <div style="margin-top:18px"><a class="btn ghost block" href="#history">${esc(t("history"))}</a></div>
@@ -350,13 +382,6 @@
     if (saveName) saveName.onclick = () => {
       const v = app.querySelector("#nameInput").value.trim(); if (!v) return;
       S.student = v; Store.local.set("ctet_student", v); paintBrand(); renderHome();
-    };
-    const logoutBtn = app.querySelector("#logoutBtn");
-    if (logoutBtn) logoutBtn.onclick = async () => {
-      logoutBtn.disabled = true;
-      await Store.auth.signOut();
-      S.user = null;
-      go("#login");
     };
     app.querySelectorAll("[data-start]").forEach(b => b.onclick = () => startSet(b.dataset.start, b.dataset.m));
     app.querySelectorAll("[data-restart]").forEach(b => b.onclick = async () => {
