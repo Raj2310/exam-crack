@@ -230,3 +230,44 @@ a.btn { text-decoration: none; }
 .exam-opt.cur { border-color: var(--blue-2); box-shadow: 0 0 0 1px var(--blue-2) inset; }
 .exam-opt.cur .eo-tag { color: var(--green); font-weight: 700; }
 .exam-opt:disabled { opacity: .55; cursor: default; }
+
+/* ---------- Adaptive practice: For you card, My concepts, score chips ---------- */
+.foryou { background: linear-gradient(135deg, var(--blue), var(--blue-2)); color: #fff; border: none; }
+.foryou h3 { margin: 2px 0 6px; font-size: 20px; }
+.fy-lbl { font-size: 12px; opacity: .8; text-transform: uppercase; letter-spacing: .5px; }
+.fy-focus { font-size: 14px; margin-bottom: 12px; }
+.fy-focus b { display: inline-block; background: rgba(255,255,255,.16); padding: 1px 9px; border-radius: 999px; font-weight: 600; margin-top: 4px; }
+.foryou .btn { min-height: 48px; }
+.fy-main { background: #fff; color: var(--blue); }
+.fy-alt { background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.4); margin-top: 8px; }
+.fy-row { display: flex; gap: 8px; } .fy-row .fy-main, .fy-row .fy-alt { flex: 1; }
+.fy-icon { background: #fff; color: var(--blue); width: 48px; padding: 0; flex-shrink: 0; }
+.fy-icon.alt { background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.4); margin-top: 8px; }
+.fy-mastery { display: block; color: #fff; text-decoration: none; margin-top: 12px; }
+.fy-seg { display: flex; height: 8px; border-radius: 99px; overflow: hidden; background: rgba(255,255,255,.3); }
+.fy-seg i { display: block; } .s-weak { background: #f87171; } .s-improving { background: #fbbf24; } .s-strong { background: #4ade80; } .s-new { background: rgba(255,255,255,.35); }
+.fy-mini { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 13px; margin-top: 8px; min-height: 28px; }
+.fy-mini b { white-space: nowrap; }
+.msummary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 12px 0 8px; }
+.msummary div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; text-align: center; padding: 8px 2px; font-size: 12px; color: var(--muted); }
+.msummary b { display: block; font-size: 20px; }
+.ctabs { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 4px; -webkit-overflow-scrolling: touch; }
+.ctabs button { flex-shrink: 0; min-height: 40px; padding: 6px 14px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); font-size: 14px; }
+.ctabs button.on { background: var(--blue); color: #fff; border-color: var(--blue); }
+.clist { padding: 4px 14px; }
+.cl-row { padding: 10px 0; border-bottom: 1px solid var(--line); } .cl-row:last-child { border-bottom: none; }
+.cl-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.cl-name { font-weight: 600; font-size: 15px; }
+.cl-top .pill { flex-shrink: 0; }
+.clist .track { height: 8px; background: var(--line); border-radius: 99px; overflow: hidden; margin-top: 6px; }
+.clist .fill { height: 100%; border-radius: 99px; }
+.cl-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); margin-top: 4px; }
+.cl-btns { display: flex; gap: 6px; flex-shrink: 0; }
+.cl-btns .btn { min-height: 40px; padding: 4px 12px; font-size: 14px; border-radius: 10px; }
+.delta { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; padding: 3px 10px; border-radius: 999px; margin: 4px 0 6px; background: #fff; }
+.delta.up { color: var(--green); border: 1px solid #b7e2c4; }
+.delta.down { color: var(--red); border: 1px solid #f3c2c2; }
+.why { font-size: 13px; color: var(--muted); background: var(--blue-soft); border-radius: 10px; padding: 8px 10px; margin: 6px 0 4px; }
+.moved { padding: 4px 14px; }
+.moved .list-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.next-card { background: var(--blue-soft); }

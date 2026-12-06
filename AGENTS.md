@@ -16,7 +16,7 @@ She picks a question set, answers multiple-choice questions, and gets feedback s
 ## Hard constraints (don't break these)
 
 1. **No build tooling.** Plain HTML/CSS/vanilla JS plus JSON. No frameworks, bundlers or npm dependencies. It must work by dropping the files on GitHub Pages.
-2. **Routes use plain hash names:** `#home`, `#history`, `#quiz-<setId>-<index>`, `#result-<attemptId>`, `#notes`, `#notes-<sectionId>`, `#login`, `#signup`, `#exams` (exam list), `#exam-<examId>` (switch to that exam and open home; shareable). Don't switch to `#/path` style. The app is also previewed inside claude.ai artifacts, which only pass plain `#name` hashes.
+2. **Routes use plain hash names:** `#home`, `#history`, `#quiz-<setId>-<index>`, `#result-<attemptId>`, `#notes`, `#notes-<sectionId>`, `#login`, `#signup`, `#concepts` (My concepts), `#exams` (exam list), `#exam-<examId>` (switch to that exam and open home; shareable). Don't switch to `#/path` style. The app is also previewed inside claude.ai artifacts, which only pass plain `#name` hashes.
 3. **No `alert()`, `confirm()` or `prompt()`.** Embedded viewers block them. Use the in-page `askConfirm()` sheet in `js/app.js`.
 4. **Escape all data before inserting HTML.** Use `esc()` on every question, option, explanation and concept string. Data files may later be edited by hand.
 5. **Wrap every localStorage call in try/catch.** Use `Store.local.get/set/remove`, which already does this.
@@ -37,10 +37,10 @@ data/exams/<examId>/       one folder per exam (today: ctet-p1). Everything belo
   exam.json                sections, mock pattern, marking, pass mark, languages, exam date (see Exams)
   sets/index.json          list of sets shown on home: [{id, file, title{en,hi}, description{en,hi}, count, recommended?}]
   sets/*.json              set files; sets/_template.json is a template (not listed in index.json)
-  practice-pool.json       {questions:[...]} — extra questions for "Practise similar", the mock and the weak quiz
+  practice-pool.json       {questions:[...]} — extra questions for "Practise similar", the mock and personalised practice
   concepts.json            {conceptId: {name{en,hi}, section, note{en,hi}}}
   notes.json               revision notes, one page per section (optional: the Notes page says so if it is missing)
-supabase/schema.sql        tables: attempts, practice_events; RLS policies; view concept_progress
+supabase/schema.sql        tables: attempts, practice_events, set_flags, answer_events; RLS policies; view concept_progress
 tools/validate_sets.py     validates exams.json and every live exam's exam.json, sets, pool and concepts (run before every commit that touches data/)
 README.md                  human setup guide (GitHub Pages, Supabase, adding sets)
 ```
@@ -63,7 +63,7 @@ README.md                  human setup guide (GitHub Pages, Supabase, adding set
 }
 ```
 - **Current exam:** home shows the exam the user last used, with a countdown and a **Change exam** button that opens the exam list (a sheet). The choice is kept in localStorage `ctet_exam` and, when logged in, on the account as `user_metadata.current_exam` (`Store.auth.setExam`), which wins on every device. Order: account → this device → `defaultExam`.
-- Home, history, mock, weak quiz, notes, practice and recommended sets only use the current exam's data and attempts. A result link from another exam switches to that exam.
+- Home, history, mock, personalised practice, My concepts, notes, practice and recommended sets only use the current exam's data and attempts. A result link from another exam switches to that exam.
 - **Old data:** attempts and runs saved before exams existed have no `exam_id` and count as `ctet-p1`. CTET keeps its old run keys (`ctet_run_<student>_<setId>`); other exams use `ctet_run_<examId>_<student>_<setId>`.
 - **Add an exam:** create `data/exams/<id>/` with the files above (copy the CTET folder layout), add it to `data/exams.json`, run the validator. No code change.
 
@@ -127,6 +127,9 @@ Plain text only (no HTML or Markdown); everything is rendered with `esc()`. If `
 ### Recommended sets (`set_flags` table)
 `{exam_id, set_id (primary key: both), recommended boolean, sort_order int|null, updated_at}`, readable by `anon` and `authenticated` (RLS select-only; the owner edits rows in the Supabase Table Editor). A row overrides the optional `"recommended": true` in `index.json`; sets without a row use the file. Recommended sets get a ⭐ tag and come first on home (by `sort_order`, then file order). `Store.setFlags()` fetches the rows and caches the last good copy (`{examId: {setId: flag}}`) in localStorage `ctet_set_flags_v2`; home redraws if they changed. Rows without `exam_id` count as `ctet-p1`.
 
+### answer_event (`answer_events` table)
+`{client_id, user_id (default auth.uid()), exam_id, question_id, concept, section, correct, mode, set_id, run_id (= attempt id, null for Practise similar), answered_at}`; RLS: own rows, insert + select.
+
 ### practice_event
 `{exam_id, student, question_id, concept, correct, created_at}`
 
@@ -136,11 +139,14 @@ Plain text only (no HTML or Markdown); everything is rendered with `esc()`. If `
 - **Quiz:** the in-progress run is saved in localStorage under `ctet_run_<student>_<setId>` (instant) or `..._<setId>_exam` (exam), so each mode can be resumed separately. `ctet_mode` holds the mode of the quiz being taken, so the `#quiz-` route stays mode-free. Instant runs are saved as attempts as soon as every question is answered (and on load if Finish was never tapped); exam runs only on Submit. There is a timer, a progress bar and a question palette.
   - In *instant* mode, an answer locks after one tap and the feedback panel shows the verdict, the correct answer, `explain`, and the concept note (`<details>`, open when wrong), plus a "Practise similar" button.
   - In *exam* mode, answers can be changed and there is no feedback until the test is submitted.
-- **Exam practice card (home, above the sets):** three generated tools that are not set files (ids `mock` and `weak` are reserved; don't use them for set files).
-  - *Full mock test* (`mock`, exam mode): the exam's `mock.pattern` and `mock.minutes` (CTET: 150 questions in 150 minutes, 30 each from cdp, hindi, english, maths, evs, in that order), drawn from every listed set plus the practice pool, unseen questions first. A short section is topped up from the others. The chosen ids are kept in the run (`run.qids`, `run.limit` in seconds); the clock counts down and the test is submitted automatically at 0. For long tests the palette folds into a `<details>` and Submit is available from any question.
-  - *Daily weak-area quiz* (`weak`, instant mode): 10 questions on the concepts with the worst accuracy in the last 20 attempts (local + database), 2 per concept, preferring questions last answered wrong, then unseen ones. Disabled until there is at least one wrong answer; shows "Done today" after a run today.
-  - *Revision notes:* `#notes` lists the sections in the exam's `notes.json`, `#notes-<id>` shows one; concept ids become Practise buttons. A missing file shows a "not ready yet" message.
-  - Results of `mock`/`weak` are saved like any attempt (`set_id` = `mock`/`weak`); the result page rebuilds the question list from `answers[].qid`.
+- **Adaptive practice (the main loop):** every answered question is an *answer event* (instant answers when tapped, exam-mode answers on Submit, "Practise similar" answers too), kept in localStorage `ctet_answer_log` (last 3000) and sent to the `answer_events` table (failed inserts wait in `ctet_answer_queue`). Older history without events (attempt answers, `ctet_practice_log`) is folded in, deduplicated by run id / question+time; skipped questions don't count.
+  - *Mastery* per concept (computed in the browser, `masteryFrom` in app.js): each answer weighs `0.5^(age days / 21)`; mastery `m = (2 + Σw·correct) / (4 + Σw)` (starts at 50%), confidence `n = Σw`. Levels: New (n < 3), Weak (m < 50%), Strong (m ≥ 75% and n ≥ 5), else Improving. Shown as 0–100.
+  - *Sampling* (`pickAdaptive`): concept need = `(1−m)² + 0.3/(1+n) + 0.2·staleness(days since last / 14, max 1)`; ~80% of slots drawn by need (weighted random, weight halves after each pick), 20% from Strong concepts; at most ~30% (max 4 in ≤15) per concept. Inside a concept: wrong ≥1 day ago, then unseen, then oldest-seen; questions seen in the last 3 days or in the last 2 personalised tests last.
+  - *Home "For you" card* (top): Smart practice (`smart`, instant, 15 q), Smart paper (`paper`, exam mode: the exam's mock pattern scaled to ≤50 q, time scaled the same), today's focus concepts, a Weak/Improving/Strong/New bar linking to `#concepts`.
+  - *My concepts* (`#concepts`, also in the profile menu): score per concept, weakest first or by section, with Practise (concept drill: `drill`, instant, 10 q, `run.concept`) and Notes.
+  - Instant feedback and Practise similar show a chip like "Fractions 31 → 28"; instant questions in personalised tests say why they were picked (`run.reasons`). Results show "Concepts that moved" and a Next smart practice button.
+  - The old daily weak-area quiz (`weak`) is gone; its saved results still display, and "Try again" opens Smart practice.
+- **Exam practice card (home):** *Full mock test* (`mock`, exam mode): the exam's `mock.pattern` and `mock.minutes`, drawn from every listed set plus the practice pool, unseen questions first; a short section is topped up from the others; the clock counts down and the test is submitted automatically at 0. *Revision notes:* `#notes` / `#notes-<id>`. Ids `mock`, `smart`, `paper`, `drill`, `weak` are reserved: don't use them for set files. Generated tests keep their question ids in the run (`run.qids`) and the result page rebuilds the list from `answers[].qid`.
 - **Practise similar:** a modal draws questions with the same `concept` from the practice pool, plus other sets' questions (never from the set currently being attempted). Each answer is logged with `Store.logPractice`.
 - **Results:** score, marks when the exam has non-default marking, pass/fail against the exam's `passPercent`, feedback text by score band (≥80, ≥pass, ≥pass−15, lower), weakest and strongest section, section bars, weak concepts with notes and practice buttons, and a full answer review.
 - **History:** Supabase rows merged with local rows (deduplicated by id). If the database is not set up, it shows local rows only.
