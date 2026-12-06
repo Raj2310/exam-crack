@@ -226,9 +226,11 @@
   const runKey = (id, mode) => "ctet_run_" + (S.user ? S.user.id : S.student) + "_" + id + (mode === "exam" ? "_exam" : "");
   const MODES = ["instant", "exam"];
   const setMode = m => { S.mode = m === "exam" ? "exam" : "instant"; Store.local.set("ctet_mode", S.mode); };
+  // Uses the same merged list as the set cards (this browser + database), so a phone also
+  // shows weak concepts from tests taken on another device.
   function weakConceptsFromHistory() {
     const agg = {};
-    Store.localAttempts(who()).slice(0, 10).forEach(a => {
+    homeAttempts().slice(0, 10).forEach(a => {
       Object.entries(a.concept_stats || {}).forEach(([c, v]) => {
         agg[c] = agg[c] || { right: 0, total: 0 }; agg[c].right += v.right; agg[c].total += v.total;
       });
