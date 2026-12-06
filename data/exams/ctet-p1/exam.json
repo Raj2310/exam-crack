@@ -36,7 +36,10 @@
    "name": {
     "en": "Hindi",
     "hi": "हिंदी"
-   }
+   },
+   "onlyFor": [
+    "hi"
+   ]
   },
   {
    "id": "english",

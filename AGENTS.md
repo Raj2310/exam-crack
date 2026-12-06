@@ -59,11 +59,13 @@ README.md                  human setup guide (GitHub Pages, Supabase, adding set
   "passPercent": 60,
   "marking": {"correct": 1, "wrong": 0},            // wrong > 0 = negative marking; results then show marks
   "sections": [{"id": "cdp", "name": {"en": "...", "hi": "..."}}, ...],   // question/concept/notes section ids
+                                                    // "onlyFor": ["hi"] on a section = only for users reading in Hindi
   "mock": {"minutes": 150, "pattern": [{"section": "cdp", "count": 30}, ...], "note": {"en": "like the real Paper 1"}}
 }
 ```
 - **Current exam:** home shows the exam the user last used, with a countdown and a **Change exam** button that opens the exam list (a sheet). The choice is kept in localStorage `ctet_exam` and, when logged in, on the account as `user_metadata.current_exam` (`Store.auth.setExam`), which wins on every device. Order: account → this device → `defaultExam`.
 - Home, history, mock, personalised practice, My concepts, notes, practice and recommended sets only use the current exam's data and attempts. A result link from another exam switches to that exam.
+- **Language-paper sections:** a section with `"onlyFor": ["hi"]` (CTET: `hindi`, the Hindi language paper) is left out for anyone whose language is not in that list: Smart practice/paper, drills, the full mock (its questions and minutes shrink, e.g. 120 q / 120 min), My concepts, notes, practice-similar and the fixed sets (their Hindi-paper questions are filtered out). Switching to हिंदी brings it back.
 - **Old data:** attempts and runs saved before exams existed have no `exam_id` and count as `ctet-p1`. CTET keeps its old run keys (`ctet_run_<student>_<setId>`); other exams use `ctet_run_<examId>_<student>_<setId>`.
 - **Add an exam:** create `data/exams/<id>/` with the files above (copy the CTET folder layout), add it to `data/exams.json`, run the validator. No code change.
 
