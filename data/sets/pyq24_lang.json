@@ -5,10 +5,10 @@
   "hi": "पिछला पेपर दिसं 2024 · भाषा शिक्षाशास्त्र"
  },
  "description": {
-  "en": "CTET Paper 1, 14 Dec 2024 (real paper) · Hindi (Lang I) and English (Lang II) pedagogy questions; reading passages left out · 24 questions",
-  "hi": "CTET पेपर 1, 14 दिसंबर 2024 (असली प्रश्नपत्र) · हिंदी (भाषा I) व अंग्रेज़ी (भाषा II) शिक्षाशास्त्र प्रश्न; गद्यांश वाले प्रश्न शामिल नहीं · 24 प्रश्न"
+  "en": "CTET Paper 1, 14 Dec 2024 (real paper; answers match the official CBSE final key) · Hindi (Lang I) and English (Lang II) pedagogy questions; reading passages left out · 25 questions",
+  "hi": "CTET पेपर 1, 14 दिसंबर 2024 (असली प्रश्नपत्र; उत्तर CBSE की अंतिम कुंजी से मिलाए गए) · हिंदी (भाषा I) व अंग्रेज़ी (भाषा II) शिक्षाशास्त्र प्रश्न; गद्यांश वाले प्रश्न शामिल नहीं · 25 प्रश्न"
  },
- "suggestedMinutes": 24,
+ "suggestedMinutes": 25,
  "questions": [
   {
    "id": "p24h106",
@@ -260,6 +260,34 @@
    "explain": {
     "en": "Cummins' interdependence hypothesis: cognitive academic language proficiency (CALP) is shared across languages, so academic skills built in the first language transfer to the second.",
     "hi": "कमिन्स की अंतरनिर्भरता परिकल्पना: संज्ञानात्मक अकादमिक भाषा दक्षता (CALP) भाषाओं में साझा होती है, इसलिए पहली भाषा में बने अकादमिक कौशल दूसरी भाषा में स्थानांतरित होते हैं।"
+   }
+  },
+  {
+   "id": "p24h115",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "निम्नलिखित में से कौन-सा अक्षरों और वर्णमाला के स्थान पर शब्दों और लघुकथा सामग्री के आधार पर पठन कौशल आरंभ करने को तर्कसंगत नहीं ठहराता ?",
+    "hi": "निम्नलिखित में से कौन-सा अक्षरों और वर्णमाला के स्थान पर शब्दों और लघुकथा सामग्री के आधार पर पठन कौशल आरंभ करने को तर्कसंगत नहीं ठहराता ?"
+   },
+   "options": {
+    "en": [
+     "शब्द और पाठ्य सामग्री अधिक रुचिकर होती हैं जबकि अक्षर नहीं",
+     "शब्दों की अपेक्षा पृथक अक्षरों को कंठस्थ करना अधिक कठिन है",
+     "शुरुआती पाठक छोटी-छोटी इकाइयों की तुलना में बड़ी इकाइयों पर बेहतर तरीके से ध्यान केन्द्रित कर पाते हैं",
+     "शब्द और पाठ्य सामग्री सार्थक सम्बद्धता सृजित कर पाती हैं जो कि अक्षर नहीं कर पाते हैं"
+    ],
+    "hi": [
+     "शब्द और पाठ्य सामग्री अधिक रुचिकर होती हैं जबकि अक्षर नहीं",
+     "शब्दों की अपेक्षा पृथक अक्षरों को कंठस्थ करना अधिक कठिन है",
+     "शुरुआती पाठक छोटी-छोटी इकाइयों की तुलना में बड़ी इकाइयों पर बेहतर तरीके से ध्यान केन्द्रित कर पाते हैं",
+     "शब्द और पाठ्य सामग्री सार्थक सम्बद्धता सृजित कर पाती हैं जो कि अक्षर नहीं कर पाते हैं"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The official CBSE key gives (C). Options A, B and D are the usual reasons for starting reading with whole words and short stories (interest, ease, meaning); the key treats the claim about attention to larger units as the one that does not justify it.",
+    "hi": "आधिकारिक CBSE कुंजी के अनुसार उत्तर (C) है। A, B और D शब्दों व लघुकथाओं से पठन आरंभ करने के सामान्य कारण हैं (रुचि, सरलता, अर्थ); कुंजी बड़ी इकाइयों पर ध्यान वाले दावे को वह मानती है जो इसे तर्कसंगत नहीं ठहराता।"
    }
   },
   {

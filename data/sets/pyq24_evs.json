@@ -5,10 +5,10 @@
   "hi": "पिछला पेपर दिसं 2024 · पर्यावरण"
  },
  "description": {
-  "en": "CTET Paper 1, 14 Dec 2024 (real paper) · Environmental Studies, Q61–90 · 30 questions",
-  "hi": "CTET पेपर 1, 14 दिसंबर 2024 (असली प्रश्नपत्र) · पर्यावरण अध्ययन, प्रश्न 61–90 · 30 प्रश्न"
+  "en": "CTET Paper 1, 14 Dec 2024 (real paper; answers match the official CBSE final key) · Environmental Studies, Q61–90 (Q64 left out: all options accepted) · 29 questions",
+  "hi": "CTET पेपर 1, 14 दिसंबर 2024 (असली प्रश्नपत्र; उत्तर CBSE की अंतिम कुंजी से मिलाए गए) · पर्यावरण अध्ययन, प्रश्न 61–90 (प्रश्न 64 शामिल नहीं: सभी विकल्प मान्य) · 29 प्रश्न"
  },
- "suggestedMinutes": 30,
+ "suggestedMinutes": 29,
  "questions": [
   {
    "id": "p24e61",
@@ -92,34 +92,6 @@
    "explain": {
     "en": "Collecting information over time from family, then comparing it with today, is a project: it involves several steps such as interviews, recording and analysis.",
     "hi": "परिवार से समय के साथ जानकारी जुटाना और आज से तुलना करना एक परियोजना है: इसमें साक्षात्कार, दर्ज करना और विश्लेषण जैसे कई चरण होते हैं।"
-   }
-  },
-  {
-   "id": "p24e64",
-   "section": "evs",
-   "concept": "evs_methods",
-   "q": {
-    "en": "Archana is a teacher of Environmental Studies teaching class IV. She forms two groups of children in her class and conducts a debate activity on the topic “Should the school have uniforms or not”. Why did Archana organize a debate in her class ? Which of the following may not be the most appropriate reason ?\n(A) Debate gives children an opportunity to think about and understand different aspects of a topic.\n(B) Children are encouraged to express their views in the classroom.\n(C) Children get an opportunity to share their experiences in the classroom.\n(D) Children assess the knowledge of their peers through debate.",
-    "hi": "अर्चना कक्षा 4 की एक पर्यावरण अध्ययन की शिक्षिका है। वह अपनी कक्षा में बच्चों के दो समूह बनाती है और “विद्यालय में यूनिफॉर्म होनी चाहिए या नहीं” इस विषय पर वाद-विवाद गतिविधि कराती है। अर्चना ने अपनी कक्षा में वाद-विवाद क्यों कराया ? निम्नलिखित में से कौन सा सबसे उपयुक्त कारण नहीं हो सकता है ?\n(A) वाद विवाद से बच्चों को किसी बात के विभिन्न पहलुओं के बारे में सोचने और समझने का मौका मिलता है।\n(B) कक्षा में बच्चों को अपनी राय रखने के लिए प्रोत्साहन मिलता है।\n(C) कक्षा में बच्चों को अपने अनुभव साझा करने का अवसर प्राप्त होता है।\n(D) वाद विवाद से बच्चे अपने साथियों के ज्ञान का आकलन कर लेते हैं।"
-   },
-   "options": {
-    "en": [
-     "(A), (C) and (D)",
-     "(B) and (D)",
-     "(B), (C) and (D)",
-     "(A), (B) and (C)"
-    ],
-    "hi": [
-     "(A), (C) and (D)",
-     "(B) and (D)",
-     "(B), (C) and (D)",
-     "(A), (B) and (C)"
-    ]
-   },
-   "answer": 1,
-   "explain": {
-    "en": "The answer key gives (B) and (D). Statement (D) is clearly not a purpose of a debate: children are not there to assess each other's knowledge. Note that (B) also sounds reasonable; this item follows the published key.",
-    "hi": "उत्तर कुंजी (B) और (D) देती है। कथन (D) साफ़ तौर पर वाद-विवाद का उद्देश्य नहीं है: बच्चे एक-दूसरे के ज्ञान का आकलन करने के लिए बहस नहीं करते। ध्यान दें कि (B) भी उचित लगता है; यह प्रश्न प्रकाशित कुंजी का पालन करता है।"
    }
   },
   {

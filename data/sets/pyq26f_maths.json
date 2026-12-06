@@ -1,0 +1,714 @@
+{
+ "id": "pyq26f_maths",
+ "title": {
+  "en": "Past paper Feb 2026 · Maths",
+  "hi": "पिछला पेपर फ़र 2026 · गणित"
+ },
+ "description": {
+  "en": "Official CBSE CTET Paper 1, 07 Feb 2026 (Set S); answers from the CBSE final answer key · Mathematics, Q31–60 (Q32, 35, 36, 44, 53 left out: figure/table lost or more than one answer accepted) · 25 questions",
+  "hi": "आधिकारिक CBSE CTET पेपर 1, 07 फ़रवरी 2026 (सेट S); उत्तर CBSE की अंतिम उत्तर कुंजी से · गणित, प्रश्न 31–60 (प्रश्न 32, 35, 36, 44, 53 शामिल नहीं: चित्र/तालिका या एक से अधिक मान्य उत्तर) · 25 प्रश्न"
+ },
+ "suggestedMinutes": 25,
+ "questions": [
+  {
+   "id": "p26m31",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "What is the sum of all the prime numbers between 12 and 49?",
+    "hi": "12 और 49 के बीच सभी अभाज्य संख्याओं का योग क्या है?"
+   },
+   "options": {
+    "en": [
+     "299",
+     "300",
+     "301",
+     "302"
+    ],
+    "hi": [
+     "299",
+     "300",
+     "301",
+     "302"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Primes between 12 and 49: 13, 17, 19, 23, 29, 31, 37, 41, 43, 47. Their sum is 300.",
+    "hi": "12 और 49 के बीच अभाज्य संख्याएँ: 13, 17, 19, 23, 29, 31, 37, 41, 43, 47. इनका योग 300 है।"
+   }
+  },
+  {
+   "id": "p26m33",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The sum of all the common factors of 36 and 48 (excluding 1) is",
+    "hi": "36 और 48 के सभी सार्व गुणनखंडों (1 को छोड़कर) का योग है"
+   },
+   "options": {
+    "en": [
+     "26",
+     "27",
+     "28",
+     "29"
+    ],
+    "hi": [
+     "26",
+     "27",
+     "28",
+     "29"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Common factors of 36 and 48 are 1, 2, 3, 4, 6, 12. Leaving out 1: 2 + 3 + 4 + 6 + 12 = 27.",
+    "hi": "36 और 48 के सार्व गुणनखंड 1, 2, 3, 4, 6, 12 हैं। 1 को छोड़कर: 2 + 3 + 4 + 6 + 12 = 27."
+   }
+  },
+  {
+   "id": "p26m34",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "What is the difference between the greatest 4-digit number and the least 4-digit number formed by using the digits 1, 5, 0 and 7 once?",
+    "hi": "अंकों 1, 5, 0 और 7 का प्रयोग एक ही बार करके बनी सबसे बड़ी 4-अंकीय संख्या तथा सबसे छोटी 4-अंकीय संख्या में कितना अंतर है?"
+   },
+   "options": {
+    "en": [
+     "6093",
+     "6003",
+     "6453",
+     "6531"
+    ],
+    "hi": [
+     "6093",
+     "6003",
+     "6453",
+     "6531"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Greatest = 7510, least = 1057 (0 cannot be first). 7510 − 1057 = 6453.",
+    "hi": "सबसे बड़ी = 7510, सबसे छोटी = 1057 (0 पहले नहीं आ सकता)। 7510 − 1057 = 6453."
+   }
+  },
+  {
+   "id": "p26m37",
+   "section": "maths",
+   "concept": "ratio_profit",
+   "q": {
+    "en": "The cost of 8 Samosas is ₹156 and that of 4 Idlis is ₹98. Sunita has a ₹200 note only and buys 3 Samosas and 3 Idlis. How much money is left with her now?",
+    "hi": "8 समोसों का मूल्य ढ 156 है और 4 इडलियों का मूल्य ढ 98 है। सुनीता के पास केवल एक ढ 200 का नोट है और वह 3 समोसे और 3 इडलियाँ खरीदती है। उसके पास अब कितने रुपये बचे हैं?"
+   },
+   "options": {
+    "en": [
+     "₹65",
+     "₹66",
+     "₹68",
+     "₹72"
+    ],
+    "hi": [
+     "ढ 65",
+     "ढ 66",
+     "ढ 68",
+     "ढ 72"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "One samosa = 156 ÷ 8 = ₹19.50, one idli = 98 ÷ 4 = ₹24.50. 3 of each = 58.50 + 73.50 = ₹132. 200 − 132 = ₹68.",
+    "hi": "एक समोसा = 156 ÷ 8 = ₹19.50, एक इडली = 98 ÷ 4 = ₹24.50. तीन-तीन = 58.50 + 73.50 = ₹132. 200 − 132 = ₹68."
+   }
+  },
+  {
+   "id": "p26m38",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "24 L 650 mL of milk is filled in 29 bottles each of same size. The quantity of milk in 15 such bottles is",
+    "hi": "एक ही साइज की 29 बोतलों में 24 L 650 mL दूध भरा जाता है। ऐसी 15 बोतलों में दूध की मात्रा है"
+   },
+   "options": {
+    "en": [
+     "11 L 900 mL",
+     "12 L 750 mL",
+     "13 L 600 mL",
+     "15 L 300 mL"
+    ],
+    "hi": [
+     "11 L 900 mL",
+     "12 L 750 mL",
+     "13 L 600 mL",
+     "15 L 300 mL"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "24 L 650 mL = 24650 mL. One bottle = 24650 ÷ 29 = 850 mL. 15 bottles = 12750 mL = 12 L 750 mL.",
+    "hi": "24 L 650 mL = 24650 mL. एक बोतल = 24650 ÷ 29 = 850 mL. 15 बोतलें = 12750 mL = 12 L 750 mL."
+   }
+  },
+  {
+   "id": "p26m39",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "The internal length, breadth and height of a cuboidal box are 12 cm, 10 cm and 8 cm, respectively. A cubical box has side (internal) 9 cm. Avin tries to pack 1800 cubical dice of side 1 cm each in these two boxes. The number of dice which are left unpacked is :",
+    "hi": "एक घनाभाकार बक्से की आंतरिक लम्बाई, चौड़ाई और ऊँचाई क्रमश: 12 cm, 10 cm और 8 cm हैं। एक घनाकार बक्से की आंतरिक भुजा 9 cm है। अविन 1 cm भुजा वाले 1800 घनाकार पासों को इन दोनों बक्सों में पैक करने की कोशिश करता है। बचे हुए पासे, जो इन बक्सों में पैक नहीं हो पाते, की संख्या है :"
+   },
+   "options": {
+    "en": [
+     "111",
+     "121",
+     "123",
+     "129"
+    ],
+    "hi": [
+     "111",
+     "121",
+     "123",
+     "129"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Cuboid holds 12 × 10 × 8 = 960 dice and the cube 9 × 9 × 9 = 729. Total 1689, so 1800 − 1689 = 111 are left.",
+    "hi": "घनाभ में 12 × 10 × 8 = 960 और घन में 9 × 9 × 9 = 729 पासे आते हैं। कुल 1689, इसलिए 1800 − 1689 = 111 बचते हैं।"
+   }
+  },
+  {
+   "id": "p26m40",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "A bag containing potatoes, onions and lemons weighs 46 kg 160 g. The weight of potatoes is 17 kg 115 g and that of onions is 15 kg 325 g. The weight of empty bag is 120 g. If 30 lemons weigh 1 kg, then what is the number of lemons in the bag?",
+    "hi": "किसी थैले का भार, जिसमें आलू, प्याज और नींबू भरे हुए हैं, 46 kg 160 g है। आलू का भार 17 kg 115 g तथा प्याज का भार 15 kg 325 g है। खाली थैले का भार 120 g है। यदि 30 नींबुओं का भार 1 kg है, तो थैले में नींबुओं की संख्या क्या है?"
+   },
+   "options": {
+    "en": [
+     "396",
+     "402",
+     "408",
+     "414"
+    ],
+    "hi": [
+     "396",
+     "402",
+     "408",
+     "414"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Lemons = 46160 − 17115 − 15325 − 120 = 13600 g = 13.6 kg. At 30 per kg: 13.6 × 30 = 408 lemons.",
+    "hi": "नींबू = 46160 − 17115 − 15325 − 120 = 13600 g = 13.6 kg. 30 प्रति kg के हिसाब से: 13.6 × 30 = 408 नींबू।"
+   }
+  },
+  {
+   "id": "p26m41",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "Which of the following has/have only two lines of symmetry?\nA. Equilateral triangle\nB. Rectangle\nC. Rhombus\nD. Isosceles triangle\nChoose the correct option.",
+    "hi": "निम्न में से किसकी/किनकी केवल दो सममित रेखाएँ हैं?\nA. समबाहु त्रिभुज\nB. आयत\nC. समचतुर्भुज\nD. समद्विबाहु त्रिभुज\nसही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "A and B",
+     "Only B",
+     "B and C",
+     "C and D"
+    ],
+    "hi": [
+     "A और B",
+     "केवल B",
+     "B और C",
+     "C और D"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A rectangle and a rhombus each have exactly two lines of symmetry. An equilateral triangle has three; an isosceles triangle has one.",
+    "hi": "आयत और समचतुर्भुज दोनों में ठीक दो सममित रेखाएँ होती हैं। समबाहु त्रिभुज में तीन और समद्विबाहु में एक होती है।"
+   }
+  },
+  {
+   "id": "p26m42",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "Which of the following letters has a rotational symmetry but no line symmetry?",
+    "hi": "निम्न में से किस अक्षर में घूर्णन सममिति है, परंतु रेखा सममिति नहीं है?"
+   },
+   "options": {
+    "en": [
+     "X",
+     "M",
+     "O",
+     "Z"
+    ],
+    "hi": [
+     "X",
+     "च",
+     "ज",
+     "न"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Z looks the same after a half turn (rotational symmetry of order 2) but has no mirror line. X and O have line symmetry too; M has only line symmetry.",
+    "hi": "Z आधा घुमाने पर वैसा ही दिखता है (घूर्णन सममिति), पर उसमें कोई सममित रेखा नहीं। X और O में रेखा सममिति भी है; M में केवल रेखा सममिति है।"
+   }
+  },
+  {
+   "id": "p26m43",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "A pentagonal pyramid has",
+    "hi": "एक पंचभुज के आधार वाले पिरामिड में निम्न होते हैं"
+   },
+   "options": {
+    "en": [
+     "five faces and five vertices",
+     "six faces and six edges",
+     "six vertices and five faces",
+     "six vertices and six faces"
+    ],
+    "hi": [
+     "पाँच फलक और पाँच शीर्ष",
+     "छ: फलक और छ: किनारे",
+     "छ: शीर्ष और पाँच फलक",
+     "छ: शीर्ष और छ: फलक"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A pentagonal pyramid has a pentagon base plus 5 triangles = 6 faces, 5 base corners plus the apex = 6 vertices, and 10 edges.",
+    "hi": "पंचभुजाकार पिरामिड में पंचभुज आधार + 5 त्रिभुज = 6 फलक, आधार के 5 कोने + शीर्ष = 6 शीर्ष, और 10 किनारे होते हैं।"
+   }
+  },
+  {
+   "id": "p26m45",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The sum of next two numbers in the pattern 3, 10, 32, 99, _____, _____ is",
+    "hi": "पैटर्न 3, 10, 32, 99, _____, _____ में अगली दो संख्याओं का योग है"
+   },
+   "options": {
+    "en": [
+     "1119",
+     "1121",
+     "1209",
+     "1211"
+    ],
+    "hi": [
+     "1119",
+     "1121",
+     "1209",
+     "1211"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Each term is 3 times the previous plus 1, 2, 3, …: 99 × 3 + 4 = 301 and 301 × 3 + 5 = 908. Sum = 1209.",
+    "hi": "हर पद पिछले का 3 गुना + 1, 2, 3, … है: 99 × 3 + 4 = 301 और 301 × 3 + 5 = 908. योग = 1209."
+   }
+  },
+  {
+   "id": "p26m46",
+   "section": "maths",
+   "concept": "m_errors",
+   "q": {
+    "en": "A teacher writes the number 308 on the blackboard and asks the children to read the number loudly. A child says, ‘‘It is thirty-eight.’’ Which among the following is the most appropriate strategy to rectify the error committed by the child?",
+    "hi": "एक शिक्षक ने श्यामपट्ट पर संख्या 308 लिखकर बच्चों को संख्या जोर से पढ़ने के लिए कहा। एक बच्चे ने कहा, “यह अड़तीस है।” निम्नलिखित में से कौन-सी बच्चे द्वारा की गई त्रुटि को सुधारने के लिए सबसे उपयुक्त कार्यनीति है?"
+   },
+   "options": {
+    "en": [
+     "Ask another child to read the number loudly.",
+     "Provide few practical examples to the child to understand the position of digits in a number.",
+     "Teacher can read the number once and ask the child to repeat.",
+     "Ask the child to start counting from 99 up to 308 in continuity."
+    ],
+    "hi": [
+     "किसी दूसरे बच्चे को संख्या जोर से पढ़ने के लिए कहें।",
+     "बच्चे को एक संख्या में अंकों के स्थान को समझाने के लिए कुछ व्यावहारिक उदाहरण प्रदान करें।",
+     "शिक्षक एक बार संख्या पढ़ें और बच्चे को दोहराने के लिए कहें।",
+     "बच्चे से कहें कि वह 99 से शुरू करके 308 तक गिनती लगातार बोले।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Reading 308 as thirty-eight shows the child has missed the role of zero as a place holder. Concrete place-value examples address the cause.",
+    "hi": "308 को अड़तीस पढ़ना दिखाता है कि बच्चा शून्य की स्थान-धारक भूमिका नहीं समझा। स्थानीय मान के ठोस उदाहरण कारण को दूर करते हैं।"
+   }
+  },
+  {
+   "id": "p26m47",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "A class II mathematics teacher gives the following word problem on addition to the students to solve : ‘‘A bag contains 4 mangoes and 6 more mangoes are added to it. How many total mangoes are there in the bag?’’ This type of word problem belongs to which of the following structures of addition?",
+    "hi": "कक्षा II का एक गणित शिक्षक, विद्यार्थियों को योग पर निम्नलिखित इबारती सवाल हल करने के लिए देता है : “एक बैग में 4 आम हैं तथा उसमें 6 आम और डाल दिए जाते हैं। उस बैग में कुल कितने आम हैं?” इस प्रकार का इबारती सवाल निम्नलिखित में से योग की किस संरचना से संबंध रखता है?"
+   },
+   "options": {
+    "en": [
+     "Augmentation",
+     "Segregation",
+     "Repeated addition",
+     "Aggregation"
+    ],
+    "hi": [
+     "संवर्धन",
+     "वियोजन (पृथक्करण)",
+     "पुनरावृत्त योग",
+     "समुच्चयन"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Adding more to an existing amount (4 mangoes, then 6 more) is the augmentation structure. Aggregation is combining two separate groups.",
+    "hi": "पहले से मौजूद मात्रा में और जोड़ना (4 आम, फिर 6 और) संवर्धन संरचना है। समुच्चयन दो अलग समूहों को मिलाना है।"
+   }
+  },
+  {
+   "id": "p26m48",
+   "section": "maths",
+   "concept": "m_prenumber",
+   "q": {
+    "en": "Which of the following pre-number concepts are relevant for building the understanding of mathematical concepts at foundational stage?",
+    "hi": "निम्नलिखित में से कौन-सी संख्या-पूर्व अवधारणाएँ बुनियादी स्तर पर गणितीय अवधारणाओं की समझ के निर्माण के लिए प्रासंगिक हैं?"
+   },
+   "options": {
+    "en": [
+     "Basic operations",
+     "Place value and numeration",
+     "Geometrical shapes",
+     "Classification and ordering"
+    ],
+    "hi": [
+     "मूलभूत संक्रियाएँ",
+     "स्थानीय मान और संख्यान",
+     "ज्यामितीय आकृतियाँ",
+     "वर्गीकरण और क्रमबद्धता"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Classification and ordering (seriation) are pre-number concepts. Operations and place value come after number sense.",
+    "hi": "वर्गीकरण और क्रमबद्धता संख्या-पूर्व अवधारणाएँ हैं। संक्रियाएँ और स्थानीय मान संख्या-बोध के बाद आते हैं।"
+   }
+  },
+  {
+   "id": "p26m49",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Which of the following is least desirable in a primary school mathematics classroom?",
+    "hi": "निम्नलिखित में से कौन-सा प्राथमिक विद्यालय की गणित कक्षा में सबसे कम वांछनीय है?"
+   },
+   "options": {
+    "en": [
+     "Encouragement of intuitive concepts in the classroom",
+     "Building linkages with real-life situations involving mathematical ideas",
+     "Solving algorithm-based questions from workbook",
+     "Including open discussions on problem solving in the classroom"
+    ],
+    "hi": [
+     "कक्षा में अन्तर्दर्शीय अवधारणाओं को प्रोत्साहित करना",
+     "गणितीय विचारों को सम्मिलित करती हुई वास्तविक जीवन की परिस्थितियों के साथ संबंध बनाना",
+     "कार्यपुस्तिका से कलन-विधि आधारित प्रश्नों को हल करना",
+     "कक्षा में समस्या समाधान पर खुली चर्चा को समाकलित करना"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Mechanically solving algorithm drills from a workbook is least desirable; intuition, real-life links and open discussion build understanding.",
+    "hi": "कार्यपुस्तिका से कलन-विधि के अभ्यास यांत्रिक रूप से हल करना सबसे कम वांछनीय है; अंतर्ज्ञान, वास्तविक जीवन से जोड़ और खुली चर्चा समझ बनाते हैं।"
+   }
+  },
+  {
+   "id": "p26m50",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Which of the following is/are appropriate in the context of social perspectives on assessment in mathematics? A. Bringing the experiences of children outside the school in assessment B. Making standardized tests C. Using folk algorithms from different cultures Choose the correct option.",
+    "hi": "निम्नलिखित में से कौन-सा/से गणित में आकलन के सामाजिक दृष्टिकोण के संदर्भ में उपयुक्त है/हैं? A. बच्चों के स्कूल के बाहर के अनुभवों को आकलन में लाना B. मानकीकृत टेस्ट बनाना C. विभिन्न संस्कृतियों से लोक प्रचलित प्रणालियों (फोक ऐल्गोरिथ्म) का उपयोग करना सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "A and C",
+     "Only B",
+     "A and B",
+     "Only A"
+    ],
+    "hi": [
+     "A और C",
+     "केवल B",
+     "A और B",
+     "केवल A"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "A social view of assessment brings in children's out-of-school experience and folk methods from different cultures. Standardised tests do not.",
+    "hi": "आकलन का सामाजिक दृष्टिकोण बच्चों के स्कूल के बाहर के अनुभव और अलग-अलग संस्कृतियों की लोक विधियाँ शामिल करता है। मानकीकृत टेस्ट नहीं।"
+   }
+  },
+  {
+   "id": "p26m51",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Which of the following is least appropriate about contextual problems in mathematics?",
+    "hi": "निम्नलिखित में से कौन-सा गणित में संदर्भात्मक समस्याओं के विषय में सबसे कम उपयुक्त है?"
+   },
+   "options": {
+    "en": [
+     "They are connected closely to children’s lives.",
+     "They can help in developing the children’s ability of mathematical modelling.",
+     "Children tend to focus on getting a correct answer while solving them.",
+     "They might be derived from recent experiences in the classroom like a field trip, a discussion in art, science, or social studies classrooms."
+    ],
+    "hi": [
+     "ये बच्चों के जीवन से करीब से संबंधित होती हैं।",
+     "ये बच्चों की गणितीय निदर्शन की क्षमताओं को विकसित करने में सहायता कर सकती हैं।",
+     "इनको हल करते समय बच्चे सही उत्तर प्राप्त करने पर ध्यान केंद्रित करने लगते हैं।",
+     "इन्हें कक्षा में हुए हाल ही के अनुभवों जैसे क्षेत्र-भ्रमण, कला, विज्ञान या सामाजिक अध्ययन की कक्षाओं में चर्चा के द्वारा व्युत्पन्न किया जा सकता है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Contextual problems aim at modelling and reasoning, so 'children focus only on getting a correct answer' is the least appropriate description.",
+    "hi": "संदर्भात्मक समस्याओं का उद्देश्य गणितीय निदर्शन और तर्क है, इसलिए 'बच्चे केवल सही उत्तर पर ध्यान देते हैं' सबसे कम उपयुक्त कथन है।"
+   }
+  },
+  {
+   "id": "p26m52",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "The statements given below are marked as Assertion (A) and Reason (B) : A : It is important to introduce data representation and analysis in the primary stage and to strengthen it in the upper primary stage. B : Data analysis exposes children at primary level to uncertainty and changeability in information as opposed to the fixed nature of mathematical facts they mostly study. Choose the correct option.",
+    "hi": "नीचे दिए गए कथन, अभिकथन (A) और कारण (B) के रूप में चिह्नित हैं : A : आँकड़ों का निरूपण और विश्लेषण का परिचय प्राथमिक स्तर पर दिया जाना और उसको उच्च प्राथमिक स्तर पर सशक्त करना महत्त्वपूर्ण है। B : आँकड़ों का विश्लेषण प्राथमिक स्तर पर बच्चों द्वारा मुख्यत: पढ़े गए गणितीय तथ्यों की निश्चित प्रकृति के विपरीत उन्हें सूचना की अनिश्चितता और परिवर्तनशीलता के प्रति अभिदर्शित करता है। सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "A is true and B is false.",
+     "A is false and B is true.",
+     "A is true but B is not the correct reason of A.",
+     "A is true and B is the correct reason of A."
+    ],
+    "hi": [
+     "A सत्य है और B असत्य है।",
+     "A असत्य है और B सत्य है।",
+     "A सत्य है किन्तु A का सही कारण B नहीं है।",
+     "A सत्य है और A का सही कारण B है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Both true, and B is the reason: data handling shows children that information can be uncertain and variable, unlike the fixed facts they usually study.",
+    "hi": "दोनों सही हैं और B कारण है: आँकड़ों का प्रबंधन बच्चों को दिखाता है कि सूचना अनिश्चित और परिवर्तनशील हो सकती है, जबकि वे आमतौर पर निश्चित तथ्य पढ़ते हैं।"
+   }
+  },
+  {
+   "id": "p26m54",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "Which of the following mathematical statements is true?",
+    "hi": "निम्नलिखित में से कौन-सा गणितीय कथन सही है?"
+   },
+   "options": {
+    "en": [
+     "Zero is called an additive identity for whole numbers.",
+     "Mathematics is based only on observations and experiments.",
+     "Zero is called the multiplicative identity for whole numbers.",
+     "Commutative law holds true for the operation of ‘division’."
+    ],
+    "hi": [
+     "पूर्ण संख्याओं के लिए शून्य एक योज्य तत्समक कहलाता है।",
+     "गणित केवल अवलोकन और प्रयोगों पर आधारित है।",
+     "पूर्ण संख्याओं के लिए शून्य एक गुणनात्मक तत्समक कहलाता है।",
+     "\"भाग' की संक्रिया के लिए क्रमविनिमेय नियम सत्य होता है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Adding 0 leaves a number unchanged, so 0 is the additive identity. The multiplicative identity is 1, and division is not commutative.",
+    "hi": "0 जोड़ने से संख्या नहीं बदलती, इसलिए 0 योज्य तत्समक है। गुणनात्मक तत्समक 1 है, और भाग क्रमविनिमेय नहीं है।"
+   }
+  },
+  {
+   "id": "p26m55",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "In mathematics, the primary stage curriculum is focussed on _____.",
+    "hi": "गणित में, प्राथमिक स्तर की पाठ्यचर्या _____ पर केंद्रित होती है।"
+   },
+   "options": {
+    "en": [
+     "rote learning",
+     "nurturing curiosity",
+     "written algorithms",
+     "solving textbook questions"
+    ],
+    "hi": [
+     "रटांत अधिगम",
+     "जिज्ञासा पोषित करने",
+     "लिखित कलन-विधि (ऐल्गोरिथ्म)",
+     "पाठ्यपुस्तक के प्रश्नों को हल करने"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "At the primary stage the curriculum aims to nurture curiosity and enjoyment of mathematics, not rote learning or written algorithms.",
+    "hi": "प्राथमिक स्तर पर पाठ्यचर्या का उद्देश्य गणित के प्रति जिज्ञासा और आनंद पोषित करना है, रटना या लिखित कलन-विधि नहीं।"
+   }
+  },
+  {
+   "id": "p26m56",
+   "section": "maths",
+   "concept": "m_errors",
+   "q": {
+    "en": "A child writes five hundred three as 5003. It shows that",
+    "hi": "एक बच्चा पाँच सौ तीन को 5003 लिखता है। यह दर्शाता है कि"
+   },
+   "options": {
+    "en": [
+     "the child needs to learn counting",
+     "the child does not know how to write numbers in words",
+     "the child does not know the concept of place value",
+     "the child needs to learn recognition of digits"
+    ],
+    "hi": [
+     "बच्चे को गिनती सीखने की जरूरत है",
+     "बच्चे को नहीं पता कि संख्याएँ शब्दों में कैसे लिखी जाती हैं",
+     "बच्चा स्थानीय मान की अवधारणा को नहीं जानता",
+     "बच्चे को अंकों की पहचान सीखने की जरूरत है"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Writing 500 then 3 (5003) shows the child has not understood place value.",
+    "hi": "500 और फिर 3 लिखना (5003) दिखाता है कि बच्चे ने स्थानीय मान नहीं समझा।"
+   }
+  },
+  {
+   "id": "p26m57",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "According to Van Hiele’s levels of development of geometrical thinking, which of the following represents level–2 (relationships)?",
+    "hi": "वैन हीले के ज्यामितीय चिंतन के विकास के स्तरों के अनुसार, निम्नलिखित में से कौन-सा स्तर–2 (संबंधों) को निरूपित करता है?"
+   },
+   "options": {
+    "en": [
+     "A child cannot classify various shapes that look similar.",
+     "A child identifies and classifies shapes based only on their size or orientation.",
+     "A child can informally deduce general properties of a given geometrical shape and is able to see the linkages among these properties.",
+     "A student can follow the deductive axiomatic systems of geometry."
+    ],
+    "hi": [
+     "एक बच्चा समान दिखने वाली विभिन्न आकृतियों का वर्गीकरण नहीं कर सकता है।",
+     "एक बच्चा आकृतियों की पहचान तथा वर्गीकरण केवल उनके आकार अथवा दिक्विन्यास के आधार पर करता है।",
+     "एक बच्चा दी गई ज्यामितीय आकृति के सामान्य गुणों का अनौपचारिक रूप से निगमन कर सकता है तथा इन गुणों के बीच के संबंधों को देख सकने में सक्षम है।",
+     "एक विद्यार्थी ज्यामिति की निगमनात्मक अभिगृहीतीय व्यवस्थाओं को समझ सकता है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Level 2 (informal deduction / relationships) is when a child can deduce properties informally and see links between them. Option 4 is formal deduction.",
+    "hi": "स्तर 2 (अनौपचारिक निगमन / संबंध) में बच्चा गुणों का अनौपचारिक निगमन कर उनके बीच संबंध देख पाता है। विकल्प 4 औपचारिक निगमन है।"
+   }
+  },
+  {
+   "id": "p26m58",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Which of the following is the most appropriate example of incorporation of local/cultural knowledge in mathematics teaching-learning?",
+    "hi": "निम्नलिखित में से कौन-सा गणित शिक्षण-अधिगम में स्थानीय/सांस्कृतिक ज्ञान के समावेश का सबसे उपयुक्त उदाहरण है?"
+   },
+   "options": {
+    "en": [
+     "Colourful mathematics textbooks with pictures from various cultures",
+     "Including only traditional methods of calculations in textbooks",
+     "Remedial teaching for learners from different cultures",
+     "Including examples of different methods of calculation used by the people from various occupations and communities"
+    ],
+    "hi": [
+     "विभिन्न संस्कृतियों के चित्रों के साथ रंगीन गणित की पाठ्यपुस्तकें",
+     "पाठ्यपुस्तकों में केवल परंपरागत प्रणालियों से किए जाने वाले अभिकलन को सम्मिलित करना",
+     "विभिन्न संस्कृतियों के शिक्षार्थियों के लिए उपचारात्मक शिक्षण",
+     "विभिन्न व्यवसायों और समुदायों के लोगों द्वारा उपयोग किए जाने वाली गणना की विभिन्न प्रणालियों के उदाहरणों को सम्मिलित करना"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Bringing in the calculation methods used by people of different occupations and communities makes local knowledge part of learning.",
+    "hi": "विभिन्न व्यवसायों और समुदायों के लोगों की गणना-विधियों को शामिल करना स्थानीय ज्ञान को सीखने का हिस्सा बनाता है।"
+   }
+  },
+  {
+   "id": "p26m59",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "One of the main guiding principles of the National Education Policy, 2020 is ‘‘The highest priority is to achieve foundational literacy and numeracy at _____ by all the students’’.",
+    "hi": "राष्ट्रीय शिक्षा नीति, 2020 के मुख्य मार्गदर्शक सिद्धान्तों में से एक है कि “सभी विद्यार्थियों द्वारा _____ तक मूलभूत साक्षरता और संख्या ज्ञान प्राप्त करना सर्वाेच्च प्राथमिकता है”।"
+   },
+   "options": {
+    "en": [
+     "grade 1",
+     "grade 3",
+     "grade 2",
+     "grade 5"
+    ],
+    "hi": [
+     "कक्षा 1",
+     "कक्षा 3",
+     "कक्षा 2",
+     "कक्षा 5"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "NEP 2020 makes foundational literacy and numeracy for all by Grade 3 the highest priority.",
+    "hi": "NEP 2020 सभी बच्चों के लिए कक्षा 3 तक मूलभूत साक्षरता और संख्या ज्ञान को सर्वोच्च प्राथमिकता देती है।"
+   }
+  },
+  {
+   "id": "p26m60",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "A primary class mathematics teacher brings in two jars of different shapes, with water in one of them, to her classroom. She pours water completely from the taller, thin jar to the shorter, broad jar. She then asks the question, ‘‘Which jar can hold more water?’’ This activity is most appropriate to teach",
+    "hi": "प्राथमिक कक्षा की गणित की एक अध्यापिका अपनी कक्षा में अलग-अलग आकार वाले दो जार लेकर आती है जिनमें से एक में पानी भरा है। वह लम्बे, पतले जार से पूरा पानी छोटे, चौड़े जार में डालती है। उसके बाद, वह प्रश्न पूछती है, “किस जार में ज्यादा पानी आ सकता है?” यह गतिविधि _____ पढ़ाने के लिए सबसे उपयुक्त है।"
+   },
+   "options": {
+    "en": [
+     "how to calculate the area of two jars with different shapes",
+     "formula for calculating volume",
+     "volume and its conservation",
+     "the concept of standard units of measurement of liquids"
+    ],
+    "hi": [
+     "दो अलग-अलग आकार वाले जार के क्षेत्रफल का परिकलन कैसे किया जाए",
+     "आयतन के परिकलन का सूत्र",
+     "आयतन और उसका संरक्षण",
+     "तरल पदार्थों के माप की मानक इकाइयों की अवधारणा"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Pouring the same water into jars of different shapes teaches volume and its conservation (the amount does not change with shape).",
+    "hi": "एक ही पानी को अलग आकार के जारों में डालना आयतन और उसका संरक्षण सिखाता है (आकार बदलने से मात्रा नहीं बदलती)।"
+   }
+  }
+ ]
+}

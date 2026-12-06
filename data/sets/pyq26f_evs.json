@@ -1,0 +1,854 @@
+{
+ "id": "pyq26f_evs",
+ "title": {
+  "en": "Past paper Feb 2026 · EVS",
+  "hi": "पिछला पेपर फ़र 2026 · पर्यावरण"
+ },
+ "description": {
+  "en": "Official CBSE CTET Paper 1, 07 Feb 2026 (Set S); answers from the CBSE final answer key · Environmental Studies, Q61–90 · 30 questions",
+  "hi": "आधिकारिक CBSE CTET पेपर 1, 07 फ़रवरी 2026 (सेट S); उत्तर CBSE की अंतिम उत्तर कुंजी से · पर्यावरण अध्ययन, प्रश्न 61–90 · 30 प्रश्न"
+ },
+ "suggestedMinutes": 30,
+ "questions": [
+  {
+   "id": "p26e61",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "The approximate distance between the capital of Madhya Pradesh (Bhopal) and the capital of Maharashtra (Mumbai) is 756 km. If a train covers this distance in nearly 14 hours, the average speed of the train in metre per second is",
+    "hi": "मध्य प्रदेश की राजधानी (भोपाल) और महाराष्ट्र की राजधानी (मुम्बई) के बीच की दूरी लगभग 756 km है। यदि कोई ट्रेन इस दूरी को तय करने में लगभग 14 घंटे का समय लेती है, तो इस ट्रेन की मीटर प्रति सेकंड में औसत चाल है"
+   },
+   "options": {
+    "en": [
+     "900 m/s",
+     "15 m/s",
+     "30 m/s",
+     "54 m/s"
+    ],
+    "hi": [
+     "900 m/s",
+     "15 m/s",
+     "30 m/s",
+     "54 m/s"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "756 km ÷ 14 h = 54 km/h. To get m/s multiply by 5/18: 54 × 5/18 = 15 m/s.",
+    "hi": "756 km ÷ 14 घंटे = 54 km/h. m/s में बदलने के लिए 5/18 से गुणा करें: 54 × 5/18 = 15 m/s."
+   }
+  },
+  {
+   "id": "p26e62",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Consider the following characteristics of houses : A. Wooden floor and wooden flat ceilings B. Ground floor without window for animals and storing necessary materials C. Elevated houses made with slanting roofs and the stone pillars D. Thick walls made of stones, mud and lime The characteristics found in the houses of Leh and Ladakh are",
+    "hi": "घरों की निम्नलिखित विशिष्टताओं पर विचार कीजिए : A. लकड़ी के फर्श और लकड़ी की समतल छतें B. निचली मंजिल में कोई खिड़की नहीं, यह मंजिल जानवरों और आवश्यक सामान को रखने के लिए C. ढालू छत व जमीन से ऊपर उठे पत्थरों के खम्बों पर बने घर D. पत्थर, गारा और चूने से बनी मोटी दीवारें लेह और लद्दाख के घरों में पायी जाने वाली विशिष्टताएँ हैं"
+   },
+   "options": {
+    "en": [
+     "A, B and C",
+     "B, C and D",
+     "A, C and D",
+     "A, B and D"
+    ],
+    "hi": [
+     "A, B और C",
+     "B, C और D",
+     "A, C और D",
+     "A, B और D"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Ladakhi houses (NCERT Class 4) have wooden floors and flat wooden roofs, a windowless ground floor for animals and storage, and thick stone-mud-lime walls. Raised houses on pillars with sloping roofs are not Ladakhi.",
+    "hi": "लद्दाख के घरों (NCERT कक्षा 4) में लकड़ी के फ़र्श और सपाट छत, जानवरों व सामान के लिए बिना खिड़की की निचली मंज़िल, और पत्थर-गारे-चूने की मोटी दीवारें होती हैं। खंभों पर ऊँचे, ढलवाँ छत वाले घर लद्दाख के नहीं हैं।"
+   }
+  },
+  {
+   "id": "p26e63",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "Select from the following a state where the meaning of ‘ Torang’ is jungle",
+    "hi": "निम्नलिखित में से वह राज्य चुनिए जहाँ \"तोरांग' का अर्थ जंगल है"
+   },
+   "options": {
+    "en": [
+     "Assam",
+     "Jharkhand",
+     "Mizoram",
+     "Meghalaya"
+    ],
+    "hi": [
+     "असम",
+     "झारखंड",
+     "मिजोरम",
+     "मेघालय"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In the NCERT Class 5 lesson 'Whose Forests?', Suryamani of Jharkhand explains that 'Torang' means jungle.",
+    "hi": "NCERT कक्षा 5 के पाठ 'किसके जंगल?' में झारखंड की सूर्यमणि बताती हैं कि 'तोरांग' का अर्थ जंगल है।"
+   }
+  },
+  {
+   "id": "p26e64",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "Consider the following statements about Nepenthes/Pitcher plant : A. This plant has leaves which are pitcher-shaped and the mouth is covered with a leaf. B. This plant has a special smell that attracts insects to it. C. This plant is very common in the cold deserts of Ladakh and Russia. D. This plant can trap and eat small insects, frogs and even mice. These animals when land on the mouth of the plant, they get trapped and cannot get out of it. The correct statements are",
+    "hi": "निपेन्थिस/घटपर्णी के बारे में नीचे दिए गए कथनों पर विचार कीजिए : A. इस पौधे में पत्तियों की आकृति घड़े जैसी होती है और मुँह पर पत्ते का ढक्कन होता है। B. इस पौधे से एक विशेष गंध निकलती है, जो कीटों को आकर्षित करती है। C. यह लद्दाख और रूस के शीत मरुस्थलों (रेगिस्तानों) में पाया जाने वाला बहुत सामान्य पौधा है। D. यह पौधा छोटे कीड़े-मकोड़ों, मेंढकों और चूहों तक को फँसा और खा सकता है। जैसे ही ये जीव इस पौधे के मुँह पर पहुँचते हैं, वे उसमें फँस जाते हैं और बाहर निकल नहीं पाते हैं। सही कथन हैं"
+   },
+   "options": {
+    "en": [
+     "only A and B",
+     "only A and D",
+     "A, B and C",
+     "A, B and D"
+    ],
+    "hi": [
+     "केवल A और B",
+     "केवल A और D",
+     "A, B और C",
+     "A, B और D"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The pitcher plant has pitcher-shaped leaves with a lid, a smell that lures insects, and traps insects, frogs and even mice. It grows in humid regions (e.g. Meghalaya), not cold deserts.",
+    "hi": "घटपर्णी की पत्तियाँ ढक्कन वाले घड़े जैसी होती हैं, इसकी गंध कीटों को खींचती है, और यह कीड़े, मेंढक और चूहे तक फँसा लेती है। यह नम क्षेत्रों (जैसे मेघालय) में उगती है, शीत मरुस्थल में नहीं।"
+   }
+  },
+  {
+   "id": "p26e65",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Which one of the following statements is not true about the houses of Srinagar in Kashmir?",
+    "hi": "कश्मीर में श्रीनगर के घरों के बारे में निम्नलिखित में से कौन-सा एक कथन सही नहीं है?"
+   },
+   "options": {
+    "en": [
+     "The old houses here are made of stone, bricks and wood.",
+     "Some old houses have special type of windows which come out of the wall. These are called ‘dab’.",
+     "Houseboats on Dal Lake are one of the attractions of Srinagar.",
+     "Many families in Srinagar live in ‘Dongas’ which are built in hilly areas."
+    ],
+    "hi": [
+     "पुराने घर पत्थर, ईंट और लकड़ी से बने होते हैं।",
+     "कुछ पुराने घरों में विशेष प्रकार की खिड़कियाँ होती हैं, जो बाहर की ओर निकली होती हैं। इन्हें \"डब' कहते हैं।",
+     "डल झील पर हाउसबोट, श्रीनगर का एक मुख्य आकर्षण है।",
+     "श्रीनगर में बहुत सारे परिवार \"डोंगा' में रहते हैं, जो पहाड़ी क्षेत्रों में बने हुए हैं।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "'Dongas' are boats on the lakes of Srinagar on which families live, not houses in hilly areas. The other three statements are true.",
+    "hi": "'डोंगा' श्रीनगर की झीलों पर नावें हैं जिनमें परिवार रहते हैं, पहाड़ों पर बने घर नहीं। बाकी तीनों कथन सही हैं।"
+   }
+  },
+  {
+   "id": "p26e66",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Consider the following statements about beehives : A. Every beehive has only one queen bee that lays eggs. B. There are a few males in the hive who make the hive. C. The number of females is much more than the males in the hive. These female bees are the worker bees who work all day. They also look after the baby bees. D. The worker bees fly around flowers in search of nectar for honey. On finding flowers with nectar, they do a special kind of dance by which other bees also join them to collect the nectar. The correct statements are",
+    "hi": "मधुमक्खियों के छत्तों के बारे में नीचे दिए गए कथनों पर विचार कीजिए : A. प्रत्येक छत्ते में केवल एक रानी मक्खी होती है, जो अंडे देती है। B. छत्ते में कुछ नर मक्खी होते हैं, जो छत्ते का निर्माण करते हैं। C. छत्ते में नर मक्खियों की तुलना में मादा मक्खियों की संख्या काफी अधिक होती है। ये मादा मक्खियाँ श्रमिक मक्खियाँ होती हैं, जो दिनभर काम करती हैं और बच्चों की देखभाल भी करती हैं। D. श्रमिक मक्खियाँ फूलों के चारों ओर शहद के लिए रस की खोज में उड़ती हैं। रस वाले फूलों को खोजने पर विशेष प्रकार का नाच करती हैं, जिसके द्वारा अन्य मक्खियाँ भी रस एकत्र करने के लिए इनसे जुड़ जाती हैं। सही कथन हैं"
+   },
+   "options": {
+    "en": [
+     "A and B",
+     "A, B and C",
+     "A, C and D",
+     "A and D"
+    ],
+    "hi": [
+     "A और B",
+     "A, B और C",
+     "A, C और D",
+     "A और D"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The official key accepts A and D: one queen lays the eggs, and workers do a special dance to show other bees where nectar is. B is wrong because worker bees, not males, build the hive.",
+    "hi": "आधिकारिक कुंजी A और D को सही मानती है: एक रानी अंडे देती है, और श्रमिक मक्खियाँ विशेष नाच से दूसरों को रस का पता बताती हैं। B गलत है क्योंकि छत्ता नर नहीं, श्रमिक मक्खियाँ बनाती हैं।"
+   }
+  },
+  {
+   "id": "p26e67",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Consider the following statements about elephants : A. Elephants live in herds. B. A herd may have 20 to 25 female elephants and their young ones. C. Male elephants live in the herd till they are 9–10 years. D. The oldest female takes all the decisions of the herd. The correct statements are",
+    "hi": "हाथियों के बारे में नीचे दिए गए कथनों पर विचार कीजिए : A. हाथी झुंडों में रहते हैं। B. हाथियों के एक झुंड में 20 से 25 हथिनियाँ और उनके बच्चे होते हैं। C. नर हाथी, झुंड में 9–10 वर्ष की आयु तक ही रहते हैं। D. सबसे अधिक आयु की हथिनी झुंड के सभी फैसले लेती है। सही कथन हैं"
+   },
+   "options": {
+    "en": [
+     "A and C",
+     "B and D",
+     "A and D",
+     "A, C and D"
+    ],
+    "hi": [
+     "A और C",
+     "B और D",
+     "A और D",
+     "A, C और D"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Elephants live in herds led by the oldest female, who takes the decisions. A herd has about 10–12 females with young ones, and males leave at about 14–15 years.",
+    "hi": "हाथी झुंड में रहते हैं जिसकी मुखिया सबसे बड़ी हथिनी होती है और वही फ़ैसले लेती है। झुंड में लगभग 10–12 हथिनियाँ व बच्चे होते हैं, और नर लगभग 14–15 वर्ष में झुंड छोड़ देते हैं।"
+   }
+  },
+  {
+   "id": "p26e68",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "More than a thousand years ago, Al-Biruni, a traveller from Uzbekistan, had described his observations about India. Which of the following observations were recorded in Al-Biruni’s book? A. People of India are very skilled at making ponds. B. Horses are used to draw carts in India. C. Step-wells have separate steps for going up and coming down. D. Lakes and Johads are built to collect water. Choose the correct option.",
+    "hi": "प्राय: एक हजार वर्ष पूर्व, अल-बिरूनी, उज्बेकिस्तान से आए एक यात्री ने भारत के बारे में अपना वृत्तांत लिखा था। निम्नलिखित में से कौन-से वृत्तांत अल-बिरूनी के किताब में लिपिबद्ध किए गए हैं? A. भारत के लोग तालाब बनाने में बहुत माहिर हैं। B. ठेला खींचने के लिए भारत में घोड़ों का इस्तेमाल होता है। C. बावड़ियों में उतरने व चढ़ने की सीढ़ियाँ अलग-अलग होती हैं। D. झील और जोहड़, पानी को इकट्ठा करने के लिए बनवाए जाते हैं। सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "A and B",
+     "B and C",
+     "C and D",
+     "A and C"
+    ],
+    "hi": [
+     "A और B",
+     "B और C",
+     "C और D",
+     "A और C"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "NCERT Class 5 quotes Al-Biruni's admiration of Indian step-wells with separate steps for going up and down, and of lakes and johads built to collect water.",
+    "hi": "NCERT कक्षा 5 में अल-बिरूनी की प्रशंसा दी गई है: बावड़ियों में चढ़ने-उतरने की अलग सीढ़ियाँ, और पानी जमा करने के लिए झील व जोहड़।"
+   }
+  },
+  {
+   "id": "p26e69",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "People who have been living in the forests for at least _____ have a right over the forest land and what is grown on it, according to the Right to Forest Act, 2007.",
+    "hi": "जंगल अधिकार कानून, 2007 के अनुसार, कम-से-कम _____ तक जंगल में रहने से वहाँ के लोगों को जंगल तथा वहाँ पैदा होने वाली चीजों पर हक मिल जाता है।"
+   },
+   "options": {
+    "en": [
+     "20 years",
+     "25 years",
+     "30 years",
+     "35 years"
+    ],
+    "hi": [
+     "20 वर्ष",
+     "25 वर्ष",
+     "30 वर्ष",
+     "35 वर्ष"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "As stated in NCERT Class 5, the Forest Rights Act, 2007 gives people who have lived in a forest for at least 25 years rights over the land and its produce.",
+    "hi": "NCERT कक्षा 5 के अनुसार, वन अधिकार कानून 2007 के तहत कम-से-कम 25 वर्ष से जंगल में रह रहे लोगों को ज़मीन और उपज पर हक मिलता है।"
+   }
+  },
+  {
+   "id": "p26e70",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Read Assertion (A) and Reason (R) carefully : Assertion (A) : Domestication of animals was a gradual process that took place in many parts of the world. Reason (R) : The earliest domesticated animals include sheep and goat. Choose the correct option.",
+    "hi": "अभिकथन (A) तथा कारण (R) को ध्यान से पढ़िए : अभिकथन (A) : पशुओं को पालतू बनाने की प्रक्रिया दुनिया के बहुत से भागों में धीरे-धीरे चलती रही। कारण (R) : सबसे पहले पालतू बनाए गए जानवरों में भेड़ एवं बकरी आते हैं। सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true and R explains A.",
+     "Both A and R are true but R does not explain A.",
+     "A is true but R is false.",
+     "A is false but R is true."
+    ],
+    "hi": [
+     "दोनों A एवं R सही हैं तथा R, A की व्याख्या करता है।",
+     "दोनों A एवं R सही हैं किन्तु R, A की व्याख्या नहीं करता है।",
+     "A सही है किन्तु R गलत है।",
+     "A गलत है किन्तु R सही है।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Both are true, but sheep and goats being among the first domesticated animals does not explain why domestication was gradual and widespread.",
+    "hi": "दोनों सही हैं, पर भेड़-बकरी का सबसे पहले पालतू बनना यह नहीं बताता कि पालतू बनाने की प्रक्रिया धीमी और कई जगहों पर क्यों हुई।"
+   }
+  },
+  {
+   "id": "p26e71",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Which one of the following animals was not reared by the Harappans?",
+    "hi": "हड़प्पा के लोगों द्वारा निम्नलिखित में से कौन-सा एक जानवर पाला नहीं जाता था?"
+   },
+   "options": {
+    "en": [
+     "Sheep",
+     "Goat",
+     "Buffalo",
+     "Horse"
+    ],
+    "hi": [
+     "भेड़",
+     "बकरी",
+     "भैंस",
+     "घोड़ा"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Harappans reared sheep, goats, buffaloes and cattle. There is no clear evidence that they reared horses.",
+    "hi": "हड़प्पा के लोग भेड़, बकरी, भैंस और गाय-बैल पालते थे। घोड़ा पालने का स्पष्ट प्रमाण नहीं मिलता।"
+   }
+  },
+  {
+   "id": "p26e72",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Which of the following States/Union Territories were carved out in the Indian Union in the last 25 years?",
+    "hi": "भारतीय संघ (यूनियन) में गत 25 वर्षों में निम्न में से कौन-से राज्य/केन्–-शासित प्रदेश बनाए गए थे?"
+   },
+   "options": {
+    "en": [
+     "Puducherry, Goa, Sikkim",
+     "Telangana, Chhattisgarh, Ladakh",
+     "Uttarakhand, Madhya Pradesh, Jharkhand",
+     "Jammu and Kashmir, Sikkim, Arunachal Pradesh"
+    ],
+    "hi": [
+     "पुदुचेरी, गोआ, सिक्किम",
+     "तेलंगाना, छत्तीसगढ़, लद्दाख",
+     "उत्तराखंड, मध्य प्रदेश, झारखंड",
+     "जम्मू और कश्मीर, सिक्किम, अरुणाचल प्रदेश"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Chhattisgarh (2000), Telangana (2014) and Ladakh (UT, 2019) were all formed in the last 25 years. Uttarakhand and Jharkhand are new, but Madhya Pradesh is not.",
+    "hi": "छत्तीसगढ़ (2000), तेलंगाना (2014) और लद्दाख (केंद्रशासित, 2019) पिछले 25 वर्षों में बने। उत्तराखंड और झारखंड नए हैं, पर मध्य प्रदेश नहीं।"
+   }
+  },
+  {
+   "id": "p26e73",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "You must have heard about the famous Olympian Karnam Malleswari. What game did she play in international events?",
+    "hi": "आपने मशहूर ऑलिम्पिक खिलाड़ी कर्णम मल्लेश्वरी का नाम जरूर सुना होगा। अन्तर्राष्ट्रीय मुकाबलों में वह कौन-सा खेल खेलती थी?"
+   },
+   "options": {
+    "en": [
+     "Wrestling",
+     "Cricket (Women’s)",
+     "Weight lifting",
+     "Chess"
+    ],
+    "hi": [
+     "कुश्ती",
+     "क्रिकेट (महिला)",
+     "भारोत्तोलन",
+     "शतरंज"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Karnam Malleswari won India's first Olympic medal by a woman, in weightlifting (Sydney 2000).",
+    "hi": "कर्णम मल्लेश्वरी ने भारोत्तोलन में ओलंपिक पदक (सिडनी 2000) जीता, किसी भारतीय महिला का पहला।"
+   }
+  },
+  {
+   "id": "p26e74",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Which one of the following statements is true about Madhubani paintings and the area in which they originated?",
+    "hi": "मधुबनी पेंटिंग तथा उसके उत्पत्ति क्षेत्र से सम्बन्धित निम्नलिखित कथनों में से कौन-सा कथन सही है?"
+   },
+   "options": {
+    "en": [
+     "It is an old form of folk art that originated in the State of Rajasthan.",
+     "These paintings are done on the floor using brush and indigo in the Mithila region of Bihar.",
+     "These paintings are mainly influenced by the Mughal art and culture.",
+     "It has its roots in the Mithila region of Bihar and these are made out of paste of powdered rice in which colours are mixed."
+    ],
+    "hi": [
+     "यह एक पुराने लोक कला का रूप है जिसकी उत्पत्ति राजस्थान में हुई थी।",
+     "बिहार के मिथिला क्षेत्र में ब्रश और नीले रंग का प्रयोग करके ये पेंटिंग जमीन पर बनाये जाते हैं।",
+     "ये पेंटिंग मुख्य रूप से मुगल कला एवं संस्कृति से प्रभावित हैं।",
+     "इस पेंटिंग की उत्पत्ति बिहार के मिथिला क्षेत्र में हुई है तथा ये पेंटिंग पीसे हुए चावल के घोल में रंग मिलाकर बनाए जाते हैं।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Madhubani painting comes from the Mithila region of Bihar and is traditionally made with rice paste mixed with colours.",
+    "hi": "मधुबनी चित्रकला बिहार के मिथिला क्षेत्र की है और पारंपरिक रूप से चावल के घोल में रंग मिलाकर बनाई जाती है।"
+   }
+  },
+  {
+   "id": "p26e75",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "Read Assertion (A) and Reason (R) carefully : Assertion (A) : Mixture of cow dung and mud is used to coat the floor of houses. Reason (R) : Cow dung helps to regulate the temperature inside the house and keeps the insects away. Choose the correct option.",
+    "hi": "अभिकथन (A) और कारण (R) को ध्यान से पढ़िए : अभिकथन (A) : घरों की सतह (जमीन) की गोबर और मिट्टी के घोल से लिपाई की जाती है। कारण (R) : गोबर घर के अन्दर तापमान को नियंत्रित करता है तथा कीड़ों को घर से दूर रखता है। सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true but R is not the correct explanation of A.",
+     "A is true but R is false.",
+     "A is false but R is true."
+    ],
+    "hi": [
+     "दोनों A एवं R सही हैं तथा R, A की सही व्याख्या करता है।",
+     "दोनों A एवं R सही हैं किन्तु R, A की सही व्याख्या नहीं करता है।",
+     "A सही है किन्तु R गलत है।",
+     "A गलत है किन्तु R सही है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both true, and R explains A: floors are coated with cow dung and mud because it keeps the house cool and keeps insects away.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: फ़र्श को गोबर-मिट्टी से इसलिए लीपा जाता है क्योंकि इससे घर ठंडा रहता है और कीड़े दूर रहते हैं।"
+   }
+  },
+  {
+   "id": "p26e76",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "Match Column—A with Column—B :\nColumn—A: (a) Peer assessment (b) Rubric-based rating scale (c) Assessment as learning (d) Paper-pencil test\nColumn—B: (i) Tool of assessment (ii) Self-learning (iii) Summative assessment (iv) Technique of assessment\nChoose the correct option.",
+    "hi": "स्तम्भ-अ और स्तम्भ-ब का मिलान कीजिए :\nस्तम्भ-अ: (a) सहपाठी आकलन (b) रूब्रिक-आधारित रेटिंग स्केल (c) सीखने के रूप में मूल्यांकन (d) कागज-पेन्सिल परीक्षण\nस्तम्भ-ब: (i) आकलन का उपकरण (ii) स्वयं सीखना (iii) योगात्मक आकलन (iv) आकलन की तकनीक\nसही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "(a)–(iii), (b)–(iv), (c)–(i), (d)–(ii)",
+     "(a)–(i), (b)–(iv), (c)–(iii), (d)–(ii)",
+     "(a)–(iv), (b)–(i), (c)–(ii), (d)–(iii)",
+     "(a)–(iii), (b)–(iv), (c)–(ii), (d)–(i)"
+    ],
+    "hi": [
+     "(a)–(iii), (b)–(iv), (c)–(i), (d)–(ii)",
+     "(a)–(i), (b)–(iv), (c)–(iii), (d)–(ii)",
+     "(a)–(iv), (b)–(i), (c)–(ii), (d)–(iii)",
+     "(a)–(iii), (b)–(iv), (c)–(ii), (d)–(i)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Peer assessment is a technique, a rubric-based rating scale is a tool, assessment as learning means self-learning, and a paper-pencil test is summative.",
+    "hi": "सहपाठी आकलन एक तकनीक है, रूब्रिक-आधारित रेटिंग स्केल एक उपकरण है, सीखने के रूप में आकलन का अर्थ स्वयं सीखना है, और कागज़-पेंसिल परीक्षण योगात्मक है।"
+   }
+  },
+  {
+   "id": "p26e77",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Which of the following statements are correct about learning of EVS? A. Children are naturally curious to learn. B. Children are passive recipients in learning. C. Children need teacher for learning. D. Children learn better in collaborative groups. Choose the correct option.",
+    "hi": "पर्यावरण अध्ययन सीखने के बारे में निम्नलिखित में से कौन-से कथन सही हैं? A. बच्चे सीखने के लिए स्वाभाविक रूप से जिज्ञासु होते हैं। B. बच्चे सीखने में निष्क्रिय प्राप्तकर्त्ता हैं। C. बच्चों को सीखने के लिए शिक्षक की आवश्यकता है। D. बच्चे सहयोगी समूहों में बेहतर सीखते हैं। सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "A and B",
+     "B and C",
+     "A and D",
+     "A and C"
+    ],
+    "hi": [
+     "A और B",
+     "B और C",
+     "A और D",
+     "A और C"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Children are naturally curious and learn better in collaborative groups. They are not passive receivers, and they do not learn only through a teacher.",
+    "hi": "बच्चे स्वाभाविक रूप से जिज्ञासु होते हैं और सहयोगी समूहों में बेहतर सीखते हैं। वे निष्क्रिय प्राप्तकर्ता नहीं हैं और केवल शिक्षक से ही नहीं सीखते।"
+   }
+  },
+  {
+   "id": "p26e78",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "Which of the following components best describe the meaning of EVS? A. Accumulation of facts B. Observation C. Asking questions D. Experimentation Choose the correct option.",
+    "hi": "निम्नलिखित में से कौन-से घटक पर्यावरण अध्ययन के अर्थ की सर्वश्रेष्ठ व्याख्या करते हैं? A. तथ्यों का संग्रह B. अवलोकन C. प्रश्न पूछना D. प्रयोग सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "A, B and C",
+     "A, C and D",
+     "A, B and D",
+     "B, C and D"
+    ],
+    "hi": [
+     "A, B और C",
+     "A, C और D",
+     "A, B और D",
+     "B, C और D"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "EVS is about observing, asking questions and experimenting, not about accumulating facts.",
+    "hi": "EVS अवलोकन, प्रश्न पूछने और प्रयोग करने के बारे में है, तथ्यों का संग्रह करने के बारे में नहीं।"
+   }
+  },
+  {
+   "id": "p26e79",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "The knowledge of which of the following is the most important for an EVS teacher?",
+    "hi": "एक पर्यावरण अध्ययन शिक्षक के लिए निम्नलिखित में से किसका ज्ञान होना सर्वाधिक महत्त्वपूर्ण है?"
+   },
+   "options": {
+    "en": [
+     "Facts, principles and laws of EVS",
+     "How children learn EVS?",
+     "How to teach EVS?",
+     "Concepts and curriculum of EVS"
+    ],
+    "hi": [
+     "पर्यावरण अध्ययन के तथ्य, सिद्धांत एवं नियम",
+     "बच्चे पर्यावरण अध्ययन कैसे सीखते हैं?",
+     "पर्यावरण अध्ययन को कैसे पढ़ाएँ?",
+     "पर्यावरण अध्ययन की अवधारणा और पाठ्यचर्या"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Knowing how children learn EVS matters most, because it shapes how a teacher plans and teaches.",
+    "hi": "बच्चे EVS कैसे सीखते हैं, यह जानना सबसे ज़रूरी है, क्योंकि इसी से शिक्षक की योजना और पढ़ाने का तरीका तय होता है।"
+   }
+  },
+  {
+   "id": "p26e80",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Harleen asked her teacher, “Why do roses have thorns?” What must be the pedagogy of an EVS teacher towards this curiosity?",
+    "hi": "हरलीन ने अपने शिक्षक से पूछा, “गुलाब में काँटे क्यों होते हैं?” एक पर्यावरण अध्ययन शिक्षक का शिक्षणशास्त्र इस जिज्ञासा के प्रति क्या होना चाहिए?"
+   },
+   "options": {
+    "en": [
+     "Tell that roses have thorns to protect itself from animals.",
+     "Tell that all roses do not have thorns.",
+     "Tell her to find out which other plants have thorns.",
+     "Ask her to observe animals eating plants with and without thorns."
+    ],
+    "hi": [
+     "उसे बताएँ कि गुलाब में काँटे उसे जानवरों से बचाने के लिए होते हैं।",
+     "उसे बताएँ कि सभी गुलाबों में काँटे नहीं होते।",
+     "उसे खोजने के लिए कहें कि और किन पौधों में काँटे होते हैं।",
+     "उसे, जानवर जो काँटे लगे और बगैर काँटे लगे पौधों को चबाते हैं, उनका प्रेक्षण करने को कहें।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Letting Harleen observe animals eating plants with and without thorns lets her find the answer herself through inquiry.",
+    "hi": "हरलीन को काँटेदार और बिना काँटे वाले पौधे खाते जानवरों का अवलोकन करने देना उसे खोजबीन से खुद उत्तर तक पहुँचने देता है।"
+   }
+  },
+  {
+   "id": "p26e81",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Isha of class IV asked her teacher, “Why cow does not lay eggs?” What is your most appropriate response if you are Isha’s teacher?",
+    "hi": "कक्षा IV की ईशा ने शिक्षक से पूछा, “गाय अंडे क्यों नहीं देती?” अगर आप ईशा के शिक्षक हैं, तो आपकी सर्वाधिक उपयुक्त प्रतिक्रिया क्या होगी?"
+   },
+   "options": {
+    "en": [
+     "Reply that cows are mammals which give birth to young ones.",
+     "Ask her to relate laying of eggs/giving birth to their visible ears and whose ears cannot be seen.",
+     "Ask her to find out herself the reason for this.",
+     "Ask other students of the class to answer Isha’s question."
+    ],
+    "hi": [
+     "आप यह उत्तर देंगे कि गाय एक स्तनधारी है, जो बच्चों को जन्म देती है।",
+     "उससे कहें कि जिन जानवरों के कान दिखाई देते हैं और जिनके कान नहीं दिखाई देते हैं, उनका सम्बन्ध उनसे जोड़े, जो जानवर अंडे देते हैं/बच्चों को जन्म देते हैं।",
+     "उससे स्वयं इसके कारण का पता लगाने को कहेंगे।",
+     "कक्षा के अन्य विद्यार्थियों से ईशा के प्रश्न का उत्तर पूछेंगे"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "NCERT Class 3 lets children discover that animals with visible ears give birth and those without visible ears lay eggs. Guiding Isha to that pattern builds her own understanding.",
+    "hi": "NCERT कक्षा 3 में बच्चे खोजते हैं कि जिन जानवरों के कान दिखते हैं वे बच्चे देते हैं और जिनके नहीं दिखते वे अंडे देते हैं। ईशा को यह पैटर्न खोजने देना उसकी अपनी समझ बनाता है।"
+   }
+  },
+  {
+   "id": "p26e82",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "An EVS teacher wants to use storytelling as a strategy for teaching and learning. Which of the following are the most suitable for this? A. Contextual stories B. Folk stories C. Student-written stories D. Stories focussing on morals Choose the correct option.",
+    "hi": "एक पर्यावरण अध्ययन शिक्षक शिक्षण और अधिगम कौशल के रूप में कहानी का प्रयोग करना चाहता है। इस हेतु निम्नलिखित में से सर्वाधिक उपयुक्त क्या हैं? A. संदर्भित कहानियाँ B. लोककथाएँ C. विद्यार्थी द्वारा लिखी गई कहानियाँ D. आदर्शों पर केन्द्रित कहानियाँ सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "A and D",
+     "B and D",
+     "C and D",
+     "A, B and C"
+    ],
+    "hi": [
+     "A और D",
+     "B और D",
+     "C और D",
+     "A, B और C"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Contextual, folk and student-written stories connect EVS to children's lives. Stories built only around morals are less suited to EVS learning.",
+    "hi": "संदर्भित कहानियाँ, लोककथाएँ और बच्चों की लिखी कहानियाँ EVS को उनके जीवन से जोड़ती हैं। केवल नैतिक शिक्षा पर बनी कहानियाँ EVS के लिए कम उपयुक्त हैं।"
+   }
+  },
+  {
+   "id": "p26e83",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Teacher asked students to draw an animal. Poonam draws an animal, having body parts of different animals. What should the teacher do? A. Scold Poonam for drawing an absurd animal. B. Ask Poonam why she has drawn parts of different animals. C. Tell Poonam that no such animal exists. D. Ask Poonam the name of the animal she has drawn. Choose the correct option.",
+    "hi": "शिक्षक ने विद्यार्थियों से एक जानवर का चित्र बनाने को कहा। पूनम ने एक जानवर का चित्र बनाया, जिसमें विभिन्न जानवरों के शरीर के भागों को प्रदर्शित किया गया है। शिक्षक को क्या करना चाहिए? A. पूनम को बेतुका जानवर बनाने के लिए डाँटें। B. पूनम से पूछें कि उसने विभिन्न जानवरों के भाग क्यों बनाए हैं। C. पूनम से कहें कि ऐसा कोई जानवर नहीं होता। D. पूनम से उस जानवर का नाम पूछें जो उसने बनाया है। सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "A and C",
+     "B and D",
+     "C and D",
+     "Only A"
+    ],
+    "hi": [
+     "A और C",
+     "B और D",
+     "C और D",
+     "केवल A"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Asking Poonam why she combined body parts and what the animal is called values her imagination and opens a discussion. Scolding or dismissing it shuts that down.",
+    "hi": "पूनम से पूछना कि उसने अलग-अलग अंग क्यों जोड़े और जानवर का नाम क्या है, उसकी कल्पना का सम्मान करता है और चर्चा खोलता है। डाँटना या नकारना इसे रोक देता है।"
+   }
+  },
+  {
+   "id": "p26e84",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "If a teacher wants that students learn about the plant diversity, which of the following are the most suitable activities for this? A. Ask students to look for objects which have patterns of leaves on them in their house. B. Recite a poem to students written on different types of plants and their characteristics. C. Blindfold students and ask the students to identify plants by smelling crushed leaves. D. Ask students to collect the leaves of plants and make pictures of different animals using the leaves. Choose the correct option.",
+    "hi": "अगर एक शिक्षक यह चाहता है कि विद्यार्थी पादप विभिन्नता के बारे में सीखे, तो इसके लिए निम्नलिखित में से कौन-सी गतिविधियाँ सर्वाधिक उपयुक्त रहेंगी? A. विद्यार्थियों से उनके घर में उन वस्तुओं को खोजने के लिए कहना जिन पर पत्तियों के पैटर्न हैं। B. विद्यार्थियों को विभिन्न प्रकार के पौधों और उनकी विशेषताओं पर लिखी कविता सुनाना। C. विद्यार्थियों की आँखों पर पट्टी बाँधकर पौधों की पत्तियाँ मसलकर उन्हें सूँघकर पहचानने के लिए कहें। D. विद्यार्थियों से पौधों की पत्तियों को इकट्ठा करने और पत्तियों का उपयोग करके विभिन्न जानवरों का चित्र बनाने के लिए कहें। सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "B and C",
+     "A and D",
+     "A and B",
+     "C and D"
+    ],
+    "hi": [
+     "B और C",
+     "A और D",
+     "A और B",
+     "C और D"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Identifying plants by smelling crushed leaves and making pictures with collected leaves engage children directly with many kinds of plants.",
+    "hi": "मसली पत्तियाँ सूँघकर पौधे पहचानना और इकट्ठी पत्तियों से चित्र बनाना बच्चों को कई प्रकार के पौधों से सीधे जोड़ता है।"
+   }
+  },
+  {
+   "id": "p26e85",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "Which of the following elements best describe the nature of EVS? A. Established facts B. Logical information C. Observation D. Scientific terminology E. Experimentation Choose the correct option.",
+    "hi": "निम्नलिखित में से कौन-से तत्त्व पर्यावरण अध्ययन की प्रकृति की सर्वश्रेष्ठ व्याख्या करते हैं? A. स्थापित तथ्य B. तार्किक सूचना C. अवलोकन D. वैज्ञानिक शब्दावली E. प्रयोग सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "A and C",
+     "B and D",
+     "D and E",
+     "C and E"
+    ],
+    "hi": [
+     "A और C",
+     "B और D",
+     "D और E",
+     "C और E"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The nature of EVS is observation and experimentation. Established facts and technical terminology are not its core.",
+    "hi": "EVS की प्रकृति अवलोकन और प्रयोग है। स्थापित तथ्य और वैज्ञानिक शब्दावली इसका मूल नहीं हैं।"
+   }
+  },
+  {
+   "id": "p26e86",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "Read the following statements A and B carefully : A. Recommendation of NCF (2005) is to discourage rote learning of information. B. Recommendation of NCF (2005) is to discourage maintenance of sharp boundaries between different subject areas. Choose the correct option.",
+    "hi": "निम्नलिखित कथन A और B को ध्यान से पढ़िए : A. एन0 सी0 एफ0 (2005) जानकारी को रटा देने को हतोत्साहित करने की सिफारिश करती है। B. एन0 सी0 एफ0 (2005) प्रत्येक विषय को तीक्ष्ण घेरे में बनाए रखने के प्रयास को हतोत्साहित करने की सिफारिश करती है। सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "Both A and B are true.",
+     "Both A and B are false.",
+     "A is true but B is false.",
+     "A is false but B is true."
+    ],
+    "hi": [
+     "दोनों A और B सही हैं।",
+     "दोनों A और B गलत हैं।",
+     "A सही है किन्तु B गलत है।",
+     "A गलत है किन्तु B सही है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "NCF 2005 recommends moving away from rote learning and from sharp boundaries between subjects, so both statements are true.",
+    "hi": "NCF 2005 रटने से हटने और विषयों के बीच कठोर सीमाएँ न रखने की सिफ़ारिश करता है, इसलिए दोनों कथन सही हैं।"
+   }
+  },
+  {
+   "id": "p26e87",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Chinu wants to know how day and night occur. Which of the following methods will be the best to explain this to Chinu?",
+    "hi": "चीनू यह जानना चाहता है कि दिन और रात कैसे होते हैं। चीनू को यह समझाने के लिए निम्नलिखित में से कौन-सी विधि सर्वाधिक उपयुक्त रहेगी?"
+   },
+   "options": {
+    "en": [
+     "Explanation with diagrams",
+     "Working model",
+     "PowerPoint presentation",
+     "Storytelling"
+    ],
+    "hi": [
+     "चित्र के साथ व्याख्या",
+     "क्रियाशील मॉडल",
+     "पावरपॉइन्ट प्रस्तुतिकरण",
+     "कहानी द्वारा"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A working model of the Earth spinning in front of a light shows directly how day and night happen.",
+    "hi": "प्रकाश के सामने घूमती पृथ्वी का क्रियाशील मॉडल सीधे दिखाता है कि दिन और रात कैसे होते हैं।"
+   }
+  },
+  {
+   "id": "p26e88",
+   "section": "evs",
+   "concept": "evs_inclusion",
+   "q": {
+    "en": "Read the following statements A and B carefully : A. In EVS learning, the challenge is to respect the multicultural dimensions of diverse classrooms. B. In EVS learning, every student should feel important—community, culture and his way of life. Choose the correct option.",
+    "hi": "निम्नलिखित कथन A और B को ध्यान से पढ़िए : A. पर्यावरण अध्ययन के अधिगम में कक्षा के बहु-सांस्कृतिक स्वरूप का आदर करना चुनौतीपूर्ण है। B. पर्यावरण अध्ययन के अधिगम में प्रत्येक विद्यार्थी को महसूस होना चाहिए कि—उसका समाज, संस्कृति और उसका रहन-सहन महत्त्वपूर्ण है। सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "Both A and B are true.",
+     "Both A and B are false.",
+     "A is true but B is false.",
+     "A is false but B is true."
+    ],
+    "hi": [
+     "दोनों A और B सही हैं।",
+     "दोनों A और B गलत हैं।",
+     "A सही है किन्तु B गलत है।",
+     "A गलत है किन्तु B सही है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both true: EVS teaching must respect the many cultures in a class, and every child should feel their community and way of life matter.",
+    "hi": "दोनों सही हैं: EVS शिक्षण में कक्षा की अनेक संस्कृतियों का आदर ज़रूरी है, और हर बच्चे को लगना चाहिए कि उसका समाज और रहन-सहन महत्वपूर्ण है।"
+   }
+  },
+  {
+   "id": "p26e89",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Discussion is used by the EVS teachers in their classes because A. discussion develops social interaction among children B. discussion supports authentic and meaningful learning C. meaningful construction of knowledge occurs when ideas are shared D. discussion is suitable for the emotionally balanced children Choose the correct option.",
+    "hi": "पर्यावरण अध्ययन के शिक्षक अपनी कक्षा में चर्चा का उपयोग करते हैं, क्योंकि A. चर्चा, बच्चों में सामाजिक अंत:क्रिया का विकास करती है B. चर्चा वास्तविक और सार्थकपूर्ण अधिगम में मदद करती है C. ज्ञान का सार्थक निर्माण तब होता है, जब विचारों को साझा किया जाता है D. चर्चा, संवेगात्मक रूप से संतुलित बच्चों के लिए उपयुक्त है सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "B, C and D",
+     "A, B and C",
+     "A, B and D",
+     "A, C and D"
+    ],
+    "hi": [
+     "B, C और D",
+     "A, B और C",
+     "A, B और D",
+     "A, C और D"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Discussion builds social interaction, supports meaningful learning and lets knowledge be built by sharing ideas. It suits all children, not only emotionally balanced ones.",
+    "hi": "चर्चा सामाजिक अंतःक्रिया बढ़ाती है, सार्थक अधिगम में मदद करती है और विचार साझा करके ज्ञान निर्माण होने देती है। यह केवल संवेगात्मक रूप से संतुलित नहीं, सभी बच्चों के लिए उपयुक्त है।"
+   }
+  },
+  {
+   "id": "p26e90",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "An environmental studies teacher asked his class III children to visit the school garden and collect different types of leaves. Which of the following process skills does the teacher want to develop among children?",
+    "hi": "एक पर्यावरण अध्ययन का शिक्षक अपनी कक्षा III के बच्चों को विद्यालय के बगीचे में जाने को कहता है और उनसे विभिन्न प्रकार की पत्तियों को इकट्ठा करने को कहता है। निम्नलिखित में से किस प्रक्रिया कौशल को शिक्षक बच्चों में विकसित करना चाहता है?"
+   },
+   "options": {
+    "en": [
+     "Observation and classification",
+     "Only experimentation",
+     "Only classification",
+     "Creative expression and experimentation with leaves"
+    ],
+    "hi": [
+     "अवलोकन और वर्गीकरण",
+     "केवल प्रयोग करना",
+     "केवल वर्गीकरण",
+     "सृजनात्मक अभिव्यक्ति और पत्तियों के साथ प्रयोग"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Collecting different leaves builds observation, and sorting them by type builds classification.",
+    "hi": "अलग-अलग पत्तियाँ इकट्ठी करने से अवलोकन और उन्हें प्रकार के अनुसार छाँटने से वर्गीकरण कौशल विकसित होता है।"
+   }
+  }
+ ]
+}
