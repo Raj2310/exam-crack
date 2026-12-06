@@ -21,8 +21,10 @@ def load(path): return json.loads(path.read_text(encoding="utf-8"))
 def check_question(q, where, concepts, sections, seen):
     qid = q.get("id")
     if not qid: err(f"{where}: question without id"); return
-    if qid in seen: err(f"{where}: duplicate id {qid} (also in {seen[qid]})")
-    seen[qid] = where
+    # A compilation set (e.g. pyq_common) may repeat a question from another set under the same id, so
+    # progress and the mock count it as one question; it must then be an exact copy.
+    if qid in seen and seen[qid][1] != q: err(f"{where}: duplicate id {qid} with different content (also in {seen[qid][0]})")
+    seen.setdefault(qid, (where, q))
     if q.get("section") not in sections: err(f"{where}/{qid}: section must be one of {sorted(sections)} (from exam.json)")
     if q.get("concept") not in concepts: err(f"{where}/{qid}: concept '{q.get('concept')}' is not in concepts.json")
     for k in ("q", "options", "explain"):

@@ -74,7 +74,7 @@ README.md                  human setup guide (GitHub Pages, Supabase, adding set
 ### Question (in sets and in the pool)
 ```json
 {
-  "id": "cdp01",                       // unique across ALL files of the exam
+  "id": "cdp01",                       // unique across ALL files of the exam (a compilation set like pyq_common may hold exact copies with the same id)
   "section": "cdp",                    // one of the exam's section ids (CTET: cdp | maths | evs | english | hindi)
   "concept": "piaget",                 // must be a key in the exam's concepts.json
   "q":       {"en": "...", "hi": "..."},

@@ -1,0 +1,4214 @@
+{
+ "id": "pyq_common",
+ "title": {
+  "en": "Sample exam · most common questions",
+  "hi": "नमूना परीक्षा · सबसे ज़्यादा पूछे जाने वाले प्रश्न"
+ },
+ "description": {
+  "en": "150 real CTET Paper 1 questions (Dec 2024, 7 Feb, 8 Feb and 1 Mar 2026; official keys), picked from the topics asked most often and the questions that came back in more than one exam · CDP, Maths, EVS 30 each, Language pedagogy 60 (passages left out)",
+  "hi": "CTET पेपर 1 के 150 असली प्रश्न (दिसं 2024, 7 फ़र, 8 फ़र और 1 मार्च 2026; आधिकारिक कुंजी), सबसे ज़्यादा पूछे गए विषयों और एक से अधिक परीक्षाओं में दोहराए गए प्रश्नों से चुने गए · बाल विकास, गणित, पर्यावरण 30-30, भाषा शिक्षाशास्त्र 60 (गद्यांश शामिल नहीं)"
+ },
+ "suggestedMinutes": 150,
+ "questions": [
+  {
+   "id": "p26c06",
+   "section": "cdp",
+   "concept": "piaget",
+   "q": {
+    "en": "Piaget described cognitive development as occurring",
+    "hi": "पियाजे ने संज्ञानात्मक विकास को किस तरह घटित होने वाला बताया है?"
+   },
+   "options": {
+    "en": [
+     "in four qualitatively different stages",
+     "at three progressive levels",
+     "as resolution of conflict at eight stages",
+     "in a continuous manner from birth through adulthood"
+    ],
+    "hi": [
+     "चार गुणात्मक रूप से विभिन्न अवस्थाओं में",
+     "तीन प्रगतिशील स्तरों पर",
+     "आठ अवस्थाओं में संघर्ष के संकल्प के रूप में",
+     "जन्म से लेकर वयस्कता तक निरंतर तरीके से"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Piaget proposed four stages that differ in the quality of thinking, not just the amount. Eight stages of conflict is Erikson.",
+    "hi": "पियाजे ने चार अवस्थाएँ बताईं जिनमें सोच गुणात्मक रूप से अलग होती है। आठ अवस्थाओं में संघर्ष एरिक्सन का सिद्धांत है।"
+   }
+  },
+  {
+   "id": "p24c10",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "Assertion (A): Effective teachers familiarize themselves with daily lives and socio-cultural backgrounds of learners.\nReason (R): Learning takes place in a social context.",
+    "hi": "अभिकथन (A): प्रभावी शिक्षक खुद को शिक्षार्थियों के दैनिक जीवन और उनकी सामाजिक-सांस्कृतिक पृष्ठभूमि से परिचित कराते हैं।\nकारण (R) : सीखना एक सामाजिक संदर्भ में होता है।"
+   },
+   "options": {
+    "en": [
+     "(A) is true but (R) is false.",
+     "Both (A) and (R) are false.",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+     "Both (A) and (R) are true but (R) is not the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) सही है लेकिन (R) गलत है।",
+     "(A) और (R) दोनों गलत हैं।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।",
+     "(A) और (R) दोनों सही हैं लेकिन (A) की (R) सही व्याख्या नहीं करता है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Both are true. Because learning is social and contextual, knowing children's lives and backgrounds helps the teacher connect lessons to their experience. R explains A.",
+    "hi": "दोनों सही हैं। सीखना सामाजिक संदर्भ में होता है, इसलिए बच्चों के जीवन और पृष्ठभूमि को जानकर शिक्षक पाठ को उनके अनुभव से जोड़ पाता है। R, A की व्याख्या करता है।"
+   }
+  },
+  {
+   "id": "p26c27",
+   "section": "cdp",
+   "concept": "motivation",
+   "q": {
+    "en": "Which of the following is an example of intrinsic motivation?",
+    "hi": "निम्नलिखित में से कौन-सा आन्तरिक अभिप्रेरणा का उदाहरण है?"
+   },
+   "options": {
+    "en": [
+     "Studying for a test to get good grade",
+     "Playing a game for the prize money",
+     "Playing a sport for personal enjoyment",
+     "Completing the homework to avoid being scolded by parents"
+    ],
+    "hi": [
+     "अच्छा ग्रेड पाने के लिए परीक्षा हेतु अध्ययन करना",
+     "पुरस्कार राशि के लिए खेल खेलना",
+     "व्यक्तिगत आनन्द के लिए कोई खेल खेलना",
+     "माता-पिता की डाँट से बचने के लिए गृहकार्य पूरा करना"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Playing for enjoyment is intrinsic motivation. Grades, prize money and avoiding scolding are external rewards or punishments.",
+    "hi": "आनंद के लिए खेलना आंतरिक अभिप्रेरणा है। ग्रेड, इनाम राशि और डाँट से बचना बाहरी पुरस्कार या दंड हैं।"
+   }
+  },
+  {
+   "id": "p26k25",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "Which of the following is an effective teaching strategy for children with Attention Deficit Hyperactivity Disorder ?",
+    "hi": "ध्यान न्यूनता अतिक्रियाशीलता विकार वाले बच्चों के लिए निम्नलिखित में से कौन-सी एक प्रभावी शिक्षण रणनीति है ?"
+   },
+   "options": {
+    "en": [
+     "Scheduling long and non-stop lectures",
+     "Providing constant critical verbal feedback",
+     "Giving tasks that require multi-tasking",
+     "Using visual aids and hands-on activities"
+    ],
+    "hi": [
+     "लंबे और बिना-रुके व्याख्यान करना",
+     "निरं तर महत्त्वपूर्ण मौखिक प्रतिक्रिया प्रदान करना",
+     "ऐसे कार्य देना जिनमें बहु-कार्य की आवश्यकता हो",
+     "दृश्यक सामग्री और हाथों से करने वाली गतिविधियों का उपयोग करना"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Children with ADHD learn better with visual aids and hands-on activities. Long lectures, constant criticism and multi-tasking make it harder.",
+    "hi": "ADHD वाले बच्चे दृश्य सामग्री और करके सीखने वाली गतिविधियों से बेहतर सीखते हैं। लंबे व्याख्यान, लगातार आलोचना और एक साथ कई काम कठिनाई बढ़ाते हैं।"
+   }
+  },
+  {
+   "id": "p26k03",
+   "section": "cdp",
+   "concept": "kohlberg",
+   "q": {
+    "en": "At which level of Kohlberg’s moral reasoning, children typically do not fully understand rules set down by others and society ?",
+    "hi": "कोहलबर्ग के नैतिक तर्क के किस स्तर पर बच्चे आमतौर पर दूसरों व समाज द्वारा निर्धारित नियमों को पूरी तरह से नहीं समझते हैं ?"
+   },
+   "options": {
+    "en": [
+     "Post-operational level",
+     "Pre-conventional level",
+     "Conventional level",
+     "Pre-operational level"
+    ],
+    "hi": [
+     "उत्तर-संक्रियात्मक स्तर",
+     "पूर्व-पारंपरिक स्तर",
+     "पारंपरिक स्तर",
+     "पूर्व-संक्रियात्मक स्तर"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "At Kohlberg's pre-conventional level, children judge right and wrong by punishment and reward, and do not yet understand rules made by others and society. 'Pre-operational' is a Piaget stage, not Kohlberg.",
+    "hi": "कोहलबर्ग के पूर्व-पारंपरिक स्तर पर बच्चे सही-गलत को दंड और पुरस्कार से आँकते हैं और समाज के बनाए नियमों को अभी नहीं समझते। 'पूर्व-संक्रियात्मक' पियाजे की अवस्था है, कोहलबर्ग की नहीं।"
+   }
+  },
+  {
+   "id": "p26k20",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "In order to nurture critical thinking skills among students, a teacher should design and deliver activities which demand :\n(i) Logical reasoning and analysis.\n(ii) Mere retrieval of previously learnt concepts.\n(iii) Rote rehearsal and memorization.\n(iv) Synthesis and evaluation of information.\nChoose the correct option :",
+    "hi": "विद्यार्थियों में समालोचनात्मक चिंतन के कौशलों को विकसित करने के लिए, एक शिक्षिका को ऐसी गतिविधियाँ तैयार और करवानी चाहिए जो :\n(i) तार्कि क तर्क शक्तिऔर विश्लेषण की माँग करें।\n(ii) पहले सीखी हुई अवधारणाओं की केवल पुन:प्राप्ति की माँग करें।\n(iii) यंत्रवत् याद करने और रटने की माँग करें।\n(iv) जानकारी के संश्लेषण और मूल्यांकन की माँग करें।\nसही विकल्प चुनिए :"
+   },
+   "options": {
+    "en": [
+     "(ii) and (iv)",
+     "(ii) and (iii)",
+     "(i) and (iv)",
+     "(i) and (ii)"
+    ],
+    "hi": [
+     "(ii) और (iv)",
+     "(ii) और (iii)",
+     "(i) और (iv)",
+     "(i) और (ii)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Critical thinking needs logical reasoning, analysis, synthesis and evaluation. Mere recall and rote memorisation do not build it.",
+    "hi": "आलोचनात्मक चिंतन के लिए तार्किक विवेचन, विश्लेषण, संश्लेषण और मूल्यांकन आवश्यक हैं। केवल पुनःस्मरण और रटना इसे विकसित नहीं करते।"
+   }
+  },
+  {
+   "id": "p24c27",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "Assertion (A) : Scaffolding provided by the teachers hinders the learning process of children.\nReason (R) : Lev Vygotsky proposed that children learn independently by acting upon and manipulating the environment.\nChoose the correct option :",
+    "hi": "अभिकथन (A) : शिक्षकों द्वारा प्रदान किया गया आलम्बन बच्चों की सीखने की प्रक्रिया में बाधा डालता है।\nकारण (R) : लेव वायगोत्स्की ने प्रस्तावित किया कि बच्चे स्वतंत्र रूप से पर्यावरण पर कार्य करके और उसमें हेरफेर करके सीखते हैं।\nसही विकल्प चुनें :"
+   },
+   "options": {
+    "en": [
+     "(A) is true but (R) is false.",
+     "Both (A) and (R) are false.",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+     "Both (A) and (R) are true but (R) is not the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) सही है लेकिन (R) गलत है।",
+     "(A) और (R) दोनों गलत हैं।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।",
+     "(A) और (R) दोनों सही हैं लेकिन (A) की (R) सही व्याख्या नहीं करता है।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Both are false. Scaffolding helps learning, and Vygotsky stressed social interaction with more knowledgeable others. Learning alone by acting on the environment is closer to Piaget.",
+    "hi": "दोनों गलत हैं। आलम्बन सीखने में मदद करता है, और वायगोत्स्की ने अधिक जानकार लोगों के साथ सामाजिक अंतःक्रिया पर ज़ोर दिया। पर्यावरण पर अकेले कार्य करके सीखना पियाजे के विचार के करीब है।"
+   }
+  },
+  {
+   "id": "p26k09",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "Growth of the body and brain, sensory capabilities and motor skills are a part of :",
+    "hi": "शरीर और मस्तिष्क की वृद्धि, संवेदी क्षमताएँ और गतिक कौशल किसके हिस्से हैं ?"
+   },
+   "options": {
+    "en": [
+     "Sensory motor development",
+     "Physical development",
+     "Cognitive development",
+     "Social development"
+    ],
+    "hi": [
+     "संवेदी चालक विकास",
+     "शारीरिक विकास",
+     "संज्ञानात्मक विकास",
+     "सामाजिक विकास"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Growth of the body and brain, the senses and motor skills all fall under physical development.",
+    "hi": "शरीर और मस्तिष्क की वृद्धि, संवेदी क्षमताएँ और गतिक कौशल, ये सब शारीरिक विकास के अंतर्गत आते हैं।"
+   }
+  },
+  {
+   "id": "p24c29",
+   "section": "cdp",
+   "concept": "piaget",
+   "q": {
+    "en": "Two important cognitive development milestones of sensorimotor stage of Piaget's theory of cognitive development are :",
+    "hi": "पियाजे के संज्ञानात्मक विकास के सिद्धांत के संवेदी चालक अवस्था के दो महत्वपूर्ण संज्ञानात्मक विकास मील के पत्थर हैं :"
+   },
+   "options": {
+    "en": [
+     "Animism and Transformation",
+     "Classification and seriation",
+     "Object permanence and deferred imitation",
+     "Reversibility of thought and hypothetic-deductive reasoning"
+    ],
+    "hi": [
+     "जीववाद और परिवर्तन",
+     "वर्गीकरण और क्रमबद्धता",
+     "वस्तु स्थायित्व और स्थगित अनुसरण",
+     "प्रतिवर्ती चिंतन और परिकल्पित-निगमनात्मक तर्क"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Object permanence and deferred imitation develop in the sensorimotor stage (0–2 years). Classification and seriation belong to the concrete operational stage.",
+    "hi": "वस्तु स्थायित्व और विलंबित अनुकरण संवेदी-गतिक अवस्था (0–2 वर्ष) में विकसित होते हैं। वर्गीकरण और क्रमबद्धता मूर्त संक्रियात्मक अवस्था के हैं।"
+   }
+  },
+  {
+   "id": "p26k13",
+   "section": "cdp",
+   "concept": "assessment",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : To ensure assessment for learning, teacher-made tasks should be included for providing feedback to support student learning rather than the use of standardised outcome performances.\nReason (R) : Standardized tests are more aligned with the assessment of learning rather than assessment for learning.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : अधिगम के लिए मूल्यांकन सुनिश्चित करने के लिए मानकीकृत परिणाम प्रदर्शन के उपयोग के बजाय विद्यार्थी सीखने का समर्थन करने के लिए प्रतिपुष्टि प्रदान करने के लिए शिक्षक द्वारा किए गए कार्यों को शामिल किया जाना चाहिए।\nकारण (R) : मानकीकृत परीक्षण अधिगम के लिए आकलन के बजाय अधिगम के आकलन के साथ अधिक संरेखित होते हैं।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "Both (A) and (R) are false.",
+     "(A) is true, but (R) false."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।",
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) और (R) दोनों ग़लत है।",
+     "(A) सही है, लेकिन (R) ग़लत है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The official key says A is true but R is false. Teacher-made tasks with feedback support assessment for learning; the key does not accept R as stated.",
+    "hi": "आधिकारिक कुंजी के अनुसार A सही है लेकिन R गलत है। प्रतिपुष्टि वाले शिक्षक-निर्मित कार्य सीखने के लिए आकलन में सहायक हैं; कुंजी R को दिए गए रूप में सही नहीं मानती।"
+   }
+  },
+  {
+   "id": "p26c17",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "A teacher should cater to _____ needs of gifted children in the classrooms.",
+    "hi": "एक शिक्षक को कक्षाओं में प्रतिभाशाली बच्चों की _____ जरूरतों को ध्यान में रखना चाहिए।"
+   },
+   "options": {
+    "en": [
+     "cognitive",
+     "cognitive and emotional",
+     "cognitive and social",
+     "cognitive, social and emotional"
+    ],
+    "hi": [
+     "संज्ञानात्मक",
+     "संज्ञानात्मक और भावनात्मक",
+     "संज्ञानात्मक और सामाजिक",
+     "संज्ञानात्मक, सामाजिक और भावनात्मक"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Gifted children have cognitive, social and emotional needs; teachers should address all three, not only academic challenge.",
+    "hi": "प्रतिभाशाली बच्चों की संज्ञानात्मक, सामाजिक और भावनात्मक तीनों ज़रूरतें होती हैं; शिक्षक को केवल शैक्षिक चुनौती नहीं, तीनों का ध्यान रखना चाहिए।"
+   }
+  },
+  {
+   "id": "p24c05",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "According to Vygotsky's theory of learning and development, which of the following is an example of scaffolding?",
+    "hi": "वायगोत्स्की के सीखने और विकास के सिद्धांत के अनुसार, निम्नलिखित में से कौन सा आलम्बन का उदाहरण है?"
+   },
+   "options": {
+    "en": [
+     "Breaking a task down into smaller steps and providing support as needed.",
+     "Providing a student with a grade for their work as motivation.",
+     "Providing a student with a reading assignment and asking them to answer questions independently.",
+     "Demonstrating a skill to a student and then having them master it on their own."
+    ],
+    "hi": [
+     "किसी कार्य को छोटे चरणों में तोड़ना और आवश्यकतानुसार सहायता प्रदान करना।",
+     "अभिप्रेरणा के रूप में एक छात्र को उनके काम के लिए एक श्रेणी प्रदान करना।",
+     "एक छात्र को पढ़ने का कार्य देना और उन्हें स्वतंत्र रूप से सवालों के जवाब देने के लिए कहना।",
+     "एक छात्र को एक कौशल का प्रदर्शन करना और फिर उन्हें अपने दम पर इसमें महारत हासिल करना।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Scaffolding is temporary, adjustable support within the Zone of Proximal Development: break the task into steps and help only as much as needed.",
+    "hi": "आलम्बन (स्कैफ़ोल्डिंग) समीपस्थ विकास के क्षेत्र में दिया गया अस्थायी, ज़रूरत के अनुसार बदलने वाला सहारा है: कार्य को चरणों में बाँटना और उतनी ही मदद देना जितनी ज़रूरी हो।"
+   }
+  },
+  {
+   "id": "p24c04",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "Challenges in social communication are evident in:",
+    "hi": "सामाजिक संचार में चुनौतियाँ किसमें स्पष्ट होती हैं ?"
+   },
+   "options": {
+    "en": [
+     "Attention deficit hyperactivity disorder",
+     "Cerebral palsy",
+     "Autism Spectrum Disorder",
+     "Learning Disabilities"
+    ],
+    "hi": [
+     "ध्यान न्यूनता अतिक्रियाशीलता विकार में",
+     "मस्तिष्क पक्षाघात में",
+     "स्वलीन क्रम विकार में",
+     "अधिगमात्मक विकलांगता में"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Difficulty with social communication and interaction, along with repetitive behaviour, is the defining feature of Autism Spectrum Disorder.",
+    "hi": "सामाजिक संचार व अंतःक्रिया में कठिनाई और दोहराव वाला व्यवहार स्वलीनता (ऑटिज़्म स्पेक्ट्रम विकार) की मुख्य पहचान है।"
+   }
+  },
+  {
+   "id": "p26b16",
+   "section": "cdp",
+   "concept": "piaget",
+   "q": {
+    "en": "As per Jean Piaget’s theory of development, children develop __________ by the end of sensorimotor stage.",
+    "hi": "जीन पियाजे के विकास के सिद्धांत के अनुसार, बच्चे संवेदी-प्रेरक अवस्था के अंत तक __________ विकसित कर लेते हैं।"
+   },
+   "options": {
+    "en": [
+     "Hypothetical logical reasoning",
+     "Object permanence",
+     "Symbolic thinking",
+     "Conservation"
+    ],
+    "hi": [
+     "परिकल्पित तार्किकता",
+     "वस्तु स्थायित्व",
+     "सांकेतिक चिंतन",
+     "संरक्षण"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "By the end of the sensorimotor stage (about 2 years) children have object permanence, knowing things exist when out of sight.",
+    "hi": "संवेदी-प्रेरक अवस्था के अंत (लगभग 2 वर्ष) तक बच्चों में वस्तु स्थायित्व आ जाता है, यानी वस्तु दिखाई न दे तो भी उसके होने की समझ।"
+   }
+  },
+  {
+   "id": "p26b21",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "Attention Deficit Hyperactivity Disorder is characterised by :",
+    "hi": "ध्यान न्यूनता अतिक्रियाशीलता विकार की विशेषता है :"
+   },
+   "options": {
+    "en": [
+     "Ongoing pattern of impulsivity.",
+     "Restricted and repetitive behavioural patterns.",
+     "Delayed motor and language skills.",
+     "High levels of depression and mood swings."
+    ],
+    "hi": [
+     "आवेग पैटर्न का लगातार सिलसिला",
+     "प्रतिबंधित और दोहरावदार व्यवहार पैटर्न",
+     "विलंबित गतिक और भाषा कौशल",
+     "उच्च स्तर का अवसाद और मिजाज में उतार-चढ़ाव"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "ADHD is marked by an ongoing pattern of inattention, hyperactivity and impulsivity. Repetitive behaviour points to autism.",
+    "hi": "ADHD में असावधानी, अतिसक्रियता और आवेगशीलता का लगातार पैटर्न होता है। दोहरावदार व्यवहार स्वलीनता का संकेत है।"
+   }
+  },
+  {
+   "id": "p26c30",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "Which of the following is an effective way to promote critical thinking in the classroom?",
+    "hi": "कक्षा में आलोचनात्मक सोच को बढ़ावा देने के लिए निम्नलिखित में से कौन-सा प्रभावी तरीका है?"
+   },
+   "options": {
+    "en": [
+     "Encouraging rote memorization of facts.",
+     "Discouraging students from asking questions.",
+     "Encouraging students to think independently and questioning assumptions.",
+     "Providing students with a set of predetermined answers to choose from."
+    ],
+    "hi": [
+     "तथ्यों को रटने के लिए प्रोत्साहित करना।",
+     "विद्यार्थियों को प्रश्न पूछने से हतोत्साहित करना।",
+     "छात्रों को स्वतंत्र रूप से सोचने और धारणाओं पर सवाल उठाने के लिए प्रोत्साहित करना।",
+     "छात्रों को चुनने के लिए पूर्व-निर्धारित उत्तरों का एक सेट प्रदान करना।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Critical thinking grows when children think independently and question assumptions, not when they memorise or pick from fixed answers.",
+    "hi": "आलोचनात्मक सोच तब बढ़ती है जब बच्चे स्वतंत्र रूप से सोचें और मान्यताओं पर सवाल उठाएँ, रटने या तय उत्तरों में से चुनने से नहीं।"
+   }
+  },
+  {
+   "id": "p26c28",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "Read the following statements : Assertion (A) : Teachers who believe in constructivist pedagogy should provide a lot of materials to the children. Reason (R) : Young children depend solely on verbal instructions and lectures for meaningful learning. Choose the correct option.",
+    "hi": "निम्नलिखित कथनों को पढ़िए : अभिकथन (A) : रचनावादी शिक्षाशास्त्र में विश्वास रखने वाले शिक्षकों को बच्चों को ढेर सारी सामग्री उपलब्ध करानी चाहिए। कारण (R) : छोटे बच्चे अर्थपूर्ण सीखने के लिए केवल मौखिक निर्देश व व्याख्यान पर निर्भर होते हैं। सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true but R is not the correct explanation of A.",
+     "A is true but R is false.",
+     "Both A and R are false."
+    ],
+    "hi": [
+     "A और R दोनों सही हैं तथा A की R सही व्याख्या करता है।",
+     "A और R दोनों सही हैं लेकिन A की R सही व्याख्या नहीं करता है।",
+     "A सही है लेकिन R गलत है।",
+     "A और R दोनों गलत हैं।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A is true: constructivist teachers give children plenty of materials to explore. R is false: young children learn meaningfully through hands-on experience, not lectures alone.",
+    "hi": "A सही है: रचनावादी शिक्षक बच्चों को खोजबीन के लिए ढेर सारी सामग्री देते हैं। R गलत है: छोटे बच्चे केवल व्याख्यान से नहीं, हाथ से करके अर्थपूर्ण ढंग से सीखते हैं।"
+   }
+  },
+  {
+   "id": "p26b13",
+   "section": "cdp",
+   "concept": "gender",
+   "q": {
+    "en": "Which of the following is an effective way to reduce the influence of gender stereotypes amongst children prevalent in society ?",
+    "hi": "निम्नलिखित में से समाज में प्रचलित जेंडर रूढ़िवादिता के प्रभाव को बच्चों के बीच कम करने का एक प्रभावी तरीका कौन-सा है ?"
+   },
+   "options": {
+    "en": [
+     "Providing children with materials that are gender-specific.",
+     "Exposing children to diverse gender roles and encouraging them to pursue their interests.",
+     "Assuming that children will naturally incline towards gender-neutral activities and interests.",
+     "Encouraging children to conform to traditional gender roles."
+    ],
+    "hi": [
+     "बच्चों को जेंडर-विशिष्ट सामग्री प्रदान करना।",
+     "बच्चों को विविध जेंडर भूमिकाओं से परिचित कराना और उन्हें अपनी रुचियों को आगे बढ़ाने के लिए प्रोत्साहित करना।",
+     "यह मान लेना कि बच्चे स्वाभाविक रूप से अपने आप जेंडर-तटस्थ गतिविधियों और रुचियों को अपना लेंगे।",
+     "बच्चों को पारंपरिक जेंडर भूमिकाओं के अनुरूप प्रोत्साहित करना।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Showing children diverse gender roles and encouraging their own interests reduces the hold of stereotypes.",
+    "hi": "बच्चों को विविध जेंडर भूमिकाओं से परिचित कराना और उनकी रुचियों को प्रोत्साहित करना रूढ़ियों के प्रभाव को कम करता है।"
+   }
+  },
+  {
+   "id": "p26b17",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "As per Lev Vygotsky, ‘inner speech’ :",
+    "hi": "लेव वायगोत्स्की के अनुसार, ‘आंतरिक वाक्’ :"
+   },
+   "options": {
+    "en": [
+     "hinders the cognitive development of children.",
+     "is a sign of cognitive immaturity among children.",
+     "occurs from birth until the age of three.",
+     "helps in reasoning and organizing thoughts."
+    ],
+    "hi": [
+     "बच्चों के संज्ञानात्मक विकास में बाधा डालती है।",
+     "बच्चों में संज्ञानात्मक अपरिपक्वता का एक लक्षण है।",
+     "जन्म से लेकर तीन वर्ष की उम्र तक होती है।",
+     "तर्क करने और विचारों को व्यवस्थित करने में मदद करती है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "For Vygotsky, inner speech helps children reason and organise their thoughts.",
+    "hi": "वायगोत्स्की के अनुसार आंतरिक वाक् बच्चों को तर्क करने और विचार व्यवस्थित करने में मदद करती है।"
+   }
+  },
+  {
+   "id": "p26k12",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "Which of the following age-group corresponds to middle childhood ?",
+    "hi": "निम्नलिखित में से कौन-सा आयु-समूह मध्य बाल्यावस्था के अंतर्गत आता है ?"
+   },
+   "options": {
+    "en": [
+     "6 – 11 years",
+     "12 – 16 years",
+     "3 – 5 years",
+     "Birth to 2 years"
+    ],
+    "hi": [
+     "6 – 11 वर्ष",
+     "12 – 16 वर्ष",
+     "3 – 5 वर्ष",
+     "जन्म से 2 वर्ष तक (6)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Middle childhood is roughly 6 to 11 years. 3 to 5 years is early childhood and 12 onwards is adolescence.",
+    "hi": "मध्य बाल्यावस्था लगभग 6 से 11 वर्ष है। 3 से 5 वर्ष प्रारंभिक बाल्यावस्था है और 12 वर्ष से किशोरावस्था शुरू होती है।"
+   }
+  },
+  {
+   "id": "p26b08",
+   "section": "cdp",
+   "concept": "learning_theories",
+   "q": {
+    "en": "Which of the following are important to ensure meaningful learning ?\n(i) Provisioning of emotional support.\n(ii) An atmosphere of competition and rivalry.\n(iii) Opportunities for doing and experimenting.\n(iv) Standardised curriculum.",
+    "hi": "सार्थक अधिगम सुनिश्चित करने के लिए निम्नलिखित में से कौन से महत्वपूर्ण हैं ?\n(i) भावनात्मक समर्थन का प्रावधान।\n(ii) प्रतिस्पर्धा और प्रतिद्वंद्विता का माहौल।\n(iii) करने और प्रयोग करने के अवसर।\n(iv) मानकीकृत पाठ्यक्रम।"
+   },
+   "options": {
+    "en": [
+     "(ii), (iii), (iv)",
+     "(iii), (iv)",
+     "(i), (iii)",
+     "(i), (iii), (iv)"
+    ],
+    "hi": [
+     "(ii), (iii), (iv)",
+     "(iii), (iv)",
+     "(i), (iii)",
+     "(i), (iii), (iv)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Meaningful learning needs emotional support and chances to do and experiment. Competition and a standardised curriculum do not help.",
+    "hi": "सार्थक अधिगम के लिए भावनात्मक समर्थन और करने व प्रयोग करने के अवसर आवश्यक हैं। प्रतिस्पर्धा और मानकीकृत पाठ्यक्रम सहायक नहीं हैं।"
+   }
+  },
+  {
+   "id": "p24c28",
+   "section": "cdp",
+   "concept": "motivation",
+   "q": {
+    "en": "Which of the following correctly describes extrinsic motivation?",
+    "hi": "निम्न में से कौन सा बाहरी अभिप्रेरणा का सही वर्णन करता है ?"
+   },
+   "options": {
+    "en": [
+     "Motivation that comes from environmental consequences.",
+     "Motivation that comes from a sense of personal satisfaction.",
+     "Motivation that comes from personal enjoyment of the task.",
+     "Motivation that comes from internal factors."
+    ],
+    "hi": [
+     "अभिप्रेरणा जो पर्यावरणीय परिणामों से आती है।",
+     "अभिप्रेरणा जो व्यक्तिगत संतुष्टि की भावना से आती है।",
+     "अभिप्रेरणा जो कार्य के व्यक्तिगत आनंद से आती है।",
+     "अभिप्रेरणा जो आंतरिक कारकों से आती है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Extrinsic motivation comes from outside consequences such as rewards, marks or praise. The other three describe intrinsic motivation.",
+    "hi": "बाहरी अभिप्रेरणा बाहर के परिणामों से आती है, जैसे इनाम, अंक या प्रशंसा। बाकी तीनों आंतरिक अभिप्रेरणा के वर्णन हैं।"
+   }
+  },
+  {
+   "id": "p26k01",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : At any age, the teacher should focus on what the child cannot do rather than what they can do with help or support.\nReason (R) : Lev Vygotsky proposed that learning should include only those behaviours that the child can do independently.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : किसी भी उम्र में, शिक्षकों को इस बात पर ध्यान देना चाहिए कि बच्चा क्या नहीं कर सकता है, बजाय इसके कि वे मदद या समर्थन से क्या कर सकते हैं।\nकारण (R) : लेव वायगोत्स्की ने प्रस्तावित किया है कि सीखने में केवल उन व्यवहारों को शामिल किया जाना चाहिए जो बच्चा स्वतंत्र रूप से कर सकता है।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "(A) is true, but (R) false.",
+     "Both (A) and (R) are false.",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) ग़लत है।",
+     "(A) और (R) दोनों ग़लत हैं।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Both are false. Vygotsky asks teachers to focus on what a child can do with help (the zone of proximal development), and he did not limit learning to what a child can do alone.",
+    "hi": "दोनों गलत हैं। वायगोत्स्की के अनुसार शिक्षक को उस पर ध्यान देना चाहिए जो बच्चा मदद से कर सकता है (समीपस्थ विकास का क्षेत्र), और उन्होंने सीखने को केवल स्वतंत्र रूप से किए जाने वाले व्यवहार तक सीमित नहीं किया।"
+   }
+  },
+  {
+   "id": "p24c11",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "Meaningful learning is primarily NOT about:",
+    "hi": "अर्थपूर्ण अधिगम मुख्य रूप से किसके बारे में नहीं है?"
+   },
+   "options": {
+    "en": [
+     "memorizing information",
+     "understanding the concept",
+     "constructing knowledge",
+     "developing skills"
+    ],
+    "hi": [
+     "जानकारी को रटना",
+     "अवधारणाओं को समझना",
+     "ज्ञान का निर्माण",
+     "कौशलों का विकास"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Meaningful learning links new ideas to existing understanding. Rote memorising is the opposite of it.",
+    "hi": "अर्थपूर्ण अधिगम नए विचारों को पहले की समझ से जोड़ता है। रटना इसका उल्टा है।"
+   }
+  },
+  {
+   "id": "p26b03",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "__________ refers to the time of development when an individual is most ready to acquire a new skill or ability and it is difficult to compensate for the loss of this later on in life.",
+    "hi": "__________ विकास के उस समय को संदर्भित करता है/करते हैं जब कोई व्यक्ति एक नया कौशल या क्षमता प्राप्त करने के लिए सबसे ज्यादा तैयार होता है, और बाद में जीवन में इसके नुकसान की भरपाई करना मुश्किल होता है।"
+   },
+   "options": {
+    "en": [
+     "Developmental Task",
+     "Sensitive Period",
+     "Zone of Proximal Development",
+     "Developmental Milestone"
+    ],
+    "hi": [
+     "विकासात्मक कार्य",
+     "संवेदनशील अवधि",
+     "समीपस्थ विकास का क्षेत्र",
+     "विकासात्मक प्रतिमान"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A sensitive period is the time when a child is most ready to learn a skill; missing it is hard to make up later.",
+    "hi": "संवेदनशील अवधि वह समय है जब बच्चा किसी कौशल को सीखने के लिए सबसे अधिक तैयार होता है; यह छूट जाए तो बाद में भरपाई कठिन होती है।"
+   }
+  },
+  {
+   "id": "p26b25",
+   "section": "cdp",
+   "concept": "motivation",
+   "q": {
+    "en": "Students with mastery goal orientation set :",
+    "hi": "महारत लक्ष्य उन्मुखीकरण वाले छात्र -"
+   },
+   "options": {
+    "en": [
+     "high goals to impress others.",
+     "low goals to avoid failure.",
+     "moderate goals motivated by fear and shame.",
+     "realistic learning goals."
+    ],
+    "hi": [
+     "दूसरों को प्रभावित करने के लिए उच्च लक्ष्य तय करते हैं।",
+     "असफलता से बचने के लिए कम लक्ष्य तय करते हैं।",
+     "डर और शर्म से प्रेरित मध्यम लक्ष्य तय करते हैं।",
+     "यथार्थवादी सीखने के लक्ष्य तय करते हैं।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Students with mastery goals want to learn and improve, so they set realistic learning goals rather than goals to impress or avoid failure.",
+    "hi": "महारत लक्ष्य वाले छात्र सीखना और सुधरना चाहते हैं, इसलिए वे दूसरों को प्रभावित करने या असफलता से बचने के बजाय यथार्थवादी लक्ष्य तय करते हैं।"
+   }
+  },
+  {
+   "id": "p26k02",
+   "section": "cdp",
+   "concept": "intelligence",
+   "q": {
+    "en": "Which of the following statements about gifted children is correct ?",
+    "hi": "प्रतिभाशाली बच्चों के बारे में निम्नलिखित में से कौन-सा कथन सही है ?"
+   },
+   "options": {
+    "en": [
+     "Gifted children have superior academic, social as well as emotional skills.",
+     "Gifted children excel in all areas of academics as well as in extra-curricular activities.",
+     "Gifted children have a high degree of mental ability in specific domain of knowledge.",
+     "Gifted children come up with novel and original solutions to given problems."
+    ],
+    "hi": [
+     "प्रतिभाशाली बच्चों में बेहतर शैक्षणिक, सामाजिक और भावनात्मक कौशल होते हैं।",
+     "प्रतिभाशाली बच्चे शिक्षा के सभी क्षेत्रों के साथ-साथ अतिरिक्त पाठ्यक्रम गतिविधियों में भी उत्कृष्ट प्रदर्शन करते हैं।",
+     "प्रतिभाशाली बच्चों में ज्ञान के विशिष्ट क्षेत्र में उच्च स्तर की मानसिक क्षमता होती है।",
+     "प्रतिभाशाली बच्चे दी गई समस्याओं के लिए नए और मूल समाधान लेकर आते हैं। (3)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Giftedness usually means a high level of mental ability in a specific domain. Gifted children are not automatically better in every academic, social or emotional area.",
+    "hi": "प्रतिभाशाली होने का अर्थ सामान्यतः किसी विशिष्ट क्षेत्र में उच्च मानसिक क्षमता है। ऐसे बच्चे हर शैक्षणिक, सामाजिक या भावनात्मक क्षेत्र में अपने-आप बेहतर नहीं होते।"
+   }
+  },
+  {
+   "id": "p26c02",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "Which of the following statements about development is correct?",
+    "hi": "विकास के बारे में निम्नलिखित में से कौन-सा कथन सही है?"
+   },
+   "options": {
+    "en": [
+     "Development in children can be predicted very accurately.",
+     "Development is a simple and unitary process.",
+     "Development can always be measured precisely.",
+     "Development is multidimensional and multidirectional."
+    ],
+    "hi": [
+     "बच्चों में विकास का बहुत सटीक अनुमान लगाया जा सकता है।",
+     "विकास एक सरल और एकात्मक प्रक्रिया है।",
+     "विकास को हमेशा सटीक तौर पर मापा जा सकता है।",
+     "विकास बहु-आयामी और बहु-दिशात्मक होता है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Development is multidimensional (physical, cognitive, social, emotional) and multidirectional (some abilities grow while others decline). It cannot be predicted or measured precisely.",
+    "hi": "विकास बहु-आयामी (शारीरिक, संज्ञानात्मक, सामाजिक, संवेगात्मक) और बहु-दिशात्मक (कुछ क्षमताएँ बढ़ती हैं, कुछ घटती हैं) होता है। इसका सटीक अनुमान या माप संभव नहीं।"
+   }
+  },
+  {
+   "id": "p26b14",
+   "section": "cdp",
+   "concept": "learning_theories",
+   "q": {
+    "en": "Which of the following hinders the process of effective problem solving ?",
+    "hi": "निम्नलिखित में से कौन प्रभावी समस्या समाधान की प्रक्रिया में बाधा डालता है ?"
+   },
+   "options": {
+    "en": [
+     "Concept mapping",
+     "Brainstorming",
+     "Analogical thinking",
+     "Response set"
+    ],
+    "hi": [
+     "अवधारणा मानचित्रण",
+     "विचार-मंथन (ब्रेनस्टॉर्मिंग)",
+     "सादृश्य सोच",
+     "अनुक्रिया समुच्चय"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A response set (sticking to an old way of solving) blocks problem-solving. Concept maps, brainstorming and analogies help it.",
+    "hi": "अनुक्रिया समुच्चय (पुराने तरीके से ही हल करने की आदत) समस्या-समाधान में बाधा है। अवधारणा मानचित्र, विचार-मंथन और सादृश्य सहायक हैं।"
+   }
+  },
+  {
+   "id": "p26c08",
+   "section": "cdp",
+   "concept": "gender",
+   "q": {
+    "en": "_____ is the process by which children become aware of their gender roles.",
+    "hi": "_____ वह प्रक्रिया है, जिसके द्वारा बच्चे अपनी जेंडर भूमिकाओं के बारे में जागरूक हो जाते हैं।"
+   },
+   "options": {
+    "en": [
+     "Gender typing",
+     "Gender equality",
+     "Gender relatedness",
+     "Gender homogeneity"
+    ],
+    "hi": [
+     "जेंडर वर्गीकरण (टाइपिंग)",
+     "जेंडर समानता",
+     "जेंडर संबंधता",
+     "जेंडर समरूपता"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Gender typing is the process by which children learn the roles, behaviours and attitudes their society links with being male or female.",
+    "hi": "जेंडर टाइपिंग वह प्रक्रिया है जिससे बच्चे समाज द्वारा पुरुष या स्त्री से जोड़ी गई भूमिकाएँ, व्यवहार और दृष्टिकोण सीखते हैं।"
+   }
+  },
+  {
+   "id": "p26m56",
+   "section": "maths",
+   "concept": "m_errors",
+   "q": {
+    "en": "A child writes five hundred three as 5003. It shows that",
+    "hi": "एक बच्चा पाँच सौ तीन को 5003 लिखता है। यह दर्शाता है कि"
+   },
+   "options": {
+    "en": [
+     "the child needs to learn counting",
+     "the child does not know how to write numbers in words",
+     "the child does not know the concept of place value",
+     "the child needs to learn recognition of digits"
+    ],
+    "hi": [
+     "बच्चे को गिनती सीखने की जरूरत है",
+     "बच्चे को नहीं पता कि संख्याएँ शब्दों में कैसे लिखी जाती हैं",
+     "बच्चा स्थानीय मान की अवधारणा को नहीं जानता",
+     "बच्चे को अंकों की पहचान सीखने की जरूरत है"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Writing 500 then 3 (5003) shows the child has not understood place value.",
+    "hi": "500 और फिर 3 लिखना (5003) दिखाता है कि बच्चे ने स्थानीय मान नहीं समझा।"
+   }
+  },
+  {
+   "id": "p26n34",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "If 3024 = p⁴ × q³ × r, where p, q and r are prime numbers, then what is the value of (3p – 5q + r) ?",
+    "hi": "यदि 3024 = p⁴ × q³ × r है, जहाँ p, q तथा r अभाज्य संख्याएँ हैं, तो (3p – 5q + r) का मान क्या है ?"
+   },
+   "options": {
+    "en": [
+     "– 4",
+     "– 2",
+     "0",
+     "2"
+    ],
+    "hi": [
+     "– 4",
+     "– 2",
+     "0",
+     "2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "3024 = 2⁴ × 3³ × 7, so p = 2, q = 3, r = 7. Then 3p – 5q + r = 6 – 15 + 7 = –2.",
+    "hi": "3024 = 2⁴ × 3³ × 7, अतः p = 2, q = 3, r = 7। तब 3p – 5q + r = 6 – 15 + 7 = –2।"
+   }
+  },
+  {
+   "id": "p26n31",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "What is the sum of the next two numbers in the following pattern ?\n13, 17, 19, 23, 29, ____, ____",
+    "hi": "निम्न पैटर्न में अगली दो संख्याओं का योग क्या है ?\n13, 17, 19, 23, 29, ____, ____"
+   },
+   "options": {
+    "en": [
+     "68",
+     "71",
+     "69",
+     "67"
+    ],
+    "hi": [
+     "68",
+     "71",
+     "69",
+     "67"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The pattern is consecutive prime numbers. After 29 come 31 and 37, and 31 + 37 = 68.",
+    "hi": "यह क्रमागत अभाज्य संख्याओं का पैटर्न है। 29 के बाद 31 और 37 आते हैं, और 31 + 37 = 68।"
+   }
+  },
+  {
+   "id": "p24m47",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The missing numbers in the pattern 12, 14, 17, 13, 8, 14, 21, _, _ are respectively :",
+    "hi": "पैटर्न 12, 14, 17, 13, 8, 14, 21, _, _ में लुप्त दो संख्याएँ क्रमशः हैं :"
+   },
+   "options": {
+    "en": [
+     "14, 5",
+     "13, 4",
+     "15, 7",
+     "12, 3"
+    ],
+    "hi": [
+     "14, 5",
+     "13, 4",
+     "15, 7",
+     "12, 3"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The steps are +2, +3, −4, −5, +6, +7, so next come −8 and −9: 21 − 8 = 13, 13 − 9 = 4.",
+    "hi": "अंतर +2, +3, −4, −5, +6, +7 हैं, इसलिए आगे −8 और −9: 21 − 8 = 13, 13 − 9 = 4."
+   }
+  },
+  {
+   "id": "p24m46",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The sum of the greatest and smallest six digit numbers that can be formed from the digits 5, 9, 0, 2, 8 and 6 (without repetition) is:",
+    "hi": "अंकों 5, 9, 0, 2, 8 और 6 से (बिना पुनरावर्ती के) 6 अंकों की बनाई जा सकने वाली सबसे बड़ी और सबसे छोटी संख्याओं का योग है :"
+   },
+   "options": {
+    "en": [
+     "1192290",
+     "1192209",
+     "1292290",
+     "1292209"
+    ],
+    "hi": [
+     "1192290",
+     "1192209",
+     "1292290",
+     "1292209"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Greatest = 986520. Smallest = 205689 (0 cannot be first, so it goes second). Sum = 1192209.",
+    "hi": "सबसे बड़ी = 986520. सबसे छोटी = 205689 (0 पहले नहीं आ सकता, इसलिए दूसरे स्थान पर)। योग = 1192209."
+   }
+  },
+  {
+   "id": "p26n60",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Which of the following represents a non-traditional view of mathematics education at primary level ?",
+    "hi": "निम्नलिखित में से कौन-सा प्राथमिक स्तर पर गणित शिक्षा के एक ग़ैर-पारंपरिक दृष्टिकोण का प्रतिनिधित्व करता है ?"
+   },
+   "options": {
+    "en": [
+     "It is to prepare learners for higher mathematics.",
+     "It is about making sense of mathematical objects, data, spatial forms and patterns.",
+     "It is about rules and methods of solving problems.",
+     "It is a set of problems to be solved in a prescribed manner."
+    ],
+    "hi": [
+     "यह शिक्षार्थियों को उच्च गणित के लिए तैयार करता है।",
+     "यह गणितीय वस्तुओं, आँकड़ों, दिक्स्थान रूपों और पैटर्न का बोध कराता है।",
+     "यह समस्याओं को हल करने के नियमों और तरीकों के बारे में है।",
+     "यह निर्धारित तरीके से हल करने के लिए समस्याओं का एक समूह है।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The modern view sees primary maths as making sense of objects, data, shapes and patterns, not following rules in a prescribed way.",
+    "hi": "आधुनिक दृष्टिकोण में प्राथमिक गणित वस्तुओं, आँकड़ों, आकृतियों और पैटर्नों को समझना है, न कि तय तरीके से नियम अपनाना।"
+   }
+  },
+  {
+   "id": "p26m31",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "What is the sum of all the prime numbers between 12 and 49?",
+    "hi": "12 और 49 के बीच सभी अभाज्य संख्याओं का योग क्या है?"
+   },
+   "options": {
+    "en": [
+     "299",
+     "300",
+     "301",
+     "302"
+    ],
+    "hi": [
+     "299",
+     "300",
+     "301",
+     "302"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Primes between 12 and 49: 13, 17, 19, 23, 29, 31, 37, 41, 43, 47. Their sum is 300.",
+    "hi": "12 और 49 के बीच अभाज्य संख्याएँ: 13, 17, 19, 23, 29, 31, 37, 41, 43, 47. इनका योग 300 है।"
+   }
+  },
+  {
+   "id": "p26g56",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "The perimeter of a rectangle is 410 m and its length is 123 m. The breadth of the rectangle (in m) is :",
+    "hi": "एक आयत का परिमाप 410 m है और इसकी लंबाई 123 m है। आयत की चौड़ाई (m में) है :"
+   },
+   "options": {
+    "en": [
+     "82",
+     "86",
+     "88",
+     "92"
+    ],
+    "hi": [
+     "82",
+     "86",
+     "88",
+     "92"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Length + breadth = 410 ÷ 2 = 205 m, so breadth = 205 – 123 = 82 m.",
+    "hi": "लंबाई + चौड़ाई = 410 ÷ 2 = 205 m, अतः चौड़ाई = 205 – 123 = 82 m।"
+   }
+  },
+  {
+   "id": "p26n39",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "The internal length, breadth and height of a rectangular box are 12 cm, 10 cm and 7 cm, respectively. How many such boxes are needed to pack 6720 centimetre cubes ?",
+    "hi": "किसी आयताकार डिब्बे की आंतरिक लंबाई, चौड़ाई और ऊँ चाई क्रमशः 12 cm, 10 cm तथा 7 cm हैं। 6720 सेंटीमीटर घनों को पैक करने के लिए, ऐसे कितने डिब्बों की आवश्यकता है ?"
+   },
+   "options": {
+    "en": [
+     "7",
+     "6",
+     "9",
+     "8"
+    ],
+    "hi": [
+     "7",
+     "6",
+     "9",
+     "8"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "One box holds 12 × 10 × 7 = 840 cubes, so 6720 ÷ 840 = 8 boxes.",
+    "hi": "एक डिब्बे में 12 × 10 × 7 = 840 घन आते हैं, अतः 6720 ÷ 840 = 8 डिब्बे।"
+   }
+  },
+  {
+   "id": "p26g36",
+   "section": "maths",
+   "concept": "assessment",
+   "q": {
+    "en": "One of the most important purposes of assessment in mathematics at primary school level is to :",
+    "hi": "प्राथमिक विद्यालयी स्तर पर गणित में आकलन का कौन-सा एक सबसे महत्वपूर्ण उद्देश्य है ?"
+   },
+   "options": {
+    "en": [
+     "find out important learning gaps and likewise make modifications in the pedagogy",
+     "prepare learners for secondary and high school mathematics",
+     "find out mathematicians of the future",
+     "determine learner’s intelligence levels"
+    ],
+    "hi": [
+     "अधिगम में रह गई महत्वपूर्ण कमियों का पता लगाना और उसके अनुसार शिक्षाशास्त्र में संशोधन करना",
+     "माध्यमिक और उच्च विद्यालय के गणित के लिए शिक्षार्थियों को तैयार करना",
+     "भविष्य के गणितज्ञों को पहचानना",
+     "शिक्षार्थी के बुद्धि स्तर का निर्धारण करना"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Assessment in primary maths should find learning gaps so the teacher can change the teaching.",
+    "hi": "प्राथमिक गणित में आकलन का उद्देश्य अधिगम की कमियाँ पहचानना है ताकि शिक्षक शिक्षण में बदलाव कर सके।"
+   }
+  },
+  {
+   "id": "p26n46",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "A primary class mathematics teacher gave his students the following problem to solve :\n“If the price of one toy car is ₹ 50, then what would be the cost of 25 such toy cars ?”\nOne of the students responded, “Ten cars will be ₹ 500; twenty cars will be ₹ 1,000; five cars will be ₹ 250; so the total cost is ₹ 1,250.”\nWhat are the heuristics used by the student in the above algorithm ?",
+    "hi": "प्राथमिक कक्षा के गणित के एक शिक्षक ने अपने विद्यार्थियों को निम्नलिखित समस्या हल करने के लिए दी :\n“यदि एक खिलौना गाड़ी की कीमत ₹ 50 है, तो ऐसी 25 खिलौना गाड़ियों की कीमत क्या होगी ?”\nएक विद्यार्थी ने जवाब दिया, “दस गाड़ियाँ होंगी ₹ 500 की; बीस गाड़ियाँ होंगी ₹ 1,000 की; पाँच गाड़ियाँ होंगी ₹ 250 की; तो इसलिए कुल कीमत हुई ₹ 1,250।”\nऊपर दी गई कलनविधि में विद्यार्थी द्वारा किस स्वत:शोध प्रणाली (ह्यूरिस्टिक्स) का उपयोग किया गया है ?"
+   },
+   "options": {
+    "en": [
+     "The commutative law of addition",
+     "Decomposition and associative law",
+     "Decomposition and repeated groupings",
+     "The associative law of multipliation"
+    ],
+    "hi": [
+     "योग का क्रमविनिमेय नियम",
+     "अपघटन और साहचर्य नियम",
+     "अपघटन और पुनरावर्ती समूहीकरण",
+     "गुणन का साहचर्य नियम"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The student split 25 into 10 + 10 + 5 (decomposition) and added the cost of each group (repeated grouping).",
+    "hi": "विद्यार्थी ने 25 को 10 + 10 + 5 में तोड़ा (विघटन) और हर समूह का मूल्य जोड़ा (बार-बार समूह बनाना)।"
+   }
+  },
+  {
+   "id": "p26n56",
+   "section": "maths",
+   "concept": "policy",
+   "q": {
+    "en": "National Education Policy, 2020 (NEP 2020) does not lay emphasis on ____________.",
+    "hi": "राष्ट्रीय शिक्षा नीति, 2020 (NEP 2020) ___________ पर बल नहीं देती।"
+   },
+   "options": {
+    "en": [
+     "Conceptual understanding",
+     "Experiential learning",
+     "Learning through activities",
+     "Rote learning"
+    ],
+    "hi": [
+     "अवधारणात्मक समझ",
+     "अनुभव-आधारित अधिगम",
+     "क्रियाकलापों द्वारा सीखने",
+     "रटकर याद करने"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "NEP 2020 stresses conceptual understanding and experiential, activity-based learning, and moves away from rote learning.",
+    "hi": "NEP 2020 संकल्पनात्मक समझ और अनुभवात्मक, गतिविधि-आधारित अधिगम पर ज़ोर देती है और रटने से दूर जाती है।"
+   }
+  },
+  {
+   "id": "p26m48",
+   "section": "maths",
+   "concept": "m_prenumber",
+   "q": {
+    "en": "Which of the following pre-number concepts are relevant for building the understanding of mathematical concepts at foundational stage?",
+    "hi": "निम्नलिखित में से कौन-सी संख्या-पूर्व अवधारणाएँ बुनियादी स्तर पर गणितीय अवधारणाओं की समझ के निर्माण के लिए प्रासंगिक हैं?"
+   },
+   "options": {
+    "en": [
+     "Basic operations",
+     "Place value and numeration",
+     "Geometrical shapes",
+     "Classification and ordering"
+    ],
+    "hi": [
+     "मूलभूत संक्रियाएँ",
+     "स्थानीय मान और संख्यान",
+     "ज्यामितीय आकृतियाँ",
+     "वर्गीकरण और क्रमबद्धता"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Classification and ordering (seriation) are pre-number concepts. Operations and place value come after number sense.",
+    "hi": "वर्गीकरण और क्रमबद्धता संख्या-पूर्व अवधारणाएँ हैं। संक्रियाएँ और स्थानीय मान संख्या-बोध के बाद आते हैं।"
+   }
+  },
+  {
+   "id": "p26g44",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The difference between the greatest and smallest five digit numbers that can be formed using the digits 8, 2, 7, 0 and 6 only once is :",
+    "hi": "अंकों 8, 2, 7, 0 और 6 का केवल एक बार उपयोग करके पाँच अंकों की बनाई जा सकने वाली सबसे बड़ी और सबसे छोटी संख्याओं का अंतर है :"
+   },
+   "options": {
+    "en": [
+     "65942",
+     "66942",
+     "67942",
+     "56942"
+    ],
+    "hi": [
+     "65942",
+     "66942",
+     "67942",
+     "56942"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Greatest number: 87620. Smallest (no leading 0): 20678. Difference = 66942.",
+    "hi": "सबसे बड़ी संख्या: 87620। सबसे छोटी (0 से शुरू नहीं): 20678। अंतर = 66942।"
+   }
+  },
+  {
+   "id": "p24m55",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "According to National Curriculum Framework 2005 mathematics teachers need to shift towards :\n(a) Promoting memorization and rigorous algorithms\n(b) Mathematical reasoning and logic\n(c) Becoming sole authority for right answers\nChoose the correct option :",
+    "hi": "राष्ट्रीय पाठ्यचर्या रूपरेखा 2005 के अनुसार गणित के शिक्षकों को इस ओर ध्यान केंद्रित करने की ज़रूरत है :\n(a) संस्मरण और गहन रूप से एल्गोरिदम को बढ़ावा देना\n(b) गणितीय तर्क विचार\n(c) सही उत्तरों के लिए एकमात्र अधिकारी बनना\nसही विकल्प चुनें :"
+   },
+   "options": {
+    "en": [
+     "Only (b)",
+     "(b) and (c)",
+     "Only (a)",
+     "(a) and (b)"
+    ],
+    "hi": [
+     "केवल (b)",
+     "(b) और (c)",
+     "केवल (a)",
+     "(a) और (b)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "NCF 2005 wants mathematics to build reasoning and logic, not rote algorithms, and wants the teacher as a facilitator rather than the sole authority on answers.",
+    "hi": "NCF 2005 चाहता है कि गणित तर्क और चिंतन विकसित करे, रटी हुई विधियाँ नहीं, और शिक्षक उत्तरों का एकमात्र अधिकारी नहीं बल्कि सहायक बने।"
+   }
+  },
+  {
+   "id": "p24m44",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "Radha walks 3 km 725 m per day on Monday, Wednesday and Friday, whereas she walks 2 km 9 m per day on Tuesday and Thursday. Total distance covered by her from Monday to Friday is:",
+    "hi": "राधा सोमवार, बुधवार और शुक्रवार को प्रतिदिन 3 km 725 m चलती है, जबकि मंगलवार और बृहस्पतिवार को वह प्रतिदिन 2 km 9 m चलती है। उसके द्वारा सोमवार से शुक्रवार तक चली गई कुल दूरी है :"
+   },
+   "options": {
+    "en": [
+     "15.355 km",
+     "15.193 km",
+     "16.975 km",
+     "16.202 km"
+    ],
+    "hi": [
+     "15.355 km",
+     "15.193 km",
+     "16.975 km",
+     "16.202 km"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "3 × 3.725 = 11.175 km and 2 × 2.009 = 4.018 km. Total = 15.193 km. (Note 2 km 9 m = 2.009 km, not 2.9 km.)",
+    "hi": "3 × 3.725 = 11.175 km और 2 × 2.009 = 4.018 km. कुल = 15.193 km. (ध्यान दें 2 km 9 m = 2.009 km, 2.9 km नहीं।)"
+   }
+  },
+  {
+   "id": "p26n35",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "If the number of faces and edges of a polyhedron is 5 and 8 respectively, then the number of its vertices is :",
+    "hi": "यदि किसी बहुफलकी के फलकों और किनारों की संख्याएँ क्रमशः 5 और 8 हैं, तो उसके शीर्षों की संख्या है :"
+   },
+   "options": {
+    "en": [
+     "8",
+     "5",
+     "10",
+     "15"
+    ],
+    "hi": [
+     "8",
+     "5",
+     "10",
+     "15"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Euler's formula F + V – E = 2 gives 5 + V – 8 = 2, so V = 5 (a square pyramid).",
+    "hi": "ऑयलर सूत्र F + V – E = 2 से 5 + V – 8 = 2, अतः V = 5 (वर्ग आधार वाला पिरामिड)।"
+   }
+  },
+  {
+   "id": "p26m59",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "One of the main guiding principles of the National Education Policy, 2020 is ‘‘The highest priority is to achieve foundational literacy and numeracy at _____ by all the students’’.",
+    "hi": "राष्ट्रीय शिक्षा नीति, 2020 के मुख्य मार्गदर्शक सिद्धान्तों में से एक है कि “सभी विद्यार्थियों द्वारा _____ तक मूलभूत साक्षरता और संख्या ज्ञान प्राप्त करना सर्वाेच्च प्राथमिकता है”।"
+   },
+   "options": {
+    "en": [
+     "grade 1",
+     "grade 3",
+     "grade 2",
+     "grade 5"
+    ],
+    "hi": [
+     "कक्षा 1",
+     "कक्षा 3",
+     "कक्षा 2",
+     "कक्षा 5"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "NEP 2020 makes foundational literacy and numeracy for all by Grade 3 the highest priority.",
+    "hi": "NEP 2020 सभी बच्चों के लिए कक्षा 3 तक मूलभूत साक्षरता और संख्या ज्ञान को सर्वोच्च प्राथमिकता देती है।"
+   }
+  },
+  {
+   "id": "p24m43",
+   "section": "maths",
+   "concept": "fractions",
+   "q": {
+    "en": "Which of the following statements is NOT true with respect to the concept of Fractions?",
+    "hi": "भिन्नों की अवधारणा के संदर्भ में निम्नलिखित में से कौन-सा कथन सत्य नहीं है?"
+   },
+   "options": {
+    "en": [
+     "It represents a part of a collection of same objects",
+     "The mathematical notation of a fraction can be represented as a ratio",
+     "It represents a part of a whole which is greater than 1",
+     "The mathematical notation of a fraction can be represented as a division problem"
+    ],
+    "hi": [
+     "यह एक समान वस्तुओं वाले समूह के भाग को निरूपित करता है",
+     "एक भिन्न का गणितीय चिन्ह (नोटेशन) एक अनुपात के रूप में निरूपित किया जा सकता है",
+     "यह एक पूर्ण का वह भाग निरूपित करता है जो कि '1' से बड़ा हो",
+     "एक भिन्न का गणितीय चिन्ह (नोटेशन) एक विभाजन समस्या को निरूपित करने के लिए किया जा सकता है"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A fraction can mean part of a whole, part of a collection, a ratio or a division. 'A part of a whole greater than 1' is not a correct description.",
+    "hi": "भिन्न का अर्थ पूर्ण का भाग, समूह का भाग, अनुपात या भाग (विभाजन) हो सकता है। 'पूर्ण का वह भाग जो 1 से बड़ा हो' सही वर्णन नहीं है।"
+   }
+  },
+  {
+   "id": "p24m56",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "Which one of the following is the most effective way to introduce the concept of area to fourth graders ?",
+    "hi": "चौथी कक्षा के बच्चों को क्षेत्र की अवधारणा से परिचित कराने का सबसे प्रभावी तरीका कौन-सा है ?"
+   },
+   "options": {
+    "en": [
+     "Formula based method",
+     "Approximation and Estimation",
+     "Tessellations",
+     "Abacus"
+    ],
+    "hi": [
+     "सूत्र आधारित विधि",
+     "सन्निकटन और अनुमान",
+     "टेसेलेशन (टाइलिंग)",
+     "गिनतारा"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Covering a surface with tiles without gaps (tessellation) shows directly that area is the amount of surface covered. Formulas come later.",
+    "hi": "किसी सतह को बिना खाली जगह के टाइलों से ढकना (टेसेलेशन) सीधे दिखाता है कि क्षेत्रफल ढकी गई सतह की माप है। सूत्र बाद में आते हैं।"
+   }
+  },
+  {
+   "id": "p24m53",
+   "section": "maths",
+   "concept": "m_errors",
+   "q": {
+    "en": "A child solved a problem : 1/2 + 1/3 = 2/5. What is the most appropriate inference drawn from the solution ?",
+    "hi": "एक बच्चे ने प्रश्न हल किया : 1/2 + 1/3 = 2/5 । इस हल से सबसे उपयुक्त क्या निष्कर्ष निकाला जा सकता है ?"
+   },
+   "options": {
+    "en": [
+     "Child does not know how to represent fractions on number line",
+     "Child has extended the concept of addition of natural numbers to addition of fractions",
+     "Child does not know addition of numbers",
+     "Child does not know how to take L.C.M."
+    ],
+    "hi": [
+     "बच्चा नहीं जानता कि भिन्नों को संख्या रेखा पर कैसे प्रदर्शित किया जाता है",
+     "बच्चे ने प्राकृतिक संख्याओं के जोड़ की अवधारणा को भिन्नों के जोड़ तक विस्तारिक किया है",
+     "बच्चे को संख्याओं को जोड़ना नहीं आता है",
+     "बच्चे को लघुत्तम समापवर्त्य लेना नहीं आता है"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Adding tops and bottoms separately (1+1, 2+3) applies whole-number addition to fractions. It is an overgeneralisation, not a lack of addition skill.",
+    "hi": "अंश और हर को अलग-अलग जोड़ना (1+1, 2+3) पूर्ण संख्याओं के जोड़ को भिन्नों पर लगाना है। यह अति-सामान्यीकरण है, जोड़ न आना नहीं।"
+   }
+  },
+  {
+   "id": "p26n58",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Identify the most appropriate strategy to introduce the concept of multiplication at primary level.",
+    "hi": "प्राथमिक स्तर पर गुणन की अवधारणा का परिचय कराने की सबसे उपयुक्त कार्यनीति को पहचानिए।"
+   },
+   "options": {
+    "en": [
+     "They should be introduced to multiplication symbol.",
+     "They should be told to practice at least 10 multiplication problems every day.",
+     "Children should be told to memorize multiplication tables till 20.",
+     "Children need to be given ample day-to-day examples of multiplication as repetitive addition."
+    ],
+    "hi": [
+     "उन्हें गुणन चिह्न से परिचित कराया जाना चाहिए।",
+     "उन्हें प्रतिदिन कम-से-कम 10 गुणा की समस्याओं का अभ्यास करने के लिए कहा जाना चाहिए।",
+     "बच्चों को 20 तक पहाड़े याद करने के लिए कहा जाना चाहिए।",
+     "बच्चों को पुनरावृत्त योग के रूप में गुणन के दैनिक जीवन से संबंधित पर्याप्त उदाहरण दिए जाने चाहिए।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Multiplication is best introduced through many everyday examples of repeated addition, before symbols and tables.",
+    "hi": "गुणा का परिचय प्रतीकों और पहाड़ों से पहले रोज़मर्रा के बार-बार जोड़ के उदाहरणों से करना सबसे अच्छा है।"
+   }
+  },
+  {
+   "id": "p26g43",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "If a six digits number 72x292 is divisible by 36, then the value of (3x+2) is :",
+    "hi": "यदि एक छ: अंकों की संख्या 72x292 संख्या 36 से विभाज्य है, तो (3x + 2) का मान है :"
+   },
+   "options": {
+    "en": [
+     "16",
+     "17",
+     "20",
+     "15"
+    ],
+    "hi": [
+     "16",
+     "17",
+     "20",
+     "15"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Divisible by 36 means by 4 and 9. 92 is divisible by 4. Digit sum 22 + x must be a multiple of 9, so x = 5 and 3x + 2 = 17.",
+    "hi": "36 से विभाज्य यानी 4 और 9 से। 92, 4 से विभाज्य है। अंकों का योग 22 + x, 9 का गुणज होना चाहिए, अतः x = 5 और 3x + 2 = 17।"
+   }
+  },
+  {
+   "id": "p26g40",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "Which of the following letters has one line of symmetry ?",
+    "hi": "निम्न में से किस अक्षर की एक सममित रेखा होती है ?"
+   },
+   "options": {
+    "en": [
+     "O",
+     "X",
+     "S",
+     "V"
+    ],
+    "hi": [
+     "O",
+     "X",
+     "S",
+     "V"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "V has one vertical line of symmetry. O has many, X has two, and S has none.",
+    "hi": "V में एक ऊर्ध्वाधर सममित रेखा है। O में अनेक, X में दो और S में कोई नहीं।"
+   }
+  },
+  {
+   "id": "p26m45",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The sum of next two numbers in the pattern 3, 10, 32, 99, _____, _____ is",
+    "hi": "पैटर्न 3, 10, 32, 99, _____, _____ में अगली दो संख्याओं का योग है"
+   },
+   "options": {
+    "en": [
+     "1119",
+     "1121",
+     "1209",
+     "1211"
+    ],
+    "hi": [
+     "1119",
+     "1121",
+     "1209",
+     "1211"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Each term is 3 times the previous plus 1, 2, 3, …: 99 × 3 + 4 = 301 and 301 × 3 + 5 = 908. Sum = 1209.",
+    "hi": "हर पद पिछले का 3 गुना + 1, 2, 3, … है: 99 × 3 + 4 = 301 और 301 × 3 + 5 = 908. योग = 1209."
+   }
+  },
+  {
+   "id": "p24m54",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "According to National Education Policy 2020 Mathematics and Computational Thinking is to be given increased importance as :",
+    "hi": "राष्ट्रीय शिक्षा नीति 2020 गणित और कम्प्यूटेशनल सोच के महत्व को बढ़ावा देती हैं क्योंकि :"
+   },
+   "options": {
+    "en": [
+     "It is foundational to evolving technologies like Artificial Intelligence (AI), machine learning and Data Science etc",
+     "It can be a substitute for a teacher",
+     "It is the most difficult aspect of learning in school",
+     "It is foundational to human survival"
+    ],
+    "hi": [
+     "यह एआई (AI), मशीन लर्निंग और डेटा साइंस आदि जैसी उभरती हुई तकनीकों का आधार है",
+     "यह एक शिक्षक का स्थान ले सकता है",
+     "यह स्कूल में सीखने का सबसे कठिन पहलू है",
+     "यह मानव अस्तित्व के लिए मूलभूत है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "NEP 2020 stresses mathematics and computational thinking because they underpin fields such as AI, machine learning and data science.",
+    "hi": "NEP 2020 गणित और कम्प्यूटेशनल सोच पर ज़ोर देती है क्योंकि ये AI, मशीन लर्निंग और डेटा साइंस जैसे क्षेत्रों का आधार हैं।"
+   }
+  },
+  {
+   "id": "p26m41",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "Which of the following has/have only two lines of symmetry?\nA. Equilateral triangle\nB. Rectangle\nC. Rhombus\nD. Isosceles triangle\nChoose the correct option.",
+    "hi": "निम्न में से किसकी/किनकी केवल दो सममित रेखाएँ हैं?\nA. समबाहु त्रिभुज\nB. आयत\nC. समचतुर्भुज\nD. समद्विबाहु त्रिभुज\nसही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "A and B",
+     "Only B",
+     "B and C",
+     "C and D"
+    ],
+    "hi": [
+     "A और B",
+     "केवल B",
+     "B और C",
+     "C और D"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A rectangle and a rhombus each have exactly two lines of symmetry. An equilateral triangle has three; an isosceles triangle has one.",
+    "hi": "आयत और समचतुर्भुज दोनों में ठीक दो सममित रेखाएँ होती हैं। समबाहु त्रिभुज में तीन और समद्विबाहु में एक होती है।"
+   }
+  },
+  {
+   "id": "p24m35",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "A primary class mathematics teacher gave his students the following problem to solve :\n“How many classes of 28 pupils would be needed for a school of 616 pupils ?”\nOne of the student solved the problem in the following way :\n1 Class = 28 Pupils\n10 → 280\n10 → 280\n2 → 56\n10 + 10 + 2 = 22 Classes (280 + 280 + 56 = 616)\nWhich of the following is most appropriate for the algorithm used by the student ?",
+    "hi": "प्राथमिक कक्षा के एक गणित के शिक्षक ने अपने विद्यार्थियों को निम्नलिखित समस्या हल करने को दी :\n“616 विद्यार्थियों के स्कूल के लिए 28 विद्यार्थियों वाली कितनी कक्षाओं की आवश्यकता होगी ?”\nएक विद्यार्थी ने समस्या को इस प्रकार हल किया :\n1 कक्षा = 28 विद्यार्थी\n10 → 280\n10 → 280\n2 → 56\n10 + 10 + 2 = 22 कक्षाएँ (280 + 280 + 56 = 616)\nनिम्नलिखित में से विद्यार्थी द्वारा उपयोग की गई कलनविधि के लिए कौन-सा सबसे उपयुक्त है ?"
+   },
+   "options": {
+    "en": [
+     "The student has used both the distributive and associative laws of division to solve the problem",
+     "The student has used an incorrect algorithm to solve the problem",
+     "The student has used the associative law of division across addition to solve the problem",
+     "The student has used the distributive law of division across addition to solve the problem"
+    ],
+    "hi": [
+     "विद्यार्थी ने समस्या हल करने के लिए विभाजन के वितरण और सहचर्य दोनों नियमों का उपयोग किया है",
+     "विद्यार्थी ने समस्या हल करने के लिए एक गलत कलनविधि का उपयोग किया है",
+     "विद्यार्थी ने समस्या हल करने के लिए योग पर विभाजन के सहचर्य नियम का उपयोग किया है",
+     "विद्यार्थी ने समस्या हल करने के लिए योग पर विभाजन के वितरण नियम का उपयोग किया है"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The student split 616 into 280 + 280 + 56 and divided each part by 28: (280 + 280 + 56) ÷ 28 = 10 + 10 + 2. That is division distributing over addition.",
+    "hi": "विद्यार्थी ने 616 को 280 + 280 + 56 में बाँटा और हर भाग को 28 से भाग दिया: (280 + 280 + 56) ÷ 28 = 10 + 10 + 2. यह योग पर विभाजन का वितरण नियम है।"
+   }
+  },
+  {
+   "id": "p26n59",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Identify the statement which is not correct among the following :",
+    "hi": "निम्नलिखित में से जो कथन सही नहीं है उसे पहचानिए :"
+   },
+   "options": {
+    "en": [
+     "Mathematics is not the study of algorithms only.",
+     "Mathematics is the study of patterns.",
+     "Estimation is not a mathematical skill.",
+     "Mathematics helps in solving problems."
+    ],
+    "hi": [
+     "गणित केवल ऐल्गोरिथ्म का अध्ययन नहीं है।",
+     "गणित, पैटर्न का अध्ययन है।",
+     "अनुमान लगाना एक गणितीय कौशल नहीं है।",
+     "गणित, समस्याओं को हल करने में मदद करता है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Estimation is an important mathematical skill, so that statement is wrong.",
+    "hi": "आकलन (अनुमान लगाना) एक महत्त्वपूर्ण गणितीय कौशल है, इसलिए यह कथन गलत है।"
+   }
+  },
+  {
+   "id": "p26n40",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "Which of the following statements is not true ?",
+    "hi": "निम्न में से कौन-सा कथन सत्य नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "Sum of two acute angles can be equal to a straight angle.",
+     "Sum of two acute angles can be equal to a right angle.",
+     "Sum of two acute angles can be equal to an obtuse angle.",
+     "Sum of an acute angle and an obtuse angle can be equal to a straight angle."
+    ],
+    "hi": [
+     "दो न्यून कोणों का योग एक ॠजु कोण के बराबर हो सकता है।",
+     "दो न्यून कोणों का योग एक समकोण के बराबर हो सकता है।",
+     "दो न्यून कोणों का योग एक अधिक कोण के बराबर हो सकता है।",
+     "एक न्यून कोण और एक अधिक कोण का योग एक ॠजु कोण के बराबर हो सकता है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Each acute angle is less than 90°, so two of them add to less than 180°. They can never make a straight angle.",
+    "hi": "प्रत्येक न्यून कोण 90° से कम होता है, इसलिए दो न्यून कोणों का योग 180° से कम होगा। वे कभी ऋजु कोण नहीं बना सकते।"
+   }
+  },
+  {
+   "id": "p26e79",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "The knowledge of which of the following is the most important for an EVS teacher?",
+    "hi": "एक पर्यावरण अध्ययन शिक्षक के लिए निम्नलिखित में से किसका ज्ञान होना सर्वाधिक महत्त्वपूर्ण है?"
+   },
+   "options": {
+    "en": [
+     "Facts, principles and laws of EVS",
+     "How children learn EVS?",
+     "How to teach EVS?",
+     "Concepts and curriculum of EVS"
+    ],
+    "hi": [
+     "पर्यावरण अध्ययन के तथ्य, सिद्धांत एवं नियम",
+     "बच्चे पर्यावरण अध्ययन कैसे सीखते हैं?",
+     "पर्यावरण अध्ययन को कैसे पढ़ाएँ?",
+     "पर्यावरण अध्ययन की अवधारणा और पाठ्यचर्या"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Knowing how children learn EVS matters most, because it shapes how a teacher plans and teaches.",
+    "hi": "बच्चे EVS कैसे सीखते हैं, यह जानना सबसे ज़रूरी है, क्योंकि इसी से शिक्षक की योजना और पढ़ाने का तरीका तय होता है।"
+   }
+  },
+  {
+   "id": "p24e63",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Mohan is a class V teacher of Environmental Studies. He writes the following activity on the blackboard in his class. “Find out about the availability of water at the time of your parents and grandparents and compare it with the current situation.” For the above activity, which of the following strategies would be most appropriate ?",
+    "hi": "मोहन कक्षा 5 का एक पर्यावरण अध्ययन का शिक्षक है। वह अपनी कक्षा में निम्नलिखित गतिविधि को श्यामपट्ट पर लिखता है। “अपने माता-पिता और दादा-दादी के समय पानी की उपलब्धता के बारे में पता करें और उसकी वर्तमान स्थिति से तुलना करें।” उपरोक्त गतिविधि के लिए, निम्नलिखित में से कौन सी सबसे उपयुक्त रणनीति होगी ?"
+   },
+   "options": {
+    "en": [
+     "Role Play",
+     "Project",
+     "Discussion",
+     "Interview"
+    ],
+    "hi": [
+     "भूमिका निर्वहन",
+     "परियोजना",
+     "चर्चा करना",
+     "साक्षात्कर"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Collecting information over time from family, then comparing it with today, is a project: it involves several steps such as interviews, recording and analysis.",
+    "hi": "परिवार से समय के साथ जानकारी जुटाना और आज से तुलना करना एक परियोजना है: इसमें साक्षात्कार, दर्ज करना और विश्लेषण जैसे कई चरण होते हैं।"
+   }
+  },
+  {
+   "id": "p26v78",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Which of the following should not be the most appropriate while studying the world around us ?",
+    "hi": "निम्नलिखित में से क्या अपने आस-पास की दुनिया के अध्ययन के लिए सबसे उपयुक्त नहीं होना चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "Teacher centered approach",
+     "Development of qualities like problem solving",
+     "Development of positive attitude and values",
+     "Child centered approach"
+    ],
+    "hi": [
+     "शिक्षक केन्द्रित उपागम",
+     "समस्या समाधान जैसे गुणों का विकास",
+     "सकारात्मक अभिवृत्ति एवं मूल्यों का विकास",
+     "बाल केन्द्रित उपागम"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "EVS should be child-centred. A teacher-centred approach does not suit the study of the world around us.",
+    "hi": "पर्यावरण अध्ययन बाल-केंद्रित होना चाहिए। शिक्षक-केंद्रित उपागम आसपास की दुनिया के अध्ययन के लिए उपयुक्त नहीं है।"
+   }
+  },
+  {
+   "id": "p26e63",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "Select from the following a state where the meaning of ‘ Torang’ is jungle",
+    "hi": "निम्नलिखित में से वह राज्य चुनिए जहाँ \"तोरांग' का अर्थ जंगल है"
+   },
+   "options": {
+    "en": [
+     "Assam",
+     "Jharkhand",
+     "Mizoram",
+     "Meghalaya"
+    ],
+    "hi": [
+     "असम",
+     "झारखंड",
+     "मिजोरम",
+     "मेघालय"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In the NCERT Class 5 lesson 'Whose Forests?', Suryamani of Jharkhand explains that 'Torang' means jungle.",
+    "hi": "NCERT कक्षा 5 के पाठ 'किसके जंगल?' में झारखंड की सूर्यमणि बताती हैं कि 'तोरांग' का अर्थ जंगल है।"
+   }
+  },
+  {
+   "id": "p26v69",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "A doctor is located at X and his clinic is located at Y. Since there is no straight road between the two locations, the doctor first goes to A which is about 250 m due South of X, then goes to B which is about\n400 m due East of A, then to C which is about 125 m South of B, and finally reaches the clinic at Y which is about 650 m due West of C. With respect to the clinic at Y, the actual direction of the doctor’s house at X is :",
+    "hi": "कोई डॉक्टर X पर स्थित है और उसका क्लिनिक Y पर स्थित है। चूँकि इन दोनों स्थितियों के बीच कोई सीधा सड़क नहीं है अत:\nडॉक्टर पहले X से A पर जाते हैं जो X के ठीक दक्षिण में लगभग 250 मीटर की दूरी पर है, फिर B पर जाते हैं जो A के ठीक पूर्व में लगभग 400 मीटर की दूरी पर है, फिर C पर जाते हैं जो B के ठीक दक्षिण में लगभग 125 मीटर की दूरी पर है, और अन्त में वह Y पर अपने क्लिनिक पहुँचते हैं जो C के ठीक पश्चिम में लगभग 650 मीटर की दूरी पर है। Y पर क्लिनिक के सापेक्ष, X पर डॉक्टर के घर की सही दिशा क्या है ?"
+   },
+   "options": {
+    "en": [
+     "South-West",
+     "North-East",
+     "South-East",
+     "North-West"
+    ],
+    "hi": [
+     "दक्षिण-पश्चिम",
+     "उत्तर-पूर्व",
+     "दक्षिण-पूर्व",
+     "उत्तर-पश्चिम"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "From X the doctor ends 250 m West and 375 m South (400 – 650 = –250 east-west; 250 + 125 = 375 south). So from Y, X lies to the North-East.",
+    "hi": "X से डॉक्टर अंत में 250 m पश्चिम और 375 m दक्षिण पहुँचता है (400 – 650 = –250; 250 + 125 = 375)। अतः Y से X उत्तर-पूर्व दिशा में है।"
+   }
+  },
+  {
+   "id": "p26v89",
+   "section": "evs",
+   "concept": "evs_health",
+   "q": {
+    "en": "Which one of the following sub-themes related to “Food” should be most suitable for class III children ?",
+    "hi": "निम्नलिखित में से कौन-सा “भोजन” से संबंधित उप-प्रकरण, कक्षा III के बच्चों के लिए सबसे अधिक उपयुक्त होना चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "Cooking food and eating with family",
+     "What carnivorous animals eat ?",
+     "When food gets spoiled",
+     "From farm to market"
+    ],
+    "hi": [
+     "भोजन पकाना तथा परिवार के संग भोजन करना",
+     "मांसाहारी जानवर क्या खाते हैं ?",
+     "जब भोजन खराब हो जाता है",
+     "खेत से मंडी तक"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "For Class III, cooking and eating with the family is close to children's own lives.",
+    "hi": "कक्षा III के लिए परिवार के साथ खाना बनाना और खाना बच्चों के अपने जीवन के निकट है।"
+   }
+  },
+  {
+   "id": "p26w63",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "An Environmental Studies teacher of class 4 made different groups of children in his class to do the task of making letter boxes on the theme Travel. During the work of making the model of the letter box, the teacher also assessed their work. Which of the following assessment tools would the teacher have used to assess children’s activity ?",
+    "hi": "कक्षा 4 के एक पर्यावरण अध्ययन शिक्षक ने अपनी कक्षा के बच्चों के विभिन्न समूहों से यात्रा विषय पर लेटर बॉक्स बनाने का काम करवाया। लेटर बॉक्स का मॉडल बनाने के काम के दौरान शिक्षक ने उनके काम का आकलन भी किया। शिक्षक ने बच्चों के इस गतिविधि के लिए निम्नलिखित में से किस/किन आकलन के उपकरण/उपकरणों का उपयोग किया होगा ?"
+   },
+   "options": {
+    "en": [
+     "Portfolio",
+     "Check List and Achievement test",
+     "Achievement test and Anecdotal records",
+     "Worksheet"
+    ],
+    "hi": [
+     "पोर्टफोलियो",
+     "चेक लिस्ट और उपलब्धि परीक्षण",
+     "उपलब्धि परीक्षण और उपाख्यानात्मक अभिलेख",
+     "कार्यपत्रक"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Making a model over time is best assessed with a portfolio that records the work as it develops.",
+    "hi": "समय के साथ मॉडल बनाने के कार्य का आकलन पोर्टफोलियो से सबसे अच्छा होता है, जो कार्य के विकास को दर्ज करता है।"
+   }
+  },
+  {
+   "id": "p24e82",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "A teacher of Environmental Studies, while conducting an activity with some children, observes some important incidents and also makes a descriptive note of the same. Which of the following may be the tool of assessment ?",
+    "hi": "पर्यावरण अध्ययन का एक शिक्षक कुछ बच्चों के गतिविधि कराने के दौरान, कुछ महत्त्वपूर्ण घटनाओं का अवलोकन करता है तथा उसका एक वर्णनात्मक टिप्पणियां भी दर्ज करता है। निम्नलिखित में से कौन-सा आकलन का उपकरण हो सकता है ?"
+   },
+   "options": {
+    "en": [
+     "Observation List",
+     "Anecdotal Records",
+     "Rating Scale",
+     "Portfolio"
+    ],
+    "hi": [
+     "अवलोकन सूची",
+     "उपाख्यानात्मक अभिलेख",
+     "रेटिंग स्केल",
+     "पोर्टफोलियो"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Short descriptive notes of significant incidents observed during activities are anecdotal records.",
+    "hi": "गतिविधि के दौरान देखी गई महत्वपूर्ण घटनाओं की छोटी वर्णनात्मक टिप्पणियाँ उपाख्यानात्मक अभिलेख कहलाती हैं।"
+   }
+  },
+  {
+   "id": "p24e62",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "Chapter 4 “Mangoes Round the Year” of NCERT Environmental Studies textbook has a story on making mango papad so that children not only understand the process and technique but also appreciate the skills of cooking and preservation. As per NCF 2005, which general objective of teaching EVS is being achieved through this lesson ?",
+    "hi": "एनसीईआरटी की पर्यावरण अध्ययन की पाठ्यपुस्तक के अध्याय 4 “खाएं आम 12 महीने” में आम पापड़ बनाने की कहानी है ताकि ना सिर्फ प्रक्रिया और तकनीक को बच्चे समझें, बल्कि पकाने और संरक्षण के कौशल को भी सराहा सकें। राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005 के अनुसार, इस पाठ के माध्यम से ईवीएस पढ़ाने का कौन सा सामान्य उद्देश्य प्राप्त किया जा रहा है ?"
+   },
+   "options": {
+    "en": [
+     "To explain how much labor is needed to make an object.",
+     "To discuss how various things can be made from the natural environment.",
+     "To develop understanding with the help of observation and examples related to our experiences in place of abstraction.",
+     "To develop an understanding of how Aam papad is made."
+    ],
+    "hi": [
+     "किसी वस्तु को बनाने में कितनी श्रम की जरूरत होती है उसकी व्याख्या करना।",
+     "प्राकृतिक परिवेश से किस प्रकार से विभिन्न वस्तुएं बनाई जा सकती हैं उसकी चर्चा करना।",
+     "अमूर्त के स्थान पर अपने अनुभवों के पहलुओं से जुड़े अवलोकन एवं उदाहरणों की सहायता से समझ का विकास करना।",
+     "आम पापड़ किस प्रकार से बनाया जाता है इसकी समझ विकसित करना।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A general objective of EVS under NCF 2005 is to build understanding through observation and examples from children's own experience rather than abstraction. Making aam papad is one such everyday example.",
+    "hi": "NCF 2005 के अनुसार EVS का एक सामान्य उद्देश्य अमूर्त के बजाय बच्चों के अपने अनुभवों से जुड़े अवलोकन और उदाहरणों से समझ बनाना है। आम पापड़ बनाना ऐसा ही रोज़मर्रा का उदाहरण है।"
+   }
+  },
+  {
+   "id": "p26v75",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : Solar energy and Tidal energy are called renewable energy sources.\nReason (R) : Non-renewable energy sources take thousands of years to be renewed.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : सौर ऊर्जा और ज्वारीय ऊर्जा नवीकरणीय ऊर्जा स्रोत कहलाते हैं।\nकारण (R) : अनवीकरणीय ऊर्जा स्रोतों के नवीकरण के लिए हजारों वर्ष लगते हैं।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+     "(A) is true, but (R) is false.",
+     "(A) is false, but (R) is true."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।",
+     "(A) सही है, लेकिन (R) ग़लत है।",
+     "(A) ग़लत है, लेकिन (R) सही है।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The official key accepts R as explaining A: solar and tidal energy are renewable because they do not run out, unlike non-renewable sources that take thousands of years to form.",
+    "hi": "आधिकारिक कुंजी R को A की व्याख्या मानती है: सौर और ज्वारीय ऊर्जा नवीकरणीय हैं क्योंकि ये समाप्त नहीं होतीं, जबकि अनवीकरणीय स्रोतों को बनने में हज़ारों वर्ष लगते हैं।"
+   }
+  },
+  {
+   "id": "p24e89",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "A person boarded an express train on 30 January 2023 at New Delhi for Bangalore. The train departed from New Delhi at 17 : 00 hours and reached Bangalore at 17 : 00 hours on 31st January 2023. If the distance between New Delhi and Bangalore by train route is nearly 1776 km. The average speed of the train during this Journey was :",
+    "hi": "एक व्यक्ति ने 30 जनवरी 2023 को नई दिल्ली स्टेशन से बेंगलुरु के लिए ट्रेन पकड़ी। ट्रेन नई दिल्ली से 17 : 00 घंटे पर चली और 17 : 00 घंटे पर 31 जनवरी 2023 को बेंगलुरु पहुँची। यदि नई दिल्ली और बेंगलुरु के बीच की दूरी लगभग 1776 किलोमीटर है, तो ट्रेन की पूरी यात्रा की औसत गति क्या होगी?"
+   },
+   "options": {
+    "en": [
+     "77.21 km/hr",
+     "71.04 km/hr",
+     "74 km/hr",
+     "80.72 km/hr"
+    ],
+    "hi": [
+     "77.21 km/hr",
+     "71.04 km/hr",
+     "74 km/hr",
+     "80.72 km/hr"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "17:00 on 30 Jan to 17:00 on 31 Jan is 24 hours. 1776 ÷ 24 = 74 km/h.",
+    "hi": "30 जनवरी 17:00 से 31 जनवरी 17:00 तक 24 घंटे हैं। 1776 ÷ 24 = 74 km/h."
+   }
+  },
+  {
+   "id": "p26v76",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "Dev is teaching environmental issues to class V children. He takes the children of his class for field trips.\nFor assessment of children, he seeks to use an assessment tool that clearly indicates achievement criteria in all components of children’s work of any kind, from written to oral. Which of the following is an assessment tool ?",
+    "hi": "देव कक्षा V के बच्चों को पर्यावरणीय मुद्दे सिखा रहा है। वह अपनी कक्षा के बच्चों को क्षेत्र भ्रमण के लिए लेकर जाता है। बच्चों के आकलन के लिए वह एक ऐसे आकलन के उपकरण को उपयोग में लाना चाहता है जो स्पष्ट रूप से लिखित से मौखिक तक किसी भी प्रकार के बच्चों के काम के सभी घटकों में उपलब्धि मानदंड को इंगित करे। निम्नलिखित में से वह कौन-सा आकलन का उपकरण है ?"
+   },
+   "options": {
+    "en": [
+     "Rating Scale",
+     "Rubrics",
+     "Narratives of teachers",
+     "Check-list"
+    ],
+    "hi": [
+     "रेटिंग स्केल",
+     "रुब्रिक्स",
+     "शिक्षकों के आख्यान",
+     "चेक लिस्ट"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A rubric lays out clear achievement criteria for every component of a piece of work, written or oral.",
+    "hi": "रूब्रिक किसी भी कार्य (लिखित या मौखिक) के हर घटक के लिए उपलब्धि के स्पष्ट मानदंड बताता है।"
+   }
+  },
+  {
+   "id": "p26w75",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "As per the EVS curriculum, which one of the following topics related to “Family and Friends”\nshould be most suitable for class 3 children ?",
+    "hi": "पर्यावरण अध्ययन की पाठ्यचर्या के अनुसार, निम्नलिखित में से कौन सा प्रकरण “परिवार एवं मित्र” से संबंधित, कक्षा 3 के बच्चों के लिए सबसे अधिक उपयुक्त होना चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "Family Tree",
+     "Causes of the changing nature of the family",
+     "Changes in the family",
+     "Society as family"
+    ],
+    "hi": [
+     "परिवार वृक्ष",
+     "परिवार के बदलते स्वरूप के कारण",
+     "परिवार में बदलाव",
+     "समाज एक परिवार के रूप में"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "For Class 3, making a family tree is concrete and close to the child's own life.",
+    "hi": "कक्षा 3 के लिए परिवार वृक्ष बनाना मूर्त और बच्चे के अपने जीवन के करीब है।"
+   }
+  },
+  {
+   "id": "p26w71",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "Which of the following is correct in the context of Environmental Studies ?\n(A) The syllabus of Environmental Studies is title based in which the arrangement of titles is in a spiral and sequential manner.\n(B) The curriculum of Environmental Studies is theme based in which the arrangement of theme and sub-theme is in a spiral and sequential manner.\n(C) The curriculum of Environmental Studies is integrated.\n(D) Each lesson of the syllabus does not start with the main concept but starts with the main questions.",
+    "hi": "निम्नलिखित में से क्या पर्यावरण अध्ययन के संदर्भ में सही है ?\n(A) पर्यावरण अध्ययन का पाठ्यक्रम शीर्षक आधारित है जिसमें शीर्षकों की व्यवस्था सर्पिल एवं क्रमिक तरीके से है।\n(B) पर्यावरण अध्ययन की पाठ्यचर्या प्रकरण (थीम) आधारित है जिसमें प्रकरण और उप-प्रकरण की व्यवस्था सर्पिल एवं क्रमिक तरीके से है।\n(C) पर्यावरण अध्ययन की पाठ्यचर्या एकीकृत है।\n(D) पाठ्यक्रम का प्रत्येक पाठ मुख्य अवधारणा से शुरू ना होकर मुख्य प्रश्नों से शुरू होता है।"
+   },
+   "options": {
+    "en": [
+     "(A), (B) and (D)",
+     "(B), (C) and (D)",
+     "(A), (B) and (C)",
+     "(A), (C) and (D)"
+    ],
+    "hi": [
+     "(A), (B) और (D)",
+     "(B), (C) और (D)",
+     "(A), (B) और (C)",
+     "(A), (C) और (D)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The EVS curriculum is theme-based and spiral, integrated, and lessons start with key questions. It is not title-based, so (A) is wrong.",
+    "hi": "पर्यावरण अध्ययन की पाठ्यचर्या थीम आधारित और सर्पिल, एकीकृत है, और पाठ मुख्य प्रश्नों से शुरू होते हैं। यह शीर्षक आधारित नहीं, इसलिए (A) गलत है।"
+   }
+  },
+  {
+   "id": "p26w80",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "What is the significance of Environmental Studies at the primary level ? Choose the most appropriate option from the following.\n(A) It is child focused.\n(B) Its focus is to teach the environment to children.\n(C) Environmental Studies makes children experience their environment.\n(D) Its objective is to develop positive attitude, problem solving skills and values.",
+    "hi": "प्राथमिक स्तर पर पर्यावरण अध्ययन की क्या सार्थकता है ? निम्नलिखित में से सबसे उपयुक्त विकल्प चुनें।\n(A) यह बाल केंद्रित है।\n(B) इसका केंद्र बिंदु बच्चों को पर्यावरण पढ़ाना है।\n(C) पर्यावरण अध्ययन बच्चों को उनके पर्यावरण का अनुभव करवाता है।\n(D) इसका उद्देश्य बच्चों में सकारात्मक अभिवृत्ति, समस्या समाधान कौशल और मूल्यों का विकास करना है।"
+   },
+   "options": {
+    "en": [
+     "(B), (C) and (D)",
+     "(A) and (D)",
+     "(A), (C) and (D)",
+     "(A), (B) and (C)"
+    ],
+    "hi": [
+     "(B), (C) और (D)",
+     "(A) और (D)",
+     "(A), (C) और (D)",
+     "(A), (B) और (C)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "EVS at the primary level is child-centred, lets children experience their environment and builds attitudes, skills and values. It is not about teaching 'the environment' as content.",
+    "hi": "प्राथमिक स्तर पर पर्यावरण अध्ययन बाल-केंद्रित है, बच्चों को अपने पर्यावरण का अनुभव कराता है और अभिवृत्ति, कौशल व मूल्य विकसित करता है। इसका उद्देश्य 'पर्यावरण' को विषय-वस्तु के रूप में पढ़ाना नहीं है।"
+   }
+  },
+  {
+   "id": "p26e75",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "Read Assertion (A) and Reason (R) carefully : Assertion (A) : Mixture of cow dung and mud is used to coat the floor of houses. Reason (R) : Cow dung helps to regulate the temperature inside the house and keeps the insects away. Choose the correct option.",
+    "hi": "अभिकथन (A) और कारण (R) को ध्यान से पढ़िए : अभिकथन (A) : घरों की सतह (जमीन) की गोबर और मिट्टी के घोल से लिपाई की जाती है। कारण (R) : गोबर घर के अन्दर तापमान को नियंत्रित करता है तथा कीड़ों को घर से दूर रखता है। सही विकल्प चुनिए।"
+   },
+   "options": {
+    "en": [
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true but R is not the correct explanation of A.",
+     "A is true but R is false.",
+     "A is false but R is true."
+    ],
+    "hi": [
+     "दोनों A एवं R सही हैं तथा R, A की सही व्याख्या करता है।",
+     "दोनों A एवं R सही हैं किन्तु R, A की सही व्याख्या नहीं करता है।",
+     "A सही है किन्तु R गलत है।",
+     "A गलत है किन्तु R सही है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both true, and R explains A: floors are coated with cow dung and mud because it keeps the house cool and keeps insects away.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: फ़र्श को गोबर-मिट्टी से इसलिए लीपा जाता है क्योंकि इससे घर ठंडा रहता है और कीड़े दूर रहते हैं।"
+   }
+  },
+  {
+   "id": "p26v63",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Which of the following statements is true about weaver birds ?",
+    "hi": "वीवर पक्षी के बारे में निम्नलिखित में से कौन-सा कथन सही है ?"
+   },
+   "options": {
+    "en": [
+     "They are only found in South America.",
+     "They are nocturnal birds.",
+     "The male and female weaver birds together make beautifully woven nests.",
+     "The female bird chooses the nest she likes the most and decides to lay her eggs there."
+    ],
+    "hi": [
+     "ये केवल दक्षिण अमेरिका में पाए जाते हैं।",
+     "ये निशाचर (रात के ) पक्षी हैं।",
+     "मादा और नर वीवर पक्षी दोनों मिलकर खूबसूरत घोंसला बनाते हैं।",
+     "मादा वीवर पक्षी को जो घोंसला सबसे अच्छा लगता है, उसमें ही वह अंडे देती है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The male weaver bird builds several nests and the female chooses the one she likes to lay her eggs in.",
+    "hi": "नर बया कई घोंसले बनाता है और मादा जो घोंसला पसंद करती है उसी में अंडे देती है।"
+   }
+  },
+  {
+   "id": "p26v90",
+   "section": "evs",
+   "concept": "evs_inclusion",
+   "q": {
+    "en": "Many social issues have been kept in the NCERT Environmental Studies textbooks like who does the cleaning in the school/house, with whom the children share water/food. For such social issues, what should be the pedagogy of studying environment ?\n(i) The teacher should not impose his/her views on the children about what is right and what is wrong.\n(ii) Allow free sharing of children’s experiences and ideas.\n(iii) Such social issues should definitely be discussed in the class but should not be discussed too much.\n(iv) Children feel that such experiences have happened not only to them.\nChoose the correct option :",
+    "hi": "एनसीईआरटी के पर्यावरण अध्ययन की पाठ्यपुस्तकों में कई सामाजिक मुद्दों को रखा गया है जैसे विद्यालय/घर में कौन सफाई करता है, बच्चे पानी/खाना किसके साथ बाँटते हैं। ऐसे सामाजिक मुद्दों के लिए, पर्यावरण के अध्ययन का शिक्षणशास्त्र कैसा होना चाहिए ?\n(i) शिक्षक को क्या सही है और क्या ग़लत के बारे में अपने विचार बच्चों पर नहीं लादने चाहिए।\n(ii) बच्चों के अनुभव एवं विचारों की मुक्त भागीदारी होने देना चाहिए।\n(iii) ऐसे सामाजिक मुद्दों पर कक्षा में ज़रूर चर्चा होनी चाहिए परंतु बहुत अधिक नहीं होनी चाहिए।\n(iv) बच्चे यह महसूस करते हैं कि ऐसे अनुभव केवल उन्हीं के साथ ही नहीं हुए हैं।\nसही विकल्प चुनिए :"
+   },
+   "options": {
+    "en": [
+     "(i), (ii) and (iv)",
+     "(ii), (iii) and (iv)",
+     "(i), (ii) and (iii)",
+     "(i), (iii) and (iv)"
+    ],
+    "hi": [
+     "(i), (ii) और (iv)",
+     "(ii), (iii) और (iv)",
+     "(i), (ii) और (iii)",
+     "(i), (iii) और (iv)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "On social issues the teacher should not impose views, should let children share freely, and help them see they are not alone. Limiting discussion is not advised.",
+    "hi": "सामाजिक मुद्दों पर शिक्षक अपने विचार न थोपे, बच्चों को खुलकर साझा करने दे, और उन्हें महसूस कराए कि ऐसे अनुभव केवल उनके साथ नहीं हुए। चर्चा सीमित करना उचित नहीं।"
+   }
+  },
+  {
+   "id": "p26w79",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Consider the following Statements (A) and (B).\nStatement (A) : Animals whose ears you can see have hair on their body. These animals give birth to young ones.\nStatement (B) : Animals, whose ears you cannot see and they donot have hair on their body, lay eggs.\nSelect the correct code from the following.",
+    "hi": "नीचे दिए गए कथनों (A) और (B) पर विचार कीजिए।\nकथन (A) : जानवर जिनके कान दिखाई देते हैं, उनके शरीर पर बाल होते हैं। ऐसे जानवर बच्चों को जन्म देते हैं।\nकथन (B) : जानवर जिनके कान दिखाई नहीं देते हैं और जिनके शरीर पर बाल नहीं होते हैं, वे अंडे देते हैं।\nनिम्नलिखित में से सही कूट चुनिए।"
+   },
+   "options": {
+    "en": [
+     "(A) and (B) both are wrong",
+     "(A) is correct but (B) is wrong",
+     "(A) is wrong but (B) is correct",
+     "(A) and (B) both are correct"
+    ],
+    "hi": [
+     "(A) और (B) दोनों गलत हैं।",
+     "(A) सही है, परन्तु (B) गलत है।",
+     "(A) गलत है, परन्तु (B) सही है।",
+     "(A) और (B) दोनों सही हैं।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Both are correct as given in NCERT: animals with visible ears and hair give birth to young; those without visible ears or hair lay eggs.",
+    "hi": "NCERT के अनुसार दोनों सही हैं: जिन जानवरों के कान दिखते हैं और शरीर पर बाल हैं वे बच्चे देते हैं; जिनके नहीं, वे अंडे देते हैं।"
+   }
+  },
+  {
+   "id": "p26w64",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Many lessons in the NCERT EVS textbook are based on real people and their real experiences.\nWhy would the textbook development committee have included real people and their real experiences ?\n(A) Children easily relate to real people.\n(B) During EVS, ideas can be discussed with the children by including their experiences.\n(C) It helps in reinforcing the idea that environmental studies can be done only in classrooms and through textbooks.\n(D) Real people and their experiences inspire children.",
+    "hi": "एनसीईआरटी की पर्यावरण अध्ययन की पाठ्यपुस्तक में कई पाठ वास्तविक लोगों तथा उनके वास्तविक अनुभवों पर आधारित हैं। पाठ्यपुस्तक निर्माण समिति ने वास्तविक लोगों तथा उनके वास्तविक अनुभवों को क्यों शामिल किया होगा ?\n(A) बच्चे वास्तविक लोगों से अपने आप को आसानी से जोड़ लेते हैं।\n(B) पर्यावरण अध्ययन के दौरान बच्चों के साथ उनके अनुभव को शामिल करके विचारों पर चर्चा की जा सकती है।\n(C) इससे यह विचार सुदृढ़ करने में सहायता मिलती है कि पर्यावरण अध्ययन केवल कक्षाओं में एवं पाठ्यपुस्तकों से ही हो सकता है।\n(D) वास्तविक लोग तथा उनके अनुभव बच्चों को प्रेरित करते हैं।"
+   },
+   "options": {
+    "en": [
+     "(A), (B) and (D)",
+     "(B), (C) and (D)",
+     "(A), (C) and (D)",
+     "(A), (B) and (C)"
+    ],
+    "hi": [
+     "(A), (B) और (D)",
+     "(B), (C) और (D)",
+     "(A), (C) और (D)",
+     "(A), (B) और (C)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Real people help children relate, let their experiences enter discussion and inspire them. EVS is not limited to classrooms and textbooks, so (C) is wrong.",
+    "hi": "वास्तविक लोग बच्चों को जुड़ने, अपने अनुभव चर्चा में लाने और प्रेरित होने में मदद करते हैं। पर्यावरण अध्ययन कक्षा और पाठ्यपुस्तक तक सीमित नहीं, इसलिए (C) गलत है।"
+   }
+  },
+  {
+   "id": "p26e72",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Which of the following States/Union Territories were carved out in the Indian Union in the last 25 years?",
+    "hi": "भारतीय संघ (यूनियन) में गत 25 वर्षों में निम्न में से कौन-से राज्य/केन्–-शासित प्रदेश बनाए गए थे?"
+   },
+   "options": {
+    "en": [
+     "Puducherry, Goa, Sikkim",
+     "Telangana, Chhattisgarh, Ladakh",
+     "Uttarakhand, Madhya Pradesh, Jharkhand",
+     "Jammu and Kashmir, Sikkim, Arunachal Pradesh"
+    ],
+    "hi": [
+     "पुदुचेरी, गोआ, सिक्किम",
+     "तेलंगाना, छत्तीसगढ़, लद्दाख",
+     "उत्तराखंड, मध्य प्रदेश, झारखंड",
+     "जम्मू और कश्मीर, सिक्किम, अरुणाचल प्रदेश"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Chhattisgarh (2000), Telangana (2014) and Ladakh (UT, 2019) were all formed in the last 25 years. Uttarakhand and Jharkhand are new, but Madhya Pradesh is not.",
+    "hi": "छत्तीसगढ़ (2000), तेलंगाना (2014) और लद्दाख (केंद्रशासित, 2019) पिछले 25 वर्षों में बने। उत्तराखंड और झारखंड नए हैं, पर मध्य प्रदेश नहीं।"
+   }
+  },
+  {
+   "id": "p26w65",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "The territorial states of Karnataka are :",
+    "hi": "कर्नाटक के सीमान्तवर्ती राज्य हैं :"
+   },
+   "options": {
+    "en": [
+     "Maharashtra, Tamilnadu, Gujarat",
+     "Odisha, Chhattisgarh, Kerala",
+     "Andhra Pradesh, Telangana, Odisha",
+     "Kerala, Andhra Pradesh, Telangana"
+    ],
+    "hi": [
+     "महाराष्ट्र, तमिलनाडु, गुजरात",
+     "ओडिशा, छत्तीसगढ़, केरल",
+     "आंध्र प्रदेश, तेलंगाना, ओडिशा",
+     "केरल, आंध्र प्रदेश, तेलंगाना"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Karnataka borders Kerala, Andhra Pradesh and Telangana (also Goa, Maharashtra and Tamil Nadu).",
+    "hi": "कर्नाटक की सीमा केरल, आंध्र प्रदेश और तेलंगाना (तथा गोवा, महाराष्ट्र और तमिलनाडु) से लगती है।"
+   }
+  },
+  {
+   "id": "p24e77",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "What is the reason why tales and stories have been given an important place in the textbooks of Environmental Studies ? Which of the following may be the most appropriate reason ?\n(A) At the primary level, the teachers of Environmental Studies narrate tales and stories with interest, that is why they have been given an important place.\n(B) The use of stories has often been considered important in developing children's sensitivity to environmental issues.\n(C) Because children easily relate themselves to the characters of the story, that is why they have been given an important place in the textbooks.\n(D) Tales and stories are liked by the society, that is why they have been given an important place in the textbooks of the environment.",
+    "hi": "क्या कारण है कि पर्यावरण अध्ययन की पाठ्यपुस्तकों में किस्से और कहानियों को महत्त्वपूर्ण स्थान दिया गया है ? निम्नलिखित में से कौन सा सबसे उपयुक्त कारण हो सकता है ?\n(A) प्राथमिक स्तर पर पर्यावरण अध्ययन के शिक्षक किस्से और कहानियों को रुचि लेकर सुनाते हैं इसीलिए इनको महत्त्वपूर्ण स्थान दिया गया है।\n(B) बच्चों का पर्यावरण से संबंधित मुद्दों के प्रति संवेदनशीलता विकसित करने के लिए अक्सर किस्से और कहानियों का इस्तेमाल महत्त्वपूर्ण माना गया है।\n(C) क्योंकि बच्चे कहानी के पात्रों से अपने आपको आसानी से जोड़ लेते हैं इसीलिए इनको पाठ्य पुस्तकों में महत्त्वपूर्ण स्थान दिया गया है।\n(D) किस्से और कहानियां समाज को पसंद है इसीलिए इनको पर्यावरण की पाठ्य पुस्तकों में महत्त्वपूर्ण स्थान दिया गया है।"
+   },
+   "options": {
+    "en": [
+     "(C) and (D)",
+     "(A) and (B)",
+     "(A) and (D)",
+     "(B) and (C)"
+    ],
+    "hi": [
+     "(C) and (D)",
+     "(A) and (B)",
+     "(A) and (D)",
+     "(B) and (C)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Stories build sensitivity to environmental issues, and children identify with the characters. Teachers' or society's liking for stories is not the pedagogical reason.",
+    "hi": "कहानियाँ पर्यावरणीय मुद्दों के प्रति संवेदनशीलता बढ़ाती हैं और बच्चे पात्रों से खुद को जोड़ लेते हैं। शिक्षकों या समाज को कहानियाँ पसंद होना शैक्षिक कारण नहीं है।"
+   }
+  },
+  {
+   "id": "p24e83",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Two Indian birds make nests which hang from the branches of trees or bushes. These two birds are :",
+    "hi": "दो भारतीय पक्षी वृक्ष या झाड़ी की डाली पर अपना लटकता घोंसला बनाते हैं। ये दो भारतीय पक्षी हैं :"
+   },
+   "options": {
+    "en": [
+     "Barbet and Sun-bird",
+     "Tailor bird and Indian Robin",
+     "Indian Robin and Weaver bird",
+     "Sun-bird and Tailor bird"
+    ],
+    "hi": [
+     "बसंत गौरी और शक्करखोरा",
+     "दर्जिन चिड़िया और कल चिड़ी",
+     "कल चिड़ी और वीवर पक्षी",
+     "शक्करखोरा और दर्जिन चिड़िया"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The sunbird's pouch nest and the tailor bird's stitched-leaf nest both hang from branches. The barbet nests in tree holes and the Indian robin in holes or crevices, which rules out the other pairs.",
+    "hi": "शक्करखोरे का थैलीनुमा घोंसला और दर्जिन चिड़िया का पत्तियाँ सिलकर बना घोंसला, दोनों डालियों से लटकते हैं। बसंत गौरी पेड़ के छेद में और कल चिड़ी छेद या दरारों में घोंसला बनाती है, इसलिए बाकी जोड़े सही नहीं।"
+   }
+  },
+  {
+   "id": "p26v72",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Consider the following statements and select which one of the statements is not correct.",
+    "hi": "निम्नलिखित कथनों पर विचार कीजिए एवं उस कथन को चुनिए जो सही नहीं है।"
+   },
+   "options": {
+    "en": [
+     "A herd usually has 10 to 12 female elephants and young ones.",
+     "Oldest female elephant is the leader of the herd.",
+     "An elephant herd has only females and baby elephants.",
+     "Male elephants leave the herd when they are 24-25 years old."
+    ],
+    "hi": [
+     "एक झुंड में सामान्यतया 10 से 12 हथिनियाँ और बच्चे होते हैं।",
+     "झुंड की सबसे बुजुर्ग हथिनी ही पूरे झुंड की नेता होती है।",
+     "हाथियों के झुंड में केवल हथिनियाँ और बच्चे ही रहते हैं।",
+     "हाथी 24-25 वर्ष की आयु तक ही इस झुंड में रहते हैं।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Male elephants leave the herd at about 14 to 15 years, not 24 to 25. The other statements are true.",
+    "hi": "नर हाथी लगभग 14-15 वर्ष की उम्र में झुंड छोड़ देते हैं, 24-25 में नहीं। बाकी कथन सही हैं।"
+   }
+  },
+  {
+   "id": "p26e61",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "The approximate distance between the capital of Madhya Pradesh (Bhopal) and the capital of Maharashtra (Mumbai) is 756 km. If a train covers this distance in nearly 14 hours, the average speed of the train in metre per second is",
+    "hi": "मध्य प्रदेश की राजधानी (भोपाल) और महाराष्ट्र की राजधानी (मुम्बई) के बीच की दूरी लगभग 756 km है। यदि कोई ट्रेन इस दूरी को तय करने में लगभग 14 घंटे का समय लेती है, तो इस ट्रेन की मीटर प्रति सेकंड में औसत चाल है"
+   },
+   "options": {
+    "en": [
+     "900 m/s",
+     "15 m/s",
+     "30 m/s",
+     "54 m/s"
+    ],
+    "hi": [
+     "900 m/s",
+     "15 m/s",
+     "30 m/s",
+     "54 m/s"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "756 km ÷ 14 h = 54 km/h. To get m/s multiply by 5/18: 54 × 5/18 = 15 m/s.",
+    "hi": "756 km ÷ 14 घंटे = 54 km/h. m/s में बदलने के लिए 5/18 से गुणा करें: 54 × 5/18 = 15 m/s."
+   }
+  },
+  {
+   "id": "p26v65",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Match the Classical dances with the States associated :\nClassical Dance State\nA. Bharatanatyam i. Andhra Pradesh\nB. Kathak ii. Kerala\nC. Mohiniattam iii. Uttar Pradesh\nD. Kuchipudi iv. Tamil Nadu\nChoose the correct option from the following :",
+    "hi": "निम्नलिखित शास्त्रीय नृत्यों का संबंधित राज्यों से मिलान कीजिए :\nशास्त्रीय नृत्य राज्य\nA. भरतनाट्यम i. आँध्र प्रदेश\nB. कथक ii. केरल\nC. मोहिनिअट्टम iii. उत्तर प्रदेश\nD. कुचिपुड़ी iv. तमिलनाडु\nनिम्नलिखित में से सही विकल्प चुनिए :"
+   },
+   "options": {
+    "en": [
+     "A-i, B-iii, C-ii, D-iv",
+     "A-iii, B-iv, C-i, D-ii",
+     "A-ii, B-i, C-iv, D-iii",
+     "A-iv, B-iii, C-ii, D-i"
+    ],
+    "hi": [
+     "A-i, B-iii, C-ii, D-iv",
+     "A-iii, B-iv, C-i, D-ii",
+     "A-ii, B-i, C-iv, D-iii",
+     "A-iv, B-iii, C-ii, D-i"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Bharatanatyam: Tamil Nadu; Kathak: Uttar Pradesh; Mohiniattam: Kerala; Kuchipudi: Andhra Pradesh.",
+    "hi": "भरतनाट्यम: तमिलनाडु; कथक: उत्तर प्रदेश; मोहिनीअट्टम: केरल; कुचिपुड़ी: आंध्र प्रदेश।"
+   }
+  },
+  {
+   "id": "p26w66",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "There are many poems related to the environment in the textbooks of Environmental Studies. The teacher should also ask the children to create poems. Which one of the following process skills is mainly developed by writing poems ?",
+    "hi": "पर्यावरण अध्ययन की पाठ्यपुस्तकों में पर्यावरण से संबंधित बहुत सारी कविताएँ हैं। शिक्षक को बच्चों से भी कविताएँ बनाने के लिए कहना चाहिए। निम्नलिखित में से कविताएँ लिखने से, मुख्य रूप से कौन सी प्रक्रिया कौशल का विकास होता है ?"
+   },
+   "options": {
+    "en": [
+     "Creative expression",
+     "Motor skills",
+     "Learning skills",
+     "Convergent skill"
+    ],
+    "hi": [
+     "रचनात्मक अभिव्यक्ति",
+     "पेशीय कौशल",
+     "अधिगम कौशल",
+     "अभिसारी कौशल"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Writing poems develops creative expression.",
+    "hi": "कविताएँ लिखने से रचनात्मक अभिव्यक्ति विकसित होती है।"
+   }
+  },
+  {
+   "id": "p26w67",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Ajay is a teacher of Environmental Studies and he wants to conduct a role play activity in his class.\nWhich of the following topics would be most appropriate for a role play for the children ?",
+    "hi": "अजय पर्यावरण अध्ययन का एक शिक्षक है तथा वह अपनी कक्षा में भूमिका निर्वहन की गतिविधि कराना चाहता है।\nनिम्नलिखित में से कौन सा मुद्दा बच्चों के लिए भूमिका निर्वहन के लिए सबसे उपयुक्त होगा ?"
+   },
+   "options": {
+    "en": [
+     "Demonstration of solubility of various substances.",
+     "Evaporation of water.",
+     "Germination of seeds.",
+     "A family that gets only two buckets of water from a water tanker everyday."
+    ],
+    "hi": [
+     "विभिन्न पदार्थों की घुलनशीलता का प्रदर्शन।",
+     "जल वाष्पीकरण।",
+     "बीजों का अंकुरण।",
+     "एक परिवार जिसे पानी के टैंकर से हर रोज सिर्फ दो बालटी पानी मिलता है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A family getting only two buckets of water a day is a social situation children can act out and feel. The others are experiments, not role plays.",
+    "hi": "रोज़ केवल दो बाल्टी पानी पाने वाला परिवार एक सामाजिक स्थिति है जिसे बच्चे अभिनय कर महसूस कर सकते हैं। बाकी प्रयोग हैं, भूमिका निर्वहन नहीं।"
+   }
+  },
+  {
+   "id": "p26e81",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Isha of class IV asked her teacher, “Why cow does not lay eggs?” What is your most appropriate response if you are Isha’s teacher?",
+    "hi": "कक्षा IV की ईशा ने शिक्षक से पूछा, “गाय अंडे क्यों नहीं देती?” अगर आप ईशा के शिक्षक हैं, तो आपकी सर्वाधिक उपयुक्त प्रतिक्रिया क्या होगी?"
+   },
+   "options": {
+    "en": [
+     "Reply that cows are mammals which give birth to young ones.",
+     "Ask her to relate laying of eggs/giving birth to their visible ears and whose ears cannot be seen.",
+     "Ask her to find out herself the reason for this.",
+     "Ask other students of the class to answer Isha’s question."
+    ],
+    "hi": [
+     "आप यह उत्तर देंगे कि गाय एक स्तनधारी है, जो बच्चों को जन्म देती है।",
+     "उससे कहें कि जिन जानवरों के कान दिखाई देते हैं और जिनके कान नहीं दिखाई देते हैं, उनका सम्बन्ध उनसे जोड़े, जो जानवर अंडे देते हैं/बच्चों को जन्म देते हैं।",
+     "उससे स्वयं इसके कारण का पता लगाने को कहेंगे।",
+     "कक्षा के अन्य विद्यार्थियों से ईशा के प्रश्न का उत्तर पूछेंगे"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "NCERT Class 3 lets children discover that animals with visible ears give birth and those without visible ears lay eggs. Guiding Isha to that pattern builds her own understanding.",
+    "hi": "NCERT कक्षा 3 में बच्चे खोजते हैं कि जिन जानवरों के कान दिखते हैं वे बच्चे देते हैं और जिनके नहीं दिखते वे अंडे देते हैं। ईशा को यह पैटर्न खोजने देना उसकी अपनी समझ बनाता है।"
+   }
+  },
+  {
+   "id": "p24h106",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "मातृभाषा आधारित बहुभाषावाद किसकी अनुशंसा करता है ?",
+    "hi": "मातृभाषा आधारित बहुभाषावाद किसकी अनुशंसा करता है ?"
+   },
+   "options": {
+    "en": [
+     "सभी बच्चों की विद्यालयी शिक्षा की शुरुआत अंग्रेज़ी माध्यम और घर की भाषा में होनी चाहिए",
+     "सभी बच्चे अपनी प्रथम भाषा के रूप में हिन्दी का अध्ययन करते हैं",
+     "सभी बच्चों की विद्यालयी शिक्षा उनकी मातृभाषा या घर की भाषा में शुरू होनी चाहिए",
+     "सभी बच्चों की विद्यालयी शिक्षा उनके राज्य की भाषा में शुरू होनी चाहिए"
+    ],
+    "hi": [
+     "सभी बच्चों की विद्यालयी शिक्षा की शुरुआत अंग्रेज़ी माध्यम और घर की भाषा में होनी चाहिए",
+     "सभी बच्चे अपनी प्रथम भाषा के रूप में हिन्दी का अध्ययन करते हैं",
+     "सभी बच्चों की विद्यालयी शिक्षा उनकी मातृभाषा या घर की भाषा में शुरू होनी चाहिए",
+     "सभी बच्चों की विद्यालयी शिक्षा उनके राज्य की भाषा में शुरू होनी चाहिए"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Mother-tongue based multilingual education starts schooling in the child's home language and then adds other languages (NEP 2020, NCF).",
+    "hi": "मातृभाषा आधारित बहुभाषी शिक्षा में विद्यालयी शिक्षा बच्चे की घर की भाषा से शुरू होती है और फिर अन्य भाषाएँ जोड़ी जाती हैं (NEP 2020, NCF)।"
+   }
+  },
+  {
+   "id": "p24h108",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "जब बच्चे अपने आस-पास के परिवेश की वस्तुओं, घटनाओं और अवधारणाओं के बारे में पूछना आरंभ कर देते हैं तो भाषा का कौन-सा प्रकार्य अधिक प्रयोग में लाया जाता है ?",
+    "hi": "जब बच्चे अपने आस-पास के परिवेश की वस्तुओं, घटनाओं और अवधारणाओं के बारे में पूछना आरंभ कर देते हैं तो भाषा का कौन-सा प्रकार्य अधिक प्रयोग में लाया जाता है ?"
+   },
+   "options": {
+    "en": [
+     "सूचनात्मक",
+     "खोजबीन परक",
+     "कल्पनाशीलता",
+     "नियन्त्रक (रेग्युलेटरी)"
+    ],
+    "hi": [
+     "सूचनात्मक",
+     "खोजबीन परक",
+     "कल्पनाशीलता",
+     "नियन्त्रक (रेग्युलेटरी)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Asking about things and events around them is the heuristic (exploratory) function of language in Halliday's list.",
+    "hi": "आस-पास की चीज़ों और घटनाओं के बारे में पूछना हैलिडे के अनुसार भाषा का खोजबीन-परक (ह्यूरिस्टिक) प्रकार्य है।"
+   }
+  },
+  {
+   "id": "p24h109",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "मानव भाषा के किस गुणधर्म के कारण मनुष्य उन चीजों के बारे में बोल पाते हैं जो उनके तात्कालिक समय और स्थान में मौजूद नहीं है ?",
+    "hi": "मानव भाषा के किस गुणधर्म के कारण मनुष्य उन चीजों के बारे में बोल पाते हैं जो उनके तात्कालिक समय और स्थान में मौजूद नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "संरचना निर्भरता",
+     "वियोजन सामर्थ्य (डिस्क्रीट्नैस)",
+     "विस्थापन (डिस्प्लेसमेंट)",
+     "यादृच्छिकता"
+    ],
+    "hi": [
+     "संरचना निर्भरता",
+     "वियोजन सामर्थ्य (डिस्क्रीट्नैस)",
+     "विस्थापन (डिस्प्लेसमेंट)",
+     "यादृच्छिकता"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Displacement is the property that lets us talk about things that are not here and now: the past, the future, distant or imaginary things.",
+    "hi": "विस्थापन वह गुण है जिससे हम उन चीज़ों के बारे में बोल पाते हैं जो यहाँ और अभी मौजूद नहीं हैं: भूत, भविष्य, दूर की या काल्पनिक बातें।"
+   }
+  },
+  {
+   "id": "p24h113",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "निम्नलिखित में से क्रेशन की परिकल्पना में से कौन-सा वायगोत्सकी के ZPD के समान है ?",
+    "hi": "निम्नलिखित में से क्रेशन की परिकल्पना में से कौन-सा वायगोत्सकी के ZPD के समान है ?"
+   },
+   "options": {
+    "en": [
+     "प्राकृतिक व्यवस्था परिकल्पना",
+     "अफेक्टिव फिल्टर परिकल्पना",
+     "निवेश परिकल्पना",
+     "परिवीक्षण (मॉनीटर) परिकल्पना"
+    ],
+    "hi": [
+     "प्राकृतिक व्यवस्था परिकल्पना",
+     "अफेक्टिव फिल्टर परिकल्पना",
+     "निवेश परिकल्पना",
+     "परिवीक्षण (मॉनीटर) परिकल्पना"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Krashen's Input Hypothesis says learners progress with input just beyond their current level (i + 1), much like Vygotsky's Zone of Proximal Development.",
+    "hi": "क्रेशन की निवेश (इनपुट) परिकल्पना कहती है कि बच्चा अपने वर्तमान स्तर से थोड़ा ऊपर (i + 1) के निवेश से आगे बढ़ता है, जो वायगोत्स्की के ZPD जैसा है।"
+   }
+  },
+  {
+   "id": "p24h114",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "क्यूमिन की अन्तरनिर्भरता परिकल्पना के अनुसार निम्नलिखित में से कौन-सी एक-दूसरे पर पारस्परिक रूप से निर्भर है ?",
+    "hi": "क्यूमिन की अन्तरनिर्भरता परिकल्पना के अनुसार निम्नलिखित में से कौन-सी एक-दूसरे पर पारस्परिक रूप से निर्भर है ?"
+   },
+   "options": {
+    "en": [
+     "द्वितीय भाषा में पठन और लेखन",
+     "प्रथम और द्वितीय भाषा में बुनियादी अन्तः वैयक्तिक कौशल",
+     "द्वितीय भाषा में बोधगम्यता और उत्पाद",
+     "प्रथम और द्वितीय भाषा में संज्ञानात्मक अकादमिक निपुणता"
+    ],
+    "hi": [
+     "द्वितीय भाषा में पठन और लेखन",
+     "प्रथम और द्वितीय भाषा में बुनियादी अन्तः वैयक्तिक कौशल",
+     "द्वितीय भाषा में बोधगम्यता और उत्पाद",
+     "प्रथम और द्वितीय भाषा में संज्ञानात्मक अकादमिक निपुणता"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Cummins' interdependence hypothesis: cognitive academic language proficiency (CALP) is shared across languages, so academic skills built in the first language transfer to the second.",
+    "hi": "कमिन्स की अंतरनिर्भरता परिकल्पना: संज्ञानात्मक अकादमिक भाषा दक्षता (CALP) भाषाओं में साझा होती है, इसलिए पहली भाषा में बने अकादमिक कौशल दूसरी भाषा में स्थानांतरित होते हैं।"
+   }
+  },
+  {
+   "id": "p24h107",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "पाठ्य सामग्री बोधगम्यता के संदर्भ में निम्नलिखित में से गलत कथन का चयन करें :",
+    "hi": "पाठ्य सामग्री बोधगम्यता के संदर्भ में निम्नलिखित में से गलत कथन का चयन करें :"
+   },
+   "options": {
+    "en": [
+     "स्किमिंग समीक्षा करने के लिए अधिक उपयुक्त है जबकि स्कैनिंग द्वारा किसी विशेष प्रश्न का उत्तर देने में मदद मिलती है।",
+     "स्किमिंग और स्कैनिंग दोनों में ही पाठ्य सामग्री पढ़ने के दौरान तीव्र नेत्र गति शामिल है।",
+     "स्किमिंग (सरसरी तौर पर पठन) के अन्तर्गत पाठ्य सामग्री को शीघ्रता से पढ़ा जाता है जबकि स्कैनिंग (बारीकी से पठन) के अन्तर्गत विशिष्ट तथ्य जानने के लिए पढ़ा जाता है।",
+     "स्किमिंग में गहराई से पठन किया जाता है जबकि स्कैनिंग में सरसरी तौर पर पढ़ा जाता है।"
+    ],
+    "hi": [
+     "स्किमिंग समीक्षा करने के लिए अधिक उपयुक्त है जबकि स्कैनिंग द्वारा किसी विशेष प्रश्न का उत्तर देने में मदद मिलती है।",
+     "स्किमिंग और स्कैनिंग दोनों में ही पाठ्य सामग्री पढ़ने के दौरान तीव्र नेत्र गति शामिल है।",
+     "स्किमिंग (सरसरी तौर पर पठन) के अन्तर्गत पाठ्य सामग्री को शीघ्रता से पढ़ा जाता है जबकि स्कैनिंग (बारीकी से पठन) के अन्तर्गत विशिष्ट तथ्य जानने के लिए पढ़ा जाता है।",
+     "स्किमिंग में गहराई से पठन किया जाता है जबकि स्कैनिंग में सरसरी तौर पर पढ़ा जाता है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Skimming is quick reading for the gist; scanning is quick searching for a specific fact. Neither is deep reading, so D is the wrong statement.",
+    "hi": "स्किमिंग सार जानने के लिए सरसरी पठन है; स्कैनिंग किसी विशेष तथ्य को खोजने के लिए तेज़ी से देखना है। दोनों में गहराई से पठन नहीं होता, इसलिए D गलत कथन है।"
+   }
+  },
+  {
+   "id": "p24h110",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "निम्नलिखित में से कौन-सा कौशल समझ के साथ पठन का लक्षण नहीं है ?",
+    "hi": "निम्नलिखित में से कौन-सा कौशल समझ के साथ पठन का लक्षण नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "घटनाओं और विचारों के क्रम का संयोजन और आकलन करना",
+     "अब तक पढ़ी गई सामग्री का मानसिक रूप से सारांशीकरण करना",
+     "अक्षरों और वर्णमाला पर ध्यान केन्द्रित करना",
+     "विषयवस्तु से आगे का अनुमान लगाना"
+    ],
+    "hi": [
+     "घटनाओं और विचारों के क्रम का संयोजन और आकलन करना",
+     "अब तक पढ़ी गई सामग्री का मानसिक रूप से सारांशीकरण करना",
+     "अक्षरों और वर्णमाला पर ध्यान केन्द्रित करना",
+     "विषयवस्तु से आगे का अनुमान लगाना"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Reading with understanding means making meaning: sequencing ideas, summarising, predicting. Focusing on letters and the alphabet is decoding, not comprehension.",
+    "hi": "समझ के साथ पढ़ने का अर्थ है अर्थ बनाना: विचारों का क्रम, सारांश, अनुमान। अक्षरों और वर्णमाला पर ध्यान देना केवल डिकोडिंग है, समझ नहीं।"
+   }
+  },
+  {
+   "id": "p24h118",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "उत्पादक शब्द संपदा क्या है ?",
+    "hi": "उत्पादक शब्द संपदा क्या है ?"
+   },
+   "options": {
+    "en": [
+     "वे शब्द जिनका प्रयोग लेखन और बोलने में किया जाता है",
+     "वे शब्द जो पाठक के लिए नए हैं",
+     "वे शब्द जिनको हम जैसा सुनते हैं वैसा ही पहचानते हैं",
+     "उन शब्दों पर ध्यान देना जिनको हम पंक्तियों से परे जाकर पढ़ते हैं"
+    ],
+    "hi": [
+     "वे शब्द जिनका प्रयोग लेखन और बोलने में किया जाता है",
+     "वे शब्द जो पाठक के लिए नए हैं",
+     "वे शब्द जिनको हम जैसा सुनते हैं वैसा ही पहचानते हैं",
+     "उन शब्दों पर ध्यान देना जिनको हम पंक्तियों से परे जाकर पढ़ते हैं"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Productive vocabulary is the words we actively use in speaking and writing. Receptive vocabulary is the words we only recognise when listening or reading.",
+    "hi": "उत्पादक शब्द-संपदा वे शब्द हैं जिनका हम बोलने और लिखने में सक्रिय प्रयोग करते हैं। ग्राही शब्द-संपदा वे शब्द हैं जिन्हें हम सुनकर या पढ़कर केवल पहचानते हैं।"
+   }
+  },
+  {
+   "id": "p24h112",
+   "section": "hindi",
+   "concept": "hin_teaching",
+   "q": {
+    "en": "एक अध्यापक ने अपने विद्यार्थियों से कहा कि वे इस बात पर विमर्श करें कि उन्होंने उसके द्वारा दिए गए अनुभवजनित प्रश्न का उत्तर किस प्रकार दिया और उस प्रश्न का उत्तर लिखते समय वे क्या और किस प्रकार सोच रहे थे। यह किसका उदाहरण है ?",
+    "hi": "एक अध्यापक ने अपने विद्यार्थियों से कहा कि वे इस बात पर विमर्श करें कि उन्होंने उसके द्वारा दिए गए अनुभवजनित प्रश्न का उत्तर किस प्रकार दिया और उस प्रश्न का उत्तर लिखते समय वे क्या और किस प्रकार सोच रहे थे। यह किसका उदाहरण है ?"
+   },
+   "options": {
+    "en": [
+     "अधिभाषावाद",
+     "अधिसांकेतिकता (मेटासीमीयोटिक)",
+     "अधिसंज्ञान",
+     "रूपक"
+    ],
+    "hi": [
+     "अधिभाषावाद",
+     "अधिसांकेतिकता (मेटासीमीयोटिक)",
+     "अधिसंज्ञान",
+     "रूपक"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Reflecting on how one thought while answering is metacognition: thinking about one's own thinking.",
+    "hi": "उत्तर देते समय अपनी सोच के तरीके पर विचार करना अधिसंज्ञान (मेटाकॉग्निशन) है: अपनी सोच के बारे में सोचना।"
+   }
+  },
+  {
+   "id": "p24h116",
+   "section": "hindi",
+   "concept": "hin_grammar",
+   "q": {
+    "en": "निम्नलिखित में से कौन-सा भाषाओं और बोलियों के बारे में भाषिक रूप से सही है ?",
+    "hi": "निम्नलिखित में से कौन-सा भाषाओं और बोलियों के बारे में भाषिक रूप से सही है ?"
+   },
+   "options": {
+    "en": [
+     "भाषाओं की अपनी लिपि होती है परन्तु बोलियों की कोई लिपि नहीं होती है।",
+     "भाषा और बोलियों में कोई सुपरिभाषित भाषिक अन्तर नहीं है।",
+     "भाषाओं में साहित्य लिखा गया है परन्तु बोलियाँ मौखिक परम्परा का निर्वाह करती हैं।",
+     "भाषाएँ और बोलियाँ भाषिक रूप से भिन्न-भिन्न हैं परन्तु भौगोलिक रूप से एक समान हैं।"
+    ],
+    "hi": [
+     "भाषाओं की अपनी लिपि होती है परन्तु बोलियों की कोई लिपि नहीं होती है।",
+     "भाषा और बोलियों में कोई सुपरिभाषित भाषिक अन्तर नहीं है।",
+     "भाषाओं में साहित्य लिखा गया है परन्तु बोलियाँ मौखिक परम्परा का निर्वाह करती हैं।",
+     "भाषाएँ और बोलियाँ भाषिक रूप से भिन्न-भिन्न हैं परन्तु भौगोलिक रूप से एक समान हैं।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Linguistically, a dialect is as rule-governed as a language; the line between them is social and political, not linguistic.",
+    "hi": "भाषाविज्ञान की दृष्टि से बोली भी भाषा जितनी ही नियमबद्ध होती है; दोनों का अंतर सामाजिक-राजनीतिक है, भाषिक नहीं।"
+   }
+  },
+  {
+   "id": "p26f147",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which of the following statements is true in the context of grammar?",
+    "hi": "व्याकरण के संदर्भ में कौन-सा कथन सही है?"
+   },
+   "options": {
+    "en": [
+     "Knowledge of grammar helps acquire fluency in speech.",
+     "Grammar provides a set of rules that should be memorized before being followed.",
+     "Grammar is a system of language which helps in polishing our speaking and writing skills.",
+     "Grammar has no role in the learning of a foreign language."
+    ],
+    "hi": [
+     "व्याकरण का ज्ञान वाक् में प्रवाह लाने में मदद करता है।",
+     "व्याकरण नियमों का समूह प्रस्तुत करता है जिन्हें व्यवहार में लाने से पहले कंठस्थ करना चाहिए।",
+     "व्याकरण भाषाओं की व्यवस्था है जो हमारे वाचन और लेखन कौशलों को परिष्कृत करती है।",
+     "विदेशी भाषा के अधिगम में व्याकरण की कोई भूमिका नहीं है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Grammar is a system of the language that helps polish speaking and writing. It need not be memorised first.",
+    "hi": "व्याकरण भाषा की व्यवस्था है जो बोलने और लिखने को परिष्कृत करती है। इसे पहले रटना आवश्यक नहीं।"
+   }
+  },
+  {
+   "id": "p26l93",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Which of the following should not be the objective of reading stories at foundational stage ?",
+    "hi": "निम्नलिखित में से कौन-सा बुनियादी चरण में कहानी पठन का उद्देश्य नहीं होना चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "Explicitly tell moral values",
+     "Enhance reading skills",
+     "Develop culture of reading",
+     "Enhance vocabulary"
+    ],
+    "hi": [
+     "प्रत्यक्ष रूप से नैतिक मूल्य बताना",
+     "पठन कौशलों का संवर्धन करना",
+     "पठन की संस्कृति विकसित करना",
+     "शब्द संपदा का संवर्धन करना"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "At the foundational stage, stories are read to build reading skills, vocabulary and a love of reading. Spelling out the moral is not the aim.",
+    "hi": "बुनियादी चरण में कहानियाँ पठन कौशल, शब्द-भंडार और पढ़ने की रुचि बढ़ाने के लिए पढ़ी जाती हैं। नैतिक शिक्षा सीधे बताना उद्देश्य नहीं है।"
+   }
+  },
+  {
+   "id": "p26l100",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "A teacher believes that free writing will help her students to strengthen their language skills. Free writing can be understood as writing that :",
+    "hi": "एक अध्यापक का यह मानना है कि मुक्त लेखन द्वारा उसके विद्यार्थियों को अपने भाषायी कौशल पुष्ट करने में मदद मिलेगी। मुक्त लेखन को लेखन के किस रूप में जाना जा सकता है ?"
+   },
+   "options": {
+    "en": [
+     "is taken from any free source.",
+     "is based on noting down everything that comes to the mind, without concern for form, style or grammar.",
+     "is based on free drawing.",
+     "is planned and written for a free source, with focus on grammatically correct sentences."
+    ],
+    "hi": [
+     "वह लेखन जो किसी भी नि:शुल्क स्रोत से लिया गया हो।",
+     "वह लेखन जो इस बात पर आधारित है कि जो भी मस्तिष्क में आए उसे नियमों पर ध्यान दिए बगैर नोट किया जाए।",
+     "वह लेखन जो मुक्त चित्रकारी पर निर्भर करता हो।",
+     "वह लेखन जो किसी स्वच्छन्द स्रोत के लिए योजित व लिखा जाए, जिसमें व्याकरणिक रूप से सही वाक्यों पर ध्यान दिया जाए।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Free writing means writing down whatever comes to mind without worrying about form, style or grammar.",
+    "hi": "मुक्त लेखन का अर्थ है जो भी मन में आए उसे रूप, शैली या व्याकरण की चिंता किए बिना लिखते जाना।"
+   }
+  },
+  {
+   "id": "p26f141",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "To teach poetry in the class, the teacher first reads a poem, then involves the learners in group work. One group writes the theme of the poem, another draws a picture to depict the main character and yet another writes the summary of the poem. This activity aims at :",
+    "hi": "कक्षा में काव्य पढ़ाने के लिए, अध्यापक ने सबसे पहले कविता पाठ किया, तत्पश्चात् शिक्षार्थियों को समूह-कार्य में शामिल किया। एक समूह ने कविता की थीम लिखी, दूसरे समूह ने मुख्य पात्र को वर्णित करने के लिए चित्र बनाया और तीसरे समूह ने सारांश लिखा। इस गतिविधि का क्या उद्देश्य है?"
+   },
+   "options": {
+    "en": [
+     "Distracting the learners",
+     "Involving all students in the classroom",
+     "Catering to diverse abilities and interests of the learners",
+     "Preparing learners for assessment"
+    ],
+    "hi": [
+     "शिक्षार्थियों का ध्यान भंग करना",
+     "कक्षा में सभी विद्यार्थियों को शामिल करना",
+     "शिक्षार्थियों की विविध योग्यताओं और रुचियों को पोषित करना",
+     "शिक्षार्थियों को आकलन के लिए तैयार करना"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Giving groups different tasks (theme, drawing, summary) caters to the diverse abilities and interests of learners.",
+    "hi": "समूहों को अलग-अलग कार्य (थीम, चित्र, सारांश) देना शिक्षार्थियों की विविध योग्यताओं और रुचियों को पोषित करता है।"
+   }
+  },
+  {
+   "id": "p26f137",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which among the following involves the principle of grading and sequence?",
+    "hi": "निम्नलिखित में से कौन-सा सिद्धांत ग्रेडिंग और क्रम में अंतर्निहित है?"
+   },
+   "options": {
+    "en": [
+     "Controlled vocabulary",
+     "Gradation",
+     "Habit formation",
+     "Following the natural way"
+    ],
+    "hi": [
+     "नियंत्रित शब्दावली",
+     "श्रेणीकरण",
+     "आदत निर्माण",
+     "स्वाभाविक मार्ग का अनुपालन"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Grading and sequencing material from easy to hard is gradation.",
+    "hi": "सामग्री को सरल से कठिन क्रम में श्रेणीबद्ध करना श्रेणीकरण (ग्रेडेशन) है।"
+   }
+  },
+  {
+   "id": "p26f149",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Grammar should be taught by :",
+    "hi": "व्याकरण-शिक्षण किस प्रकार होना चाहिए?"
+   },
+   "options": {
+    "en": [
+     "Enabling practice in context",
+     "Making learners do written assignments",
+     "Encouraging students to memorize rules",
+     "Giving adequate assignments to learners"
+    ],
+    "hi": [
+     "संदर्भ में अभ्यास करने के अवसर देकर",
+     "शिक्षार्थियों को लिखित प्रदत्तकार्य करवाकर",
+     "विद्यार्थियों को नियमों को कंठस्थ करने के लिए प्रोत्साहित करके",
+     "शिक्षार्थियों को पर्याप्त प्रदत्तकार्य देकर"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Grammar is best taught through practice in context.",
+    "hi": "व्याकरण संदर्भ में अभ्यास द्वारा सबसे अच्छी तरह सिखाया जाता है।"
+   }
+  },
+  {
+   "id": "p26l98",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and choose the correct option.\nAssertion (A) : Language is an effective tool for communication.\nReason (R) : Language helps to convey social messages.",
+    "hi": "नीचे दो कथन दिए गए हैं, जिनमें एक को अभिकथन (A) तथा दूसरे को कारण (R) के रूप में अंकित किया गया है। कथनों को पढ़िए और सही विकल्प चुनिए।\nअभिकथन (A) : भाषा सम्प्रेषण के लिए एक प्रभावशाली उपकरण है।\nकारण (R) : भाषा सामाजिक संदेश सम्प्रेषित करने में मदद करती है।"
+   },
+   "options": {
+    "en": [
+     "(A) is true, but (R) false.",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+     "(R) is true, but (A) is false."
+    ],
+    "hi": [
+     "(A) सही है, लेकिन (R) ग़लत है।",
+     "(A) और (R) दोनों सही हैं, लेकिन (A) की (R) सही व्याख्या नहीं करता है।",
+     "(A) और (R) दोनों सही हैं और (A) की (R) सही व्याख्या करता है।",
+     "(R) सही है, लेकिन (A) ग़लत है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Both are true and R explains A: language is a strong communication tool because it carries social messages.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: भाषा संप्रेषण का प्रभावी साधन है क्योंकि यह सामाजिक संदेश पहुँचाती है।"
+   }
+  },
+  {
+   "id": "p26f113",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "The ability to write concisely by not including any details that can be avoided to achieve precision is a skill which is known as",
+    "hi": "संक्षिप्त रूप से लिखने की योग्यता, जिसमें वे सब बारीक वर्णन शामिल नहीं हैं, जिनके माध्यम से सटीकता लाई जा सकती है, ऐसे कौशल को किस नाम से जाना जाएगा?"
+   },
+   "options": {
+    "en": [
+     "summarizing",
+     "process writing",
+     "note-taking",
+     "note-making"
+    ],
+    "hi": [
+     "सारांशीकरण",
+     "प्रक्रिया-लेखन",
+     "टिप्पण (नोट) लेना",
+     "टिप्पणी (नोट) बनाना"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Writing briefly by leaving out avoidable details is summarising.",
+    "hi": "अनावश्यक विवरण छोड़कर संक्षेप में लिखना सारांशीकरण है।"
+   }
+  },
+  {
+   "id": "p24g144",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Reading or writing 'p' as 'b' or '6' as '9' is a common error among children with :",
+    "hi": "Reading or writing 'p' as 'b' or '6' as '9' is a common error among children with :"
+   },
+   "options": {
+    "en": [
+     "Anomia.",
+     "Dyslexia.",
+     "Stuttering.",
+     "Aphasia."
+    ],
+    "hi": [
+     "Anomia.",
+     "Dyslexia.",
+     "Stuttering.",
+     "Aphasia."
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Reversing letters and numbers (b/d, p/q, 6/9) is a common sign of dyslexia.",
+    "hi": "अक्षरों और अंकों को उलटा पढ़ना या लिखना (b/d, p/q, 6/9) डिस्लेक्सिया का आम लक्षण है।"
+   }
+  },
+  {
+   "id": "p26l136",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "“Understands and uses new words” can be a rubric for assessing :",
+    "hi": "‘नए शब्द समझते हैं और प्रयोग में लाते हैं’ यह किसके आकलन का रूबरिक है ?"
+   },
+   "options": {
+    "en": [
+     "Pronunciation",
+     "Grammar",
+     "Fluency",
+     "Vocabulary"
+    ],
+    "hi": [
+     "उच्चारण",
+     "व्याकरण",
+     "प्रवाह",
+     "शब्द संपदा"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "'Understands and uses new words' is a rubric for vocabulary.",
+    "hi": "'नए शब्द समझते हैं और प्रयोग करते हैं' शब्द-भंडार का रूब्रिक है।"
+   }
+  },
+  {
+   "id": "p26f150",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "You want to create a language-rich environment in your class. For this, you should :",
+    "hi": "आप अपनी कक्षा में भाषा-समृद्ध परिवेश सृजित करना चाहते हैं। इसके लिए आप क्या करेंगे?"
+   },
+   "options": {
+    "en": [
+     "Encourage your learners to use only English while communicating in the class",
+     "Establish a language lab in your class",
+     "Motivate parents to buy language games and activities",
+     "Provide an opportunity where the language is seen, noticed and used by the learners"
+    ],
+    "hi": [
+     "शिक्षार्थियों को कक्षा में सम्प्रेषण के समय केवल अंग्रेजी का प्रयोग करने के लिए प्रोत्साहित करना चाहिए",
+     "अपनी कक्षा में भाषा प्रयोगशाला की स्थापना करनी चाहिए",
+     "अभिभावकों को भाषा-खेल व गतिविधियाँ खरीदने के लिए प्रोत्साहित करना चाहिए",
+     "ऐसे अवसर सृजित करने चाहिए जहाँ भाषा दिखाई दे, संज्ञान में आए और शिक्षार्थियों द्वारा प्रयोग की जाए"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A language-rich classroom gives chances for children to see, notice and use language.",
+    "hi": "भाषा-समृद्ध कक्षा बच्चों को भाषा देखने, उस पर ध्यान देने और उसका प्रयोग करने के अवसर देती है।"
+   }
+  },
+  {
+   "id": "p26f145",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Communicative language teaching stresses the interdependence of :",
+    "hi": "सम्प्रेषणात्मक भाषा-शिक्षण किसकी पारस्परिक निर्भरता पर बल देता है?"
+   },
+   "options": {
+    "en": [
+     "Language and communication",
+     "Language and conversation",
+     "Language and behaviour",
+     "Language and psychology"
+    ],
+    "hi": [
+     "भाषा और सम्प्रेषण",
+     "भाषा और संवाद",
+     "भाषा और व्यवहार",
+     "भाषा और मनोविज्ञान"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Communicative language teaching stresses that language and communication depend on each other.",
+    "hi": "संप्रेषणात्मक भाषा-शिक्षण इस पर बल देता है कि भाषा और संप्रेषण एक-दूसरे पर निर्भर हैं।"
+   }
+  },
+  {
+   "id": "p26l133",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Which of the following is true for emergent literacy ?",
+    "hi": "उद्गामी साक्षरता के संदर्भ में कौन-सा कथन सही है ?"
+   },
+   "options": {
+    "en": [
+     "Literacy begins with memorizing of rhymes.",
+     "Literacy begins with writing of alphabets.",
+     "Literacy comes as naturally as crawling and jumping.",
+     "Literacy emerges before children are formally taught to read."
+    ],
+    "hi": [
+     "साक्षरता शिशु गीतों को कंठस्थ करने के साथ आरंभ होती है।",
+     "साक्षरता अक्षरों को लिखने के साथ आरंभ होती है।",
+     "साक्षरता घुटने चलने (क्रालिंग) और कूदने के समान स्वाभाविक रूप से आरंभ होती है।",
+     "साक्षरता बच्चों को औपचारिक रूप से पठन सिखाने से पहले आरंभ हो जाती है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Emergent literacy means children's understanding of print begins before they are formally taught to read.",
+    "hi": "उद्गामी साक्षरता का अर्थ है कि छपी सामग्री की समझ औपचारिक रूप से पढ़ना सिखाने से पहले ही शुरू हो जाती है।"
+   }
+  },
+  {
+   "id": "p26l102",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Which one of the following is a characteristic of the language disorder ‘Dyslexia’ ?",
+    "hi": "निम्नलिखित में से कौन-सा भाषायी विकार डिस्लेक्सिया (पठन वैकल्य) का लक्षण है ?"
+   },
+   "options": {
+    "en": [
+     "Inconsistent spacing between letters/words",
+     "Reversals in reading",
+     "Difficulty forming letter shapes",
+     "Students have good verbal but poor writing skills"
+    ],
+    "hi": [
+     "अक्षरों/शब्दों के मध्य असंगत स्पेस",
+     "पठन में उलटाव",
+     "अक्षरों की आकृति बनाने में कठिनाई",
+     "विद्यार्थी मौखिक कौशलों में तो अच्छे हैं परन्तु लेखन कौशलों में कमज़ोर हैं"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Reversals in reading (b/d, was/saw) are typical of dyslexia. Letter-forming and spacing problems point to dysgraphia.",
+    "hi": "पठन में उलटाव (b/d, was/saw) डिस्लेक्सिया का लक्षण है। अक्षर बनाने और स्पेस की समस्या डिस्ग्राफिया की ओर संकेत करती है।"
+   }
+  },
+  {
+   "id": "p26l95",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Read the following statements about reading skills.\nA. Reading is just the ability to decode.\nB. Children learn to read through involvement in the act of reading.\nWhich of the above statements is/are True/False ?",
+    "hi": "पठन कौशलों पर दिए गए कथन पढ़िए :\nA. पठन केवल डिकोड करने की योग्यता भर है।\nB. बच्चे पठन की क्रिया में संलग्न होकर पठन सीखते हैं।\nउपयुक्त विकल्प का चयन कीजिए :"
+   },
+   "options": {
+    "en": [
+     "Only B is true.",
+     "Only A is true.",
+     "Both A and B are true.",
+     "Both A and B are false."
+    ],
+    "hi": [
+     "केवल B सही है।",
+     "केवल A सही है।",
+     "A और B दोनों सही हैं।",
+     "A और B दोनों ग़लत हैं।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Reading is making meaning, not just decoding, so A is false. Children learn to read by actually reading, so B is true.",
+    "hi": "पठन अर्थ ग्रहण करना है, केवल डिकोड करना नहीं, इसलिए A गलत है। बच्चे पढ़ने की क्रिया में लगकर ही पढ़ना सीखते हैं, इसलिए B सही है।"
+   }
+  },
+  {
+   "id": "p24g136",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which one of the following is NOT true about an assessment ?",
+    "hi": "Which one of the following is NOT true about an assessment ?"
+   },
+   "options": {
+    "en": [
+     "It helps to evaluate the pace of a student's progress.",
+     "It can only be done by the teacher.",
+     "It provides a holistic view of the student's progress.",
+     "It presents concrete evidence of the student's performance."
+    ],
+    "hi": [
+     "It helps to evaluate the pace of a student's progress.",
+     "It can only be done by the teacher.",
+     "It provides a holistic view of the student's progress.",
+     "It presents concrete evidence of the student's performance."
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Assessment is not only the teacher's job: self-assessment and peer assessment are important too.",
+    "hi": "आकलन केवल शिक्षक का काम नहीं है: स्व-आकलन और सहपाठी आकलन भी महत्वपूर्ण हैं।"
+   }
+  },
+  {
+   "id": "p26l91",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "A teacher of class III gives her sudents unseen passage worksheets, writing tasks, picture description activities, recitation and storytelling by them across the term. She has recorded the performance of the learners to include in the overall performance assessment of the learners. This record of assessment is known as :",
+    "hi": "कक्षा-तीन की अध्यापिका पूरे सत्र के दौरान अपने विद्यार्थियों से अपठित अनुच्छे द, कार्यपत्रक, लेखन कार्य, चित्र वर्णन गतिविधियाँ, कविता पाठ व कथा वाचन करवाती है। उसने सभी शिक्षार्थियों के प्रदर्शन उपलब्धि के सभी रिकॉर्ड रखे हैं और उन्हें उनकी समग्र उपलब्धि प्रदर्शन में शामिल करेगी। आकलन के इस प्रकार के रिकॉर्ड को क्या कहेंगे ?"
+   },
+   "options": {
+    "en": [
+     "Portfolio",
+     "Summative assessment",
+     "Formative assessment",
+     "Performance"
+    ],
+    "hi": [
+     "पोर्ट फोलियो",
+     "योगात्मक आकलन",
+     "रचनात्मक आकलन",
+     "प्रदर्शन"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Recording varied tasks across the term to use in the learner's overall assessment is formative (continuous) assessment, per the official key.",
+    "hi": "सत्र भर विभिन्न कार्यों का रिकॉर्ड रखकर उसे समग्र आकलन में शामिल करना रचनात्मक (सतत) आकलन है, आधिकारिक कुंजी के अनुसार।"
+   }
+  },
+  {
+   "id": "p26f106",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Chomsky propounded that an innate capacity to acquire language is the result of our uniquely human biological inheritance. This inheritance is known as",
+    "hi": "चॉमस्की ने प्रतिपादित किया कि भाषा अर्जित करने की सहजात क्षमता हमारे अद्वितीय मानवीय जैविक वंशानुक्रम का परिणाम है। इस वंशानुक्रम को किस रूप में जाना जाएगा?"
+   },
+   "options": {
+    "en": [
+     "language adaptation degree",
+     "language acquire domain",
+     "language acceptance desire",
+     "language acquisition device"
+    ],
+    "hi": [
+     "भाषा अनुकूलन पद",
+     "भाषा अर्जन क्षेत्र (डोमेन)",
+     "भाषा स्वीकृति इच्छा",
+     "भाषा अर्जन उपकरण"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Chomsky called this inborn capacity the Language Acquisition Device (LAD).",
+    "hi": "चॉम्स्की ने इस जन्मजात क्षमता को भाषा अर्जन उपकरण (LAD) कहा।"
+   }
+  },
+  {
+   "id": "p24g142",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which of these statements is CORRECT regarding the two major types of assessment ?",
+    "hi": "Which of these statements is CORRECT regarding the two major types of assessment ?"
+   },
+   "options": {
+    "en": [
+     "Formative assessment goes on continuously through the learning phase.",
+     "Summative assessment is done before and during the learning phase.",
+     "Formative assessment focuses on the form rather than function of learning.",
+     "Summative assessment is about the sum total of every form of assessment through the year."
+    ],
+    "hi": [
+     "Formative assessment goes on continuously through the learning phase.",
+     "Summative assessment is done before and during the learning phase.",
+     "Formative assessment focuses on the form rather than function of learning.",
+     "Summative assessment is about the sum total of every form of assessment through the year."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Formative assessment is continuous, during learning. Summative assessment comes at the end of a unit or term.",
+    "hi": "रचनात्मक आकलन सीखने के दौरान लगातार चलता है। योगात्मक आकलन इकाई या सत्र के अंत में होता है।"
+   }
+  },
+  {
+   "id": "p26l132",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Navomita, a teacher of class II, has maintained a classroom library and she encourages the students to read stories.\nThis practice should be followed to _____________.",
+    "hi": "कक्षा II की अध्यापिका नवोमिता ने कक्षा पुस्तकालय का बहुत अच्छी तरह से प्रबंध किया है और वह विद्यार्थियों को कहानियाँ पढ़ने के लिए प्रेरित करती है।\nइस अभ्यास के साथ और किसका अनुपालन होना चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "explicitly discuss and memorize moral values of the stories",
+     "develop a culture of reading",
+     "make students memorize more stories",
+     "keep students busy for a long time while the teacher completes her pending work"
+    ],
+    "hi": [
+     "कहानियों में निहित नैतिक मूल्यों पर प्रत्यक्ष रूप से चर्चा करना और उन्हें कंठस्थ करना।",
+     "पठन की संस्कृति का विकास करना।",
+     "विद्यार्थियों को और अधिक कहानियाँ कंठस्थ करने के लिए कहना चाहिए।",
+     "विद्यार्थियों को लंबे समय तक व्यस्त रखना चाहिए, जिससे कि अध्यापक अपने लंबित कार्य को पूरा कर सके।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A class library and encouragement to read stories build a culture of reading, not memorisation of morals or stories.",
+    "hi": "कक्षा पुस्तकालय और कहानियाँ पढ़ने का प्रोत्साहन पढ़ने की संस्कृति विकसित करता है, नैतिक मूल्य या कहानियाँ रटवाना नहीं।"
+   }
+  },
+  {
+   "id": "p24g141",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Which of the following would not help in textual comprehension and vocabulary development ?",
+    "hi": "Which of the following would not help in textual comprehension and vocabulary development ?"
+   },
+   "options": {
+    "en": [
+     "Theme-maps.",
+     "Picture dictionaries.",
+     "Word-maps.",
+     "Alphabet charts."
+    ],
+    "hi": [
+     "Theme-maps.",
+     "Picture dictionaries.",
+     "Word-maps.",
+     "Alphabet charts."
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Alphabet charts help with letter recognition, not with understanding texts or building vocabulary. Theme-maps, word-maps and picture dictionaries do.",
+    "hi": "वर्णमाला चार्ट अक्षर पहचान में मदद करते हैं, पाठ की समझ या शब्द-भंडार में नहीं। थीम-मैप, वर्ड-मैप और चित्र-शब्दकोश इसमें मदद करते हैं।"
+   }
+  },
+  {
+   "id": "p24g139",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which of the following is NOT an example of formative assessment ?",
+    "hi": "Which of the following is NOT an example of formative assessment ?"
+   },
+   "options": {
+    "en": [
+     "A combination of a comprehensive written test and few other tasks scattered over a period of time.",
+     "Assessment strategies ranging from short tests to peer-reviews throughout the session.",
+     "A series of oral and written tasks, role-play etc. throughout the session.",
+     "A term-paper at the end of the session."
+    ],
+    "hi": [
+     "A combination of a comprehensive written test and few other tasks scattered over a period of time.",
+     "Assessment strategies ranging from short tests to peer-reviews throughout the session.",
+     "A series of oral and written tasks, role-play etc. throughout the session.",
+     "A term-paper at the end of the session."
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A single term paper at the end of the session is summative. Formative assessment is spread through the session.",
+    "hi": "सत्र के अंत में एक टर्म-पेपर योगात्मक आकलन है। रचनात्मक आकलन पूरे सत्र में चलता है।"
+   }
+  },
+  {
+   "id": "p26f144",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Children in their early years scribble on the wall, floor and in notebooks. This stage in language learning is called",
+    "hi": "बच्चे अपनी शुरुआती अवस्था में दीवार, फर्श और कॉपियों में आड़ी-तिरछी रेखाएँ बनाते हैं। भाषा अधिगम में इस चरण को क्या कहते हैं?"
+   },
+   "options": {
+    "en": [
+     "scribbling",
+     "emergent literacy",
+     "writing skills",
+     "graphic development"
+    ],
+    "hi": [
+     "कीरमकाँटे (स्क्रिबलिंग)",
+     "उद्गामी साक्षरता",
+     "लेखन-कौशल",
+     "लेखाचित्र विकास"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Scribbling on walls and notebooks is part of emergent literacy, the early stage before formal reading and writing.",
+    "hi": "दीवारों और कॉपियों पर आड़ी-तिरछी रेखाएँ बनाना उद्गामी साक्षरता का हिस्सा है, जो औपचारिक पढ़ने-लिखने से पहले का चरण है।"
+   }
+  },
+  {
+   "id": "p26f139",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Learning of the mother tongue by a child is generally assumed to be :",
+    "hi": "बच्चों में मातृभाषा के विकास को सामान्यत: किस रूप में देखा जाता है?"
+   },
+   "options": {
+    "en": [
+     "Language acquisition",
+     "Language learning",
+     "Language assimilation",
+     "Abstract language development"
+    ],
+    "hi": [
+     "भाषा अर्जन",
+     "भाषा अधिगम",
+     "भाषा आत्मसातीकरण",
+     "अमूर्त भाषा विकास"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "A child picks up the mother tongue naturally, without formal teaching, so it is language acquisition.",
+    "hi": "बच्चा मातृभाषा बिना औपचारिक शिक्षण के स्वाभाविक रूप से ग्रहण करता है, इसलिए यह भाषा अर्जन है।"
+   }
+  },
+  {
+   "id": "p26f148",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "When infants and very young children live in environments where they have no exposure or experience with language, their language development is severely impaired. This impairment is irreversible. Which of the following terms supports this explanation?",
+    "hi": "ऐसे शिशु और छोटी आयु के बच्चे जिनके परिवेश में आपस में संवाद करने यानी कि भाषा-संबंधी अनुभव के अवसर नहीं होते, उनका भाषायी विकास गंभीर रूप से बाधित होता है। ये बाधाएँ (कमी) अनुत्क्रमणीय हैं (जिन्हें पलटा न जा सके)। निम्नलिखित में से कौन-सी शब्दावली इस व्याख्या को समर्थित करती है?"
+   },
+   "options": {
+    "en": [
+     "Nativism",
+     "Sensitive periods of development",
+     "Sociolinguistics",
+     "Semantics"
+    ],
+    "hi": [
+     "सहजवाद (नेटीविज्म)",
+     "विकास की संवेदनशील अवस्था",
+     "सामाजिक भाषिक",
+     "अर्थतत्त्व (सीमेंटिक्स)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "If language exposure is missed during early critical years, the damage is lasting. This supports the idea of sensitive periods of development.",
+    "hi": "यदि शुरुआती महत्त्वपूर्ण वर्षों में भाषा का अनुभव न मिले तो नुकसान स्थायी होता है। यह विकास की संवेदनशील अवस्थाओं के विचार का समर्थन करता है।"
+   }
+  },
+  {
+   "id": "p26l130",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "A teacher of class III wants to conduct a pre-writing activity as a part of the writing task assigned to students. Which of the following activity cannot be conducted as a pre-writing activity ?",
+    "hi": "कक्षा III की अध्यापिका विद्यार्थियों को दिए गए लेखन कार्य के रूप में पूर्व-लेखन गतिविधि आयोजित करना चाहती है। निम्नलिखित में से किस गतिविधि को पूर्व-लेखन गतिविधि के रूप में आयोजित नहीं किया जा सकता ?"
+   },
+   "options": {
+    "en": [
+     "Revising the drafts of their partners",
+     "Talking to their partner on ideas related to the topic",
+     "Brainstorming ideas, and jotting them on the board",
+     "Giving reading material related to the topic"
+    ],
+    "hi": [
+     "अपने सहपाठी के प्रारूप को संशोधित करना",
+     "टॉपिक से संबंधित विचार बिन्दुओं पर अपने सहपाठी से बात करना",
+     "विचार बिंदुओं पर मानस मंथन करना और बिन्दुओं को बोर्ड पर लिखना",
+     "टॉपिक से संबंधित पठन सामग्री देना"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Revising a partner's draft happens after a draft exists, so it is not a pre-writing activity. Talking, brainstorming and reading are.",
+    "hi": "साथी के प्रारूप का संशोधन प्रारूप बनने के बाद होता है, इसलिए यह पूर्व-लेखन गतिविधि नहीं है। बातचीत, विचार-मंथन और पठन पूर्व-लेखन हैं।"
+   }
+  },
+  {
+   "id": "p26f119",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "While developing writing skill among the students at primary level, a teacher must encourage her students to write on topics related to",
+    "hi": "प्राथमिक स्तर पर विद्यार्थियों में लेखन-कौशल विकसित करने के लिए अध्यापक को अपने विद्यार्थियों को किन टॉपिकों पर लिखने के लिए प्रोत्साहित करना चाहिए?"
+   },
+   "options": {
+    "en": [
+     "national theme",
+     "religious beliefs",
+     "personal life",
+     "social issues"
+    ],
+    "hi": [
+     "राष्ट्रीय थीम",
+     "धार्मिक मत",
+     "व्यक्तिगत जीवन",
+     "सामाजिक मुद्दे"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Young children write best about their own lives and experiences.",
+    "hi": "छोटे बच्चे अपने जीवन और अनुभवों के बारे में सबसे अच्छा लिखते हैं।"
+   }
+  },
+  {
+   "id": "p26l137",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "A teacher of class III asks the children to draw a story as she narrates it. Through this activity, which language skill can be assessed ?",
+    "hi": "कक्षा III की अध्यापिका अपने बच्चों को कहती है कि मैं आपको एक कहानी सुना रही हूँ, आप इस पर आधारित चित्र बनाएँ। इस गतिविधि के माध्यम से किस भाषा कौशल का आकलन किया जा सकता है ?"
+   },
+   "options": {
+    "en": [
+     "Reading Skill",
+     "Speaking Skill",
+     "Listening Skill",
+     "Writing Skill"
+    ],
+    "hi": [
+     "पठन कौशल",
+     "बोलने का कौशल",
+     "श्रवण कौशल",
+     "लेखन कौशल"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Drawing a story while the teacher narrates it shows how well the child has listened, so it assesses listening.",
+    "hi": "शिक्षक की सुनाई कहानी का चित्र बनाना दिखाता है कि बच्चे ने कितनी अच्छी तरह सुना, इसलिए इससे श्रवण कौशल का आकलन होता है।"
+   }
+  },
+  {
+   "id": "p26l138",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Which of the following about language development is supported by Piaget ?",
+    "hi": "भाषा विकास के बारे में किस कथन को पियाज़े का समर्थन मिला है ?"
+   },
+   "options": {
+    "en": [
+     "The development of language is a cause, not a consequence of cognitive development.",
+     "Certain language concepts must be taught when the child has reached the appropriate stage of cognitive maturity.",
+     "Children need to memorize grammatical rules in order to learn a language.",
+     "Language development is just like habit formation."
+    ],
+    "hi": [
+     "भाषा का विकास संज्ञानात्मक विकास का कारण है न कि परिणाम।",
+     "कुछ भाषायी अवधारणाओं को तभी सिखाना चाहिए, जब बच्चे संज्ञानात्मक परिपक्वता की उपयुक्त अवस्था में पहुँच जाए।",
+     "बच्चों को भाषा सीखने के लिए व्याकरणिक नियमों को कंठस्थ करने की ज़रूरत है।",
+     "भाषा विकास आदत निर्माण के समान ही है।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Piaget held that thought comes first, so some language concepts can only be taught once the child reaches the right cognitive stage.",
+    "hi": "पियाजे के अनुसार चिंतन पहले आता है, इसलिए कुछ भाषायी अवधारणाएँ तभी सिखाई जा सकती हैं जब बच्चा उपयुक्त संज्ञानात्मक अवस्था में पहुँच जाए।"
+   }
+  },
+  {
+   "id": "p26l101",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which approach makes use of carefully selected and graded items ?",
+    "hi": "कौन-सा उपागम सावधानीपूर्वक चयनित और स्तरवार सामग्री का प्रयोग करता है ?"
+   },
+   "options": {
+    "en": [
+     "Structural approach",
+     "Constructivism approach",
+     "Skill-based approach",
+     "Communicative approach"
+    ],
+    "hi": [
+     "संरचनात्मक उपागम",
+     "रचनावादी उपागम",
+     "कौशल आधारित उपागम",
+     "सम्प्रेषणात्मक उपागम"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The structural approach teaches carefully selected and graded language items (structures) step by step.",
+    "hi": "संरचनात्मक उपागम सावधानी से चुनी गई और स्तरवार क्रमबद्ध भाषायी संरचनाओं को क्रम से सिखाता है।"
+   }
+  },
+  {
+   "id": "p24g143",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which of the following DOES NOT help in creating an inclusive classroom ?",
+    "hi": "Which of the following DOES NOT help in creating an inclusive classroom ?"
+   },
+   "options": {
+    "en": [
+     "Adopting a multilingual approach.",
+     "Having some students as monitors in the class.",
+     "Peer-group interaction and feedback system.",
+     "Giving team-tasks."
+    ],
+    "hi": [
+     "Adopting a multilingual approach.",
+     "Having some students as monitors in the class.",
+     "Peer-group interaction and feedback system.",
+     "Giving team-tasks."
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Making a few students monitors creates a hierarchy. Multilingual teaching, peer interaction and team tasks bring everyone in.",
+    "hi": "कुछ विद्यार्थियों को मॉनीटर बनाना ऊँच-नीच पैदा करता है। बहुभाषी शिक्षण, सहपाठी अंतःक्रिया और समूह-कार्य सबको शामिल करते हैं।"
+   }
+  },
+  {
+   "id": "p26f138",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "You observe that your students need to be exposed to samples of the target language and be encouraged to imitate and respond. Which of the following methods is most suitable for this purpose?",
+    "hi": "आपके संज्ञान में यह बात आयी कि आपके विद्यार्थियों को लक्ष्य भाषा के कुछ उदाहरण प्रस्तुत किए जाने चाहिए और उन्हें अनुकरण करने व प्रतिक्रिया देने के लिए प्रोत्साहित किया जाना चाहिए। इस उद्देश्य के लिए सर्वाधिक उपयुक्त गतिविधि कौन-सी है?"
+   },
+   "options": {
+    "en": [
+     "Direct method",
+     "Communicative language teaching",
+     "Audio-lingual method",
+     "Grammar-translation method"
+    ],
+    "hi": [
+     "प्रत्यक्ष (डायरेक्ट) विधि",
+     "सम्प्रेषणात्मक भाषा-शिक्षण",
+     "श्रव्य-भाषिक विधि",
+     "व्याकरण-अनुवाद विधि"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Exposure to model language followed by imitation and response is the audio-lingual method.",
+    "hi": "आदर्श भाषा सुनाकर अनुकरण और प्रतिक्रिया कराना श्रव्य-भाषिक विधि है।"
+   }
+  },
+  {
+   "id": "p26l96",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "In process writing approach, pre-writing is :",
+    "hi": "प्रक्रिया लेखन उपागम में पूर्व-लेखन क्या है ?"
+   },
+   "options": {
+    "en": [
+     "One element of the writing process during which writers consider what they have written and make changes in the content.",
+     "One element of the writing process during which writers generate potential topics and writing ideas.",
+     "One element of the writing process during which writers formally share their work with a wider audience.",
+     "One element of the writing process during which writers capture preliminary ideas."
+    ],
+    "hi": [
+     "लेखन प्रक्रिया का वह तत्त्व है जिसके दौरान लेखक समझ बनाते हैं कि उन्होंने क्या लिखा है और विषय-वस्तु में परिवर्तन करते हैं।",
+     "लेखन प्रक्रिया का वह तत्त्व है जिसमें लेखक संभाव्य टॉपिक और लेखन विचारों की उत्पत्ति करते हैं।",
+     "लेखन प्रक्रिया का वह तत्त्व जिसके दौरान लेखक औपचारिक रूप से अपना कार्य पाठकों तक साझा करते हैं।",
+     "लेखन प्रक्रिया का वह तत्त्व है जिसके दौरान लेखक प्रारंभिक विचारों की पहचान करते हैं।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Pre-writing is the stage where writers generate topics and ideas. Revising and publishing come later.",
+    "hi": "पूर्व-लेखन वह चरण है जिसमें लेखक विषय और विचार उत्पन्न करते हैं। संशोधन और प्रकाशन बाद में आते हैं।"
+   }
+  },
+  {
+   "id": "p26l92",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "A child reads a storybook of her interest. This type of reading is referred to as :",
+    "hi": "एक बालिका अपनी रुचि की कहानी की पुस्तक पढ़ती है। इस प्रकार के पठन को क्या कहेंगे ?"
+   },
+   "options": {
+    "en": [
+     "Extensive reading",
+     "Intensive reading",
+     "Skimming",
+     "Scanning"
+    ],
+    "hi": [
+     "विस्तृत पठन (एक्सटैंसिव)",
+     "गहन पठन (इंटैन्सिव)",
+     "सरसरी तौर पर पठन (स्किमिंग)",
+     "बारीकी से पठन (स्केनिंग)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Reading a book of one's own interest, for pleasure and at length, is extensive reading.",
+    "hi": "अपनी रुचि की पुस्तक आनंद के लिए और विस्तार से पढ़ना विस्तृत (एक्सटेंसिव) पठन है।"
+   }
+  },
+  {
+   "id": "p24g145",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Basic Interpersonal Communicative Skills is known as :",
+    "hi": "Basic Interpersonal Communicative Skills is known as :"
+   },
+   "options": {
+    "en": [
+     "Language used for day-to-day communication.",
+     "Interlanguage.",
+     "Higher order language skills.",
+     "Language of abstraction."
+    ],
+    "hi": [
+     "Language used for day-to-day communication.",
+     "Interlanguage.",
+     "Higher order language skills.",
+     "Language of abstraction."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "BICS (Cummins) is everyday conversational language. CALP is the academic, abstract language needed for school learning.",
+    "hi": "BICS (कमिन्स) रोज़मर्रा की बातचीत की भाषा है। CALP विद्यालयी पढ़ाई के लिए ज़रूरी अकादमिक, अमूर्त भाषा है।"
+   }
+  },
+  {
+   "id": "p26l134",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "‘Peer review’ is understood as an important strategy for improving students’ writing process. The purpose of ‘peer review’ is to :",
+    "hi": "‘सहपाठी समीक्षा’ को विद्यार्थियों की लेखन प्रक्रिया में सुधार लाने के लिए एक महत्त्वपूर्ण युक्ति माना जाता है। ‘सहपाठी समीक्षा’ का क्या उद्देश्य है ?"
+   },
+   "options": {
+    "en": [
+     "connect ideas and build paragraphs for writing.",
+     "help the teacher in evaluation of writing of students.",
+     "offer formative feedback to their peers, which further helps them to improve their drafts.",
+     "encourage in finding faults of their peers."
+    ],
+    "hi": [
+     "विचारों को सम्बद्ध करना और लेखन हेतु अनुच्छे द तैयार करना।",
+     "विद्यार्थियों के लेखन के मूल्यांकन में अध्यापक की मदद करना।",
+     "अपने सहपाठियों को रचनात्मक पृष्ठपोषण देना, जिसके माध्यम से उन्हें अपने प्रारूप में सुधार लाने के लिए मदद मिलेगी।",
+     "अपने सहपाठियों की गलतियों को निकालने के लिए प्रोत्साहित करना।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Peer review lets students give each other formative feedback to improve their drafts, not to find faults.",
+    "hi": "सहपाठी समीक्षा में विद्यार्थी एक-दूसरे को प्रारूप सुधारने के लिए रचनात्मक प्रतिपुष्टि देते हैं, गलतियाँ निकालने के लिए नहीं।"
+   }
+  },
+  {
+   "id": "p24g138",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Which of the following is NOT true regarding the Monitor Hypothesis given by Stephen Krashen ?",
+    "hi": "Which of the following is NOT true regarding the Monitor Hypothesis given by Stephen Krashen ?"
+   },
+   "options": {
+    "en": [
+     "What is 'acquired' helps in monitoring what is 'learnt'.",
+     "The learner can only monitor if s/he has enough time and enough knowledge of the rules.",
+     "It is used in the context of second language acquisition.",
+     "It is based on the relationship between acquisition and learning."
+    ],
+    "hi": [
+     "What is 'acquired' helps in monitoring what is 'learnt'.",
+     "The learner can only monitor if s/he has enough time and enough knowledge of the rules.",
+     "It is used in the context of second language acquisition.",
+     "It is based on the relationship between acquisition and learning."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "In Krashen's Monitor Hypothesis it is the other way round: consciously learnt rules act as a monitor that edits what the acquired system produces.",
+    "hi": "क्रेशन की मॉनीटर परिकल्पना में उल्टा है: सचेत रूप से सीखे गए नियम मॉनीटर बनकर अर्जित भाषा से निकले वाक्यों को सुधारते हैं।"
+   }
+  },
+  {
+   "id": "p26l99",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "A teacher does actions which learners follow as directed and learners are not expected to speak or use language. What is this method known as ?",
+    "hi": "एक अध्यापक कुछ क्रियाएँ (एक्शन) करता है, शिक्षार्थियों को निर्देशानुसार उनका अनुपालन करना है। शिक्षार्थियों से अपेक्षा है कि वे किसी भी प्रकार का भाषिक व्यवहार न करें। इस विधि को क्या कहा जाएगा ?"
+   },
+   "options": {
+    "en": [
+     "Dramatics",
+     "Total Physical Response",
+     "Communicative approach",
+     "Imitation method"
+    ],
+    "hi": [
+     "ड्रामा",
+     "कुल भौतिक प्रतिक्रिया",
+     "सम्प्रेषणात्मक उपागम",
+     "अनुकरण विधि"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In Total Physical Response learners respond to commands with actions and are not required to speak.",
+    "hi": "संपूर्ण शारीरिक प्रतिक्रिया (TPR) में शिक्षार्थी निर्देशों का पालन क्रियाओं से करते हैं और उन्हें बोलना आवश्यक नहीं होता।"
+   }
+  },
+  {
+   "id": "p26l139",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "The basic premise of Vygotskian principles does not include :",
+    "hi": "वायगोत्सकी के सिद्धान्तों के मूल आधारवाक्य में क्या शामिल नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "Zone of proximal development",
+     "Enculturation",
+     "Scaffolding",
+     "Assimilation"
+    ],
+    "hi": [
+     "निकटस्थ विकास का क्षेत्र",
+     "सांस्कृतिकरण (एनकल्चरेशन)",
+     "सहारा देना (स्काफोल्डिंग)",
+     "आत्मसात्करण (एसीमिलेशन)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "ZPD, enculturation and scaffolding are Vygotsky's ideas. Assimilation is Piaget's.",
+    "hi": "ZPD, संस्कृतिकरण और आलम्बन वायगोत्स्की के विचार हैं। आत्मसात्करण पियाजे का है।"
+   }
+  },
+  {
+   "id": "p26f136",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "_____ gave the terms acquisition, observation, natural, input, dominant hypothesis in the theory of Second Language learning.",
+    "hi": "द्वितीय भाषा-अधिगम के सिद्धांत में अर्जन, अवलोकन, स्वाभाविक, निवेश-प्रधान परिकल्पना जैसी शब्दावली किसने दी है?"
+   },
+   "options": {
+    "en": [
+     "Vygotsky",
+     "Steven Pinker",
+     "Chomsky",
+     "Stephen Krashen"
+    ],
+    "hi": [
+     "वायगोत्स्की",
+     "स्टीवन पिंकर",
+     "चॉमस्की",
+     "स्टीफ़न क्रेशन"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Stephen Krashen gave the acquisition-learning, monitor, natural order, input and affective filter hypotheses.",
+    "hi": "स्टीफ़न क्रेशन ने अर्जन-अधिगम, मॉनिटर, स्वाभाविक क्रम, निवेश और भावात्मक फ़िल्टर परिकल्पनाएँ दीं।"
+   }
+  },
+  {
+   "id": "p24g140",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "When a beginner reader uses his/her general knowledge about the text theme, cultural aspects etc. to make sense of the specific textual content, it is called :",
+    "hi": "When a beginner reader uses his/her general knowledge about the text theme, cultural aspects etc. to make sense of the specific textual content, it is called :"
+   },
+   "options": {
+    "en": [
+     "Bottom-up approach.",
+     "Bottom-down approach.",
+     "Top-down approach.",
+     "Top-up approach."
+    ],
+    "hi": [
+     "Bottom-up approach.",
+     "Bottom-down approach.",
+     "Top-down approach.",
+     "Top-up approach."
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Using background knowledge and context to understand a text is top-down processing. Bottom-up starts from letters and words.",
+    "hi": "पृष्ठभूमि ज्ञान और संदर्भ से पाठ समझना टॉप-डाउन उपागम है। बॉटम-अप अक्षरों और शब्दों से शुरू होता है।"
+   }
+  },
+  {
+   "id": "p26l135",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Read the following statements :\nA. Dialect is a variety of a language, spoken in one part of a country.\nB. Languages have written literature but dialects have oral tradition.\nWhich of these statements is/are linguistically correct about language and dialect ?",
+    "hi": "निम्नलिखित कथन पढ़िए :\nA. बोली किसी देश के एक हिस्से में बोली जा रही भाषा का प्रकार है।\nB. भाषा में लिखित साहित्य उपलब्ध है, लेकिन बोली की वाचिक परम्परा है।\nभाषा और बोली के बारे में भाषिक रूप से कौन-सा कथन सही हैं ?"
+   },
+   "options": {
+    "en": [
+     "Only A is true.",
+     "Both A and B are true.",
+     "Both A and B are false.",
+     "Only B is true."
+    ],
+    "hi": [
+     "केवल A सही है।",
+     "A और B दोनों सही हैं।",
+     "A और B दोनों ही ग़लत हैं।",
+     "केवल B सही है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "A dialect is a regional variety of a language, so A is true. Many dialects also have written literature, so B is not linguistically correct.",
+    "hi": "बोली किसी भाषा का क्षेत्रीय रूप है, इसलिए A सही है। कई बोलियों में भी लिखित साहित्य है, इसलिए B भाषिक रूप से सही नहीं है।"
+   }
+  },
+  {
+   "id": "p26l97",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "A classroom makes the learners notice language through various means, viz. on the wall, class library, audio and videos. This can be described as :",
+    "hi": "एक कक्षा में यह प्रयास किया जाता है कि बच्चों का ध्यान भाषा के स्वरूप पर जाए। इसके लिए दीवारों, कक्षा पुस्तकालय, ऑडियो व वीडियो सभी का प्रयोग किया जाता है। इसे किस रूप में वर्णित करेंगे ?"
+   },
+   "options": {
+    "en": [
+     "Language comprehension",
+     "Input-rich environment",
+     "Language practice through senses",
+     "Language acquisition"
+    ],
+    "hi": [
+     "भाषा बोधगम्यता",
+     "निवेश समृद्ध परिवेश",
+     "इन्द्रियों के माध्यम से भाषा अभ्यास",
+     "भाषा अर्जन"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Surrounding learners with language on walls, in a class library and through audio and video creates an input-rich (print-rich) environment.",
+    "hi": "दीवारों, कक्षा पुस्तकालय, ऑडियो और वीडियो के माध्यम से भाषा से घिरा माहौल निवेश-समृद्ध (प्रिंट-समृद्ध) परिवेश है।"
+   }
+  },
+  {
+   "id": "p26l105",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "The deductive approach to teaching grammar says we should first ___________.",
+    "hi": "व्याकरण शिक्षण का निगमनात्मक उपागम कहता है कि हमें पहले ___________।"
+   },
+   "options": {
+    "en": [
+     "present rules",
+     "provide practice in communication",
+     "provide practice through drills",
+     "present examples"
+    ],
+    "hi": [
+     "नियम प्रस्तुत करने चाहिए",
+     "सम्प्रेषण हेतु अभ्यास के अवसर देने चाहिए",
+     "ड्रिल के माध्यम से अभ्यास करवाना चाहिए",
+     "उदाहरण प्रस्तुत करने चाहिए"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The deductive approach gives the rule first and then examples and practice. The inductive approach starts from examples.",
+    "hi": "निगमनात्मक उपागम में पहले नियम और फिर उदाहरण व अभ्यास दिए जाते हैं। आगमनात्मक उपागम उदाहरणों से शुरू होता है।"
+   }
+  },
+  {
+   "id": "p26f142",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "The Second Language classroom is usually a confluence of varied languages. The role of teachers in such a class is to give their students :",
+    "hi": "ऐसी कक्षा जिसमें द्वितीय भाषा का पठन होता है, एक प्रकार से बहुविध भाषाओं का जमावड़ा (सम्मिलन) है। इस प्रकार की कक्षा में अध्यापक की भूमिका क्या होगी?"
+   },
+   "options": {
+    "en": [
+     "Worksheets with a variety of tasks while covering the syllabus",
+     "A comfortable environment to develop requisite skills",
+     "Summaries and simplified versions of text",
+     "Adequate self-explanatory notes"
+    ],
+    "hi": [
+     "पाठ्यक्रम पूरा करने के लिए विद्यार्थियों को विविध प्रकार के कार्यों वाली वर्कशीट (कार्यपत्रक) देना",
+     "अपेक्षित कौशलों के विकास के लिए विद्यार्थियों को सुविधाजनक परिवेश देना",
+     "विद्यार्थियों को पाठ्यसामग्री का सारांश और सरलीकृत रूप देना",
+     "विद्यार्थियों को स्व-व्याख्यायित (टिप्पणियाँ) देना"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In a multilingual classroom the teacher's job is to give a comfortable environment where students can develop the skills they need.",
+    "hi": "बहुभाषी कक्षा में शिक्षक का काम ऐसा सहज परिवेश देना है जिसमें विद्यार्थी आवश्यक कौशल विकसित कर सकें।"
+   }
+  },
+  {
+   "id": "p26f116",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "To assess reading skill at primary level, a language teacher should most importantly focus on",
+    "hi": "प्राथमिक स्तर पर पठन-कौशल का आकलन करने के लिए भाषा अध्यापक को मुख्य रूप से किस पर ध्यान केन्द्रित करना चाहिए?"
+   },
+   "options": {
+    "en": [
+     "identifying the letters of alphabet",
+     "use of punctuation mark",
+     "reading with fluency",
+     "reading with understanding"
+    ],
+    "hi": [
+     "वर्णमाला के अक्षरों की पहचान करने पर",
+     "विरामचिह्नों के प्रयोग पर",
+     "प्रवाह के साथ पठन पर",
+     "समझ के साथ पठन पर"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "At the primary level, reading is assessed mainly for understanding, not just letter recognition or fluency.",
+    "hi": "प्राथमिक स्तर पर पठन का आकलन मुख्यतः समझ के आधार पर होता है, केवल अक्षर पहचान या प्रवाह से नहीं।"
+   }
+  },
+  {
+   "id": "p26f108",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Infants around 2 to 3 months of age are capable of producing open vowel sounds. These sounds are examples of",
+    "hi": "दो से तीन माह की आयु वाले शिशु मुक्त स्वर ध्वनियाँ बोलने लगते हैं। ये ध्वनियाँ किसका उदाहरण हैं?"
+   },
+   "options": {
+    "en": [
+     "cooing",
+     "babbling",
+     "shouting",
+     "one-word utterances"
+    ],
+    "hi": [
+     "कूजन",
+     "बबलाना",
+     "चीखना-चिल्लाना",
+     "एक-शब्दीय कथन"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "At 2 to 3 months babies make open vowel sounds, called cooing. Babbling (consonant-vowel strings like 'ba-ba') comes a few months later.",
+    "hi": "2-3 माह के शिशु खुली स्वर ध्वनियाँ निकालते हैं, जिसे कूजन कहते हैं। बबलाना ('बा-बा' जैसी ध्वनियाँ) कुछ महीने बाद आता है।"
+   }
+  },
+  {
+   "id": "p26l140",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "The idea that ‘The language provides the framework for our thoughts’ is supported by :",
+    "hi": "यह विचार कि ‘भाषा हमारे विचारों को ढाँचा प्रदान करती है’ किसके द्वारा समर्थित है ?"
+   },
+   "options": {
+    "en": [
+     "Jean Piaget",
+     "Jerome Bruner",
+     "Sapir-Whorf Hypothesis",
+     "Noam Chomsky"
+    ],
+    "hi": [
+     "जीन पियाज़े",
+     "जिरोम ब्रूनर",
+     "सपिर-वॉर्फ परिकल्पना",
+     "नॉम चॉमस्की"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The Sapir-Whorf hypothesis says the language we speak shapes how we think.",
+    "hi": "सपीर-व्हॉर्फ परिकल्पना कहती है कि हमारी भाषा हमारे सोचने के ढंग को आकार देती है।"
+   }
+  },
+  {
+   "id": "p26l129",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Read the following statements.\nA. Writing experiences promote reading comprehension.\nB. Writing helps in developing vocabulary knowledge.\nWhich of the above statements is/are true for importance of writing in early years ?",
+    "hi": "निम्नलिखित कथन पढ़िए :\nA. लेखन अनुभव पठन बोध को समुन्नत करते हैं।\nB. लेखन शब्द संपदा के ज्ञान को विकसित करने में मदद करते हैं।\nशुरूआती वर्षों में लेखन के महत्त्व के बारे में कौन-से कथन सही हैं ?"
+   },
+   "options": {
+    "en": [
+     "Both A and B are true.",
+     "Only B is true.",
+     "Both A and B are false.",
+     "Only A is true."
+    ],
+    "hi": [
+     "A और B दोनों सही हैं।",
+     "केवल B सही है।",
+     "A और B दोनों ही ग़लत हैं।",
+     "केवल A सही है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true: writing in the early years supports reading comprehension and builds vocabulary.",
+    "hi": "दोनों सही हैं: शुरुआती वर्षों में लेखन पठन-बोध को बढ़ाता है और शब्द-भंडार विकसित करता है।"
+   }
+  },
+  {
+   "id": "p26l104",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Comprehensible input includes :",
+    "hi": "बोधगम्य निवेश में क्या शामिल है ?"
+   },
+   "options": {
+    "en": [
+     "Using a variety of techniques such as gestures, body language, pictures, and objects.",
+     "Objectives displayed in the classroom.",
+     "Grouping students appropriately.",
+     "The syllabus and language objectives displayed for the parents to ensure what is being taught to their children."
+    ],
+    "hi": [
+     "विभिन्न प्रकार की तकनीकों का प्रयोग जैसे कि हाव-भाव, देह-भाषा, चित्र और वस्तुएँ",
+     "कक्षा में उद्देश्यों की लिखित प्रस्तुति",
+     "विद्यार्थियों का उपयुक्त रूप से समूहीकरण",
+     "अभिभावकों के लिए पाठ्यक्रम और भाषा उद्देश्यों की लिखित प्रस्तुति जिससे कि उन्हें पता रहे कि उनके बच्चों को क्या पढ़ाया जाता है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Comprehensible input is language made understandable with gestures, body language, pictures and objects.",
+    "hi": "बोधगम्य निवेश वह भाषा है जिसे हाव-भाव, देह-भाषा, चित्रों और वस्तुओं की मदद से समझने योग्य बनाया जाता है।"
+   }
+  }
+ ]
+}
