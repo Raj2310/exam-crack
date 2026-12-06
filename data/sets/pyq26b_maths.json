@@ -1,0 +1,798 @@
+{
+ "id": "pyq26b_maths",
+ "title": {
+  "en": "Past paper Feb 2026 (08 Feb) · Maths",
+  "hi": "पिछला पेपर फ़र 2026 (08 फ़र) · गणित"
+ },
+ "description": {
+  "en": "Official CBSE CTET Paper 1, 08 Feb 2026 (Set B); answers from the CBSE final answer key; Hindi text read from the paper by OCR and proofread · Mathematics, Q31–60 (Q38 left out: fractions lost in the PDF text) (Q55 left out: answer key doubtful) · 28 questions",
+  "hi": "आधिकारिक CBSE CTET पेपर 1, 08 फ़रवरी 2026 (सेट B); उत्तर CBSE की अंतिम उत्तर कुंजी से; हिंदी पाठ OCR से पढ़कर जाँचा गया · गणित, प्रश्न 31–60 (प्रश्न 38 शामिल नहीं: भिन्न PDF पाठ में नहीं आए) (प्रश्न 55 शामिल नहीं: उत्तर कुंजी संदिग्ध) · 28 प्रश्न"
+ },
+ "suggestedMinutes": 28,
+ "questions": [
+  {
+   "id": "p26g31",
+   "section": "maths",
+   "concept": "m_aids",
+   "q": {
+    "en": "Ms. Rajlakshmi, a primary class mathematics teacher brings in a variety of concrete material in her classroom like bundles of match sticks, ice cream sticks, coloured buttons, base 10 blocks etc. to teach the concept of place value.\nWhich of the following principles of theory of Zoltan P. Dienes is being used by her ?",
+    "hi": "सुश्री राजलक्ष्मी, प्राथमिक कक्षा की गणित की एक शिक्षिका, स्थानीय मान की अवधारणा के शिक्षण के लिए विभिन्न प्रकार की ठोस वस्तुएँ जैसे माचिस की तीलियों के बंडल, आईसक्रीम की डंडियाँ, रंग-बिरंगे बटन, आधारभूत (बेस) 10 के ब्लॉक्स इत्यादि अपनी कक्षा में लेकर आती हैं।\nनिम्नलिखित में से ज़ोल्टन पी. डीन्स के सिद्धांत के किस नियम का उपयोग उनके द्वारा किया जा रहा है ?"
+   },
+   "options": {
+    "en": [
+     "Dynamic Principle",
+     "Iconic Mode",
+     "Perceptual Variability Principle",
+     "Mathematical Variability Principle"
+    ],
+    "hi": [
+     "गतिशील नियम",
+     "दृश्यमापिता नियम",
+     "बोधात्मक (प्रत्यक्षज्ञानात्मक) परिवर्तिता नियम",
+     "गणितीय परिवर्तिता नियम"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Using many different concrete materials for the same concept is Dienes' perceptual variability principle.",
+    "hi": "एक ही अवधारणा के लिए अनेक प्रकार की ठोस सामग्री का प्रयोग डीन्स का बोधात्मक परिवर्तिता नियम है।"
+   }
+  },
+  {
+   "id": "p26g32",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Main objective of teaching Pictographs to students is :",
+    "hi": "विद्यार्थियों को चित्रलेख पढ़ाने का मुख्य उद्देश्य है :"
+   },
+   "options": {
+    "en": [
+     "To utilize the free time of the students in the class",
+     "To engage students in the class activities",
+     "To represent data in an interesting way",
+     "To develop drawing skills in students"
+    ],
+    "hi": [
+     "कक्षा में विद्यार्थियों के खाली समय का उपयोग करना",
+     "विद्यार्थियों को कक्षा के क्रियाकलापों में शामिल करना",
+     "रुचिपूर्ण तरीके से आंकड़ों को निरूपित करना",
+     "विद्यार्थियों में ड्राइंग कौशल विकसित करना"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Pictographs are taught to represent data in an interesting, visual way.",
+    "hi": "चित्रलेख आँकड़ों को रोचक, दृश्य रूप में निरूपित करने के लिए पढ़ाए जाते हैं।"
+   }
+  },
+  {
+   "id": "p26g33",
+   "section": "maths",
+   "concept": "assessment",
+   "q": {
+    "en": "Which of the following is least appropriate in context of learning outcomes at foundational stage in mathematics ?",
+    "hi": "निम्नलिखित में से कौन-सा गणित में मूलभूत स्तर पर अधिगम प्रतिफलों के लिए सबसे कम उपयुक्त है ?"
+   },
+   "options": {
+    "en": [
+     "Designing activities connected to real-life situations to strengthen the learning outcomes.",
+     "Children advance to the next level of learning outcomes only upon achieving certain level of proficiency at the current level.",
+     "Primarily summative assessment is used to assess the skills or concepts developed at each level.",
+     "Explicit and measurable learning outcomes are defined which are the pathways for competency acquisition."
+    ],
+    "hi": [
+     "अधिगम प्रतिफलों को सशक्त करने के लिए दैनिक जीवन से संबंधित गतिविधियाँ बनाना।",
+     "बच्चे वर्तमान स्तर पर प्रवीणता के एक निश्चित स्तर को प्राप्त करने पर ही अधिगम के प्रतिफलों के अगले स्तर पर आगे बढ़ते हैं।",
+     "मुख्य रूप से योगात्मक आकलन का उपयोग प्रत्येक स्तर पर विकसित कौशलों या अवधारणाओं का आकलन करने के लिए किया जाता है।",
+     "स्पष्ट और मापने योग्य अधिगम के प्रतिफलों को परिभाषित किया गया है जो योग्यता अधिग्रहण के रास्ते हैं।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "At the foundational stage, assessment should be mainly formative and continuous, so relying mainly on summative assessment is least appropriate.",
+    "hi": "मूलभूत स्तर पर आकलन मुख्यतः रचनात्मक और सतत होना चाहिए, इसलिए मुख्य रूप से योगात्मक आकलन पर निर्भर रहना सबसे कम उपयुक्त है।"
+   }
+  },
+  {
+   "id": "p26g34",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "Which among the following is an example of a real life situation which represents ‘division as equal sharing’ ?",
+    "hi": "निम्नलिखित में से कौन सा वास्तविक जीवन की स्थिति का एक उदाहरण है जो ‘समान बँटवारे के रूप में भाग’ को दर्शाता है ?"
+   },
+   "options": {
+    "en": [
+     "There are 60 toffees in a packet and Samir would like to distribute it to his friends. How many toffees each friend will get ?",
+     "There are 30 students in a class. Teacher wants to form 5 groups of same size. How many students will be there in each group ?",
+     "Divide 50 into 10 equal groups.",
+     "There are 10 biscuits in a packet. How many biscuits will be there in 5 such packets ?"
+    ],
+    "hi": [
+     "एक पैकेट में 60 टॉफी हैं। समीर इन्हें अपने मित्रों में बाँटना चाहता है। उसके हर मित्र को कितनी टॉफी मिलेंगी ?",
+     "एक कक्षा में 30 विद्यार्थी हैं। अध्यापक बराबर संख्या के 5 समूह बनाना चाहते हैं, तो प्रत्येक समूह में कितने विद्यार्थी होंगे ?",
+     "50 का 10 बराबर समूहों में विभाजन।",
+     "एक पैकेट में 10 बिस्कुट हैं। ऐसे पाँच पैकेटों में कितने बिस्कुट होंगे ?"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Making 5 groups of equal size from 30 students is equal sharing. Option 1 does not say how many friends, and option 4 is multiplication.",
+    "hi": "30 विद्यार्थियों के बराबर आकार के 5 समूह बनाना समान बँटवारा है। पहले विकल्प में मित्रों की संख्या नहीं दी गई, और चौथा गुणा है।"
+   }
+  },
+  {
+   "id": "p26g35",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "Which of the following statements is not correct ?",
+    "hi": "निम्न कथनों में से कौन सा कथन सही नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "One acute angle and one obtuse angle can be put together to make a straight angle.",
+     "Reflex angle is greater than 180° but less than 360°.",
+     "Two acute angles can be put together to make a reflex angle.",
+     "Two acute angles can be put together to make an obtuse angle."
+    ],
+    "hi": [
+     "एक न्यून कोण और एक अधिक कोण को एक साथ रखकर एक ऋजु कोण बनाया जा सकता है।",
+     "एक प्रतिवर्ती कोण 180° से बड़ा परन्तु 360° से छोटा होता है।",
+     "दो न्यून कोणों को एक साथ रखकर एक प्रतिवर्ती कोण बनाया जा सकता है।",
+     "दो न्यून कोणों को एक साथ रखकर एक अधिक कोण बनाया जा सकता है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Two acute angles add to less than 180°, so they can never make a reflex angle (more than 180°).",
+    "hi": "दो न्यून कोणों का योग 180° से कम होता है, इसलिए वे कभी प्रतिवर्ती कोण (180° से अधिक) नहीं बना सकते।"
+   }
+  },
+  {
+   "id": "p26g36",
+   "section": "maths",
+   "concept": "assessment",
+   "q": {
+    "en": "One of the most important purposes of assessment in mathematics at primary school level is to :",
+    "hi": "प्राथमिक विद्यालयी स्तर पर गणित में आकलन का कौन-सा एक सबसे महत्वपूर्ण उद्देश्य है ?"
+   },
+   "options": {
+    "en": [
+     "find out important learning gaps and likewise make modifications in the pedagogy",
+     "prepare learners for secondary and high school mathematics",
+     "find out mathematicians of the future",
+     "determine learner’s intelligence levels"
+    ],
+    "hi": [
+     "अधिगम में रह गई महत्वपूर्ण कमियों का पता लगाना और उसके अनुसार शिक्षाशास्त्र में संशोधन करना",
+     "माध्यमिक और उच्च विद्यालय के गणित के लिए शिक्षार्थियों को तैयार करना",
+     "भविष्य के गणितज्ञों को पहचानना",
+     "शिक्षार्थी के बुद्धि स्तर का निर्धारण करना"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Assessment in primary maths should find learning gaps so the teacher can change the teaching.",
+    "hi": "प्राथमिक गणित में आकलन का उद्देश्य अधिगम की कमियाँ पहचानना है ताकि शिक्षक शिक्षण में बदलाव कर सके।"
+   }
+  },
+  {
+   "id": "p26g37",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Which of the following is an example of a task based on creative thinking that can be given to students of grade 5 ?",
+    "hi": "निम्नलिखित में से कौन सा एक सृजनात्मक चिंतन पर आधारित कार्य का उदाहरण है जो ग्रेड 5 के विद्यार्थियों को दिया जा सकता है?"
+   },
+   "options": {
+    "en": [
+     "Find the area of a rectangle using formula",
+     "Find the area of a rectangle whose length is half of its breadth",
+     "Write multiplication table of 7",
+     "Add 415 and 237 using column addition"
+    ],
+    "hi": [
+     "सूत्र की सहायता से आयत का क्षेत्रफल ज्ञात कीजिए",
+     "एक आयत जिसकी लम्बाई उसकी चौड़ाई से आधी है, उसका क्षेत्रफल ज्ञात कीजिए",
+     "7 का पहाड़ा लिखिए",
+     "कॉलम जोड़ द्वारा 415 और 237 जोड़िए"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Finding the area of a rectangle whose length is half its breadth needs reasoning beyond a formula, so it calls for creative thinking.",
+    "hi": "ऐसे आयत का क्षेत्रफल निकालना जिसकी लंबाई चौड़ाई की आधी है, सूत्र से आगे सोचने की माँग करता है, इसलिए यह सृजनात्मक चिंतन का कार्य है।"
+   }
+  },
+  {
+   "id": "p26g39",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "The numerical values of perimeter and area of a square are equal. The length of the side of the square is :",
+    "hi": "एक वर्ग के परिमाप और क्षेत्रफल के संख्यात्मक मान समान हैं। उस वर्ग की भुजा की लंबाई है :"
+   },
+   "options": {
+    "en": [
+     "2 units",
+     "4 units",
+     "8 units",
+     "1 unit"
+    ],
+    "hi": [
+     "2 इकाई",
+     "4 इकाई",
+     "8 इकाई",
+     "1 इकाई"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Perimeter 4s equals area s² when s = 4.",
+    "hi": "परिमाप 4s और क्षेत्रफल s² तब बराबर होते हैं जब s = 4।"
+   }
+  },
+  {
+   "id": "p26g40",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "Which of the following letters has one line of symmetry ?",
+    "hi": "निम्न में से किस अक्षर की एक सममित रेखा होती है ?"
+   },
+   "options": {
+    "en": [
+     "O",
+     "X",
+     "S",
+     "V"
+    ],
+    "hi": [
+     "O",
+     "X",
+     "S",
+     "V"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "V has one vertical line of symmetry. O has many, X has two, and S has none.",
+    "hi": "V में एक ऊर्ध्वाधर सममित रेखा है। O में अनेक, X में दो और S में कोई नहीं।"
+   }
+  },
+  {
+   "id": "p26g41",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Computational skills in mathematics can be enhanced by :",
+    "hi": "गणित में संगणन कौशल को किसके द्वारा बढ़ाया जा सकता है ?"
+   },
+   "options": {
+    "en": [
+     "conducting hands-on-activities in class",
+     "giving conceptual knowledge",
+     "clarifying concepts and procedures followed by a lot of practice",
+     "describing algorithms only"
+    ],
+    "hi": [
+     "कक्षा में करके सीखने वाले क्रियाकलापों का संचालन करके",
+     "अवधारणात्मक ज्ञान देकर",
+     "अवधारणाओं और प्रक्रियाओं को स्पष्ट करके और फिर अधिक अभ्यास कराकर",
+     "केवल कलन विधि का वर्णन करके"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Computational skill grows when concepts and procedures are clear and followed by plenty of practice.",
+    "hi": "संगणन कौशल तब बढ़ता है जब अवधारणाएँ और प्रक्रियाएँ स्पष्ट हों और उसके बाद भरपूर अभ्यास हो।"
+   }
+  },
+  {
+   "id": "p26g42",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "A triangular pyramid has :",
+    "hi": "एक त्रिभुजाकार पिरामिड में :"
+   },
+   "options": {
+    "en": [
+     "4 faces and 6 edges.",
+     "3 faces and 6 edges.",
+     "3 faces and 4 edges.",
+     "4 faces and 4 edges."
+    ],
+    "hi": [
+     "4 फलक और 6 किनारे होते हैं।",
+     "3 फलक और 6 किनारे होते हैं।",
+     "3 फलक और 4 किनारे होते हैं।",
+     "4 फलक और 4 किनारे होते हैं।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "A triangular pyramid (tetrahedron) has 4 faces, 6 edges and 4 vertices.",
+    "hi": "त्रिभुजाकार पिरामिड (चतुष्फलक) में 4 फलक, 6 किनारे और 4 शीर्ष होते हैं।"
+   }
+  },
+  {
+   "id": "p26g43",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "If a six digits number 72x292 is divisible by 36, then the value of (3x+2) is :",
+    "hi": "यदि एक छ: अंकों की संख्या 72x292 संख्या 36 से विभाज्य है, तो (3x + 2) का मान है :"
+   },
+   "options": {
+    "en": [
+     "16",
+     "17",
+     "20",
+     "15"
+    ],
+    "hi": [
+     "16",
+     "17",
+     "20",
+     "15"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Divisible by 36 means by 4 and 9. 92 is divisible by 4. Digit sum 22 + x must be a multiple of 9, so x = 5 and 3x + 2 = 17.",
+    "hi": "36 से विभाज्य यानी 4 और 9 से। 92, 4 से विभाज्य है। अंकों का योग 22 + x, 9 का गुणज होना चाहिए, अतः x = 5 और 3x + 2 = 17।"
+   }
+  },
+  {
+   "id": "p26g44",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The difference between the greatest and smallest five digit numbers that can be formed using the digits 8, 2, 7, 0 and 6 only once is :",
+    "hi": "अंकों 8, 2, 7, 0 और 6 का केवल एक बार उपयोग करके पाँच अंकों की बनाई जा सकने वाली सबसे बड़ी और सबसे छोटी संख्याओं का अंतर है :"
+   },
+   "options": {
+    "en": [
+     "65942",
+     "66942",
+     "67942",
+     "56942"
+    ],
+    "hi": [
+     "65942",
+     "66942",
+     "67942",
+     "56942"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Greatest number: 87620. Smallest (no leading 0): 20678. Difference = 66942.",
+    "hi": "सबसे बड़ी संख्या: 87620। सबसे छोटी (0 से शुरू नहीं): 20678। अंतर = 66942।"
+   }
+  },
+  {
+   "id": "p26g45",
+   "section": "maths",
+   "concept": "policy",
+   "q": {
+    "en": "According to National Curriculum Framework 2005, mathematics curriculum must incorporate mathematical processes which are :",
+    "hi": "राष्ट्रीय पाठ्यचर्या रूपरेखा 2005 के अनुसार, गणित के पाठ्यक्रम में सबसे महत्वपूर्ण गणितीय प्रक्रियाओं को शामिल करना चाहिए, जो हैं:"
+   },
+   "options": {
+    "en": [
+     "Memorization and application of formulae and multiplication tables in problem solving",
+     "Problem solving using estimation, approximations and spatial reasoning",
+     "Doing quick mental calculations",
+     "Teaching and learning of procedures of problem solving"
+    ],
+    "hi": [
+     "समस्या समाधान में सूत्रों और गुणन सारणियों का स्मरण और अनुप्रयोग करना",
+     "अनुमान, सन्निकटन और दिक्स्थान संबंधी विवेचन का उपयोग करके समस्या समाधान करना",
+     "तीव्रता से मानसिक गणना करना",
+     "समस्या समाधान की प्रक्रियाओं का शिक्षण और अधिगम"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "NCF 2005 stresses mathematical processes such as problem solving with estimation, approximation and spatial reasoning.",
+    "hi": "NCF 2005 अनुमान, सन्निकटन और दिक्स्थान विवेचन से समस्या समाधान जैसी गणितीय प्रक्रियाओं पर ज़ोर देता है।"
+   }
+  },
+  {
+   "id": "p26g46",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "In a class, teacher prepared following table showing colours of eyes of 40 students :\nBlue eye Brown eye Black eye\nBoys 5 4 11\nGirls 7 3 10\nTeacher told four students to write one statement each about this table on black-board. They wrote :\n(a) Number of boys and girls are equal.\n(b) Mostly students have black eye.\n(c) Total number of students having blue eyes is odd.\n(d) Total number of students having brown eyes is odd.\nChoose the correct option :",
+    "hi": "एक कक्षा में अध्यापक ने निम्न तालिका बनाई जो 40 विद्यार्थियों की आँखों के रंग को दर्शाती है :\n          नीली आँखें  भूरी आँखें  काली आँखें\nलड़के          5          4          11\nलड़कियाँ        7          3          10\nअध्यापक ने चार विद्यार्थियों को कहा कि वे इस तालिका के बारे में एक-एक कथन श्यामपट्ट पर लिखें। उन्होंने लिखा :\n(a) लड़कों और लड़कियों की संख्याएँ समान हैं।\n(b) अधिकतर विद्यार्थियों की आँखें काले रंग की हैं।\n(c) नीली आँखों वाले विद्यार्थियों की कुल संख्या विषम है।\n(d) भूरी आँखों वाले विद्यार्थियों की कुल संख्या विषम है।\nसही विकल्प को चुनिए :"
+   },
+   "options": {
+    "en": [
+     "(a), (b) are true but (c), (d) are false.",
+     "(a), (b) and (d) are true but (c) is false.",
+     "(b) and (c) are true but (a) and (d) are false.",
+     "(a), (b), (c) are true but (d) is false ."
+    ],
+    "hi": [
+     "(a), (b) सही हैं परन्तु (c) और (d) गलत हैं।",
+     "(a), (b) और (d) सही हैं परन्तु (c) गलत है।",
+     "(b) और (c) सही हैं परन्तु (a) और (d) गलत हैं।",
+     "(a), (b), (c) सही हैं परन्तु (d) गलत है।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Boys 20 and girls 20, so (a) is true. 21 of 40 have black eyes, so (b) is true. Blue = 12 (even), so (c) is false. Brown = 7 (odd), so (d) is true.",
+    "hi": "लड़के 20 और लड़कियाँ 20, अतः (a) सही। 40 में से 21 की आँखें काली, अतः (b) सही। नीली = 12 (सम), अतः (c) गलत। भूरी = 7 (विषम), अतः (d) सही।"
+   }
+  },
+  {
+   "id": "p26g47",
+   "section": "maths",
+   "concept": "policy",
+   "q": {
+    "en": "According to NIPUN Bharat Mission, the states will ensure to achieve foundational numeracy till grade III by the end of the year :",
+    "hi": "निपुण भारत मिशन के अनुसार राज्य वर्ष __________ के अन्त तक ग्रेड III तक मूलभूत अंकज्ञान प्राप्त करना सुनिश्चित करेंगे।"
+   },
+   "options": {
+    "en": [
+     "2027-28",
+     "2024-25",
+     "2029-30",
+     "2026-27"
+    ],
+    "hi": [
+     "2027-28",
+     "2024-25",
+     "2029-30",
+     "2026-27"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "NIPUN Bharat aims for foundational literacy and numeracy by the end of Grade 3 by 2026-27.",
+    "hi": "निपुण भारत का लक्ष्य 2026-27 तक कक्षा 3 के अंत तक बुनियादी साक्षरता और संख्या ज्ञान प्राप्त करना है।"
+   }
+  },
+  {
+   "id": "p26g48",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "Amita starts from the place A and reaches place B in 4 hours 44 minutes. From there, she returns to the starting place A in 3 hours 24 minutes. If she reaches back at 2.30 pm, then her starting time from place A was :",
+    "hi": "अमीता स्थान A से प्रारंभ करके स्थान B तक 4 घंटे 44 मिनटों में पहुँचती है। वहाँ से वह वापिस प्रारंभिक स्थान A पर 3 घंटे 24 मिनटों में पहुँच जाती है। यदि वह वापिस 2.30 pm पर पहुँचती है, तो उसका स्थान A से चलने का प्रारंभिक समय था :"
+   },
+   "options": {
+    "en": [
+     "6.00 am",
+     "6.22 am",
+     "6.24 am",
+     "6.44 am"
+    ],
+    "hi": [
+     "6.00 am",
+     "6.22 am",
+     "6.24 am",
+     "6.44 am"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Total time = 4 h 44 min + 3 h 24 min = 8 h 08 min. 2:30 pm minus 8 h 08 min = 6:22 am.",
+    "hi": "कुल समय = 4 घंटे 44 मिनट + 3 घंटे 24 मिनट = 8 घंटे 8 मिनट। 2:30 pm से 8 घंटे 8 मिनट पहले = 6:22 am।"
+   }
+  },
+  {
+   "id": "p26g49",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The missing number in the pattern 325, 259, 204, 160, 127, 105 __________ is :",
+    "hi": "पैटर्न 325, 259, 204, 160, 127, 105, __________ में लुप्त संख्या है :"
+   },
+   "options": {
+    "en": [
+     "96",
+     "98",
+     "94",
+     "90"
+    ],
+    "hi": [
+     "96",
+     "98",
+     "94",
+     "90"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The differences are 66, 55, 44, 33, 22, so the next is 11: 105 – 11 = 94.",
+    "hi": "अंतर 66, 55, 44, 33, 22 हैं, इसलिए अगला 11 है: 105 – 11 = 94।"
+   }
+  },
+  {
+   "id": "p26g50",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Which of the following activities, most appropriately, represents the four stages involved in handling data i.e., collecting, organising, representing and interpreting data ?",
+    "hi": "निम्नलिखित में कौन-सी गतिविधि, आँकड़ों के प्रबंधन के चार स्तरों, यानि कि, आँकड़ें एकत्रित करना, संगठित करना, निरूपित करना और प्रतिपादित करना, को सबसे उपयुक्त रूप से दर्शाती है ?"
+   },
+   "options": {
+    "en": [
+     "Asking the pupils to list their favourite food.",
+     "Asking the pupils to mark their birth dates on a calendar.",
+     "Asking the pupils to write the names of their favourite cartoons.",
+     "Collecting data about how pupils travel to school and then comparing the different modes of transport used by the pupils."
+    ],
+    "hi": [
+     "विद्यार्थियों से उनके पसंदीदा खाने की सूची बनाने को कहना।",
+     "विद्यार्थियों को एक कैलेण्डर पर अपनी जन्म तिथि को चिह्नित करने के लिए कहना।",
+     "विद्यार्थियों को अपने पसंदीदा कार्टून का नाम लिखने के लिए कहना।",
+     "यह आँकड़ें एकत्रित करना कि विद्यार्थी स्कूल कैसे जाते हैं और फिर विद्यार्थियों द्वारा इस्तेमाल किए जाने वाले यातायात के विभिन्न साधनों की तुलना करना।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Collecting data on how pupils travel to school and then comparing the modes covers collecting, organising, representing and interpreting.",
+    "hi": "विद्यार्थी स्कूल कैसे आते हैं, इसके आँकड़े इकट्ठा कर साधनों की तुलना करना एकत्रण, संगठन, निरूपण और व्याख्या चारों चरणों को शामिल करता है।"
+   }
+  },
+  {
+   "id": "p26g51",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "Radha bought 9 bags of rice each weighing 9 kg 995 g. Total weight of rice in the bags is :",
+    "hi": "राधा ने चावल की 9 बोरियाँ खरीदीं, जिनमें से प्रत्येक में चावल का भार 9 kg 995 g है। इन बोरियों में चावल का कुल भार है :"
+   },
+   "options": {
+    "en": [
+     "89.595 kg",
+     "89.795 kg",
+     "89.955 kg",
+     "89.985 kg"
+    ],
+    "hi": [
+     "89.595 kg",
+     "89.795 kg",
+     "89.955 kg",
+     "89.985 kg"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "9 × 9.995 kg = 89.955 kg.",
+    "hi": "9 × 9.995 kg = 89.955 kg।"
+   }
+  },
+  {
+   "id": "p26g52",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "While giving a rectangular page to Mohan, Mathematics teacher told him to make a square out of it. Mohan folded that paper from one side and made a square. At what level of Van Heile’s theory of geometrical understanding Mohan is ?",
+    "hi": "गणित की अध्यापिका ने मोहन को एक आयताकार काग़ज़ देते हुए कहा कि इससे आप एक वर्ग बनाओ। मोहन आयताकार काग़ज को एक तरफ से मोड़कर वर्ग बना देता है। मोहन, वैन हीले की ज्यामितीय समझ के सिद्धांत के किस स्तर पर है?"
+   },
+   "options": {
+    "en": [
+     "Level 2 (Relationship)",
+     "Level 1 (Analysis)",
+     "Level 0 (Visualisation)",
+     "Level 3 (Deduction)"
+    ],
+    "hi": [
+     "स्तर 2 (संबंध)",
+     "स्तर 1 (विश्लेषण)",
+     "स्तर 0 (दृश्यीकरण)",
+     "स्तर 3 (निगमन)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The official key places Mohan at Level 2 (relationships): he uses the relation between a rectangle and a square to make one from the other.",
+    "hi": "आधिकारिक कुंजी मोहन को स्तर 2 (संबंध) पर रखती है: वह आयत और वर्ग के संबंध का उपयोग कर एक से दूसरा बनाता है।"
+   }
+  },
+  {
+   "id": "p26g53",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Which of the following statements is least appropriate about mathematics curriculum for primary classes ?",
+    "hi": "निम्नलिखित में से कौन-सा कथन प्राथमिक कक्षाओं के गणित के पाठ्यक्रम के बारे में सबसे कम उपयुक्त है ?"
+   },
+   "options": {
+    "en": [
+     "It should help in making connections in mathematics.",
+     "It should enhance relational understanding.",
+     "It must be dynamic and coherent in nature.",
+     "It should be joyful and rigid."
+    ],
+    "hi": [
+     "इसे गणित में सम्बन्धों को बनाने में मदद करनी चाहिए।",
+     "इसे संबंधपरक समझ को बढ़ाना चाहिए।",
+     "यह प्रकृति में गतिशील और सुसंगत होना चाहिए।",
+     "यह आनन्ददायक और स्थिर होना चाहिए।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A maths curriculum should be joyful but flexible, not rigid.",
+    "hi": "गणित का पाठ्यक्रम आनंददायक होना चाहिए पर लचीला, कठोर नहीं।"
+   }
+  },
+  {
+   "id": "p26g54",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Problem solving method of teaching mathematics involves which of the following steps ?\n(a) Posing mathematical problems and instructing steps of solutions.\n(b) Design a task based upon the current understanding of the students.\n(c) Posing everyday problems and help learners make sense of the mathematics involved.\n(d) Allowing the learners to actively take part in the finding solutions of the problems and justify the solutions.\nChoose the correct option :",
+    "hi": "गणित शिक्षण की समस्या समाधान विधि में निम्नलिखित में से कौन-से चरण शामिल हैं ?\n(a) गणितीय समस्याओं को प्रस्तुत करना और समाधान के चरणों का निर्देश देना।\n(b) विद्यार्थियों की वर्तमान समझ के आधार पर एक कार्य का सृजन करना।\n(c) दैनिक जीवन की समस्याओं को प्रस्तुत करना और उनमें निहित गणित को समझने में विद्यार्थियों की सहायता करना।\n(d) शिक्षार्थियों को सक्रिय रूप से समस्याओं के समाधान खोजने में भाग लेने और समाधान को उचित सिद्ध करने के अवसर देना।\nसही विकल्प चुनें :"
+   },
+   "options": {
+    "en": [
+     "only (a)",
+     "only (d)",
+     "(c) and (d)",
+     "(b), (c) and (d)"
+    ],
+    "hi": [
+     "केवल (a)",
+     "केवल (d)",
+     "(c) और (d)",
+     "(b), (c) और (d)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Problem solving means designing tasks from students' current understanding, posing everyday problems and letting learners find and justify solutions. Dictating steps is not problem solving.",
+    "hi": "समस्या समाधान विधि में विद्यार्थियों की वर्तमान समझ से कार्य बनाना, दैनिक समस्याएँ देना और उन्हें स्वयं हल खोजने व सिद्ध करने देना शामिल है। चरण बता देना समस्या समाधान नहीं है।"
+   }
+  },
+  {
+   "id": "p26g56",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "The perimeter of a rectangle is 410 m and its length is 123 m. The breadth of the rectangle (in m) is :",
+    "hi": "एक आयत का परिमाप 410 m है और इसकी लंबाई 123 m है। आयत की चौड़ाई (m में) है :"
+   },
+   "options": {
+    "en": [
+     "82",
+     "86",
+     "88",
+     "92"
+    ],
+    "hi": [
+     "82",
+     "86",
+     "88",
+     "92"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Length + breadth = 410 ÷ 2 = 205 m, so breadth = 205 – 123 = 82 m.",
+    "hi": "लंबाई + चौड़ाई = 410 ÷ 2 = 205 m, अतः चौड़ाई = 205 – 123 = 82 m।"
+   }
+  },
+  {
+   "id": "p26g57",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "If HCF of two numbers is 18, then which of the following cannot be their LCM ?",
+    "hi": "यदि दो संख्याओं का HCF 18 है, तो निम्न में से कौन सी संख्या इनका LCM नहीं हो सकती ?"
+   },
+   "options": {
+    "en": [
+     "128",
+     "108",
+     "72",
+     "144"
+    ],
+    "hi": [
+     "128",
+     "108",
+     "72",
+     "144"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The LCM must be a multiple of the HCF (18). 108, 72 and 144 are, but 128 is not.",
+    "hi": "LCM, HCF (18) का गुणज होना चाहिए। 108, 72 और 144 हैं, पर 128 नहीं।"
+   }
+  },
+  {
+   "id": "p26g58",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "How many twin primes are there in the numbers from 1 to 50 ?",
+    "hi": "1 से 50 तक की संख्याओं में, कितने अभाज्य युग्म (ट्विन प्राइम) हैं ?"
+   },
+   "options": {
+    "en": [
+     "6",
+     "5",
+     "4",
+     "7"
+    ],
+    "hi": [
+     "6",
+     "5",
+     "4",
+     "7"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Twin primes up to 50: (3,5), (5,7), (11,13), (17,19), (29,31), (41,43), which is 6 pairs.",
+    "hi": "50 तक अभाज्य युग्म: (3,5), (5,7), (11,13), (17,19), (29,31), (41,43), यानी 6 युग्म।"
+   }
+  },
+  {
+   "id": "p26g59",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "What is the difference of the place values of the two 8s in the number 2853847 ?",
+    "hi": "संख्या 2853847 में दोनों 8 के स्थानीय मानों का क्या अंतर है?"
+   },
+   "options": {
+    "en": [
+     "799200",
+     "792000",
+     "799920",
+     "7999200"
+    ],
+    "hi": [
+     "799200",
+     "792000",
+     "799920",
+     "7999200"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "In 2853847 the 8s are worth 800000 and 800. 800000 – 800 = 799200.",
+    "hi": "2853847 में दोनों 8 के मान 800000 और 800 हैं। 800000 – 800 = 799200।"
+   }
+  },
+  {
+   "id": "p26g60",
+   "section": "maths",
+   "concept": "m_errors",
+   "q": {
+    "en": "Which of the following statement is least appropriate about the errors made by students in a mathematics classroom ?",
+    "hi": "गणित की कक्षा में विद्यार्थियों द्वारा की गई त्रुटियों के बारे में निम्नलिखित में से कौन सा कथन सबसे कम उपयुक्त है ?"
+   },
+   "options": {
+    "en": [
+     "They can be determined by a diagnostic test.",
+     "They can be persistent if not identified.",
+     "They can be described but cannot be analysed.",
+     "They can be repeated."
+    ],
+    "hi": [
+     "वे नैदानिक परीक्षा द्वारा पहचानी जा सकती हैं।",
+     "वे बार-बार हो सकती हैं यदि उनकी पहचान न की जाए।",
+     "उनका वर्णन किया जा सकता है परन्तु विश्लेषण नहीं किया जा सकता।",
+     "वे दोहराई जा सकती हैं।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Students' errors can and should be analysed to find their cause, so 'cannot be analysed' is wrong.",
+    "hi": "विद्यार्थियों की त्रुटियों का विश्लेषण कर उनका कारण खोजा जा सकता है और खोजना चाहिए, इसलिए 'विश्लेषण नहीं किया जा सकता' गलत है।"
+   }
+  }
+ ]
+}

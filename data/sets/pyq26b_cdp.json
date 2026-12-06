@@ -1,0 +1,826 @@
+{
+ "id": "pyq26b_cdp",
+ "title": {
+  "en": "Past paper Feb 2026 (08 Feb) · Child Development",
+  "hi": "पिछला पेपर फ़र 2026 (08 फ़र) · बाल विकास"
+ },
+ "description": {
+  "en": "Official CBSE CTET Paper 1, 08 Feb 2026 (Set B); answers from the CBSE final answer key; Hindi text read from the paper by OCR and proofread · Child Development & Pedagogy, Q1–30 (Q5 left out: two answers accepted) · 29 questions",
+  "hi": "आधिकारिक CBSE CTET पेपर 1, 08 फ़रवरी 2026 (सेट B); उत्तर CBSE की अंतिम उत्तर कुंजी से; हिंदी पाठ OCR से पढ़कर जाँचा गया · बाल विकास व शिक्षाशास्त्र, प्रश्न 1–30 (प्रश्न 5 शामिल नहीं: दो उत्तर मान्य) · 29 प्रश्न"
+ },
+ "suggestedMinutes": 29,
+ "questions": [
+  {
+   "id": "p26b01",
+   "section": "cdp",
+   "concept": "motivation",
+   "q": {
+    "en": "Extrinsic motivation comes from __________ while intrinsic motivation is based on __________.",
+    "hi": "बाहरी प्रेरणा __________ से आती है जबकि आंतरिक प्रेरणा __________ पर आधारित होती है।"
+   },
+   "options": {
+    "en": [
+     "personal satisfaction; rewards such as prizes",
+     "avoidance of punishment; rewards such as prizes",
+     "approval of others; personal satisfaction",
+     "personal satisfaction; approval of others"
+    ],
+    "hi": [
+     "व्यक्तिगत संतुष्टि; पुरस्कार जैसे ईनाम",
+     "सजा से बचाव; पुरस्कार जैसे ईनाम",
+     "दूसरों की सराहना; व्यक्तिगत संतुष्टि",
+     "व्यक्तिगत संतुष्टि; दूसरों की स्वीकृति"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Extrinsic motivation comes from outside, such as others' approval or rewards. Intrinsic motivation comes from within, such as personal satisfaction.",
+    "hi": "बाहरी प्रेरणा बाहर से आती है, जैसे दूसरों की स्वीकृति या पुरस्कार। आंतरिक प्रेरणा भीतर से आती है, जैसे व्यक्तिगत संतुष्टि।"
+   }
+  },
+  {
+   "id": "p26b02",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "Which of the following are examples of authentic learning tasks for students in primary grades ?",
+    "hi": "निम्न में से कौन प्राथमिक कक्षाओं में छात्रों के लिए प्रामाणिक शिक्षण कार्यों के उदाहरण हैं ?"
+   },
+   "options": {
+    "en": [
+     "Copying answers from a friends’ notebook.",
+     "Applying the concept to daily life.",
+     "Memorising a set of definitions.",
+     "Recalling factual information from textbook."
+    ],
+    "hi": [
+     "मित्रों की नोटबुक से उत्तर कॉपी करना।",
+     "अवधारणा को दैनिक जीवन में लागू करना।",
+     "परिभाषाओं का एक वर्ग को याद रखना।",
+     "पाठ्यपुस्तक से तथ्यात्मक जानकारी को याद करना।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Authentic tasks connect learning to real life, such as applying a concept to daily life. Copying and memorising are not authentic.",
+    "hi": "प्रामाणिक कार्य सीखने को वास्तविक जीवन से जोड़ते हैं, जैसे अवधारणा को दैनिक जीवन में लागू करना। नकल करना और रटना प्रामाणिक नहीं हैं।"
+   }
+  },
+  {
+   "id": "p26b03",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "__________ refers to the time of development when an individual is most ready to acquire a new skill or ability and it is difficult to compensate for the loss of this later on in life.",
+    "hi": "__________ विकास के उस समय को संदर्भित करता है/करते हैं जब कोई व्यक्ति एक नया कौशल या क्षमता प्राप्त करने के लिए सबसे ज्यादा तैयार होता है, और बाद में जीवन में इसके नुकसान की भरपाई करना मुश्किल होता है।"
+   },
+   "options": {
+    "en": [
+     "Developmental Task",
+     "Sensitive Period",
+     "Zone of Proximal Development",
+     "Developmental Milestone"
+    ],
+    "hi": [
+     "विकासात्मक कार्य",
+     "संवेदनशील अवधि",
+     "समीपस्थ विकास का क्षेत्र",
+     "विकासात्मक प्रतिमान"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A sensitive period is the time when a child is most ready to learn a skill; missing it is hard to make up later.",
+    "hi": "संवेदनशील अवधि वह समय है जब बच्चा किसी कौशल को सीखने के लिए सबसे अधिक तैयार होता है; यह छूट जाए तो बाद में भरपाई कठिन होती है।"
+   }
+  },
+  {
+   "id": "p26b04",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "Talking aloud to oneself with no intent to communicate with others is __________ in childhood.",
+    "hi": "दूसरों के साथ संवाद ना करने के इरादे से खुद से जोर से बात करना बचपन में __________।"
+   },
+   "options": {
+    "en": [
+     "Uncommon and abnormal",
+     "Abnormal but not uncommon",
+     "Normal and common",
+     "Uncommon but normal"
+    ],
+    "hi": [
+     "असामान्य और अप्राकृतिक है।",
+     "अप्राकृतिक लेकिन असामान्य नहीं है।",
+     "सामान्य और प्राकृतिक है।",
+     "असामान्य लेकिन प्राकृतिक है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Talking aloud to oneself (private speech) is normal and common in childhood. Vygotsky saw it as a tool for guiding one's own thinking.",
+    "hi": "स्वयं से ज़ोर से बात करना (निजी वाक्) बचपन में सामान्य और आम है। वायगोत्स्की ने इसे अपने चिंतन को दिशा देने का साधन माना।"
+   }
+  },
+  {
+   "id": "p26b06",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "Assertion (A) : Learning is always situated in a social context.\nReason (R) : What is learned cannot be separated from how it is learned and used.\nChoose the correct option :",
+    "hi": "अभिकथन (A) : सीखना हमेशा एक सामाजिक संदर्भ में स्थित होता है।\nकारण (R) : जो सीखा जाता है उसे सीखने और उपयोग करने के तरीके से अलग नहीं किया जा सकता है।\nसही विकल्प चुनें।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+     "(A) is true but (R) is false.",
+     "Both (A) and (R) are false.",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) गलत है।",
+     "(A) और (R) दोनों गलत हैं।",
+     "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Both are true and R explains A: learning is tied to how and where it is used, so it is always situated in a social context.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: सीखना इस बात से जुड़ा है कि उसे कैसे और कहाँ प्रयोग किया जाता है, इसलिए वह हमेशा सामाजिक संदर्भ में स्थित होता है।"
+   }
+  },
+  {
+   "id": "p26b07",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "Which principle of development is illustrated in the following statement ?\nDuring infancy and early childhood, the limbs continue to grow faster than the hands and feet.",
+    "hi": "निम्नलिखित कथन में विकास के किस सिद्धांत को दर्शाया गया है ?\n“शैशवावस्था और प्रारंभिक बचपन के दौरान, हाथ और पैरों की तुलना में टाँग और बाँह तेजी से बढ़ते रहते हैं।”"
+   },
+   "options": {
+    "en": [
+     "Cephalocaudal principle",
+     "Principle of centration",
+     "Principle of integration",
+     "Proximodistal principle"
+    ],
+    "hi": [
+     "शीर्षगामी सिद्धांत",
+     "केंद्रीकरण का सिद्धांत",
+     "एकीकरण का सिद्धांत",
+     "समीपदुराभिमुख सिद्धांत"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Growth from the centre of the body outwards (limbs before hands and feet) is the proximodistal principle. Head-to-toe growth is cephalocaudal.",
+    "hi": "शरीर के केंद्र से बाहर की ओर विकास (हाथ-पैर से पहले बाँह-टाँग) समीप-दूराभिमुख सिद्धांत है। सिर से पैर की ओर विकास शीर्षगामी है।"
+   }
+  },
+  {
+   "id": "p26b08",
+   "section": "cdp",
+   "concept": "learning_theories",
+   "q": {
+    "en": "Which of the following are important to ensure meaningful learning ?\n(i) Provisioning of emotional support.\n(ii) An atmosphere of competition and rivalry.\n(iii) Opportunities for doing and experimenting.\n(iv) Standardised curriculum.",
+    "hi": "सार्थक अधिगम सुनिश्चित करने के लिए निम्नलिखित में से कौन से महत्वपूर्ण हैं ?\n(i) भावनात्मक समर्थन का प्रावधान।\n(ii) प्रतिस्पर्धा और प्रतिद्वंद्विता का माहौल।\n(iii) करने और प्रयोग करने के अवसर।\n(iv) मानकीकृत पाठ्यक्रम।"
+   },
+   "options": {
+    "en": [
+     "(ii), (iii), (iv)",
+     "(iii), (iv)",
+     "(i), (iii)",
+     "(i), (iii), (iv)"
+    ],
+    "hi": [
+     "(ii), (iii), (iv)",
+     "(iii), (iv)",
+     "(i), (iii)",
+     "(i), (iii), (iv)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Meaningful learning needs emotional support and chances to do and experiment. Competition and a standardised curriculum do not help.",
+    "hi": "सार्थक अधिगम के लिए भावनात्मक समर्थन और करने व प्रयोग करने के अवसर आवश्यक हैं। प्रतिस्पर्धा और मानकीकृत पाठ्यक्रम सहायक नहीं हैं।"
+   }
+  },
+  {
+   "id": "p26b09",
+   "section": "cdp",
+   "concept": "assessment",
+   "q": {
+    "en": "Formative assessment assumes that :",
+    "hi": "रचनात्मक मूल्यांकन मानता है कि :"
+   },
+   "options": {
+    "en": [
+     "only quantitative parameters give ‘correct’ feedback.",
+     "qualitative parameters are biased and subjective.",
+     "learners should also be involved in the process of assessment.",
+     "competition is essential for learning."
+    ],
+    "hi": [
+     "केवल मात्रात्मक मापदंड ‘सही’ प्रतिपुष्टि देते हैं।",
+     "गुणात्मक मापदंड पक्षपाती और व्यक्तिपरक हैं।",
+     "मूल्यांकन की प्रक्रिया में शिक्षार्थियों को भी शामिल किया जाना चाहिए।",
+     "सीखने के लिए प्रतियोगिता आवश्यक है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Formative assessment involves learners in the assessment process, for example through self- and peer-assessment.",
+    "hi": "रचनात्मक आकलन में शिक्षार्थियों को भी आकलन की प्रक्रिया में शामिल किया जाता है, जैसे स्व-आकलन और सहपाठी आकलन द्वारा।"
+   }
+  },
+  {
+   "id": "p26b10",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "Which of the following skill is not actively practiced in the process of ‘reciprocal teaching’ ?",
+    "hi": "निम्नलिखित में से कौन से कौशल का प्रयोग ‘पारस्परिक शिक्षण’ की प्रक्रिया में सक्रिय रूप से नहीं किया जाता है ?"
+   },
+   "options": {
+    "en": [
+     "Memorizing",
+     "Predicting",
+     "Questioning",
+     "Clarifying"
+    ],
+    "hi": [
+     "रटना",
+     "पूर्वानुमान लगाना",
+     "सवाल पूछना",
+     "स्पष्टीकरण करना"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Reciprocal teaching practises predicting, questioning, clarifying and summarising. Memorising is not one of them.",
+    "hi": "पारस्परिक शिक्षण में पूर्वानुमान, प्रश्न पूछना, स्पष्टीकरण और सारांश का अभ्यास होता है। रटना इनमें नहीं है।"
+   }
+  },
+  {
+   "id": "p26b11",
+   "section": "cdp",
+   "concept": "kohlberg",
+   "q": {
+    "en": "In response to the question, “Is it alright to steal the chocolate from the freezer in absence of your parents ?” 4-year-old Meera replied, “It will be wrong because doing so can cause punishment from the parent.” Meera’s moral reasoning depicts which stage of Lawrence Kohlberg’s theory of moral development ?",
+    "hi": "“क्या आपके माता-पिता की अनुपस्थिति में फ्रीजर से चॉकलेट चोरी करना ठीक है ?”, इस सवाल के जवाब में 4 वर्ष की मीरा ने जवाब दिया, “ऐसा करना गलत होगा क्योंकि ऐसा करने से मुझे माता-पिता से सज़ा मिल सकती है।” मीरा का नैतिक तर्क लॉरेंस कोलबर्ग के नैतिक विकास के सिद्धांत की किस अवस्था को दर्शाता है ?"
+   },
+   "options": {
+    "en": [
+     "Formal Conventional",
+     "Post-conventional",
+     "Pre-conventional",
+     "Conventional"
+    ],
+    "hi": [
+     "औपचारिक परंपरागत",
+     "उत्तर परंपरागत",
+     "पूर्व परंपरागत",
+     "परंपरागत"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Judging an act wrong because it brings punishment is Kohlberg's pre-conventional level.",
+    "hi": "किसी कार्य को इसलिए गलत मानना कि उससे सज़ा मिलेगी, कोहलबर्ग का पूर्व-पारंपरिक स्तर है।"
+   }
+  },
+  {
+   "id": "p26b12",
+   "section": "cdp",
+   "concept": "learning_theories",
+   "q": {
+    "en": "Assertion (A) : An effective pedagogical strategy is to ask children to make linkages of new information with what they already know.\nReason (R) : Identifying commonalities and differences can help children organize information which help them to think as well as remember better.\nChoose the correct option :",
+    "hi": "अभिकथन (A) : एक प्रभावी शिक्षाशास्त्रीय रणनीति यह है कि बच्चों को नई जानकारी को, जो वे पहले से जानते हैं उसके साथ जोड़ने के लिए कहा जाए।\nकारण (R) : समानताओं और विभिन्नताओं की पहचान करने से बच्चों को जानकारी संगठित करने में मदद मिल सकती है जो उन्हें सोचने के साथ-साथ बेहतर याद रखने में भी मदद करती है।\nसही विकल्प चुनें।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+     "(A) is true but (R) is false.",
+     "Both (A) and (R) are false.",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) गलत है।",
+     "(A) और (R) दोनों गलत हैं।",
+     "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Both are true and R explains A: linking new information to what children know helps them organise it, which aids thinking and memory.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: नई जानकारी को पूर्व ज्ञान से जोड़ने से बच्चे उसे संगठित कर पाते हैं, जिससे सोचने और याद रखने में मदद मिलती है।"
+   }
+  },
+  {
+   "id": "p26b13",
+   "section": "cdp",
+   "concept": "gender",
+   "q": {
+    "en": "Which of the following is an effective way to reduce the influence of gender stereotypes amongst children prevalent in society ?",
+    "hi": "निम्नलिखित में से समाज में प्रचलित जेंडर रूढ़िवादिता के प्रभाव को बच्चों के बीच कम करने का एक प्रभावी तरीका कौन-सा है ?"
+   },
+   "options": {
+    "en": [
+     "Providing children with materials that are gender-specific.",
+     "Exposing children to diverse gender roles and encouraging them to pursue their interests.",
+     "Assuming that children will naturally incline towards gender-neutral activities and interests.",
+     "Encouraging children to conform to traditional gender roles."
+    ],
+    "hi": [
+     "बच्चों को जेंडर-विशिष्ट सामग्री प्रदान करना।",
+     "बच्चों को विविध जेंडर भूमिकाओं से परिचित कराना और उन्हें अपनी रुचियों को आगे बढ़ाने के लिए प्रोत्साहित करना।",
+     "यह मान लेना कि बच्चे स्वाभाविक रूप से अपने आप जेंडर-तटस्थ गतिविधियों और रुचियों को अपना लेंगे।",
+     "बच्चों को पारंपरिक जेंडर भूमिकाओं के अनुरूप प्रोत्साहित करना।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Showing children diverse gender roles and encouraging their own interests reduces the hold of stereotypes.",
+    "hi": "बच्चों को विविध जेंडर भूमिकाओं से परिचित कराना और उनकी रुचियों को प्रोत्साहित करना रूढ़ियों के प्रभाव को कम करता है।"
+   }
+  },
+  {
+   "id": "p26b14",
+   "section": "cdp",
+   "concept": "learning_theories",
+   "q": {
+    "en": "Which of the following hinders the process of effective problem solving ?",
+    "hi": "निम्नलिखित में से कौन प्रभावी समस्या समाधान की प्रक्रिया में बाधा डालता है ?"
+   },
+   "options": {
+    "en": [
+     "Concept mapping",
+     "Brainstorming",
+     "Analogical thinking",
+     "Response set"
+    ],
+    "hi": [
+     "अवधारणा मानचित्रण",
+     "विचार-मंथन (ब्रेनस्टॉर्मिंग)",
+     "सादृश्य सोच",
+     "अनुक्रिया समुच्चय"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A response set (sticking to an old way of solving) blocks problem-solving. Concept maps, brainstorming and analogies help it.",
+    "hi": "अनुक्रिया समुच्चय (पुराने तरीके से ही हल करने की आदत) समस्या-समाधान में बाधा है। अवधारणा मानचित्र, विचार-मंथन और सादृश्य सहायक हैं।"
+   }
+  },
+  {
+   "id": "p26b15",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "Which of the following is an effective strategy for teaching children with autism ?",
+    "hi": "स्वलीन क्रम विकार से जूझ रहे बच्चों को पढ़ाने के लिए निम्नलिखित में से कौन सी एक प्रभावी रणनीति है ?"
+   },
+   "options": {
+    "en": [
+     "Avoiding use of any audio-visual aids.",
+     "Maintaining a predictable routine.",
+     "Using strict discipline and punishment.",
+     "Providing constant eye contact."
+    ],
+    "hi": [
+     "किसी भी दृश्य-श्रव्य सामग्री के प्रयोग से बचना।",
+     "अनुमानित दिनचर्या बनाए रखना।",
+     "सख्त अनुशासन और दंड का प्रयोग करना।",
+     "निरंतर नेत्र संपर्क बनाए रखना।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Children with autism benefit from a predictable routine. Forced eye contact and harsh discipline cause distress.",
+    "hi": "स्वलीनता वाले बच्चों को पूर्वानुमेय दिनचर्या से लाभ होता है। ज़बरदस्ती नेत्र संपर्क और कठोर अनुशासन तनाव पैदा करते हैं।"
+   }
+  },
+  {
+   "id": "p26b16",
+   "section": "cdp",
+   "concept": "piaget",
+   "q": {
+    "en": "As per Jean Piaget’s theory of development, children develop __________ by the end of sensorimotor stage.",
+    "hi": "जीन पियाजे के विकास के सिद्धांत के अनुसार, बच्चे संवेदी-प्रेरक अवस्था के अंत तक __________ विकसित कर लेते हैं।"
+   },
+   "options": {
+    "en": [
+     "Hypothetical logical reasoning",
+     "Object permanence",
+     "Symbolic thinking",
+     "Conservation"
+    ],
+    "hi": [
+     "परिकल्पित तार्किकता",
+     "वस्तु स्थायित्व",
+     "सांकेतिक चिंतन",
+     "संरक्षण"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "By the end of the sensorimotor stage (about 2 years) children have object permanence, knowing things exist when out of sight.",
+    "hi": "संवेदी-प्रेरक अवस्था के अंत (लगभग 2 वर्ष) तक बच्चों में वस्तु स्थायित्व आ जाता है, यानी वस्तु दिखाई न दे तो भी उसके होने की समझ।"
+   }
+  },
+  {
+   "id": "p26b17",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "As per Lev Vygotsky, ‘inner speech’ :",
+    "hi": "लेव वायगोत्स्की के अनुसार, ‘आंतरिक वाक्’ :"
+   },
+   "options": {
+    "en": [
+     "hinders the cognitive development of children.",
+     "is a sign of cognitive immaturity among children.",
+     "occurs from birth until the age of three.",
+     "helps in reasoning and organizing thoughts."
+    ],
+    "hi": [
+     "बच्चों के संज्ञानात्मक विकास में बाधा डालती है।",
+     "बच्चों में संज्ञानात्मक अपरिपक्वता का एक लक्षण है।",
+     "जन्म से लेकर तीन वर्ष की उम्र तक होती है।",
+     "तर्क करने और विचारों को व्यवस्थित करने में मदद करती है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "For Vygotsky, inner speech helps children reason and organise their thoughts.",
+    "hi": "वायगोत्स्की के अनुसार आंतरिक वाक् बच्चों को तर्क करने और विचार व्यवस्थित करने में मदद करती है।"
+   }
+  },
+  {
+   "id": "p26b18",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "Principle of cephalocaudal development talks about __________ of development.",
+    "hi": "विकास का शीर्षगामी सिद्धांत विकास के __________ के बारे में बात करता है।"
+   },
+   "options": {
+    "en": [
+     "linear nature",
+     "multiple dimensions",
+     "orderly sequence",
+     "discontinuous nature"
+    ],
+    "hi": [
+     "रैखिक स्वरूप",
+     "एकाधिक आयाम",
+     "व्यवस्थित क्रम",
+     "असतत स्वरूप"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The cephalocaudal principle says development follows an orderly sequence, from head to toe.",
+    "hi": "शीर्षगामी सिद्धांत बताता है कि विकास एक व्यवस्थित क्रम में, सिर से पैर की ओर होता है।"
+   }
+  },
+  {
+   "id": "p26b19",
+   "section": "cdp",
+   "concept": "assessment",
+   "q": {
+    "en": "Assertion (A) : Invented spellings, free explorations of writings provide teachers with opportunities of authentic assessment of learner levels.\nReason (R) : Given the vast linguistic diversity in the classroom assessment in language should be dynamic.\nChoose the correct option :",
+    "hi": "अभिकथन (A) : गढ़ी वर्तनी, लेखन के मुक्त अन्वेषण शिक्षकों को शिक्षार्थी स्तरों के प्रामाणिक मूल्यांकन के अवसर प्रदान करते हैं।\nकारण (R) : कक्षा में भाषाई विविधता को देखते हुए भाषा का मूल्यांकन गतिशील होना चाहिए।\nसही विकल्प चुनें।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+     "(A) is true but (R) is false.",
+     "Both (A) and (R) are false.",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) गलत है।",
+     "(A) और (R) दोनों गलत हैं।",
+     "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Both are true and R explains A: because classrooms are linguistically diverse, assessment should be dynamic, and invented spellings and free writing give authentic evidence.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: कक्षा में भाषाई विविधता के कारण आकलन गतिशील होना चाहिए, और गढ़ी वर्तनी व मुक्त लेखन प्रामाणिक प्रमाण देते हैं।"
+   }
+  },
+  {
+   "id": "p26b20",
+   "section": "cdp",
+   "concept": "intelligence",
+   "q": {
+    "en": "Assertion (A) : Creativity needs to be nurtured by presenting practical problems and issues to children for contemplation and reflection.\nReason (R) : Creative children have the ability to discover something that is novel and need intellectual stimulation.\nChoose the correct option :",
+    "hi": "अभिकथन (A) : बच्चों में रचनात्मकता को पोषित करने के लिए उनके चिंतन और मनन करने के लिए व्यावहारिक समस्याओं और मुद्दों को प्रस्तुत करने की आवश्यकता है।\nकारण (R) : रचनात्मक बच्चों में कुछ नया खोजने की क्षमता होती है और उन्हें बौद्धिक उत्तेजना की आवश्यकता होती है।\nसही विकल्प चुनें।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+     "(A) is true but (R) is false.",
+     "Both (A) and (R) are false.",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) गलत है।",
+     "(A) और (R) दोनों गलत हैं।",
+     "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Both are true and R explains A: creative children need intellectual stimulation, so practical problems for reflection nurture creativity.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: रचनात्मक बच्चों को बौद्धिक उत्तेजना चाहिए, इसलिए चिंतन के लिए व्यावहारिक समस्याएँ रचनात्मकता को पोषित करती हैं।"
+   }
+  },
+  {
+   "id": "p26b21",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "Attention Deficit Hyperactivity Disorder is characterised by :",
+    "hi": "ध्यान न्यूनता अतिक्रियाशीलता विकार की विशेषता है :"
+   },
+   "options": {
+    "en": [
+     "Ongoing pattern of impulsivity.",
+     "Restricted and repetitive behavioural patterns.",
+     "Delayed motor and language skills.",
+     "High levels of depression and mood swings."
+    ],
+    "hi": [
+     "आवेग पैटर्न का लगातार सिलसिला",
+     "प्रतिबंधित और दोहरावदार व्यवहार पैटर्न",
+     "विलंबित गतिक और भाषा कौशल",
+     "उच्च स्तर का अवसाद और मिजाज में उतार-चढ़ाव"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "ADHD is marked by an ongoing pattern of inattention, hyperactivity and impulsivity. Repetitive behaviour points to autism.",
+    "hi": "ADHD में असावधानी, अतिसक्रियता और आवेगशीलता का लगातार पैटर्न होता है। दोहरावदार व्यवहार स्वलीनता का संकेत है।"
+   }
+  },
+  {
+   "id": "p26b22",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "In inclusive classrooms the curriculum should be __________ and instruction should be __________.",
+    "hi": "समावेशी कक्षाओं में पाठ्यक्रम __________ होना चाहिए और निर्देश __________।"
+   },
+   "options": {
+    "en": [
+     "standardized; uniform",
+     "flexible; uniform",
+     "standardized; differentiated",
+     "flexible; differentiated"
+    ],
+    "hi": [
+     "मानकीकृत; एकसमान",
+     "लचीला; एकसमान",
+     "मानकीकृत; विभेदित",
+     "लचीला; विभेदित"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Inclusive classrooms need a flexible curriculum and differentiated instruction to suit every learner.",
+    "hi": "समावेशी कक्षाओं में हर शिक्षार्थी के अनुरूप लचीला पाठ्यक्रम और विभेदित शिक्षण आवश्यक है।"
+   }
+  },
+  {
+   "id": "p26b23",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "According to Vygotsky’s theory, the zone of proximal development refers to :",
+    "hi": "वायगोत्स्की के सिद्धांत के अनुसार, समीपस्थ विकास का क्षेत्र क्या है ?"
+   },
+   "options": {
+    "en": [
+     "The level of skill or knowledge a student is capable of mastering with help.",
+     "The level of skill or knowledge a student is unlikely to ever achieve.",
+     "The level of skill or knowledge a student must master to pass a test or receive a grade.",
+     "The level of skill or knowledge a student has already mastered."
+    ],
+    "hi": [
+     "कौशल या ज्ञान का स्तर जो एक छात्र मदद से महारत हासिल करने में सक्षम है।",
+     "एक छात्र के कौशल या ज्ञान के स्तर जिसे कभी हासिल करने की संभावना नहीं है।",
+     "परीक्षा पास करने या ग्रेड प्राप्त करने के लिए एक छात्र के लिए आवश्यक कौशल या ज्ञान का स्तर।",
+     "छात्र जिस कौशल या ज्ञान के स्तर में पहले से ही महारत हासिल कर चुका है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The ZPD is what a learner can master with help but not yet alone.",
+    "hi": "समीपस्थ विकास का क्षेत्र वह है जिसे शिक्षार्थी मदद से सीख सकता है पर अभी अकेले नहीं।"
+   }
+  },
+  {
+   "id": "p26b24",
+   "section": "cdp",
+   "concept": "vygotsky",
+   "q": {
+    "en": "Assertion (A) : Teachers should provide a lot of scaffolding to children in the forms of prompts and cues.\nReason (R) : Jean Piaget emphasized that more knowledgeable others play a significant role in advancing children’s cognitive skills through social interaction.\nChoose the correct option :",
+    "hi": "अभिकथन (A) : शिक्षकों को पाड़ (स्कैफोल्डिंग) के रूप में बच्चों को ढेर सारे संकेत और आलम्बन उपलब्ध कराने चाहिए।\nकारण (R) : जीन पियाजे ने इस बात पर जोर दिया कि अधिक जानकार लोग सामाजिक अंतःक्रिया के माध्यम से बच्चों के संज्ञानात्मक कौशल को आगे बढ़ाने में महत्वपूर्ण भूमिका निभाते हैं।\nसही विकल्प चुनें।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+     "(A) is true but (R) is false.",
+     "Both (A) and (R) are false.",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) गलत है।",
+     "(A) और (R) दोनों गलत हैं।",
+     "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A is true: scaffolding through prompts and cues helps. R is false: the role of more knowledgeable others is Vygotsky's idea, not Piaget's.",
+    "hi": "A सही है: संकेतों के रूप में आलम्बन सहायक है। R गलत है: अधिक जानकार व्यक्ति की भूमिका वायगोत्स्की का विचार है, पियाजे का नहीं।"
+   }
+  },
+  {
+   "id": "p26b25",
+   "section": "cdp",
+   "concept": "motivation",
+   "q": {
+    "en": "Students with mastery goal orientation set :",
+    "hi": "महारत लक्ष्य उन्मुखीकरण वाले छात्र -"
+   },
+   "options": {
+    "en": [
+     "high goals to impress others.",
+     "low goals to avoid failure.",
+     "moderate goals motivated by fear and shame.",
+     "realistic learning goals."
+    ],
+    "hi": [
+     "दूसरों को प्रभावित करने के लिए उच्च लक्ष्य तय करते हैं।",
+     "असफलता से बचने के लिए कम लक्ष्य तय करते हैं।",
+     "डर और शर्म से प्रेरित मध्यम लक्ष्य तय करते हैं।",
+     "यथार्थवादी सीखने के लक्ष्य तय करते हैं।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Students with mastery goals want to learn and improve, so they set realistic learning goals rather than goals to impress or avoid failure.",
+    "hi": "महारत लक्ष्य वाले छात्र सीखना और सुधरना चाहते हैं, इसलिए वे दूसरों को प्रभावित करने या असफलता से बचने के बजाय यथार्थवादी लक्ष्य तय करते हैं।"
+   }
+  },
+  {
+   "id": "p26b26",
+   "section": "cdp",
+   "concept": "intelligence",
+   "q": {
+    "en": "Which of the following is an example of a question that requires students to generate creative solutions ?",
+    "hi": "निम्नलिखित में से कौन सा एक ऐसे प्रश्न का उदाहरण है जिसमें छात्रों को रचनात्मक समाधान खोजने की आवश्यकता होती है ?"
+   },
+   "options": {
+    "en": [
+     "How do you identify the subject of a sentence ?",
+     "What are the various types of nouns ?",
+     "How would you rewrite the given text from the perspective of an object rather than a person ?",
+     "What is the definition of a noun ?"
+    ],
+    "hi": [
+     "आप वाक्य में कर्त्ता की पहचान कैसे करते हैं ?",
+     "संज्ञा के विभिन्न प्रकार क्या हैं?",
+     "आप किसी व्यक्ति के बजाय किसी वस्तु के परिप्रेक्ष्य से दिए गए पाठ को फिर से कैसे लिखेंगे ?",
+     "संज्ञा की परिभाषा क्या है?"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Rewriting a text from an object's point of view needs original, creative thinking. The other questions only need recall.",
+    "hi": "किसी पाठ को वस्तु के दृष्टिकोण से फिर से लिखना मौलिक, रचनात्मक चिंतन माँगता है। बाकी प्रश्न केवल स्मरण माँगते हैं।"
+   }
+  },
+  {
+   "id": "p26b27",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "Misconceptions among students should be __________ and intuitive guesses should be __________ among students in primary grades.",
+    "hi": "प्राथमिक कक्षाओं के छात्रों की भ्रांतियों को __________ और सहज अनुमानों को __________ करना चाहिए।"
+   },
+   "options": {
+    "en": [
+     "acknowledged; encouraged",
+     "dismissed; discouraged",
+     "acknowledged; discouraged",
+     "ignored; encouraged"
+    ],
+    "hi": [
+     "स्वीकार किया जाना चाहिए; प्रोत्साहित",
+     "खारिज किया जाना चाहिए; हतोत्साहित",
+     "स्वीकार किया जाना चाहिए; हतोत्साहित",
+     "अनदेखा किया जाना चाहिए; प्रोत्साहित"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Misconceptions should be acknowledged and worked with, and intuitive guesses should be encouraged.",
+    "hi": "भ्रांतियों को स्वीकार कर उन पर काम करना चाहिए, और सहज अनुमानों को प्रोत्साहित करना चाहिए।"
+   }
+  },
+  {
+   "id": "p26b28",
+   "section": "cdp",
+   "concept": "inclusion",
+   "q": {
+    "en": "The ability of hand-eye coordination, balance and manual dexterity is affected in :",
+    "hi": "निम्नलिखित में से किसमें व्यक्ति के हाथ और आँख के तालमेल, संतुलन और शारीरिक निपुणता की क्षमता प्रभावित होती है ?"
+   },
+   "options": {
+    "en": [
+     "Dyscalculia",
+     "Dysphasia",
+     "Dyspraxia",
+     "Dyslexia"
+    ],
+    "hi": [
+     "गणना वैकल्य (डिस्कैलकुलिया)",
+     "भाषा वैकल्य (डिस्फेसिया)",
+     "गतिसमन्वय वैकल्य (डिस्प्रैक्सिया)",
+     "पठन वैकल्य (डिस्लेक्सिया)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Dyspraxia affects coordination, balance and manual dexterity.",
+    "hi": "डिस्प्रैक्सिया तालमेल, संतुलन और हाथ की निपुणता को प्रभावित करता है।"
+   }
+  },
+  {
+   "id": "p26b29",
+   "section": "cdp",
+   "concept": "constructivism",
+   "q": {
+    "en": "Critical thinking in students can be promoted by :",
+    "hi": "छात्रों में आलोचनात्मक सोच को किस प्रकार बढ़ावा दिया जा सकता है ?"
+   },
+   "options": {
+    "en": [
+     "Discouraging metacognition",
+     "Discouraging collaborations",
+     "Encouraging students to do rote rehearsal",
+     "Encouraging questions such as what, why, how"
+    ],
+    "hi": [
+     "अधिसंज्ञान को हतोत्साहित करके।",
+     "सहयोग को हतोत्साहित करके।",
+     "छात्रों को रटने का पूर्वाभ्यास करने के लिए प्रोत्साहित करके।",
+     "क्या, क्यों, कैसे जैसे प्रश्नों को प्रोत्साहित करके।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Questions like what, why and how promote critical thinking. Discouraging metacognition or collaboration and rote rehearsal do not.",
+    "hi": "क्या, क्यों, कैसे जैसे प्रश्न आलोचनात्मक चिंतन बढ़ाते हैं। अधिसंज्ञान या सहयोग को रोकना और रटना ऐसा नहीं करते।"
+   }
+  },
+  {
+   "id": "p26b30",
+   "section": "cdp",
+   "concept": "development",
+   "q": {
+    "en": "Development of children :",
+    "hi": "बच्चों के विकास के बारे में, निम्नलिखित में से कौन सा कथन सही है ?"
+   },
+   "options": {
+    "en": [
+     "is a simple and unitary process.",
+     "unfolds in a random manner which does not have any pattern.",
+     "is multidimensional and multidirectional.",
+     "is synonymous with growth."
+    ],
+    "hi": [
+     "विकास एक सरल और एकात्मक प्रक्रिया है।",
+     "विकास बिना किसी पैटर्न के अनियमित तौर पर प्रकट होता है।",
+     "विकास बहुआयामी और बहुदिशात्मक होता है।",
+     "विकास वृद्धि का पर्याय है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Development is multidimensional (many domains) and multidirectional (some abilities grow while others decline).",
+    "hi": "विकास बहुआयामी (कई पक्ष) और बहुदिशात्मक (कुछ क्षमताएँ बढ़ती हैं, कुछ घटती हैं) होता है।"
+   }
+  }
+ ]
+}

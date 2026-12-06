@@ -1,0 +1,854 @@
+{
+ "id": "pyq26b_evs",
+ "title": {
+  "en": "Past paper Feb 2026 (08 Feb) · EVS",
+  "hi": "पिछला पेपर फ़र 2026 (08 फ़र) · पर्यावरण"
+ },
+ "description": {
+  "en": "Official CBSE CTET Paper 1, 08 Feb 2026 (Set B); answers from the CBSE final answer key; Hindi text read from the paper by OCR and proofread · Environmental Studies, Q61–90 · 30 questions",
+  "hi": "आधिकारिक CBSE CTET पेपर 1, 08 फ़रवरी 2026 (सेट B); उत्तर CBSE की अंतिम उत्तर कुंजी से; हिंदी पाठ OCR से पढ़कर जाँचा गया · पर्यावरण अध्ययन, प्रश्न 61–90 · 30 प्रश्न"
+ },
+ "suggestedMinutes": 30,
+ "questions": [
+  {
+   "id": "p26w61",
+   "section": "evs",
+   "concept": "evs_inclusion",
+   "q": {
+    "en": "At the elementary level, which one of the following topics would be most suitable for discussion and experience sharing in the EVS class ?",
+    "hi": "प्राथमिक स्तर पर, पर्यावरण अध्ययन की कक्षा में निम्नलिखित में से कौन सा प्रकरण चर्चा करने और अनुभव साझा करने के लिए सबसे उपयुक्त होगा ?"
+   },
+   "options": {
+    "en": [
+     "Uses of water and concept of density.",
+     "Uses of water and soluble substances.",
+     "Dandi march and concept of evaporation.",
+     "Everyone does not get the facility of water equally."
+    ],
+    "hi": [
+     "पानी के प्रयोग और घनत्व की अवधारणा।",
+     "पानी के प्रयोग और घुलनशील वस्तुएँ।",
+     "दांडी यात्रा और वाष्पीकरण की अवधारणा।",
+     "पानी की सुविधा सभी को बराबर नहीं मिलती।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Unequal access to water connects to children's lives and invites discussion and sharing of experiences.",
+    "hi": "पानी की असमान उपलब्धता बच्चों के जीवन से जुड़ी है और चर्चा व अनुभव साझा करने को प्रेरित करती है।"
+   }
+  },
+  {
+   "id": "p26w62",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "A teacher of Environmental Studies should include the local context of the children in conducting his/her class activities. Which of the following should a teacher pay attention to in order to incorporate the local context ?",
+    "hi": "पर्यावरण अध्ययन के एक शिक्षक को अपनी कक्षा की गतिविधियों के संपादन में बच्चों के स्थानीय संदर्भ को शामिल करना चाहिए। स्थानीय संदर्भ को शामिल करने के लिए एक शिक्षक को निम्नलिखित में से क्या ध्यान देना चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "The selection of local context should be in line with the discipline of the school.",
+     "The selection of the local context should be pedagogically imaginative and ethically correct.",
+     "Selection of local context should be from the textbooks of Environmental Studies.",
+     "Local context should be selected according to the convenience of a teacher."
+    ],
+    "hi": [
+     "स्थानीय संदर्भ का चयन विद्यालय के अनुशासन के अनुरूप हो।",
+     "स्थानीय संदर्भ का चयन शिक्षाशास्त्रीय दृष्टि से कल्पनाशील और नैतिक दृष्टि से सही हो।",
+     "स्थानीय संदर्भ का चयन पर्यावरण अध्ययन की पाठ्यपुस्तकों से होना चाहिए।",
+     "स्थानीय संदर्भ का चयन एक शिक्षक की सुविधा अनुसार हो।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The local context should be chosen imaginatively for teaching and in an ethically correct way.",
+    "hi": "स्थानीय संदर्भ का चयन शिक्षण की दृष्टि से कल्पनाशील और नैतिक दृष्टि से सही होना चाहिए।"
+   }
+  },
+  {
+   "id": "p26w63",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "An Environmental Studies teacher of class 4 made different groups of children in his class to do the task of making letter boxes on the theme Travel. During the work of making the model of the letter box, the teacher also assessed their work. Which of the following assessment tools would the teacher have used to assess children’s activity ?",
+    "hi": "कक्षा 4 के एक पर्यावरण अध्ययन शिक्षक ने अपनी कक्षा के बच्चों के विभिन्न समूहों से यात्रा विषय पर लेटर बॉक्स बनाने का काम करवाया। लेटर बॉक्स का मॉडल बनाने के काम के दौरान शिक्षक ने उनके काम का आकलन भी किया। शिक्षक ने बच्चों के इस गतिविधि के लिए निम्नलिखित में से किस/किन आकलन के उपकरण/उपकरणों का उपयोग किया होगा ?"
+   },
+   "options": {
+    "en": [
+     "Portfolio",
+     "Check List and Achievement test",
+     "Achievement test and Anecdotal records",
+     "Worksheet"
+    ],
+    "hi": [
+     "पोर्टफोलियो",
+     "चेक लिस्ट और उपलब्धि परीक्षण",
+     "उपलब्धि परीक्षण और उपाख्यानात्मक अभिलेख",
+     "कार्यपत्रक"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Making a model over time is best assessed with a portfolio that records the work as it develops.",
+    "hi": "समय के साथ मॉडल बनाने के कार्य का आकलन पोर्टफोलियो से सबसे अच्छा होता है, जो कार्य के विकास को दर्ज करता है।"
+   }
+  },
+  {
+   "id": "p26w64",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Many lessons in the NCERT EVS textbook are based on real people and their real experiences.\nWhy would the textbook development committee have included real people and their real experiences ?\n(A) Children easily relate to real people.\n(B) During EVS, ideas can be discussed with the children by including their experiences.\n(C) It helps in reinforcing the idea that environmental studies can be done only in classrooms and through textbooks.\n(D) Real people and their experiences inspire children.",
+    "hi": "एनसीईआरटी की पर्यावरण अध्ययन की पाठ्यपुस्तक में कई पाठ वास्तविक लोगों तथा उनके वास्तविक अनुभवों पर आधारित हैं। पाठ्यपुस्तक निर्माण समिति ने वास्तविक लोगों तथा उनके वास्तविक अनुभवों को क्यों शामिल किया होगा ?\n(A) बच्चे वास्तविक लोगों से अपने आप को आसानी से जोड़ लेते हैं।\n(B) पर्यावरण अध्ययन के दौरान बच्चों के साथ उनके अनुभव को शामिल करके विचारों पर चर्चा की जा सकती है।\n(C) इससे यह विचार सुदृढ़ करने में सहायता मिलती है कि पर्यावरण अध्ययन केवल कक्षाओं में एवं पाठ्यपुस्तकों से ही हो सकता है।\n(D) वास्तविक लोग तथा उनके अनुभव बच्चों को प्रेरित करते हैं।"
+   },
+   "options": {
+    "en": [
+     "(A), (B) and (D)",
+     "(B), (C) and (D)",
+     "(A), (C) and (D)",
+     "(A), (B) and (C)"
+    ],
+    "hi": [
+     "(A), (B) और (D)",
+     "(B), (C) और (D)",
+     "(A), (C) और (D)",
+     "(A), (B) और (C)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Real people help children relate, let their experiences enter discussion and inspire them. EVS is not limited to classrooms and textbooks, so (C) is wrong.",
+    "hi": "वास्तविक लोग बच्चों को जुड़ने, अपने अनुभव चर्चा में लाने और प्रेरित होने में मदद करते हैं। पर्यावरण अध्ययन कक्षा और पाठ्यपुस्तक तक सीमित नहीं, इसलिए (C) गलत है।"
+   }
+  },
+  {
+   "id": "p26w65",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "The territorial states of Karnataka are :",
+    "hi": "कर्नाटक के सीमान्तवर्ती राज्य हैं :"
+   },
+   "options": {
+    "en": [
+     "Maharashtra, Tamilnadu, Gujarat",
+     "Odisha, Chhattisgarh, Kerala",
+     "Andhra Pradesh, Telangana, Odisha",
+     "Kerala, Andhra Pradesh, Telangana"
+    ],
+    "hi": [
+     "महाराष्ट्र, तमिलनाडु, गुजरात",
+     "ओडिशा, छत्तीसगढ़, केरल",
+     "आंध्र प्रदेश, तेलंगाना, ओडिशा",
+     "केरल, आंध्र प्रदेश, तेलंगाना"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Karnataka borders Kerala, Andhra Pradesh and Telangana (also Goa, Maharashtra and Tamil Nadu).",
+    "hi": "कर्नाटक की सीमा केरल, आंध्र प्रदेश और तेलंगाना (तथा गोवा, महाराष्ट्र और तमिलनाडु) से लगती है।"
+   }
+  },
+  {
+   "id": "p26w66",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "There are many poems related to the environment in the textbooks of Environmental Studies. The teacher should also ask the children to create poems. Which one of the following process skills is mainly developed by writing poems ?",
+    "hi": "पर्यावरण अध्ययन की पाठ्यपुस्तकों में पर्यावरण से संबंधित बहुत सारी कविताएँ हैं। शिक्षक को बच्चों से भी कविताएँ बनाने के लिए कहना चाहिए। निम्नलिखित में से कविताएँ लिखने से, मुख्य रूप से कौन सी प्रक्रिया कौशल का विकास होता है ?"
+   },
+   "options": {
+    "en": [
+     "Creative expression",
+     "Motor skills",
+     "Learning skills",
+     "Convergent skill"
+    ],
+    "hi": [
+     "रचनात्मक अभिव्यक्ति",
+     "पेशीय कौशल",
+     "अधिगम कौशल",
+     "अभिसारी कौशल"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Writing poems develops creative expression.",
+    "hi": "कविताएँ लिखने से रचनात्मक अभिव्यक्ति विकसित होती है।"
+   }
+  },
+  {
+   "id": "p26w67",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Ajay is a teacher of Environmental Studies and he wants to conduct a role play activity in his class.\nWhich of the following topics would be most appropriate for a role play for the children ?",
+    "hi": "अजय पर्यावरण अध्ययन का एक शिक्षक है तथा वह अपनी कक्षा में भूमिका निर्वहन की गतिविधि कराना चाहता है।\nनिम्नलिखित में से कौन सा मुद्दा बच्चों के लिए भूमिका निर्वहन के लिए सबसे उपयुक्त होगा ?"
+   },
+   "options": {
+    "en": [
+     "Demonstration of solubility of various substances.",
+     "Evaporation of water.",
+     "Germination of seeds.",
+     "A family that gets only two buckets of water from a water tanker everyday."
+    ],
+    "hi": [
+     "विभिन्न पदार्थों की घुलनशीलता का प्रदर्शन।",
+     "जल वाष्पीकरण।",
+     "बीजों का अंकुरण।",
+     "एक परिवार जिसे पानी के टैंकर से हर रोज सिर्फ दो बालटी पानी मिलता है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A family getting only two buckets of water a day is a social situation children can act out and feel. The others are experiments, not role plays.",
+    "hi": "रोज़ केवल दो बाल्टी पानी पाने वाला परिवार एक सामाजिक स्थिति है जिसे बच्चे अभिनय कर महसूस कर सकते हैं। बाकी प्रयोग हैं, भूमिका निर्वहन नहीं।"
+   }
+  },
+  {
+   "id": "p26w68",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "On the map of a big city following scale is mentioned.\nScale : 1 cm = 845 m If on this map the measured distance between two important locations of the city is 13.7 cm, the actual distance between the two locations is approximately :",
+    "hi": "किसी बड़े शहर के मानचित्र पर नीचे दिया गया पैमाना दर्शाया गया है :\nपैमाना : 1 cm = 845 m\nयदि इस मानचित्र पर किन्हीं दो स्थानों के बीच की मापी गयी दूरी 13.7 cm है, तो इन स्थानों के बीच की वास्तविक दूरी लगभग है :"
+   },
+   "options": {
+    "en": [
+     "12.90 km",
+     "11.57 km",
+     "11.02 km",
+     "12.50 km"
+    ],
+    "hi": [
+     "12.90 km",
+     "11.57 km",
+     "11.02 km",
+     "12.50 km"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "13.7 × 845 m = 11576.5 m, about 11.57 km.",
+    "hi": "13.7 × 845 m = 11576.5 m, यानी लगभग 11.57 km।"
+   }
+  },
+  {
+   "id": "p26w69",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "Which one of the following tools is used to cut the dried leaves from the top of the onions in Karnataka ?",
+    "hi": "निम्नलिखित में से कौन से औजार की मदद से कर्नाटक राज्य में प्याज को उसके सूखे पत्तों से अलग किया जाता है ?"
+   },
+   "options": {
+    "en": [
+     "Illige",
+     "Kurige",
+     "Knife",
+     "Khunti"
+    ],
+    "hi": [
+     "इलिगे",
+     "कूरिंगे",
+     "चाकू",
+     "खूँटी"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "In Karnataka farmers use a tool called an illige to cut dry leaves from onions (NCERT EVS).",
+    "hi": "कर्नाटक में किसान प्याज़ के सूखे पत्ते काटने के लिए इलिगे नामक औज़ार का प्रयोग करते हैं (NCERT पर्यावरण अध्ययन)।"
+   }
+  },
+  {
+   "id": "p26w70",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "The locations of Punjab and Kerala respectively with respect to Bihar are :",
+    "hi": "बिहार के सापेक्ष पंजाब और केरल की स्थितियाँ क्रमश: हैं :"
+   },
+   "options": {
+    "en": [
+     "North-west; South-east",
+     "North-east; South-west",
+     "North-west; South-west",
+     "Due North; South-east"
+    ],
+    "hi": [
+     "उत्तर-पश्चिम; दक्षिण-पूर्व",
+     "उत्तर-पूर्व; दक्षिण-पश्चिम",
+     "उत्तर-पश्चिम; दक्षिण-पश्चिम",
+     "ठीक उत्तर; दक्षिण-पूर्व"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Punjab lies north-west of Bihar and Kerala lies south-west.",
+    "hi": "पंजाब बिहार के उत्तर-पश्चिम में और केरल दक्षिण-पश्चिम में है।"
+   }
+  },
+  {
+   "id": "p26w71",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "Which of the following is correct in the context of Environmental Studies ?\n(A) The syllabus of Environmental Studies is title based in which the arrangement of titles is in a spiral and sequential manner.\n(B) The curriculum of Environmental Studies is theme based in which the arrangement of theme and sub-theme is in a spiral and sequential manner.\n(C) The curriculum of Environmental Studies is integrated.\n(D) Each lesson of the syllabus does not start with the main concept but starts with the main questions.",
+    "hi": "निम्नलिखित में से क्या पर्यावरण अध्ययन के संदर्भ में सही है ?\n(A) पर्यावरण अध्ययन का पाठ्यक्रम शीर्षक आधारित है जिसमें शीर्षकों की व्यवस्था सर्पिल एवं क्रमिक तरीके से है।\n(B) पर्यावरण अध्ययन की पाठ्यचर्या प्रकरण (थीम) आधारित है जिसमें प्रकरण और उप-प्रकरण की व्यवस्था सर्पिल एवं क्रमिक तरीके से है।\n(C) पर्यावरण अध्ययन की पाठ्यचर्या एकीकृत है।\n(D) पाठ्यक्रम का प्रत्येक पाठ मुख्य अवधारणा से शुरू ना होकर मुख्य प्रश्नों से शुरू होता है।"
+   },
+   "options": {
+    "en": [
+     "(A), (B) and (D)",
+     "(B), (C) and (D)",
+     "(A), (B) and (C)",
+     "(A), (C) and (D)"
+    ],
+    "hi": [
+     "(A), (B) और (D)",
+     "(B), (C) और (D)",
+     "(A), (B) और (C)",
+     "(A), (C) और (D)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The EVS curriculum is theme-based and spiral, integrated, and lessons start with key questions. It is not title-based, so (A) is wrong.",
+    "hi": "पर्यावरण अध्ययन की पाठ्यचर्या थीम आधारित और सर्पिल, एकीकृत है, और पाठ मुख्य प्रश्नों से शुरू होते हैं। यह शीर्षक आधारित नहीं, इसलिए (A) गलत है।"
+   }
+  },
+  {
+   "id": "p26w72",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Consider the following Statements (A) and (B).\nStatement (A) : Sloth spends almost 20 hours a day sleeping.\nStatement (B) : Sloth lives for about 20 years and in that time they move around only 5 trees.\nSelect the correct code from the following.",
+    "hi": "नीचे दिए गए कथनों (A) और (B) पर विचार कीजिए।\nकथन (A) : स्लॉथ दिन के करीब 20 घंटे सोते हैं।\nकथन (B) : लगभग 20 वर्ष के अपने पूरे जीवन में वे मुश्किल से 5 पेड़ों तक ही घूम पाते हैं।\nनिम्नलिखित में से सही कूट चुनिए।"
+   },
+   "options": {
+    "en": [
+     "(A) and (B) both are wrong",
+     "(A) is correct but (B) is wrong",
+     "(A) is wrong but (B) is correct",
+     "(A) and (B) both are correct"
+    ],
+    "hi": [
+     "(A) और (B) दोनों गलत हैं।",
+     "(A) सही है, परन्तु (B) गलत है।",
+     "(A) गलत है, परन्तु (B) सही है।",
+     "(A) और (B) दोनों सही हैं।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The official key marks both wrong. NCERT's sloth lesson says sloths sleep about 17 hours a day and, in a life of about 40 years, move across only about 8 trees.",
+    "hi": "आधिकारिक कुंजी दोनों को गलत मानती है। NCERT के स्लॉथ पाठ के अनुसार स्लॉथ दिन में लगभग 17 घंटे सोता है और लगभग 40 वर्ष के जीवन में केवल लगभग 8 पेड़ों तक जाता है।"
+   }
+  },
+  {
+   "id": "p26w73",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "I am a tree of desert areas. I grow without much water. My wood is not affected by insects and bark is used for making medicine. Guess, who am I ? Choose the correct answer from the following.",
+    "hi": "मैं रेगिस्तानी इलाके में पाया जाने वाला एक पेड़ हूँ। मुझे ज्यादा पानी की ज़रूरत नहीं होती। मेरी लकड़ी को कीड़ा नहीं लगता और मेरे छाल से दवा बनाई जाती है। बताएँ कि मैं कौन हूँ? निम्नलिखित में से सही उत्तर को चुनें।"
+   },
+   "options": {
+    "en": [
+     "Desert Oak",
+     "Khejadi tree",
+     "Date Palm",
+     "Acacia"
+    ],
+    "hi": [
+     "रेगिस्तान ओक",
+     "खेजड़ी पेड़",
+     "खजूर का पेड़",
+     "एकेसिया (बबूल)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The khejri tree grows in deserts with little water, its wood resists insects and its bark is used in medicine.",
+    "hi": "खेजड़ी का पेड़ कम पानी में रेगिस्तान में उगता है, उसकी लकड़ी को कीड़ा नहीं लगता और छाल से दवा बनती है।"
+   }
+  },
+  {
+   "id": "p26w74",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "I am an Indian bird who lay eggs in between the stones. My nest is made of soft twigs, roots, wools, hair and cotton wool.\nWho am I ? Choose the correct answer from the following.",
+    "hi": "मैं एक भारतीय पक्षी हूँ जो पत्थरों के बीच खाली जगह में अण्डा देती है। मेरा घोंसला नाजुक टहनी, जड़ें, ऊन, बाल तथा रूई आदि से बना होता है।\nबताएँ कि मैं निम्नलिखित में से कौन हूँ? निम्नलिखित में से सही उत्तर का चयन करें।"
+   },
+   "options": {
+    "en": [
+     "Crow",
+     "Woodpecker",
+     "Indian Robin",
+     "Indian Peafowl"
+    ],
+    "hi": [
+     "कौआ",
+     "कठफोड़वा (वुडपेकर)",
+     "कलचिड़ी (इंडियन रोबिन)",
+     "भारतीय मोर"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The Indian robin lays eggs in gaps between stones and lines its nest with soft twigs, roots, wool, hair and cotton.",
+    "hi": "कलचिड़ी (इंडियन रॉबिन) पत्थरों के बीच अंडे देती है और घोंसले में नरम टहनियाँ, जड़ें, ऊन, बाल और रुई लगाती है।"
+   }
+  },
+  {
+   "id": "p26w75",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "As per the EVS curriculum, which one of the following topics related to “Family and Friends”\nshould be most suitable for class 3 children ?",
+    "hi": "पर्यावरण अध्ययन की पाठ्यचर्या के अनुसार, निम्नलिखित में से कौन सा प्रकरण “परिवार एवं मित्र” से संबंधित, कक्षा 3 के बच्चों के लिए सबसे अधिक उपयुक्त होना चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "Family Tree",
+     "Causes of the changing nature of the family",
+     "Changes in the family",
+     "Society as family"
+    ],
+    "hi": [
+     "परिवार वृक्ष",
+     "परिवार के बदलते स्वरूप के कारण",
+     "परिवार में बदलाव",
+     "समाज एक परिवार के रूप में"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "For Class 3, making a family tree is concrete and close to the child's own life.",
+    "hi": "कक्षा 3 के लिए परिवार वृक्ष बनाना मूर्त और बच्चे के अपने जीवन के करीब है।"
+   }
+  },
+  {
+   "id": "p26w76",
+   "section": "evs",
+   "concept": "measurement",
+   "q": {
+    "en": "The distance between the capital of India (New Delhi) and the capital of Bihar (Patna) is 792 km.\nIf an express bus covers this distance in 11 hours, the average speed of the bus in metre per second is :",
+    "hi": "भारत की राजधानी (नई दिल्ली) और बिहार की राजधानी (पटना) के बीच की दूरी 792 किलोमीटर है। यदि कोई एक्सप्रेस बस इस दूरी को 11 घंटे में तय कर लेती है तो उस बस की मीटर प्रति सेकण्ड में औसत चाल क्या है ?"
+   },
+   "options": {
+    "en": [
+     "20 m/s",
+     "36 m/s",
+     "72 m/s",
+     "15 m/s"
+    ],
+    "hi": [
+     "20 m/s",
+     "36 m/s",
+     "72 m/s",
+     "15 m/s"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "792 km ÷ 11 h = 72 km/h, and 72 × 1000 ÷ 3600 = 20 m/s.",
+    "hi": "792 km ÷ 11 घंटे = 72 km/h, और 72 × 1000 ÷ 3600 = 20 m/s।"
+   }
+  },
+  {
+   "id": "p26w77",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Which of the following should not be the appropriate pedagogy to learn theme “food” of EVS ?",
+    "hi": "निम्नलिखित में से कौन सा शिक्षणशास्त्र पर्यावरण अध्ययन के ‘भोजन’ थीम को सीखने के लिए उपयुक्त नहीं होना चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "The teacher should try to make the children express their own views.",
+     "Stimulate children’s imagination to give them opportunities to construct knowledge.",
+     "Motivating the children to draw a labelled diagram of the digestive system.",
+     "Ask the children to draw their own picture and draw in their mind where the food goes from their mouth in the picture."
+    ],
+    "hi": [
+     "शिक्षक यह कोशिश करें कि बच्चे अपने खुद के विचार बताएँ।",
+     "बच्चों की कल्पना शक्ति को प्रोत्साहित करें जिससे उन्हें ज्ञान की रचना के मौके मिले।",
+     "बच्चों को पाचन तंत्र का नामांकित चित्र बनाने के लिए प्रेरित करना।",
+     "बच्चों से अपना चित्र बनाने को कहें और चित्र में, उनके मुँह से खाना कहाँ जाता है, अपने मन से बनाने को कहना।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Drawing a labelled diagram of the digestive system is too technical for primary EVS. Children should express their own ideas and imagine where food goes.",
+    "hi": "पाचन तंत्र का नामांकित चित्र बनवाना प्राथमिक स्तर के लिए बहुत तकनीकी है। बच्चों को अपने विचार व्यक्त करने और कल्पना करने देना चाहिए कि खाना कहाँ जाता है।"
+   }
+  },
+  {
+   "id": "p26w78",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Choose the correctly matched pair(s).\nLanguage Where it is spoken (State)\n(a) Malayalam (i) Goa\n(b) Konkani (ii) Kerala\n(c) Marathi (iii) Jharkhand\n(d) Gujarati (iv) Karnataka\n(e) Kannada (v) Maharashtra\n(f) Kuduk (vi) Gujarat",
+    "hi": "सही सुमेलित युग्म/युग्मों का चयन कीजिए।\nभाषा — जहाँ बोली जाती है (राज्य)\n(a) मलयालम — (i) गोआ\n(b) कोंकणी — (ii) केरल\n(c) मराठी — (iii) झारखंड\n(d) गुजराती — (iv) कर्नाटक\n(e) कन्नड़ — (v) महाराष्ट्र\n(f) कुडुख — (vi) गुजरात"
+   },
+   "options": {
+    "en": [
+     "(a)-(ii), (b)-(i), (c)-(v), (d)-(vi), (e)-(iv), (f)-(iii)",
+     "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv), (e)-(vi), (f)-(v)",
+     "(a)-(i), (b)-(ii), (c)-(v), (d)-(iv), (e)-(vi), (f)-(iii)",
+     "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv), (e)-(v), (f)-(vi)"
+    ],
+    "hi": [
+     "(a)-(ii), (b)-(i), (c)-(v), (d)-(vi), (e)-(iv), (f)-(iii)",
+     "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv), (e)-(vi), (f)-(v)",
+     "(a)-(i), (b)-(ii), (c)-(v), (d)-(iv), (e)-(vi), (f)-(iii)",
+     "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv), (e)-(v), (f)-(vi)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Malayalam: Kerala; Konkani: Goa; Marathi: Maharashtra; Gujarati: Gujarat; Kannada: Karnataka; Kurukh: Jharkhand.",
+    "hi": "मलयालम: केरल; कोंकणी: गोवा; मराठी: महाराष्ट्र; गुजराती: गुजरात; कन्नड़: कर्नाटक; कुडुख: झारखंड।"
+   }
+  },
+  {
+   "id": "p26w79",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Consider the following Statements (A) and (B).\nStatement (A) : Animals whose ears you can see have hair on their body. These animals give birth to young ones.\nStatement (B) : Animals, whose ears you cannot see and they donot have hair on their body, lay eggs.\nSelect the correct code from the following.",
+    "hi": "नीचे दिए गए कथनों (A) और (B) पर विचार कीजिए।\nकथन (A) : जानवर जिनके कान दिखाई देते हैं, उनके शरीर पर बाल होते हैं। ऐसे जानवर बच्चों को जन्म देते हैं।\nकथन (B) : जानवर जिनके कान दिखाई नहीं देते हैं और जिनके शरीर पर बाल नहीं होते हैं, वे अंडे देते हैं।\nनिम्नलिखित में से सही कूट चुनिए।"
+   },
+   "options": {
+    "en": [
+     "(A) and (B) both are wrong",
+     "(A) is correct but (B) is wrong",
+     "(A) is wrong but (B) is correct",
+     "(A) and (B) both are correct"
+    ],
+    "hi": [
+     "(A) और (B) दोनों गलत हैं।",
+     "(A) सही है, परन्तु (B) गलत है।",
+     "(A) गलत है, परन्तु (B) सही है।",
+     "(A) और (B) दोनों सही हैं।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Both are correct as given in NCERT: animals with visible ears and hair give birth to young; those without visible ears or hair lay eggs.",
+    "hi": "NCERT के अनुसार दोनों सही हैं: जिन जानवरों के कान दिखते हैं और शरीर पर बाल हैं वे बच्चे देते हैं; जिनके नहीं, वे अंडे देते हैं।"
+   }
+  },
+  {
+   "id": "p26w80",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "What is the significance of Environmental Studies at the primary level ? Choose the most appropriate option from the following.\n(A) It is child focused.\n(B) Its focus is to teach the environment to children.\n(C) Environmental Studies makes children experience their environment.\n(D) Its objective is to develop positive attitude, problem solving skills and values.",
+    "hi": "प्राथमिक स्तर पर पर्यावरण अध्ययन की क्या सार्थकता है ? निम्नलिखित में से सबसे उपयुक्त विकल्प चुनें।\n(A) यह बाल केंद्रित है।\n(B) इसका केंद्र बिंदु बच्चों को पर्यावरण पढ़ाना है।\n(C) पर्यावरण अध्ययन बच्चों को उनके पर्यावरण का अनुभव करवाता है।\n(D) इसका उद्देश्य बच्चों में सकारात्मक अभिवृत्ति, समस्या समाधान कौशल और मूल्यों का विकास करना है।"
+   },
+   "options": {
+    "en": [
+     "(B), (C) and (D)",
+     "(A) and (D)",
+     "(A), (C) and (D)",
+     "(A), (B) and (C)"
+    ],
+    "hi": [
+     "(B), (C) और (D)",
+     "(A) और (D)",
+     "(A), (C) और (D)",
+     "(A), (B) और (C)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "EVS at the primary level is child-centred, lets children experience their environment and builds attitudes, skills and values. It is not about teaching 'the environment' as content.",
+    "hi": "प्राथमिक स्तर पर पर्यावरण अध्ययन बाल-केंद्रित है, बच्चों को अपने पर्यावरण का अनुभव कराता है और अभिवृत्ति, कौशल व मूल्य विकसित करता है। इसका उद्देश्य 'पर्यावरण' को विषय-वस्तु के रूप में पढ़ाना नहीं है।"
+   }
+  },
+  {
+   "id": "p26w81",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "Fill in the blank :\n(i) Urea : Inorganic fertilizer : : Cow dung : _________\n(ii) Gum : Natural adhesive : : __________ : Artificial adhesive.\nChoose the correct option.",
+    "hi": "रिक्त स्थान भरिए :\n(i) यूरिया : अकार्बनिक उर्वरक : : गाय का गोबर : __________\n(ii) गोंद : प्राकृतिक आसंजक : : __________ : कृत्रिम आसंजक\nसही विकल्प चुनिए :"
+   },
+   "options": {
+    "en": [
+     "(i) Fertilizer (ii) Fevicol",
+     "(i) Manure (ii) Fevicol",
+     "(i) Organic fertilizer (ii) Rubber",
+     "(i) Manure (ii) Rubber"
+    ],
+    "hi": [
+     "(i) उर्वरक (ii) फेविकोल",
+     "(i) खाद (ii) फेविकोल",
+     "(i) जैविक खाद (ii) रबड़",
+     "(i) खाद (ii) रबड़"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Cow dung is manure (natural, organic), just as urea is inorganic fertiliser. Fevicol is an artificial adhesive, unlike natural gum.",
+    "hi": "गाय का गोबर खाद (प्राकृतिक, जैविक) है, जैसे यूरिया अकार्बनिक उर्वरक है। फेविकोल कृत्रिम आसंजक है, जबकि गोंद प्राकृतिक।"
+   }
+  },
+  {
+   "id": "p26w82",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "It is said that children learn a lot from their surroundings quite easily. Their experiences should be brought into the classroom, their questions answered and their curiosities satisfied. By doing so, the curriculum of EVS can be made more enriching and creative. In the context of the above, the curriculum of Environmental Studies is indicating which of the following principles ?",
+    "hi": "यह कहा जाता है कि बच्चे काफी आसानी से अपने परिवेश से बहुत कुछ सीखते हैं। उनके अनुभवों को कक्षा में लाया जाए, उनके प्रश्नों के उत्तरों को दिया जाए तथा उनकी जिज्ञासाओं को शांत किया जाए। ऐसा करने से पर्यावरण अध्ययन के पाठ्यचर्या को अधिक समृद्ध और रचनात्मक बनाया जा सकता है। उपरोक्त के संदर्भ में पर्यावरण अध्ययन की पाठ्यचर्या निम्नलिखित में से किस सिद्धांत को इंगित कर रहा है ?"
+   },
+   "options": {
+    "en": [
+     "Unknown to Known",
+     "Global to Local",
+     "Information to Understanding",
+     "Local to Global"
+    ],
+    "hi": [
+     "अज्ञात से ज्ञात",
+     "वैश्विक से स्थानीय",
+     "सूचना से समझ",
+     "स्थानीय से वैश्विक"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Starting from children's surroundings and experiences and moving outward is the principle of local to global.",
+    "hi": "बच्चों के परिवेश और अनुभवों से शुरू करके बाहर की ओर बढ़ना स्थानीय से वैश्विक का सिद्धांत है।"
+   }
+  },
+  {
+   "id": "p26w83",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "A teacher demonstrates an experiment to his class how a mirror becomes hazy when we exhale air on it. Which general objective of teaching EVS is being achieved through this experiment ?",
+    "hi": "एक शिक्षक अपनी कक्षा में एक प्रयोग का प्रदर्शन करके दिखाता है कि किस प्रकार से एक शीशे (आईना) के ऊपर सांस छोड़ने से वह धुंधला हो जाता है। इस प्रयोग के द्वारा पर्यावरण अध्ययन शिक्षण के कौन से सामान्य उद्देश्य को प्राप्त किया जा रहा है ?"
+   },
+   "options": {
+    "en": [
+     "Explain the concept of cold or hot air to children.",
+     "Explain the concept of inhalation and exhalation.",
+     "Demonstrating experiment to the children.",
+     "To engage children in exploratory and hands-on activities to acquire basic cognitive and motor skills through processes of observation, classification and inference."
+    ],
+    "hi": [
+     "बच्चों को ठंडी या गर्म हवा की अवधारणा समझाना।",
+     "सांस लेने और छोड़ने की अवधारणा को समझाना।",
+     "बच्चों को प्रयोग प्रदर्शित करके दिखाना।",
+     "अवलोकन, वर्गीकरण और निष्कर्ष निकालने आदि प्रक्रियाओं के माध्यम से बुनियादी संज्ञानात्मक और गत्यात्मक कौशल प्राप्त करने के लिए खोजबीन से जुड़े और हाथों से करने वाले कार्यों में बच्चों को संलग्न करना।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A hands-on demonstration engages children in observing and inferring, building basic cognitive and motor skills.",
+    "hi": "करके दिखाया गया प्रयोग बच्चों को अवलोकन और निष्कर्ष में संलग्न करता है, जिससे बुनियादी संज्ञानात्मक और गत्यात्मक कौशल बनते हैं।"
+   }
+  },
+  {
+   "id": "p26w84",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "Which of the following assessment criteria, at the district/state/national level, informs various stakeholders about a child’s learning and also ensures quality of education ?",
+    "hi": "निम्नलिखित में से कौन से आकलन के मानदंड, जिला/राज्य/राष्ट्रीय स्तर पर, विभिन्न हितधारकों को बच्चे के सीखने की सूचना देते हैं तथा शिक्षा की गुणवत्ता भी सुनिश्चित करते हैं ?"
+   },
+   "options": {
+    "en": [
+     "Learning Objectives",
+     "Learning Outcomes",
+     "Learning Outcomes and Competencies",
+     "Specific Learning Objectives"
+    ],
+    "hi": [
+     "सीखने के उद्देश्य",
+     "सीखने के प्रतिफल",
+     "सीखने के प्रतिफल और दक्षताएँ",
+     "सीखने के विशिष्ट उद्देश्य"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Learning outcomes together with competencies tell stakeholders about children's learning and help ensure quality.",
+    "hi": "सीखने के प्रतिफल और दक्षताएँ मिलकर हितधारकों को बच्चों के सीखने की जानकारी देते हैं और गुणवत्ता सुनिश्चित करने में मदद करते हैं।"
+   }
+  },
+  {
+   "id": "p26w85",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "In the following question, Assertion and Reason are followed. Read the statements carefully and choose the correct option from the following.\nAssertion : The cultural resources of the communities are also very important for the learning of the child. Folk tales, folk songs, jokes, art etc. enrich the language and knowledge of the child.\nReason : The local environment of the child is not only physical or natural, but his socio- cultural environment is also local.",
+    "hi": "निम्नलिखित प्रश्न में, कथन और कारण दिए गए हैं। कथनों को ध्यान से पढ़ें और निम्नलिखित में से सही विकल्प का चयन करें।\nकथन : समुदायों के सांस्कृतिक स्रोत भी बच्चे के अधिगम के लिए बहुत जरूरी हैं। लोक कथाएँ, लोकगीत, चुटकुले, कला आदि बच्चे की भाषा और उसके ज्ञान को समृद्ध बनाते हैं।\nकारण : बच्चे का स्थानीय परिवेश केवल भौतिक या प्राकृतिक ही नहीं होता है बल्कि उसका सामाजिक-सांस्कृतिक परिवेश भी स्थानीय होता है।"
+   },
+   "options": {
+    "en": [
+     "Both Assertion and Reason are correct but Reason is not the correct explanation of Assertion.",
+     "Assertion is true but Reason is false.",
+     "Assertion is false but Reason is true.",
+     "Both Assertion and Reason are correct and Reason is the correct explanation of Assertion."
+    ],
+    "hi": [
+     "कथन और कारण दोनों सही हैं लेकिन कारण, कथन की सही व्याख्या नहीं है।",
+     "कथन सत्य है लेकिन कारण असत्य है।",
+     "कथन असत्य है लेकिन कारण सत्य है।",
+     "कथन और कारण दोनों सही हैं और कारण, कथन की सही व्याख्या है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Both are true and R explains A: because the child's local environment is also socio-cultural, community resources like folk tales and songs matter for learning.",
+    "hi": "दोनों सही हैं और कारण, कथन की व्याख्या करता है: बच्चे का स्थानीय परिवेश सामाजिक-सांस्कृतिक भी है, इसलिए लोक कथाएँ और गीत जैसे सामुदायिक स्रोत सीखने के लिए महत्त्वपूर्ण हैं।"
+   }
+  },
+  {
+   "id": "p26w86",
+   "section": "evs",
+   "concept": "evs_health",
+   "q": {
+    "en": "Read the following statements carefully and choose the correct option.\nAssertion (A) : A distinct centrally located spherical structure in a cell is called Nucleus.\nReason (R) : Nucleus is surrounded by a jelly like structure called cytoplasm.",
+    "hi": "दिए गए कथनों को ध्यानपूर्वक पढ़िए एवं सही विकल्प चुनिए।\nअभिकथन (A) : एक कोशिका में केंद्र में स्थित विशिष्ट गोलाकार संरचना केंद्रक कहलाती है।\nकारण (R) : केंद्रक जैली जैसी संरचना से घिरा होता है, जिसे कोशिका द्रव्य कहते हैं।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+     "(A) is true but (R) is false.",
+     "(A) is false but (R) is true.",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) गलत है।",
+     "(A) गलत है, लेकिन (R) सही है।",
+     "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both are true but separate: the nucleus is the central round structure, and it is surrounded by cytoplasm. The second fact does not explain the first.",
+    "hi": "दोनों सही हैं पर अलग: केंद्रक बीच में स्थित गोल संरचना है, और यह कोशिका द्रव्य से घिरा है। दूसरा तथ्य पहले की व्याख्या नहीं करता।"
+   }
+  },
+  {
+   "id": "p26w87",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Read the Assertion (A) and Reason (R) carefully.\n(A) : The history of many places show us how many different cultural influences have helped to shape life and culture there.\n(R) : Thus regions became very diverse because of their unique history for example Laddakh and Kerala.\nChoose the correct option from the following.",
+    "hi": "अभिकथन (A) तथा कारण (R) को ध्यान से पढ़ें।\n(A) : अगर अलग-अलग क्षेत्रों का इतिहास देखें तो हमें पता चलेगा कि किस तरह विभिन्न सांस्कृतिक प्रभावों ने वहाँ के जीवन और संस्कृति को आकार देने में मदद की है।\n(R) : इस तरह से कई क्षेत्र अपने विशिष्ट इतिहास के कारण विविधतासंपन्न हो जाते थे, उदाहरण के लिए लद्दाख एवं केरल।\nनिम्नलिखित में से सही विकल्प चुनें।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true but (R) does not explain (A).",
+     "(A) is true but (R) is false.",
+     "(A) is false but (R) is true.",
+     "Both (A) and (R) are true and (R) explains (A)."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं, किन्तु (R), (A) की व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) गलत है।",
+     "(A) गलत है, लेकिन (R) सही है।",
+     "(A) और (R) दोनों सही हैं तथा (R), (A) की व्याख्या करता है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Both are true and R explains A: different cultural influences in their history made places like Ladakh and Kerala diverse.",
+    "hi": "दोनों सही हैं और R, A की व्याख्या करता है: इतिहास में अलग-अलग सांस्कृतिक प्रभावों ने लद्दाख और केरल जैसे क्षेत्रों को विविध बनाया।"
+   }
+  },
+  {
+   "id": "p26w88",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Read the following Assertion and its Reason and choose the correct answer.\nAssertion (A) : Without worker-bee, there would be neither beehieve nor any nectar collection.\nReason (R) : The male bees have very special role as workers.",
+    "hi": "निम्नलिखित अभिकथन तथा कारण को ध्यान से पढ़ें तथा सही उत्तर का चयन करें।\nअभिकथन (A) : काम करने वाली मधुमक्खियों के बिना न तो छत्ता बनेगा और न ही शहद इकट्ठा हो पाएगा।\nकारण (R) : नर-मक्खी छत्ते के लिए बहुत खास काम करते हैं।"
+   },
+   "options": {
+    "en": [
+     "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+     "(A) is true but (R) is false.",
+     "(A) is false but (R) is true.",
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+    ],
+    "hi": [
+     "(A) और (R) दोनों सही हैं, लेकिन (R), (A) की सही व्याख्या नहीं करता है।",
+     "(A) सही है, लेकिन (R) गलत है।",
+     "(A) गलत है, लेकिन (R) सही है।",
+     "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या करता है।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A is true: worker bees build the hive and collect nectar. R is false: worker bees are females; male bees (drones) do not do this work.",
+    "hi": "A सही है: श्रमिक मधुमक्खियाँ छत्ता बनाती हैं और रस इकट्ठा करती हैं। R गलत है: श्रमिक मादाएँ होती हैं; नर मक्खियाँ यह काम नहीं करतीं।"
+   }
+  },
+  {
+   "id": "p26w89",
+   "section": "evs",
+   "concept": "measurement",
+   "q": {
+    "en": "A person boarded Rajdhani train from New Delhi on 30 April 2022 and reached Bhubaneshwar on 01 May 2022. The train departed from New Delhi at 17:00 hours and reached Bhubaneshwar at 20:00 hrs on 01 May 2022. If the distance between New Delhi and Bhubaneshwar by train route is nearly 1701 km. The average speed of the train during this journey was :",
+    "hi": "एक व्यक्ति 30 अप्रैल 2022 को नई दिल्ली से राजधानी ट्रेन में सवार हुआ और 01 मई 2022 को भुवनेश्वर पहुँचा। ट्रेन नई दिल्ली से 17:00 बजे रवाना हुई और 01 मई को 20:00 बजे भुवनेश्वर पहुँची। रेल मार्ग से नई दिल्ली और भुवनेश्वर की दूरी यदि लगभग 1701 किलोमीटर है, तो इस यात्रा के दौरान ट्रेन की औसत गति थी :"
+   },
+   "options": {
+    "en": [
+     "62.7 km/h",
+     "63 km/h",
+     "63.3 km/h",
+     "60 km/h"
+    ],
+    "hi": [
+     "62.7 किलोमीटर प्रति घंटा",
+     "63 किलोमीटर प्रति घंटा",
+     "63.3 किलोमीटर प्रति घंटा",
+     "60 किलोमीटर प्रति घंटा"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "17:00 on 30 April to 20:00 on 1 May is 27 hours, and 1701 ÷ 27 = 63 km/h.",
+    "hi": "30 अप्रैल 17:00 से 1 मई 20:00 तक 27 घंटे हैं, और 1701 ÷ 27 = 63 km/h।"
+   }
+  },
+  {
+   "id": "p26w90",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "In the following question, Assertion and Reason are followed. Read the statements carefully and choose the correct option from the following.\nAssertion : The child’s local objects are a natural source of learning which should be given primacy in the classroom.\nReason : When the living world in and around the school is available for contemplation, children will be aware of environmental issues and will be able to nurture their interest in them.",
+    "hi": "निम्नलिखित प्रश्न में, कथन और कारण दिए गए हैं। कथनों को ध्यान से पढ़ें और निम्नलिखित में से सही विकल्प का चयन करें।\nकथन : बच्चे की स्थानीय वस्तुएँ अधिगम का एक स्वाभाविक स्रोत हैं जिन्हें कक्षा में प्रधानता देनी चाहिए।\nकारण : जब स्कूल के अंदर और उसके आसपास का जीवंत संसार चिंतन के लिए उपलब्ध होगा, बच्चे पर्यावरण के मुद्दों के प्रति सचेत होंगे और उनके प्रति अपनी रुचि को पोषित कर पाएँगे।"
+   },
+   "options": {
+    "en": [
+     "Both Assertion and Reason are correct but Reason is not the correct explanation of Assertion.",
+     "Assertion is true but Reason is false.",
+     "Assertion is false but Reason is true.",
+     "Both Assertion and Reason are correct and Reason is the correct explanation of Assertion."
+    ],
+    "hi": [
+     "कथन और कारण दोनों सही हैं लेकिन कारण, कथन की सही व्याख्या नहीं है।",
+     "कथन सत्य है लेकिन कारण असत्य है।",
+     "कथन असत्य है लेकिन कारण सत्य है।",
+     "कथन और कारण दोनों सही हैं और कारण, कथन की सही व्याख्या है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Both are true and R explains A: when the living world around the school is open for study, children become aware of environmental issues, so local objects deserve primacy.",
+    "hi": "दोनों सही हैं और कारण, कथन की व्याख्या करता है: जब स्कूल के आसपास का जीवंत संसार अध्ययन के लिए उपलब्ध होता है, बच्चे पर्यावरण के मुद्दों के प्रति सचेत होते हैं, इसलिए स्थानीय वस्तुओं को प्रधानता मिलनी चाहिए।"
+   }
+  }
+ ]
+}
