@@ -42,7 +42,7 @@
       noAccount: "New here?", haveAccount: "Already have an account?", createAcc: "Create an account", toLogin: "Log in",
       pwHelp: "At least 6 characters.", forgot: "Forgot your password?",
       forgotHelp: "Call or WhatsApp us and we will reset it for you.", contactUs: "Contact us", call: "Call",
-      loggedInAs: "Logged in as", profile: "Profile", wait: "Please wait…",
+      loggedInAs: "Logged in as", profile: "Profile", progress: "Your progress", testsN: "tests", avg: "Avg", noTests: "No tests yet. Pick a set below to begin.", wait: "Please wait…",
       errFill: "Please fill in all the fields.", errBadEmail: "Please enter a valid email address.",
       errShortPw: "The password must have at least 6 characters.",
       err_badLogin: "Wrong email or password.", err_exists: "An account with this email already exists. Please log in.",
@@ -87,7 +87,7 @@
       noAccount: "नए हैं?", haveAccount: "पहले से खाता है?", createAcc: "खाता बनाएँ", toLogin: "लॉग इन करें",
       pwHelp: "कम से कम 6 अक्षर।", forgot: "पासवर्ड भूल गए?",
       forgotHelp: "हमें कॉल या WhatsApp करें, हम आपका पासवर्ड रीसेट कर देंगे।", contactUs: "संपर्क करें", call: "कॉल करें",
-      loggedInAs: "लॉग इन:", profile: "प्रोफ़ाइल", wait: "कृपया प्रतीक्षा करें…",
+      loggedInAs: "लॉग इन:", profile: "प्रोफ़ाइल", progress: "आपकी प्रगति", testsN: "टेस्ट", avg: "औसत", noTests: "अभी कोई टेस्ट नहीं। शुरू करने के लिए नीचे एक सेट चुनें।", wait: "कृपया प्रतीक्षा करें…",
       errFill: "कृपया सभी जानकारी भरें।", errBadEmail: "कृपया सही ईमेल पता लिखें।",
       errShortPw: "पासवर्ड में कम से कम 6 अक्षर होने चाहिए।",
       err_badLogin: "ईमेल या पासवर्ड गलत है।", err_exists: "इस ईमेल से पहले ही खाता बना हुआ है। कृपया लॉग इन करें।",
@@ -174,8 +174,10 @@
     e.stopPropagation();
     if (!menu.classList.contains("hidden")) return closeMenu();
     menu.innerHTML = `<div class="pm-who">${S.user.name ? `<b>${esc(S.user.name)}</b>` : ""}<span>${esc(S.user.email || "")}</span></div>
+      <a role="menuitem" class="pm-item pm-link" href="#history">📊 ${esc(t("history"))}</a>
       <button type="button" role="menuitem" class="pm-item" id="pmLogout">${esc(t("logout"))}</button>`;
     menu.classList.remove("hidden"); profileBtn.setAttribute("aria-expanded", "true");
+    menu.querySelector(".pm-link").onclick = () => closeMenu();
     menu.querySelector("#pmLogout").onclick = async ev => {
       ev.currentTarget.disabled = true;
       await Store.auth.signOut();
@@ -332,6 +334,27 @@
       .sort((x, y) => String(y.created_at).localeCompare(String(x.created_at)));
   }
 
+  // Mini past-performance bar: count, average, last score and the last 10 results as tiny bars.
+  function perfBar(attempts) {
+    const done = attempts.filter(a => a.total > 0);
+    if (!done.length) return `<div class="perf empty muted small">📊 ${esc(t("noTests"))}</div>`;
+    const pct = a => Math.round(100 * a.score / a.total);
+    const avg = Math.round(done.reduce((n, a) => n + pct(a), 0) / done.length);
+    const recent = done.slice(0, 10).reverse();   // oldest → newest
+    const bars = recent.map(a => {
+      const v = pct(a);
+      const label = `${v}% · ${modeName(a.mode)} · ${fmtWhen(a.created_at)}`;
+      return `<i class="${v >= PASS ? "ok" : "low"}" style="height:${Math.max(8, v)}%" title="${esc(label)}"></i>`;
+    }).join("");
+    return `<a class="perf" href="#history" aria-label="${esc(t("history"))}">
+      <div class="perf-text">
+        <span class="perf-label">${esc(t("progress"))}</span>
+        <span class="perf-stats"><b class="${avg >= PASS ? "ok" : "low"}">${esc(t("avg"))} ${avg}%</b> · ${esc(t("last"))} ${pct(done[0])}% · ${done.length} ${esc(t("testsN"))}</span>
+      </div>
+      <div class="perf-bars" style="--pass:${PASS}%">${bars}</div>
+    </a>`;
+  }
+
   function renderHome(fromDB) {
     const attempts = homeAttempts();
     const setsHtml = S.index.sets.map(s => {
@@ -372,10 +395,11 @@
       ${S.user ? "" : `<div class="home-top">
           <div class="field"><input id="nameInput" value="${esc(S.student)}" placeholder="${esc(t("name"))}" aria-label="${esc(t("name"))}"><button class="btn secondary" id="saveName">${esc(t("save"))}</button></div>
       </div>`}
+      ${perfBar(attempts)}
       <div class="sets-head"><h2>${esc(t("sets"))}</h2><span class="muted small">${esc(t("modesHelp"))}</span></div>
       ${setsHtml}
       ${weakHtml}
-      <div style="margin-top:18px"><a class="btn ghost block" href="#history">${esc(t("history"))}</a></div>
+      ${S.user ? "" : `<div style="margin-top:18px"><a class="btn ghost block" href="#history">${esc(t("history"))}</a></div>`}
       ${Store.hasDB() ? "" : `<div class="notice">${esc(t("dbOff"))}</div>`}
     `;
     const saveName = app.querySelector("#saveName");

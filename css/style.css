@@ -42,6 +42,8 @@ a { color: var(--blue-2); }
 .profile-menu .pm-who b { color: var(--ink); font-size: 14px; }
 .profile-menu .pm-item { display: block; width: 100%; text-align: left; border: none; background: none; min-height: 44px; padding: 0 10px; border-radius: 8px; font-size: 15px; color: var(--red); }
 .profile-menu .pm-item:active, .profile-menu .pm-item:hover { background: var(--red-soft); }
+.profile-menu .pm-link { display: flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; }
+.profile-menu .pm-link:active, .profile-menu .pm-link:hover { background: var(--blue-soft); }
 .chip { border: 1px solid rgba(255,255,255,.5); background: transparent; color: #fff; border-radius: 999px; padding: 4px 12px; font-size: 14px; }
 
 main { max-width: 680px; margin: 0 auto; padding: 16px 14px 96px; }
@@ -57,6 +59,19 @@ h2 { font-size: 18px; margin: 22px 0 10px; }
 .home-top { margin: 0 0 4px; }
 .home-top .account-row { padding: 0 2px; }
 .linkbtn { border: none; background: none; color: var(--blue-2); font-size: 14px; min-height: 44px; padding: 0 4px; }
+.perf { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 8px 14px; margin: 0 0 4px; min-height: 56px; text-decoration: none; color: inherit; }
+.perf.empty { min-height: 0; padding: 10px 14px; }
+.perf-text { display: flex; flex-direction: column; min-width: 0; }
+.perf-label { font-size: 12px; color: var(--muted); }
+.perf-stats { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.perf-stats b { font-weight: 600; font-size: 14px; }
+.perf-stats .ok { color: var(--green); } .perf-stats .low { color: var(--red); }
+.perf-bars { position: relative; display: flex; align-items: flex-end; gap: 3px; height: 36px; flex-shrink: 0; }
+.perf-bars::before { content: ""; position: absolute; left: -2px; right: -2px; bottom: var(--pass); border-top: 1px dashed var(--line); }
+.perf-bars i { display: block; width: 6px; border-radius: 2px; background: var(--red); opacity: .55; }
+.perf-bars i.ok { background: var(--green); }
+.perf-bars i:last-child { opacity: 1; }
 .sets-head { display: flex; flex-direction: column; gap: 2px; margin: 8px 2px 8px; }
 .sets-head h2 { font-size: 16px; margin: 0; }
 .set-card { display: flex; flex-direction: column; padding: 4px 14px; margin: 8px 0; box-shadow: none; }
