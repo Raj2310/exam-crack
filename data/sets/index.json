@@ -64,6 +64,58 @@
     "hi": "25 और प्रश्न · हिंदी सहित सभी 5 खंड"
    },
    "count": 25
+  },
+  {
+   "id": "pyq24_cdp",
+   "file": "pyq24_cdp.json",
+   "title": {
+    "en": "Past paper Dec 2024 · Child Development",
+    "hi": "पिछला पेपर दिसं 2024 · बाल विकास"
+   },
+   "description": {
+    "en": "CTET Paper 1, 14 Dec 2024 (real paper) · Child Development & Pedagogy, Q1–30 · 30 questions",
+    "hi": "CTET पेपर 1, 14 दिसंबर 2024 (असली प्रश्नपत्र) · बाल विकास व शिक्षाशास्त्र, प्रश्न 1–30 · 30 प्रश्न"
+   },
+   "count": 30
+  },
+  {
+   "id": "pyq24_maths",
+   "file": "pyq24_maths.json",
+   "title": {
+    "en": "Past paper Dec 2024 · Maths",
+    "hi": "पिछला पेपर दिसं 2024 · गणित"
+   },
+   "description": {
+    "en": "CTET Paper 1, 14 Dec 2024 (real paper) · Mathematics, Q31–60 · 30 questions",
+    "hi": "CTET पेपर 1, 14 दिसंबर 2024 (असली प्रश्नपत्र) · गणित, प्रश्न 31–60 · 30 प्रश्न"
+   },
+   "count": 30
+  },
+  {
+   "id": "pyq24_evs",
+   "file": "pyq24_evs.json",
+   "title": {
+    "en": "Past paper Dec 2024 · EVS",
+    "hi": "पिछला पेपर दिसं 2024 · पर्यावरण"
+   },
+   "description": {
+    "en": "CTET Paper 1, 14 Dec 2024 (real paper) · Environmental Studies, Q61–90 · 30 questions",
+    "hi": "CTET पेपर 1, 14 दिसंबर 2024 (असली प्रश्नपत्र) · पर्यावरण अध्ययन, प्रश्न 61–90 · 30 प्रश्न"
+   },
+   "count": 30
+  },
+  {
+   "id": "pyq24_lang",
+   "file": "pyq24_lang.json",
+   "title": {
+    "en": "Past paper Dec 2024 · Language pedagogy",
+    "hi": "पिछला पेपर दिसं 2024 · भाषा शिक्षाशास्त्र"
+   },
+   "description": {
+    "en": "CTET Paper 1, 14 Dec 2024 (real paper) · Hindi (Lang I) and English (Lang II) pedagogy questions; reading passages left out · 24 questions",
+    "hi": "CTET पेपर 1, 14 दिसंबर 2024 (असली प्रश्नपत्र) · हिंदी (भाषा I) व अंग्रेज़ी (भाषा II) शिक्षाशास्त्र प्रश्न; गद्यांश वाले प्रश्न शामिल नहीं · 24 प्रश्न"
+   },
+   "count": 24
   }
  ]
 }

@@ -1,0 +1,686 @@
+{
+ "id": "pyq24_lang",
+ "title": {
+  "en": "Past paper Dec 2024 · Language pedagogy",
+  "hi": "पिछला पेपर दिसं 2024 · भाषा शिक्षाशास्त्र"
+ },
+ "description": {
+  "en": "CTET Paper 1, 14 Dec 2024 (real paper) · Hindi (Lang I) and English (Lang II) pedagogy questions; reading passages left out · 24 questions",
+  "hi": "CTET पेपर 1, 14 दिसंबर 2024 (असली प्रश्नपत्र) · हिंदी (भाषा I) व अंग्रेज़ी (भाषा II) शिक्षाशास्त्र प्रश्न; गद्यांश वाले प्रश्न शामिल नहीं · 24 प्रश्न"
+ },
+ "suggestedMinutes": 24,
+ "questions": [
+  {
+   "id": "p24h106",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "मातृभाषा आधारित बहुभाषावाद किसकी अनुशंसा करता है ?",
+    "hi": "मातृभाषा आधारित बहुभाषावाद किसकी अनुशंसा करता है ?"
+   },
+   "options": {
+    "en": [
+     "सभी बच्चों की विद्यालयी शिक्षा की शुरुआत अंग्रेज़ी माध्यम और घर की भाषा में होनी चाहिए",
+     "सभी बच्चे अपनी प्रथम भाषा के रूप में हिन्दी का अध्ययन करते हैं",
+     "सभी बच्चों की विद्यालयी शिक्षा उनकी मातृभाषा या घर की भाषा में शुरू होनी चाहिए",
+     "सभी बच्चों की विद्यालयी शिक्षा उनके राज्य की भाषा में शुरू होनी चाहिए"
+    ],
+    "hi": [
+     "सभी बच्चों की विद्यालयी शिक्षा की शुरुआत अंग्रेज़ी माध्यम और घर की भाषा में होनी चाहिए",
+     "सभी बच्चे अपनी प्रथम भाषा के रूप में हिन्दी का अध्ययन करते हैं",
+     "सभी बच्चों की विद्यालयी शिक्षा उनकी मातृभाषा या घर की भाषा में शुरू होनी चाहिए",
+     "सभी बच्चों की विद्यालयी शिक्षा उनके राज्य की भाषा में शुरू होनी चाहिए"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Mother-tongue based multilingual education starts schooling in the child's home language and then adds other languages (NEP 2020, NCF).",
+    "hi": "मातृभाषा आधारित बहुभाषी शिक्षा में विद्यालयी शिक्षा बच्चे की घर की भाषा से शुरू होती है और फिर अन्य भाषाएँ जोड़ी जाती हैं (NEP 2020, NCF)।"
+   }
+  },
+  {
+   "id": "p24h107",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "पाठ्य सामग्री बोधगम्यता के संदर्भ में निम्नलिखित में से गलत कथन का चयन करें :",
+    "hi": "पाठ्य सामग्री बोधगम्यता के संदर्भ में निम्नलिखित में से गलत कथन का चयन करें :"
+   },
+   "options": {
+    "en": [
+     "स्किमिंग समीक्षा करने के लिए अधिक उपयुक्त है जबकि स्कैनिंग द्वारा किसी विशेष प्रश्न का उत्तर देने में मदद मिलती है।",
+     "स्किमिंग और स्कैनिंग दोनों में ही पाठ्य सामग्री पढ़ने के दौरान तीव्र नेत्र गति शामिल है।",
+     "स्किमिंग (सरसरी तौर पर पठन) के अन्तर्गत पाठ्य सामग्री को शीघ्रता से पढ़ा जाता है जबकि स्कैनिंग (बारीकी से पठन) के अन्तर्गत विशिष्ट तथ्य जानने के लिए पढ़ा जाता है।",
+     "स्किमिंग में गहराई से पठन किया जाता है जबकि स्कैनिंग में सरसरी तौर पर पढ़ा जाता है।"
+    ],
+    "hi": [
+     "स्किमिंग समीक्षा करने के लिए अधिक उपयुक्त है जबकि स्कैनिंग द्वारा किसी विशेष प्रश्न का उत्तर देने में मदद मिलती है।",
+     "स्किमिंग और स्कैनिंग दोनों में ही पाठ्य सामग्री पढ़ने के दौरान तीव्र नेत्र गति शामिल है।",
+     "स्किमिंग (सरसरी तौर पर पठन) के अन्तर्गत पाठ्य सामग्री को शीघ्रता से पढ़ा जाता है जबकि स्कैनिंग (बारीकी से पठन) के अन्तर्गत विशिष्ट तथ्य जानने के लिए पढ़ा जाता है।",
+     "स्किमिंग में गहराई से पठन किया जाता है जबकि स्कैनिंग में सरसरी तौर पर पढ़ा जाता है।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Skimming is quick reading for the gist; scanning is quick searching for a specific fact. Neither is deep reading, so D is the wrong statement.",
+    "hi": "स्किमिंग सार जानने के लिए सरसरी पठन है; स्कैनिंग किसी विशेष तथ्य को खोजने के लिए तेज़ी से देखना है। दोनों में गहराई से पठन नहीं होता, इसलिए D गलत कथन है।"
+   }
+  },
+  {
+   "id": "p24h108",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "जब बच्चे अपने आस-पास के परिवेश की वस्तुओं, घटनाओं और अवधारणाओं के बारे में पूछना आरंभ कर देते हैं तो भाषा का कौन-सा प्रकार्य अधिक प्रयोग में लाया जाता है ?",
+    "hi": "जब बच्चे अपने आस-पास के परिवेश की वस्तुओं, घटनाओं और अवधारणाओं के बारे में पूछना आरंभ कर देते हैं तो भाषा का कौन-सा प्रकार्य अधिक प्रयोग में लाया जाता है ?"
+   },
+   "options": {
+    "en": [
+     "सूचनात्मक",
+     "खोजबीन परक",
+     "कल्पनाशीलता",
+     "नियन्त्रक (रेग्युलेटरी)"
+    ],
+    "hi": [
+     "सूचनात्मक",
+     "खोजबीन परक",
+     "कल्पनाशीलता",
+     "नियन्त्रक (रेग्युलेटरी)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Asking about things and events around them is the heuristic (exploratory) function of language in Halliday's list.",
+    "hi": "आस-पास की चीज़ों और घटनाओं के बारे में पूछना हैलिडे के अनुसार भाषा का खोजबीन-परक (ह्यूरिस्टिक) प्रकार्य है।"
+   }
+  },
+  {
+   "id": "p24h109",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "मानव भाषा के किस गुणधर्म के कारण मनुष्य उन चीजों के बारे में बोल पाते हैं जो उनके तात्कालिक समय और स्थान में मौजूद नहीं है ?",
+    "hi": "मानव भाषा के किस गुणधर्म के कारण मनुष्य उन चीजों के बारे में बोल पाते हैं जो उनके तात्कालिक समय और स्थान में मौजूद नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "संरचना निर्भरता",
+     "वियोजन सामर्थ्य (डिस्क्रीट्नैस)",
+     "विस्थापन (डिस्प्लेसमेंट)",
+     "यादृच्छिकता"
+    ],
+    "hi": [
+     "संरचना निर्भरता",
+     "वियोजन सामर्थ्य (डिस्क्रीट्नैस)",
+     "विस्थापन (डिस्प्लेसमेंट)",
+     "यादृच्छिकता"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Displacement is the property that lets us talk about things that are not here and now: the past, the future, distant or imaginary things.",
+    "hi": "विस्थापन वह गुण है जिससे हम उन चीज़ों के बारे में बोल पाते हैं जो यहाँ और अभी मौजूद नहीं हैं: भूत, भविष्य, दूर की या काल्पनिक बातें।"
+   }
+  },
+  {
+   "id": "p24h110",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "निम्नलिखित में से कौन-सा कौशल समझ के साथ पठन का लक्षण नहीं है ?",
+    "hi": "निम्नलिखित में से कौन-सा कौशल समझ के साथ पठन का लक्षण नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "घटनाओं और विचारों के क्रम का संयोजन और आकलन करना",
+     "अब तक पढ़ी गई सामग्री का मानसिक रूप से सारांशीकरण करना",
+     "अक्षरों और वर्णमाला पर ध्यान केन्द्रित करना",
+     "विषयवस्तु से आगे का अनुमान लगाना"
+    ],
+    "hi": [
+     "घटनाओं और विचारों के क्रम का संयोजन और आकलन करना",
+     "अब तक पढ़ी गई सामग्री का मानसिक रूप से सारांशीकरण करना",
+     "अक्षरों और वर्णमाला पर ध्यान केन्द्रित करना",
+     "विषयवस्तु से आगे का अनुमान लगाना"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Reading with understanding means making meaning: sequencing ideas, summarising, predicting. Focusing on letters and the alphabet is decoding, not comprehension.",
+    "hi": "समझ के साथ पढ़ने का अर्थ है अर्थ बनाना: विचारों का क्रम, सारांश, अनुमान। अक्षरों और वर्णमाला पर ध्यान देना केवल डिकोडिंग है, समझ नहीं।"
+   }
+  },
+  {
+   "id": "p24h111",
+   "section": "hindi",
+   "concept": "hin_teaching",
+   "q": {
+    "en": "निम्नलिखित में से कौन-सा द्वितीय भाषा शिक्षण के व्याकरण अनुवाद विधि का गुणधर्म नहीं है ?",
+    "hi": "निम्नलिखित में से कौन-सा द्वितीय भाषा शिक्षण के व्याकरण अनुवाद विधि का गुणधर्म नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "द्वितीय भाषा में सीधे ही सम्प्रेषण करना और उसके बाद दो भाषाओं के व्याकरण के नियमों की तुलना करना",
+     "भाषा के प्रकार्यों के स्थान पर नियमों पर अधिक ध्यान देना",
+     "प्रथम और द्वितीय भाषा के व्याकरणिक नियमों की तुलना करना",
+     "द्वितीय भाषा के व्याकरण के नियमों का अधिगम और अभ्यास"
+    ],
+    "hi": [
+     "द्वितीय भाषा में सीधे ही सम्प्रेषण करना और उसके बाद दो भाषाओं के व्याकरण के नियमों की तुलना करना",
+     "भाषा के प्रकार्यों के स्थान पर नियमों पर अधिक ध्यान देना",
+     "प्रथम और द्वितीय भाषा के व्याकरणिक नियमों की तुलना करना",
+     "द्वितीय भाषा के व्याकरण के नियमों का अधिगम और अभ्यास"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Communicating directly in the second language is a feature of the Direct Method. Grammar-translation focuses on rules, translation and comparing grammars.",
+    "hi": "द्वितीय भाषा में सीधे संप्रेषण करना प्रत्यक्ष विधि (डायरेक्ट मेथड) का गुण है। व्याकरण-अनुवाद विधि नियमों, अनुवाद और व्याकरण की तुलना पर ज़ोर देती है।"
+   }
+  },
+  {
+   "id": "p24h112",
+   "section": "hindi",
+   "concept": "hin_teaching",
+   "q": {
+    "en": "एक अध्यापक ने अपने विद्यार्थियों से कहा कि वे इस बात पर विमर्श करें कि उन्होंने उसके द्वारा दिए गए अनुभवजनित प्रश्न का उत्तर किस प्रकार दिया और उस प्रश्न का उत्तर लिखते समय वे क्या और किस प्रकार सोच रहे थे। यह किसका उदाहरण है ?",
+    "hi": "एक अध्यापक ने अपने विद्यार्थियों से कहा कि वे इस बात पर विमर्श करें कि उन्होंने उसके द्वारा दिए गए अनुभवजनित प्रश्न का उत्तर किस प्रकार दिया और उस प्रश्न का उत्तर लिखते समय वे क्या और किस प्रकार सोच रहे थे। यह किसका उदाहरण है ?"
+   },
+   "options": {
+    "en": [
+     "अधिभाषावाद",
+     "अधिसांकेतिकता (मेटासीमीयोटिक)",
+     "अधिसंज्ञान",
+     "रूपक"
+    ],
+    "hi": [
+     "अधिभाषावाद",
+     "अधिसांकेतिकता (मेटासीमीयोटिक)",
+     "अधिसंज्ञान",
+     "रूपक"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Reflecting on how one thought while answering is metacognition: thinking about one's own thinking.",
+    "hi": "उत्तर देते समय अपनी सोच के तरीके पर विचार करना अधिसंज्ञान (मेटाकॉग्निशन) है: अपनी सोच के बारे में सोचना।"
+   }
+  },
+  {
+   "id": "p24h113",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "निम्नलिखित में से क्रेशन की परिकल्पना में से कौन-सा वायगोत्सकी के ZPD के समान है ?",
+    "hi": "निम्नलिखित में से क्रेशन की परिकल्पना में से कौन-सा वायगोत्सकी के ZPD के समान है ?"
+   },
+   "options": {
+    "en": [
+     "प्राकृतिक व्यवस्था परिकल्पना",
+     "अफेक्टिव फिल्टर परिकल्पना",
+     "निवेश परिकल्पना",
+     "परिवीक्षण (मॉनीटर) परिकल्पना"
+    ],
+    "hi": [
+     "प्राकृतिक व्यवस्था परिकल्पना",
+     "अफेक्टिव फिल्टर परिकल्पना",
+     "निवेश परिकल्पना",
+     "परिवीक्षण (मॉनीटर) परिकल्पना"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Krashen's Input Hypothesis says learners progress with input just beyond their current level (i + 1), much like Vygotsky's Zone of Proximal Development.",
+    "hi": "क्रेशन की निवेश (इनपुट) परिकल्पना कहती है कि बच्चा अपने वर्तमान स्तर से थोड़ा ऊपर (i + 1) के निवेश से आगे बढ़ता है, जो वायगोत्स्की के ZPD जैसा है।"
+   }
+  },
+  {
+   "id": "p24h114",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "क्यूमिन की अन्तरनिर्भरता परिकल्पना के अनुसार निम्नलिखित में से कौन-सी एक-दूसरे पर पारस्परिक रूप से निर्भर है ?",
+    "hi": "क्यूमिन की अन्तरनिर्भरता परिकल्पना के अनुसार निम्नलिखित में से कौन-सी एक-दूसरे पर पारस्परिक रूप से निर्भर है ?"
+   },
+   "options": {
+    "en": [
+     "द्वितीय भाषा में पठन और लेखन",
+     "प्रथम और द्वितीय भाषा में बुनियादी अन्तः वैयक्तिक कौशल",
+     "द्वितीय भाषा में बोधगम्यता और उत्पाद",
+     "प्रथम और द्वितीय भाषा में संज्ञानात्मक अकादमिक निपुणता"
+    ],
+    "hi": [
+     "द्वितीय भाषा में पठन और लेखन",
+     "प्रथम और द्वितीय भाषा में बुनियादी अन्तः वैयक्तिक कौशल",
+     "द्वितीय भाषा में बोधगम्यता और उत्पाद",
+     "प्रथम और द्वितीय भाषा में संज्ञानात्मक अकादमिक निपुणता"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Cummins' interdependence hypothesis: cognitive academic language proficiency (CALP) is shared across languages, so academic skills built in the first language transfer to the second.",
+    "hi": "कमिन्स की अंतरनिर्भरता परिकल्पना: संज्ञानात्मक अकादमिक भाषा दक्षता (CALP) भाषाओं में साझा होती है, इसलिए पहली भाषा में बने अकादमिक कौशल दूसरी भाषा में स्थानांतरित होते हैं।"
+   }
+  },
+  {
+   "id": "p24h116",
+   "section": "hindi",
+   "concept": "hin_grammar",
+   "q": {
+    "en": "निम्नलिखित में से कौन-सा भाषाओं और बोलियों के बारे में भाषिक रूप से सही है ?",
+    "hi": "निम्नलिखित में से कौन-सा भाषाओं और बोलियों के बारे में भाषिक रूप से सही है ?"
+   },
+   "options": {
+    "en": [
+     "भाषाओं की अपनी लिपि होती है परन्तु बोलियों की कोई लिपि नहीं होती है।",
+     "भाषा और बोलियों में कोई सुपरिभाषित भाषिक अन्तर नहीं है।",
+     "भाषाओं में साहित्य लिखा गया है परन्तु बोलियाँ मौखिक परम्परा का निर्वाह करती हैं।",
+     "भाषाएँ और बोलियाँ भाषिक रूप से भिन्न-भिन्न हैं परन्तु भौगोलिक रूप से एक समान हैं।"
+    ],
+    "hi": [
+     "भाषाओं की अपनी लिपि होती है परन्तु बोलियों की कोई लिपि नहीं होती है।",
+     "भाषा और बोलियों में कोई सुपरिभाषित भाषिक अन्तर नहीं है।",
+     "भाषाओं में साहित्य लिखा गया है परन्तु बोलियाँ मौखिक परम्परा का निर्वाह करती हैं।",
+     "भाषाएँ और बोलियाँ भाषिक रूप से भिन्न-भिन्न हैं परन्तु भौगोलिक रूप से एक समान हैं।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Linguistically, a dialect is as rule-governed as a language; the line between them is social and political, not linguistic.",
+    "hi": "भाषाविज्ञान की दृष्टि से बोली भी भाषा जितनी ही नियमबद्ध होती है; दोनों का अंतर सामाजिक-राजनीतिक है, भाषिक नहीं।"
+   }
+  },
+  {
+   "id": "p24h117",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "वीरा सात माह की शिशु है। वह अब कुछ इस तरह की आवाजें निकाल रही है जिसमें स्वर और व्यंजन मिश्रित हैं। वह किस रूप में सम्प्रेषित कर रही है ?",
+    "hi": "वीरा सात माह की शिशु है। वह अब कुछ इस तरह की आवाजें निकाल रही है जिसमें स्वर और व्यंजन मिश्रित हैं। वह किस रूप में सम्प्रेषित कर रही है ?"
+   },
+   "options": {
+    "en": [
+     "कूजन (कूइंग)",
+     "भाषिक वाक्",
+     "ध्वनिग्राम",
+     "बबलाना"
+    ],
+    "hi": [
+     "कूजन (कूइंग)",
+     "भाषिक वाक्",
+     "ध्वनिग्राम",
+     "बबलाना"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Around 6–10 months babies babble: consonant-vowel strings like 'ba-ba'. Cooing (vowel sounds) comes earlier, at about 2–4 months.",
+    "hi": "लगभग 6–10 महीने में शिशु बबलाते हैं: 'बा-बा' जैसी व्यंजन-स्वर ध्वनियाँ। कूजन (केवल स्वर ध्वनियाँ) पहले, लगभग 2–4 महीने में होता है।"
+   }
+  },
+  {
+   "id": "p24h118",
+   "section": "hindi",
+   "concept": "hin_reading",
+   "q": {
+    "en": "उत्पादक शब्द संपदा क्या है ?",
+    "hi": "उत्पादक शब्द संपदा क्या है ?"
+   },
+   "options": {
+    "en": [
+     "वे शब्द जिनका प्रयोग लेखन और बोलने में किया जाता है",
+     "वे शब्द जो पाठक के लिए नए हैं",
+     "वे शब्द जिनको हम जैसा सुनते हैं वैसा ही पहचानते हैं",
+     "उन शब्दों पर ध्यान देना जिनको हम पंक्तियों से परे जाकर पढ़ते हैं"
+    ],
+    "hi": [
+     "वे शब्द जिनका प्रयोग लेखन और बोलने में किया जाता है",
+     "वे शब्द जो पाठक के लिए नए हैं",
+     "वे शब्द जिनको हम जैसा सुनते हैं वैसा ही पहचानते हैं",
+     "उन शब्दों पर ध्यान देना जिनको हम पंक्तियों से परे जाकर पढ़ते हैं"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Productive vocabulary is the words we actively use in speaking and writing. Receptive vocabulary is the words we only recognise when listening or reading.",
+    "hi": "उत्पादक शब्द-संपदा वे शब्द हैं जिनका हम बोलने और लिखने में सक्रिय प्रयोग करते हैं। ग्राही शब्द-संपदा वे शब्द हैं जिन्हें हम सुनकर या पढ़कर केवल पहचानते हैं।"
+   }
+  },
+  {
+   "id": "p24h119",
+   "section": "hindi",
+   "concept": "hin_acquisition",
+   "q": {
+    "en": "निम्नलिखित में से किसके द्वारा भाषा अर्जन उपकरण की अवधारणा की व्याख्या नहीं की गयी है ?",
+    "hi": "निम्नलिखित में से किसके द्वारा भाषा अर्जन उपकरण की अवधारणा की व्याख्या नहीं की गयी है ?"
+   },
+   "options": {
+    "en": [
+     "बच्चे आकृति मूलक भाषा कैसे सीख लेते हैं।",
+     "बच्चों का भाषिक उत्पाद उन्हें मिले भाषिक निवेश से अधिक क्यों होता है।",
+     "बच्चे अपनी प्रथम भाषा कैसे सीखते हैं।",
+     "बच्चे 4 – 5 वर्षों की कम अवधि के भीतर कैसे भाषा सीखने योग्य बन जाते हैं।"
+    ],
+    "hi": [
+     "बच्चे आकृति मूलक भाषा कैसे सीख लेते हैं।",
+     "बच्चों का भाषिक उत्पाद उन्हें मिले भाषिक निवेश से अधिक क्यों होता है।",
+     "बच्चे अपनी प्रथम भाषा कैसे सीखते हैं।",
+     "बच्चे 4 – 5 वर्षों की कम अवधि के भीतर कैसे भाषा सीखने योग्य बन जाते हैं।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Chomsky's Language Acquisition Device explains how children acquire their first language so fast and produce more than they hear. The key marks option A as the one it does not explain.",
+    "hi": "चॉम्स्की का भाषा अर्जन उपकरण (LAD) बताता है कि बच्चे पहली भाषा इतनी जल्दी कैसे सीखते हैं और सुने से अधिक कैसे बोल लेते हैं। उत्तर कुंजी विकल्प A को वह मानती है जिसकी यह व्याख्या नहीं करता।"
+   }
+  },
+  {
+   "id": "p24h120",
+   "section": "hindi",
+   "concept": "hin_grammar",
+   "q": {
+    "en": "एक समुदाय विशेष के बोलने-चलने के तरीके में यह देखा गया कि दो भिन्न-भिन्न सामाजिक आर्थिक समूहों के लोग '21' को भिन्न-भिन्न तरीके से उच्चारित करते हैं। यह किस प्रकार का उदाहरण है ?",
+    "hi": "एक समुदाय विशेष के बोलने-चलने के तरीके में यह देखा गया कि दो भिन्न-भिन्न सामाजिक आर्थिक समूहों के लोग '21' को भिन्न-भिन्न तरीके से उच्चारित करते हैं। यह किस प्रकार का उदाहरण है ?"
+   },
+   "options": {
+    "en": [
+     "सामाजिक सांस्कृतिक चर",
+     "सामाजिक मनोवैज्ञानिक चर",
+     "सामाजिक भाषिक चर",
+     "परिणामवादी (प्रैग्मेटिक) चर"
+    ],
+    "hi": [
+     "सामाजिक सांस्कृतिक चर",
+     "सामाजिक मनोवैज्ञानिक चर",
+     "सामाजिक भाषिक चर",
+     "परिणामवादी (प्रैग्मेटिक) चर"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Differences in pronunciation linked to social or economic group are sociolinguistic variables.",
+    "hi": "सामाजिक या आर्थिक समूह से जुड़े उच्चारण के अंतर सामाजिक-भाषिक चर कहलाते हैं।"
+   }
+  },
+  {
+   "id": "p24g136",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which one of the following is NOT true about an assessment ?",
+    "hi": "Which one of the following is NOT true about an assessment ?"
+   },
+   "options": {
+    "en": [
+     "It helps to evaluate the pace of a student's progress.",
+     "It can only be done by the teacher.",
+     "It provides a holistic view of the student's progress.",
+     "It presents concrete evidence of the student's performance."
+    ],
+    "hi": [
+     "It helps to evaluate the pace of a student's progress.",
+     "It can only be done by the teacher.",
+     "It provides a holistic view of the student's progress.",
+     "It presents concrete evidence of the student's performance."
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Assessment is not only the teacher's job: self-assessment and peer assessment are important too.",
+    "hi": "आकलन केवल शिक्षक का काम नहीं है: स्व-आकलन और सहपाठी आकलन भी महत्वपूर्ण हैं।"
+   }
+  },
+  {
+   "id": "p24g137",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Error-analysis is important in order to look at the gaps in learning because :",
+    "hi": "Error-analysis is important in order to look at the gaps in learning because :"
+   },
+   "options": {
+    "en": [
+     "Errors indicate a lack in the understanding of the learners.",
+     "Errors show extent of concept development and motivation.",
+     "Most errors are caused by callous attitude of the learners.",
+     "Errors are a window into the minds of the learners and their stage of learning."
+    ],
+    "hi": [
+     "Errors indicate a lack in the understanding of the learners.",
+     "Errors show extent of concept development and motivation.",
+     "Most errors are caused by callous attitude of the learners.",
+     "Errors are a window into the minds of the learners and their stage of learning."
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Errors show how a learner is thinking and what stage they have reached, so they guide the next step in teaching.",
+    "hi": "त्रुटियाँ दिखाती हैं कि बच्चा कैसे सोच रहा है और सीखने के किस चरण पर है, इसलिए वे आगे के शिक्षण का मार्गदर्शन करती हैं।"
+   }
+  },
+  {
+   "id": "p24g138",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Which of the following is NOT true regarding the Monitor Hypothesis given by Stephen Krashen ?",
+    "hi": "Which of the following is NOT true regarding the Monitor Hypothesis given by Stephen Krashen ?"
+   },
+   "options": {
+    "en": [
+     "What is 'acquired' helps in monitoring what is 'learnt'.",
+     "The learner can only monitor if s/he has enough time and enough knowledge of the rules.",
+     "It is used in the context of second language acquisition.",
+     "It is based on the relationship between acquisition and learning."
+    ],
+    "hi": [
+     "What is 'acquired' helps in monitoring what is 'learnt'.",
+     "The learner can only monitor if s/he has enough time and enough knowledge of the rules.",
+     "It is used in the context of second language acquisition.",
+     "It is based on the relationship between acquisition and learning."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "In Krashen's Monitor Hypothesis it is the other way round: consciously learnt rules act as a monitor that edits what the acquired system produces.",
+    "hi": "क्रेशन की मॉनीटर परिकल्पना में उल्टा है: सचेत रूप से सीखे गए नियम मॉनीटर बनकर अर्जित भाषा से निकले वाक्यों को सुधारते हैं।"
+   }
+  },
+  {
+   "id": "p24g139",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which of the following is NOT an example of formative assessment ?",
+    "hi": "Which of the following is NOT an example of formative assessment ?"
+   },
+   "options": {
+    "en": [
+     "A combination of a comprehensive written test and few other tasks scattered over a period of time.",
+     "Assessment strategies ranging from short tests to peer-reviews throughout the session.",
+     "A series of oral and written tasks, role-play etc. throughout the session.",
+     "A term-paper at the end of the session."
+    ],
+    "hi": [
+     "A combination of a comprehensive written test and few other tasks scattered over a period of time.",
+     "Assessment strategies ranging from short tests to peer-reviews throughout the session.",
+     "A series of oral and written tasks, role-play etc. throughout the session.",
+     "A term-paper at the end of the session."
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A single term paper at the end of the session is summative. Formative assessment is spread through the session.",
+    "hi": "सत्र के अंत में एक टर्म-पेपर योगात्मक आकलन है। रचनात्मक आकलन पूरे सत्र में चलता है।"
+   }
+  },
+  {
+   "id": "p24g140",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "When a beginner reader uses his/her general knowledge about the text theme, cultural aspects etc. to make sense of the specific textual content, it is called :",
+    "hi": "When a beginner reader uses his/her general knowledge about the text theme, cultural aspects etc. to make sense of the specific textual content, it is called :"
+   },
+   "options": {
+    "en": [
+     "Bottom-up approach.",
+     "Bottom-down approach.",
+     "Top-down approach.",
+     "Top-up approach."
+    ],
+    "hi": [
+     "Bottom-up approach.",
+     "Bottom-down approach.",
+     "Top-down approach.",
+     "Top-up approach."
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Using background knowledge and context to understand a text is top-down processing. Bottom-up starts from letters and words.",
+    "hi": "पृष्ठभूमि ज्ञान और संदर्भ से पाठ समझना टॉप-डाउन उपागम है। बॉटम-अप अक्षरों और शब्दों से शुरू होता है।"
+   }
+  },
+  {
+   "id": "p24g141",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Which of the following would not help in textual comprehension and vocabulary development ?",
+    "hi": "Which of the following would not help in textual comprehension and vocabulary development ?"
+   },
+   "options": {
+    "en": [
+     "Theme-maps.",
+     "Picture dictionaries.",
+     "Word-maps.",
+     "Alphabet charts."
+    ],
+    "hi": [
+     "Theme-maps.",
+     "Picture dictionaries.",
+     "Word-maps.",
+     "Alphabet charts."
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Alphabet charts help with letter recognition, not with understanding texts or building vocabulary. Theme-maps, word-maps and picture dictionaries do.",
+    "hi": "वर्णमाला चार्ट अक्षर पहचान में मदद करते हैं, पाठ की समझ या शब्द-भंडार में नहीं। थीम-मैप, वर्ड-मैप और चित्र-शब्दकोश इसमें मदद करते हैं।"
+   }
+  },
+  {
+   "id": "p24g142",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which of these statements is CORRECT regarding the two major types of assessment ?",
+    "hi": "Which of these statements is CORRECT regarding the two major types of assessment ?"
+   },
+   "options": {
+    "en": [
+     "Formative assessment goes on continuously through the learning phase.",
+     "Summative assessment is done before and during the learning phase.",
+     "Formative assessment focuses on the form rather than function of learning.",
+     "Summative assessment is about the sum total of every form of assessment through the year."
+    ],
+    "hi": [
+     "Formative assessment goes on continuously through the learning phase.",
+     "Summative assessment is done before and during the learning phase.",
+     "Formative assessment focuses on the form rather than function of learning.",
+     "Summative assessment is about the sum total of every form of assessment through the year."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Formative assessment is continuous, during learning. Summative assessment comes at the end of a unit or term.",
+    "hi": "रचनात्मक आकलन सीखने के दौरान लगातार चलता है। योगात्मक आकलन इकाई या सत्र के अंत में होता है।"
+   }
+  },
+  {
+   "id": "p24g143",
+   "section": "english",
+   "concept": "eng_teaching",
+   "q": {
+    "en": "Which of the following DOES NOT help in creating an inclusive classroom ?",
+    "hi": "Which of the following DOES NOT help in creating an inclusive classroom ?"
+   },
+   "options": {
+    "en": [
+     "Adopting a multilingual approach.",
+     "Having some students as monitors in the class.",
+     "Peer-group interaction and feedback system.",
+     "Giving team-tasks."
+    ],
+    "hi": [
+     "Adopting a multilingual approach.",
+     "Having some students as monitors in the class.",
+     "Peer-group interaction and feedback system.",
+     "Giving team-tasks."
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Making a few students monitors creates a hierarchy. Multilingual teaching, peer interaction and team tasks bring everyone in.",
+    "hi": "कुछ विद्यार्थियों को मॉनीटर बनाना ऊँच-नीच पैदा करता है। बहुभाषी शिक्षण, सहपाठी अंतःक्रिया और समूह-कार्य सबको शामिल करते हैं।"
+   }
+  },
+  {
+   "id": "p24g144",
+   "section": "english",
+   "concept": "eng_reading",
+   "q": {
+    "en": "Reading or writing 'p' as 'b' or '6' as '9' is a common error among children with :",
+    "hi": "Reading or writing 'p' as 'b' or '6' as '9' is a common error among children with :"
+   },
+   "options": {
+    "en": [
+     "Anomia.",
+     "Dyslexia.",
+     "Stuttering.",
+     "Aphasia."
+    ],
+    "hi": [
+     "Anomia.",
+     "Dyslexia.",
+     "Stuttering.",
+     "Aphasia."
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Reversing letters and numbers (b/d, p/q, 6/9) is a common sign of dyslexia.",
+    "hi": "अक्षरों और अंकों को उलटा पढ़ना या लिखना (b/d, p/q, 6/9) डिस्लेक्सिया का आम लक्षण है।"
+   }
+  },
+  {
+   "id": "p24g145",
+   "section": "english",
+   "concept": "eng_acquisition",
+   "q": {
+    "en": "Basic Interpersonal Communicative Skills is known as :",
+    "hi": "Basic Interpersonal Communicative Skills is known as :"
+   },
+   "options": {
+    "en": [
+     "Language used for day-to-day communication.",
+     "Interlanguage.",
+     "Higher order language skills.",
+     "Language of abstraction."
+    ],
+    "hi": [
+     "Language used for day-to-day communication.",
+     "Interlanguage.",
+     "Higher order language skills.",
+     "Language of abstraction."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "BICS (Cummins) is everyday conversational language. CALP is the academic, abstract language needed for school learning.",
+    "hi": "BICS (कमिन्स) रोज़मर्रा की बातचीत की भाषा है। CALP विद्यालयी पढ़ाई के लिए ज़रूरी अकादमिक, अमूर्त भाषा है।"
+   }
+  }
+ ]
+}

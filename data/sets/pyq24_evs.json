@@ -1,0 +1,854 @@
+{
+ "id": "pyq24_evs",
+ "title": {
+  "en": "Past paper Dec 2024 · EVS",
+  "hi": "पिछला पेपर दिसं 2024 · पर्यावरण"
+ },
+ "description": {
+  "en": "CTET Paper 1, 14 Dec 2024 (real paper) · Environmental Studies, Q61–90 · 30 questions",
+  "hi": "CTET पेपर 1, 14 दिसंबर 2024 (असली प्रश्नपत्र) · पर्यावरण अध्ययन, प्रश्न 61–90 · 30 प्रश्न"
+ },
+ "suggestedMinutes": 30,
+ "questions": [
+  {
+   "id": "p24e61",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Read the Assertion and Reason properly.\nAssertion : An elephant herd has only female and baby elephants.\nReason : Male elephants leave their herd after 14 – 15 years and move around alone.\nChoose the correct answer from the following :",
+    "hi": "अभिकथन एवं कारण को ध्यान से पढ़ें :\nअभिकथन : हाथियों के झुंड में केवल हथिनियाँ और बच्चे ही रहते हैं।\nकारण : हाथी 14 – 15 साल बाद झुंड छोड़ देते हैं और अकेले रहते हैं।\nनिम्नलिखित में से सही उत्तर को चुनें :"
+   },
+   "options": {
+    "en": [
+     "Assertion is true but Reason is false",
+     "Assertion is false but Reason is true",
+     "Both Assertion and Reason are true and Reason is the correct explanation of Assertion",
+     "Both Assertion and Reason are true but Reason is not the correct explanation of Assertion"
+    ],
+    "hi": [
+     "अभिकथन सही है किन्तु कारण गलत है",
+     "अभिकथन गलत है किन्तु कारण सही है",
+     "दोनों, अभिकथन तथा कारण सही है एवं कारण, अभिकथन की सही व्याख्या करता है",
+     "दोनों, अभिकथन तथा कारण सही है किन्तु कारण, अभिकथन की सही व्याख्या नहीं करता है"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Both are true: males leave the herd at 14–15 years, which is why a herd has only females and young ones.",
+    "hi": "दोनों सही हैं: नर हाथी 14–15 साल की उम्र में झुंड छोड़ देते हैं, इसीलिए झुंड में केवल हथिनियाँ और बच्चे रहते हैं। कारण, अभिकथन की व्याख्या करता है।"
+   }
+  },
+  {
+   "id": "p24e62",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "Chapter 4 “Mangoes Round the Year” of NCERT Environmental Studies textbook has a story on making mango papad so that children not only understand the process and technique but also appreciate the skills of cooking and preservation. As per NCF 2005, which general objective of teaching EVS is being achieved through this lesson ?",
+    "hi": "एनसीईआरटी की पर्यावरण अध्ययन की पाठ्यपुस्तक के अध्याय 4 “खाएं आम 12 महीने” में आम पापड़ बनाने की कहानी है ताकि ना सिर्फ प्रक्रिया और तकनीक को बच्चे समझें, बल्कि पकाने और संरक्षण के कौशल को भी सराहा सकें। राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005 के अनुसार, इस पाठ के माध्यम से ईवीएस पढ़ाने का कौन सा सामान्य उद्देश्य प्राप्त किया जा रहा है ?"
+   },
+   "options": {
+    "en": [
+     "To explain how much labor is needed to make an object.",
+     "To discuss how various things can be made from the natural environment.",
+     "To develop understanding with the help of observation and examples related to our experiences in place of abstraction.",
+     "To develop an understanding of how Aam papad is made."
+    ],
+    "hi": [
+     "किसी वस्तु को बनाने में कितनी श्रम की जरूरत होती है उसकी व्याख्या करना।",
+     "प्राकृतिक परिवेश से किस प्रकार से विभिन्न वस्तुएं बनाई जा सकती हैं उसकी चर्चा करना।",
+     "अमूर्त के स्थान पर अपने अनुभवों के पहलुओं से जुड़े अवलोकन एवं उदाहरणों की सहायता से समझ का विकास करना।",
+     "आम पापड़ किस प्रकार से बनाया जाता है इसकी समझ विकसित करना।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A general objective of EVS under NCF 2005 is to build understanding through observation and examples from children's own experience rather than abstraction. Making aam papad is one such everyday example.",
+    "hi": "NCF 2005 के अनुसार EVS का एक सामान्य उद्देश्य अमूर्त के बजाय बच्चों के अपने अनुभवों से जुड़े अवलोकन और उदाहरणों से समझ बनाना है। आम पापड़ बनाना ऐसा ही रोज़मर्रा का उदाहरण है।"
+   }
+  },
+  {
+   "id": "p24e63",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Mohan is a class V teacher of Environmental Studies. He writes the following activity on the blackboard in his class. “Find out about the availability of water at the time of your parents and grandparents and compare it with the current situation.” For the above activity, which of the following strategies would be most appropriate ?",
+    "hi": "मोहन कक्षा 5 का एक पर्यावरण अध्ययन का शिक्षक है। वह अपनी कक्षा में निम्नलिखित गतिविधि को श्यामपट्ट पर लिखता है। “अपने माता-पिता और दादा-दादी के समय पानी की उपलब्धता के बारे में पता करें और उसकी वर्तमान स्थिति से तुलना करें।” उपरोक्त गतिविधि के लिए, निम्नलिखित में से कौन सी सबसे उपयुक्त रणनीति होगी ?"
+   },
+   "options": {
+    "en": [
+     "Role Play",
+     "Project",
+     "Discussion",
+     "Interview"
+    ],
+    "hi": [
+     "भूमिका निर्वहन",
+     "परियोजना",
+     "चर्चा करना",
+     "साक्षात्कर"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Collecting information over time from family, then comparing it with today, is a project: it involves several steps such as interviews, recording and analysis.",
+    "hi": "परिवार से समय के साथ जानकारी जुटाना और आज से तुलना करना एक परियोजना है: इसमें साक्षात्कार, दर्ज करना और विश्लेषण जैसे कई चरण होते हैं।"
+   }
+  },
+  {
+   "id": "p24e64",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Archana is a teacher of Environmental Studies teaching class IV. She forms two groups of children in her class and conducts a debate activity on the topic “Should the school have uniforms or not”. Why did Archana organize a debate in her class ? Which of the following may not be the most appropriate reason ?\n(A) Debate gives children an opportunity to think about and understand different aspects of a topic.\n(B) Children are encouraged to express their views in the classroom.\n(C) Children get an opportunity to share their experiences in the classroom.\n(D) Children assess the knowledge of their peers through debate.",
+    "hi": "अर्चना कक्षा 4 की एक पर्यावरण अध्ययन की शिक्षिका है। वह अपनी कक्षा में बच्चों के दो समूह बनाती है और “विद्यालय में यूनिफॉर्म होनी चाहिए या नहीं” इस विषय पर वाद-विवाद गतिविधि कराती है। अर्चना ने अपनी कक्षा में वाद-विवाद क्यों कराया ? निम्नलिखित में से कौन सा सबसे उपयुक्त कारण नहीं हो सकता है ?\n(A) वाद विवाद से बच्चों को किसी बात के विभिन्न पहलुओं के बारे में सोचने और समझने का मौका मिलता है।\n(B) कक्षा में बच्चों को अपनी राय रखने के लिए प्रोत्साहन मिलता है।\n(C) कक्षा में बच्चों को अपने अनुभव साझा करने का अवसर प्राप्त होता है।\n(D) वाद विवाद से बच्चे अपने साथियों के ज्ञान का आकलन कर लेते हैं।"
+   },
+   "options": {
+    "en": [
+     "(A), (C) and (D)",
+     "(B) and (D)",
+     "(B), (C) and (D)",
+     "(A), (B) and (C)"
+    ],
+    "hi": [
+     "(A), (C) and (D)",
+     "(B) and (D)",
+     "(B), (C) and (D)",
+     "(A), (B) and (C)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The answer key gives (B) and (D). Statement (D) is clearly not a purpose of a debate: children are not there to assess each other's knowledge. Note that (B) also sounds reasonable; this item follows the published key.",
+    "hi": "उत्तर कुंजी (B) और (D) देती है। कथन (D) साफ़ तौर पर वाद-विवाद का उद्देश्य नहीं है: बच्चे एक-दूसरे के ज्ञान का आकलन करने के लिए बहस नहीं करते। ध्यान दें कि (B) भी उचित लगता है; यह प्रश्न प्रकाशित कुंजी का पालन करता है।"
+   }
+  },
+  {
+   "id": "p24e65",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "Child describes different skilled work related to farming and their inheritance (from elders) in daily life. The above statement is :",
+    "hi": "बच्चा विभिन्न कुशल कार्यों जैसे खेती और दैनिक जीवन में उनकी विरासत (बुजुर्गों से) का वर्णन करता है। उपरोक्त कथन है :"
+   },
+   "options": {
+    "en": [
+     "Learning indicator",
+     "Learning objective",
+     "Statement of competency",
+     "Learning outcome"
+    ],
+    "hi": [
+     "सीखने के सूचक",
+     "सीखने के उद्देश्य",
+     "दक्षता कथन",
+     "सीखने के प्रतिफल"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Statements in the form 'The child describes / explains / identifies…' are NCERT learning outcomes: what a child should be able to do at the end of a class.",
+    "hi": "'बच्चा वर्णन करता है / समझाता है / पहचानता है…' जैसे कथन NCERT के सीखने के प्रतिफल हैं: कक्षा के अंत तक बच्चा क्या कर पाना चाहिए।"
+   }
+  },
+  {
+   "id": "p24e66",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "The state/union territory having coast on the Bay of Bengal is :",
+    "hi": "बंगाल की खाड़ी पर समुद्र तट वाला राज्य/केंद्रशासित प्रदेश निम्नलिखित में से कौन सा है ?"
+   },
+   "options": {
+    "en": [
+     "Karnataka",
+     "Kerala",
+     "Telangana",
+     "Andhra Pradesh"
+    ],
+    "hi": [
+     "कर्नाटक",
+     "केरल",
+     "तेलंगाना",
+     "आंध्र प्रदेश"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Andhra Pradesh lies on the east coast (Bay of Bengal). Karnataka and Kerala face the Arabian Sea, and Telangana is landlocked.",
+    "hi": "आंध्र प्रदेश पूर्वी तट (बंगाल की खाड़ी) पर है। कर्नाटक और केरल अरब सागर की ओर हैं, और तेलंगाना का कोई समुद्र तट नहीं है।"
+   }
+  },
+  {
+   "id": "p24e67",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "Lesson 13 in NCERT's Class V Environmental Studies textbook describes the amazing journey of “Gaurav Jani”. This lesson is a part of which of the following themes ?",
+    "hi": "एनसीईआरटी के पर्यावरण अध्ययन की पाँचवीं कक्षा की पाठ्यपुस्तक में पाठ 13 “गौरव जानी” के अद्भुत यात्रा का वर्णन करती है। यह पाठ निम्नलिखित में से कौन से थीम का हिस्सा है ?"
+   },
+   "options": {
+    "en": [
+     "Interrelationship",
+     "Work and Play",
+     "Family and Friends",
+     "Shelter"
+    ],
+    "hi": [
+     "आपसी संबंध",
+     "काम और खेल",
+     "परिवार और मित्र",
+     "आवास"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Lesson 13 'A Shelter so High!' follows Gaurav Jani's journey to Changthang in Ladakh and the tents of the Changpa people, so it falls under the theme Shelter.",
+    "hi": "पाठ 13 'ऊँचाई पर एक घर' (A Shelter so High!) में गौरव जानी की लद्दाख के चांगथांग की यात्रा और चांगपा लोगों के तंबुओं का वर्णन है, इसलिए यह 'आवास' थीम में आता है।"
+   }
+  },
+  {
+   "id": "p24e68",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "In a constructivist EVS classroom, which of the following is NOT seen to be happening ?",
+    "hi": "पर्यावरण अध्ययन की एक रचनावादी कक्षा में, निम्नलिखित में से कौन सी क्रिया नहीं होती हुई दिखाई देती है ?"
+   },
+   "options": {
+    "en": [
+     "Children are just solving familiar problems.",
+     "Children are using their experiences to make new connections between concepts.",
+     "Children are learning by doing activities with concrete objects.",
+     "Children's experiences are being respected."
+    ],
+    "hi": [
+     "बच्चे सिर्फ जाने पहचाने सवाल हल कर रहे हैं।",
+     "बच्चे अवधारणाओं के बीच की नई-नई कड़ियों को जोड़ने में अपना अनुभव उपयोग कर रहे हैं।",
+     "बच्चे ठोस वस्तुओं पर क्रिया करके सीख रहे हैं।",
+     "बच्चों के अनुभव को सम्मान दिया जा रहा है।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "A constructivist class gives new, challenging problems that make children build new connections. Only repeating familiar problems is not constructivist.",
+    "hi": "रचनावादी कक्षा में नई, चुनौतीपूर्ण समस्याएँ दी जाती हैं जिनसे बच्चे नई कड़ियाँ जोड़ें। केवल जाने-पहचाने सवाल दोहराना रचनावाद नहीं है।"
+   }
+  },
+  {
+   "id": "p24e69",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Siddhi is a teacher of class 4. She takes all the children of her class to the playground to play Kabbadi, while teaching them lesson 10 “Hu tu tu, hu tu tu” of the NCERT Environmental Studies textbook. Before playing the game, she also explains the rules of this game to all the children. Why does the teacher tell the children the rules before playing this game ? Which of the following may be the most appropriate reason ?\n(A) She wants to draw the attention of the children that in life like in sports, we make rules.\n(B) So that all the work is done properly.\n(C) We are all bound by the rules in the same way in the society by which we settle differences and conflicts among ourselves.\n(D) By making rules, the attention of all children is much more on the rules than on the game.",
+    "hi": "सिद्धि, एक कक्षा 4 की शिक्षिका है। वह अपनी कक्षा के बच्चों को एनसीईआरटी के पर्यावरण अध्ययन की पाठ्यपुस्तक का पाठ 10 “हु तू तू, हु तू तू” पढ़ाने के लिए सभी बच्चों को वह खेल के मैदान में ले जाकर कबड्डी खेल खिलाती है। खेल खेलने से पहले वह सभी बच्चों को इस खेल के नियम भी बताती है। शिक्षिका इस खेल को खेलने से पहले बच्चों को नियम क्यों बताती है ? निम्नलिखित में से कौन सा सबसे उपयुक्त कारण हो सकता है ?\n(A) वह बच्चों का ध्यान इस ओर खींचना चाहती है कि खेल की तरह ही जीवन में भी हम नियम बनाते हैं।\n(B) ताकि सभी कार्य सही ढंग से किए जाएं।\n(C) हम सभी समाज में इसी प्रकार से नियमों से बंधे हैं जिसके द्वारा हम आपस में मतभेद और झगड़े सुलझाते हैं।\n(D) नियम बनाने से सभी बच्चों का ध्यान खेल की अपेक्षा नियम पर बहुत अधिक रहता है।"
+   },
+   "options": {
+    "en": [
+     "(C) and (D)",
+     "(A) and (D)",
+     "(A), (B) and (C)",
+     "(A) and (B)"
+    ],
+    "hi": [
+     "(C) and (D)",
+     "(A) and (D)",
+     "(A), (B) and (C)",
+     "(A) and (B)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Rules in a game mirror rules in life and society: they keep things fair and help settle disputes. (D) is wrong because rules are not meant to take attention away from the game.",
+    "hi": "खेल के नियम जीवन और समाज के नियमों जैसे हैं: वे काम को सही ढंग से चलाते हैं और झगड़े सुलझाने में मदद करते हैं। (D) गलत है क्योंकि नियमों का उद्देश्य खेल से ध्यान हटाना नहीं है।"
+   }
+  },
+  {
+   "id": "p24e70",
+   "section": "evs",
+   "concept": "evs_environment",
+   "q": {
+    "en": "Read the following statements and choose the correct option.\nAssertion (A) : Biomass and Fossil Fuels are the two main conventional sources of energy.\nReason (R) : Conventional sources are those which are renewable in nature.",
+    "hi": "निम्नलिखित कथनों को पढ़िए एवं सही विकल्प चुनिए –\nअभिकथन (A) : जैव मात्रा एवं जीवाश्म ईंधन, दोनों ऊर्जा के परंपरागत स्रोत हैं।\nकारण (R) : पारंपरिक स्रोत वे हैं जिनका स्वभाव नवीकरणीय होता है।"
+   },
+   "options": {
+    "en": [
+     "(A) is true, but (R) is false",
+     "(A) is false, but (R) is true",
+     "Both (A) and (R) are true",
+     "Both (A) and (R) are false"
+    ],
+    "hi": [
+     "(A) सही है और (R) गलत है",
+     "(A) गलत है और (R) सही है",
+     "दोनों (A) और (R) सही हैं",
+     "दोनों (A) और (R) गलत हैं"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Biomass and fossil fuels are conventional energy sources, so A is true. R is false: conventional sources are long in use, and many of them (coal, petroleum) are non-renewable.",
+    "hi": "जैव मात्रा और जीवाश्म ईंधन परंपरागत ऊर्जा स्रोत हैं, इसलिए A सही है। R गलत है: परंपरागत स्रोत लंबे समय से उपयोग में हैं और उनमें से कई (कोयला, पेट्रोलियम) अनवीकरणीय हैं।"
+   }
+  },
+  {
+   "id": "p24e71",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "Consider the following statements A and B.\nStatement A : In 1969, Neil Armstrong was the first man to walk on the moon.\nStatement B : In 2007, Kalpana Chawla set a new record for the longest space flight by a woman.\nSelect the correct code from the following :",
+    "hi": "नीचे दिए गए कथनों A और B पर विचार कीजिए :\nकथन A : सन् 1969 में नील आर्मस्ट्राँग चाँद पर उतरने वाले सबसे पहले व्यक्ति थे।\nकथन B : सन् 2007 में कल्पना चावला अंतरिक्ष में सबसे लंबे समय तक रहने वाली पहली महिला थीं।\nनिम्नलिखित में से सही कोड चुनिए :"
+   },
+   "options": {
+    "en": [
+     "A is correct but B is wrong",
+     "A is wrong but B is correct",
+     "A and B both are correct",
+     "A and B both are wrong"
+    ],
+    "hi": [
+     "A सही है परन्तु B गलत है",
+     "A गलत है परन्तु B सही है",
+     "A और B दोनों सही हैं",
+     "A और B दोनों गलत हैं"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Neil Armstrong walked on the Moon in 1969. The 2007 record for the longest space flight by a woman was set by Sunita Williams; Kalpana Chawla died in 2003.",
+    "hi": "नील आर्मस्ट्रांग 1969 में चाँद पर उतरे। 2007 में महिला द्वारा सबसे लंबी अंतरिक्ष उड़ान का रिकॉर्ड सुनीता विलियम्स ने बनाया था; कल्पना चावला का 2003 में निधन हो गया था।"
+   }
+  },
+  {
+   "id": "p24e72",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "It has been observed that some mistakes are made while observing the learning and progress of children. These mistakes may be the result of our biases. Which of the following information should not be recorded as a bias ?",
+    "hi": "ऐसा पाया गया है कि बच्चों के सीखने और प्रगति का अवलोकन करते समय कुछ गलतियां हो जाती हैं। यह गलतियां हमारे पूर्वाग्रहों का परिणाम हो सकती हैं। निम्नलिखित में से कौन सी सूचना एक पूर्वाग्रह के रूप में दर्ज नहीं होनी चाहिए ?"
+   },
+   "options": {
+    "en": [
+     "Samples of the children's work in the portfolio.",
+     "Prior experiences regarding the ability and performance of the children.",
+     "Previous results related to the examination of any one subject and any area thereof.",
+     "Social background of the child."
+    ],
+    "hi": [
+     "पोर्टफोलियो में बच्चों के काम के नमूने।",
+     "बच्चों की योग्यता व कार्य निष्पादन के संबंध में पहले के अनुभव।",
+     "किसी एक विषय और उसके किसी एक क्षेत्र की परीक्षा से जुड़े पूर्व परिणाम।",
+     "बच्चे की सामाजिक पृष्ठभूमि।"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Portfolio samples are actual evidence of a child's work, so they are objective. Judging by past impressions, old results or social background introduces bias.",
+    "hi": "पोर्टफोलियो के नमूने बच्चे के काम के वास्तविक प्रमाण हैं, इसलिए वस्तुनिष्ठ हैं। पुराने अनुभव, पिछले परिणाम या सामाजिक पृष्ठभूमि के आधार पर आँकना पूर्वाग्रह लाता है।"
+   }
+  },
+  {
+   "id": "p24e73",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Read the Assertion (A) and Reason (R) carefully –\nAssertion (A) : The goats from which the soft pashmina wool is collected are found on very high altitudes of 5000 meters in extreme cold.\nReason (R) : A coat of warm hair grows on goats body which protects it from extreme cold.\nChoose the correct option from the following :",
+    "hi": "अभिकथन (A) तथा कारण (R) को ध्यान से पढ़ें :\nअभिकथन (A) : जिन बकरियों के बालों से मुलायम पशमीना शाल बनाए जाते है वे लगभग 5000 मीटर ऊँचाई में पाए जाते है जहाँ बहुत सर्दी पड़ती है।\nकारण (R) : इतनी सर्दी से बचने के लिए बकरियों के शरीर पर गरम बालों के परत उग आते हैं।\nनिम्नलिखित में से सही विकल्प को चुनें :"
+   },
+   "options": {
+    "en": [
+     "(A) is true but (R) is false",
+     "(A) is false but (R) is true",
+     "Both (A) and (R) are true and (R) explains (A)",
+     "Both (A) and (R) are true but (R) does not explain (A)"
+    ],
+    "hi": [
+     "(A) सही है किन्तु (R) गलत है",
+     "(A) गलत है किन्तु (R) सही है",
+     "दोनों (A) एवं (R) सही हैं तथा (R), (A) की व्याख्या करता है",
+     "दोनों (A) एवं (R) सही हैं किन्तु (R), (A) की व्याख्या नहीं करता"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Pashmina (Changthangi) goats live around 5000 m in Ladakh, and the warm, soft under-hair that protects them from extreme cold is the pashmina wool. R explains A.",
+    "hi": "पशमीना (चांगथांगी) बकरियाँ लद्दाख में लगभग 5000 मीटर ऊँचाई पर रहती हैं, और कड़ी सर्दी से बचाने वाले उनके गरम, मुलायम बाल ही पशमीना ऊन है। R, A की व्याख्या करता है।"
+   }
+  },
+  {
+   "id": "p24e74",
+   "section": "evs",
+   "concept": "evs_health",
+   "q": {
+    "en": "Read the statements I and II.\nStatement I : Due to anaemia, children do not grow well, and their energy levels are low.\nStatement II : Anaemia affects both, children's physical as well as mental health.\nChoose the correct answer from the following :",
+    "hi": "कथन I एवं II को ध्यान से पढ़ें।\nकथन I : एनीमिया के कारण बच्चे ठीक से बढ़ नहीं पाते हैं और उनमें फुर्ती भी कम होती है।\nकथन II : एनीमिया बच्चों की शारीरिक और दिमागी तंदुरूस्ती पर असर करता है।\nनिम्नलिखित में से सही उत्तर चुनें :"
+   },
+   "options": {
+    "en": [
+     "I is true but II is false",
+     "I is false but II is true",
+     "Both I and II are true",
+     "Both I and II are false"
+    ],
+    "hi": [
+     "I सही है किन्तु II गलत है।",
+     "I गलत है किन्तु II सही है।",
+     "दोनों I तथा II सही हैं।",
+     "दोनों I एवं II गलत हैं।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Anaemia (low haemoglobin, often from iron deficiency) slows growth, causes tiredness and affects both physical and mental health.",
+    "hi": "एनीमिया (हीमोग्लोबिन की कमी, अक्सर आयरन की कमी से) वृद्धि धीमी करता है, थकान लाता है और शारीरिक व मानसिक दोनों स्वास्थ्य पर असर डालता है।"
+   }
+  },
+  {
+   "id": "p24e75",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "Select the correct match from the following :",
+    "hi": "निम्नलिखित में से सही मिलान चुनिए :"
+   },
+   "options": {
+    "en": [
+     "Lavani – Tamil nadu",
+     "Bharatnatyam – Odisha",
+     "Kathak – Karnataka",
+     "Bihu – Assam"
+    ],
+    "hi": [
+     "लावणी – तमिलनाडु",
+     "भरतनाट्यम – ओडीशा",
+     "कथक – कर्नाटक",
+     "बिहु – असम"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Bihu is from Assam. Lavani is from Maharashtra, Bharatanatyam from Tamil Nadu and Kathak from North India (Uttar Pradesh).",
+    "hi": "बिहु असम का नृत्य है। लावणी महाराष्ट्र, भरतनाट्यम तमिलनाडु और कथक उत्तर भारत (उत्तर प्रदेश) का है।"
+   }
+  },
+  {
+   "id": "p24e76",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Cows have Short front teeth and Large and flat side teeth for which one of the following ?",
+    "hi": "गाय के आगे के दाँत छोटे तथा पीछे के दाँत चपटे और बड़े होते हैं। ऐसा क्यों होता है ?"
+   },
+   "options": {
+    "en": [
+     "Cutting grass and gnawing grass respectively",
+     "Gnawing grass and cutting grass respectively",
+     "Snipping grass and chewing grass respectively",
+     "Chewing grass and snipping grass respectively"
+    ],
+    "hi": [
+     "क्रमशः घास काटने तथा घास को कुतरने के लिए",
+     "क्रमशः घास कुतरने तथा घास को काटने के लिए",
+     "क्रमशः घास काटने तथा घास चबाने के लिए",
+     "क्रमशः घास चबाने तथा घास काटने के लिए"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A cow snips grass with its short front teeth and chews (grinds) it with its large, flat back teeth.",
+    "hi": "गाय आगे के छोटे दाँतों से घास काटती है और पीछे के बड़े, चपटे दाँतों से उसे चबाती (पीसती) है।"
+   }
+  },
+  {
+   "id": "p24e77",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "What is the reason why tales and stories have been given an important place in the textbooks of Environmental Studies ? Which of the following may be the most appropriate reason ?\n(A) At the primary level, the teachers of Environmental Studies narrate tales and stories with interest, that is why they have been given an important place.\n(B) The use of stories has often been considered important in developing children's sensitivity to environmental issues.\n(C) Because children easily relate themselves to the characters of the story, that is why they have been given an important place in the textbooks.\n(D) Tales and stories are liked by the society, that is why they have been given an important place in the textbooks of the environment.",
+    "hi": "क्या कारण है कि पर्यावरण अध्ययन की पाठ्यपुस्तकों में किस्से और कहानियों को महत्त्वपूर्ण स्थान दिया गया है ? निम्नलिखित में से कौन सा सबसे उपयुक्त कारण हो सकता है ?\n(A) प्राथमिक स्तर पर पर्यावरण अध्ययन के शिक्षक किस्से और कहानियों को रुचि लेकर सुनाते हैं इसीलिए इनको महत्त्वपूर्ण स्थान दिया गया है।\n(B) बच्चों का पर्यावरण से संबंधित मुद्दों के प्रति संवेदनशीलता विकसित करने के लिए अक्सर किस्से और कहानियों का इस्तेमाल महत्त्वपूर्ण माना गया है।\n(C) क्योंकि बच्चे कहानी के पात्रों से अपने आपको आसानी से जोड़ लेते हैं इसीलिए इनको पाठ्य पुस्तकों में महत्त्वपूर्ण स्थान दिया गया है।\n(D) किस्से और कहानियां समाज को पसंद है इसीलिए इनको पर्यावरण की पाठ्य पुस्तकों में महत्त्वपूर्ण स्थान दिया गया है।"
+   },
+   "options": {
+    "en": [
+     "(C) and (D)",
+     "(A) and (B)",
+     "(A) and (D)",
+     "(B) and (C)"
+    ],
+    "hi": [
+     "(C) and (D)",
+     "(A) and (B)",
+     "(A) and (D)",
+     "(B) and (C)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Stories build sensitivity to environmental issues, and children identify with the characters. Teachers' or society's liking for stories is not the pedagogical reason.",
+    "hi": "कहानियाँ पर्यावरणीय मुद्दों के प्रति संवेदनशीलता बढ़ाती हैं और बच्चे पात्रों से खुद को जोड़ लेते हैं। शिक्षकों या समाज को कहानियाँ पसंद होना शैक्षिक कारण नहीं है।"
+   }
+  },
+  {
+   "id": "p24e78",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "In the following question, Assertion and Reason are followed. Read the statements carefully and choose the correct option from the following :\nAssertion : In the lessons of NCERT's Environmental Studies textbook, real incidents of common life, everyday problems and some burning problems related to today have been kept.\nReason : Children can debate openly on all these problems, be aware of the problems, be sensitive to them and make correct understanding.",
+    "hi": "निम्नलिखित प्रश्न में, अभिकथन और कारण को आगे रखा गया है। कथनों को ध्यान से पढ़ें और निम्नलिखित में से सही विकल्प का चयन करें :\nअभिकथन : एनसीईआरटी के, पर्यावरण अध्ययन के पाठ्य पुस्तक के पाठों में आम जिंदगी की वास्तविक घटनाओं, रोजमर्रा की समस्याओं और आज से जुड़ी कुछ ज्वलंत समस्याओं को रखा गया है।\nकारण : इन सभी समस्याओं पर बच्चे खुलकर बहस कर सकें, समस्याओं से अवगत हो, उनके प्रति संवेदनशील बने और सही समझ बना सकें।"
+   },
+   "options": {
+    "en": [
+     "Assertion is true but Reason is false.",
+     "Assertion is false but Reason is true.",
+     "Both Assertion and Reason are correct and Reason is the correct explanation of Assertion.",
+     "Assertion and Reason are correct but Reason is not the correct explanation of Assertion."
+    ],
+    "hi": [
+     "अभिकथन सत्य है लेकिन कारण असत्य है।",
+     "अभिकथन असत्य है परन्तु कारण सत्य है।",
+     "अभिकथन और कारण दोनों सही हैं और कारण, अभिकथन की सही व्याख्या है।",
+     "अभिकथन और कारण सही है लेकिन कारण, अभिकथन की सही व्याख्या नहीं है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Both are true. Real-life and current issues are included in NCERT EVS books precisely so that children discuss them, become aware and sensitive, and form their own understanding.",
+    "hi": "दोनों सही हैं। NCERT की EVS पुस्तकों में वास्तविक जीवन और आज की समस्याएँ इसीलिए रखी गई हैं ताकि बच्चे उन पर चर्चा करें, जागरूक और संवेदनशील बनें और अपनी समझ बनाएँ।"
+   }
+  },
+  {
+   "id": "p24e79",
+   "section": "evs",
+   "concept": "evs_health",
+   "q": {
+    "en": "How much time 'boiled milk' takes for digestion in the stomach ? Choose the correct answer from the following :",
+    "hi": "'उबला हुआ दूध' पेट में पचने में कितना समय लेता है ? निम्नलिखित में से सही उत्तर को चुनें।"
+   },
+   "options": {
+    "en": [
+     "4 hours",
+     "5 hours",
+     "2 hours",
+     "3 hours"
+    ],
+    "hi": [
+     "4 घंटे",
+     "5 घंटे",
+     "2 घंटे",
+     "3 घंटे"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The NCERT Class 5 lesson 'From Tasting to Digesting' gives about 2 hours for boiled milk to be digested in the stomach.",
+    "hi": "NCERT कक्षा 5 के पाठ 'चखने से पचने तक' के अनुसार उबला दूध पेट में लगभग 2 घंटे में पचता है।"
+   }
+  },
+  {
+   "id": "p24e80",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "A person would not drown in the dead sea or a salty lake even if the person does not know how to swim. This is due to :",
+    "hi": "एक व्यक्ति मृत समुद्र या खारी झील में नहीं डूबेगा भले ही वह तैरना न जानता हो। इसकी वजह है :"
+   },
+   "options": {
+    "en": [
+     "neither high nor low density of sea water",
+     "volume of sea water",
+     "high density of sea water",
+     "low density of sea water"
+    ],
+    "hi": [
+     "समुद्र के पानी का न उच्च, न निम्न घनत्व",
+     "समुद्र के पानी की मात्रा",
+     "समुद्र के पानी का उच्च घनत्व",
+     "समुद्र के पानी का निम्न घनत्व"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Very salty water is much denser than the human body, so it pushes up (buoyant force) strongly enough to keep a person afloat.",
+    "hi": "बहुत खारा पानी मानव शरीर से कहीं अधिक घना होता है, इसलिए उसका उत्प्लावन बल व्यक्ति को तैराए रखने के लिए काफ़ी होता है।"
+   }
+  },
+  {
+   "id": "p24e81",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "Which one of the following is a group consisting of elements only ?",
+    "hi": "निम्नलिखित में से कौन सा समूह केवल तत्वों से बना है ?"
+   },
+   "options": {
+    "en": [
+     "Steel, Iron, Zinc",
+     "Tin, Lithium, Sodium",
+     "Sodium, Brass, Potassium",
+     "Bronze, Copper, Aluminium"
+    ],
+    "hi": [
+     "स्टील, आयरन, जिंक",
+     "टिन, लिथियम, सोडियम",
+     "सोडियम, ब्रास, पोटैशियम",
+     "ब्रांज, कॉपर, एलुमिनियम"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Tin, lithium and sodium are all elements. Steel, brass and bronze are alloys (mixtures).",
+    "hi": "टिन, लिथियम और सोडियम सभी तत्व हैं। स्टील, पीतल (ब्रास) और काँसा (ब्रॉन्ज़) मिश्रधातुएँ हैं।"
+   }
+  },
+  {
+   "id": "p24e82",
+   "section": "evs",
+   "concept": "evs_assessment",
+   "q": {
+    "en": "A teacher of Environmental Studies, while conducting an activity with some children, observes some important incidents and also makes a descriptive note of the same. Which of the following may be the tool of assessment ?",
+    "hi": "पर्यावरण अध्ययन का एक शिक्षक कुछ बच्चों के गतिविधि कराने के दौरान, कुछ महत्त्वपूर्ण घटनाओं का अवलोकन करता है तथा उसका एक वर्णनात्मक टिप्पणियां भी दर्ज करता है। निम्नलिखित में से कौन-सा आकलन का उपकरण हो सकता है ?"
+   },
+   "options": {
+    "en": [
+     "Observation List",
+     "Anecdotal Records",
+     "Rating Scale",
+     "Portfolio"
+    ],
+    "hi": [
+     "अवलोकन सूची",
+     "उपाख्यानात्मक अभिलेख",
+     "रेटिंग स्केल",
+     "पोर्टफोलियो"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Short descriptive notes of significant incidents observed during activities are anecdotal records.",
+    "hi": "गतिविधि के दौरान देखी गई महत्वपूर्ण घटनाओं की छोटी वर्णनात्मक टिप्पणियाँ उपाख्यानात्मक अभिलेख कहलाती हैं।"
+   }
+  },
+  {
+   "id": "p24e83",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Two Indian birds make nests which hang from the branches of trees or bushes. These two birds are :",
+    "hi": "दो भारतीय पक्षी वृक्ष या झाड़ी की डाली पर अपना लटकता घोंसला बनाते हैं। ये दो भारतीय पक्षी हैं :"
+   },
+   "options": {
+    "en": [
+     "Barbet and Sun-bird",
+     "Tailor bird and Indian Robin",
+     "Indian Robin and Weaver bird",
+     "Sun-bird and Tailor bird"
+    ],
+    "hi": [
+     "बसंत गौरी और शक्करखोरा",
+     "दर्जिन चिड़िया और कल चिड़ी",
+     "कल चिड़ी और वीवर पक्षी",
+     "शक्करखोरा और दर्जिन चिड़िया"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The sunbird's pouch nest and the tailor bird's stitched-leaf nest both hang from branches. The barbet nests in tree holes and the Indian robin in holes or crevices, which rules out the other pairs.",
+    "hi": "शक्करखोरे का थैलीनुमा घोंसला और दर्जिन चिड़िया का पत्तियाँ सिलकर बना घोंसला, दोनों डालियों से लटकते हैं। बसंत गौरी पेड़ के छेद में और कल चिड़ी छेद या दरारों में घोंसला बनाती है, इसलिए बाकी जोड़े सही नहीं।"
+   }
+  },
+  {
+   "id": "p24e84",
+   "section": "evs",
+   "concept": "evs_animals",
+   "q": {
+    "en": "Read the statements A and B carefully –\nStatement A : During the cold season lizards go into a long and deep sleep.\nStatement B : Some animals go into a long, deep sleep in certain seasons.\nChoose the correct answer from the following :",
+    "hi": "कथन A एवं B को ध्यान से पढ़ें :\nकथन A : ठंड के मौसम में छिपकलियाँ लम्बी और गहरी निद्रा में चले जाते हैं।\nकथन B : कुछ ऋतुओं में, कुछ जानवर लम्बी, गहरी निद्रा में चले जाते हैं।\nनिम्नलिखित में से सही उत्तर को चुनें :"
+   },
+   "options": {
+    "en": [
+     "'A' is correct but 'B' is incorrect.",
+     "'A' is incorrect but 'B' is correct.",
+     "Both 'A' and 'B' are correct and 'B' explains 'A'.",
+     "Both 'A' and 'B' are correct but 'B' does not explain 'A'."
+    ],
+    "hi": [
+     "'A' सही है परन्तु 'B' गलत है।",
+     "'A' गलत है परन्तु 'B' सही है।",
+     "दोनों 'A' और 'B' सही हैं और 'B', 'A' की सही व्याख्या है।",
+     "दोनों 'A' और 'B' सही है परन्तु 'B', 'A' की सही व्याख्या नहीं है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Lizards hibernate in winter. That is an example of the general fact in B that some animals go into a long, deep sleep in certain seasons.",
+    "hi": "छिपकलियाँ सर्दियों में शीतनिद्रा में जाती हैं। यह B के सामान्य तथ्य का उदाहरण है कि कुछ जानवर कुछ ऋतुओं में लंबी, गहरी नींद में चले जाते हैं।"
+   }
+  },
+  {
+   "id": "p24e85",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "A teacher in his environmental studies class, divides the children into groups and asks them to collect some objects present in the school. After that he sits with the children and asks them to distribute those objects into different groups. Children divide objects into different groups on the basis of their properties. What could be the most appropriate purpose for the teacher to conduct this activity ?",
+    "hi": "एक शिक्षक अपनी पर्यावरण अध्ययन की कक्षा में बच्चों को समूह में बांटकर, विद्यालय में मौजूद उनसे कुछ वस्तुएं इकट्ठे करने को कहता है। इसके बाद वह बच्चों के साथ बैठकर उन वस्तुओं को विभिन्न समूह में बांटने के लिए कहता है। बच्चे वस्तुओं को उनके गुणों के आधार पर विभिन्न समूह में बांट देते हैं। शिक्षक के द्वारा इस गतिविधि को कराने का क्या सबसे उपयुक्त उद्देश्य हो सकता है ?"
+   },
+   "options": {
+    "en": [
+     "Activity strengthens the cognitive domain to a greater extent than the other domains of learning in children.",
+     "The activity develops the child's understanding of all the concepts.",
+     "At the primary stage, children learn better by interacting with each other.",
+     "By doing the activity, children make very few mistakes in understanding the definition and facts."
+    ],
+    "hi": [
+     "गतिविधि बच्चों में सीखने के अन्य पक्षों की तुलना में संज्ञानात्मक पक्ष को काफी हद तक मजबूत करती है।",
+     "गतिविधि बच्चों के सभी अवधारणाओं की समझ विकसित करती है।",
+     "प्राथमिक स्तर पर बच्चे एक दूसरे के साथ अंतःक्रिया करते हुए बेहतर तरीके से सीख पाते हैं।",
+     "गतिविधि कराने से बच्चे परिभाषा और तथ्यों को समझने में बहुत कम गलतियां करते हैं।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The group collecting and sorting activity is built on peer interaction, through which young children learn better. The other options overclaim ('all concepts', 'very few mistakes').",
+    "hi": "समूह में वस्तुएँ इकट्ठा करना और छाँटना साथियों की अंतःक्रिया पर आधारित है, जिससे छोटे बच्चे बेहतर सीखते हैं। बाकी विकल्प बढ़ा-चढ़ाकर दावा करते हैं ('सभी अवधारणाएँ', 'बहुत कम गलतियाँ')।"
+   }
+  },
+  {
+   "id": "p24e86",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "Rakesh is a teacher of Environmental Studies of class V. He asks the children in his class to do an activity. In which, all children observe which “object floats in water and which sinks in water” ? After the activity some children ask the teacher why some objects sink in water and some objects float in water. What is the most appropriate thing a teacher should do in the following situation ?\n(A) The teacher should tell the children that this is happening because of the density.\n(B) Give each child the freedom to observe, record their observations, and interpret those observations.\n(C) Provide opportunity to each child to hypothesize, test and make activity based generalizations.\n(D) Teacher should say that the main reason for this you will understand in your higher classes.",
+    "hi": "राकेश, कक्षा 5 का एक पर्यावरण अध्ययन का शिक्षक है। वह अपनी कक्षा में बच्चों से एक गतिविधि करने के लिए कहता है। जिसमें सभी बच्चे यह अवलोकन करते हैं कि कौन सी “वस्तु पानी में तैरती है और कौन सी पानी में डूब जाती है” ? गतिविधि के उपरांत कुछ बच्चे शिक्षक से पूछते हैं कि कुछ वस्तुएं पानी में डूब जाती हैं और कुछ वस्तुएं पानी में तैरती हैं ऐसा क्यों है। निम्नलिखित परिस्थिति में एक शिक्षक को क्या सबसे उपयुक्त करना चाहिए ?\n(A) शिक्षक को बच्चों से कहना चाहिए कि ऐसा घनत्व के कारण हो रहा है।\n(B) प्रत्येक बच्चे को निरीक्षण करने, अपनी टिप्पणियां दर्ज करने और उन टिप्पणियों का अर्थ बताने की आजादी दें।\n(C) प्रत्येक बच्चे को परिकल्पना करने, परीक्षण करने और गतिविधि आधारित सामान्यीकरण करने का अवसर प्रदान करें।\n(D) शिक्षक को यह कहना चाहिए कि इसका मुख्य कारण आप अपनी बड़ी कक्षाओं में समझेंगे।"
+   },
+   "options": {
+    "en": [
+     "(C) and (D)",
+     "(A) only",
+     "(A), (B) and (C)",
+     "(B) and (C)"
+    ],
+    "hi": [
+     "(C) and (D)",
+     "(A) only",
+     "(A), (B) and (C)",
+     "(B) and (C)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Let children observe, record, guess, test and generalise for themselves. Simply naming 'density' or postponing the question shuts down inquiry.",
+    "hi": "बच्चों को स्वयं अवलोकन, दर्ज करने, अनुमान लगाने, परीक्षण और सामान्यीकरण करने दें। सिर्फ़ 'घनत्व' बता देना या प्रश्न टाल देना खोज की प्रक्रिया रोक देता है।"
+   }
+  },
+  {
+   "id": "p24e87",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "It is 10 A.M. now in India today, it is around noon of today in __________.",
+    "hi": "आज अब भारत में 10 A.M. समय है। आज ही __________ में लगभग मध्याह्न है।"
+   },
+   "options": {
+    "en": [
+     "Japan",
+     "Singapore",
+     "London",
+     "Karachi"
+    ],
+    "hi": [
+     "जापान",
+     "सिंगापुर",
+     "लंदन",
+     "कराची"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Singapore is 2½ hours ahead of India, so 10 a.m. in India is about 12:30 p.m. there. Japan is 3½ hours ahead (1:30 p.m.); London and Karachi are behind India.",
+    "hi": "सिंगापुर भारत से 2½ घंटे आगे है, इसलिए भारत में 10 बजे वहाँ लगभग 12:30 बजते हैं। जापान 3½ घंटे आगे (1:30) है; लंदन और कराची भारत से पीछे हैं।"
+   }
+  },
+  {
+   "id": "p24e88",
+   "section": "evs",
+   "concept": "evs_methods",
+   "q": {
+    "en": "In a child centered EVS classroom, which of the following activities would be LEAST likely to occur ?",
+    "hi": "पर्यावरण अध्ययन की बाल केंद्रित कक्षा में, निम्नलिखित में से कौन सी क्रिया सबसे कम होती दिखाई देगी ?"
+   },
+   "options": {
+    "en": [
+     "Children will also be seen sharing their experiences while discussing in the class.",
+     "Children will be seen in the classroom, listening to the teacher.",
+     "Children will be seen actively working in a variety of activities.",
+     "The seating arrangement will be seen to change according to the activity of the children."
+    ],
+    "hi": [
+     "बच्चे कक्षा में चर्चा करते हुए अपने अनुभव बांटते हुए भी दिखाई देंगे।",
+     "बच्चे कक्षा में, शिक्षक को सुनते हुए दिखाई देंगे।",
+     "बच्चे तरह-तरह की गतिविधियों में क्रियाशील होकर कार्य करते हुए दिखाई देंगे।",
+     "बच्चों की गतिविधि के अनुसार बैठने की व्यवस्था में परिवर्तन होता दिखाई देगा।"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In a child-centred class children are active: discussing, doing activities and moving seats. Passive listening to the teacher is the least likely.",
+    "hi": "बाल-केंद्रित कक्षा में बच्चे सक्रिय रहते हैं: चर्चा, गतिविधियाँ और बैठने की बदलती व्यवस्था। केवल शिक्षक को सुनते रहना सबसे कम दिखेगा।"
+   }
+  },
+  {
+   "id": "p24e89",
+   "section": "evs",
+   "concept": "evs_geo",
+   "q": {
+    "en": "A person boarded an express train on 30 January 2023 at New Delhi for Bangalore. The train departed from New Delhi at 17 : 00 hours and reached Bangalore at 17 : 00 hours on 31st January 2023. If the distance between New Delhi and Bangalore by train route is nearly 1776 km. The average speed of the train during this Journey was :",
+    "hi": "एक व्यक्ति ने 30 जनवरी 2023 को नई दिल्ली स्टेशन से बेंगलुरु के लिए ट्रेन पकड़ी। ट्रेन नई दिल्ली से 17 : 00 घंटे पर चली और 17 : 00 घंटे पर 31 जनवरी 2023 को बेंगलुरु पहुँची। यदि नई दिल्ली और बेंगलुरु के बीच की दूरी लगभग 1776 किलोमीटर है, तो ट्रेन की पूरी यात्रा की औसत गति क्या होगी?"
+   },
+   "options": {
+    "en": [
+     "77.21 km/hr",
+     "71.04 km/hr",
+     "74 km/hr",
+     "80.72 km/hr"
+    ],
+    "hi": [
+     "77.21 km/hr",
+     "71.04 km/hr",
+     "74 km/hr",
+     "80.72 km/hr"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "17:00 on 30 Jan to 17:00 on 31 Jan is 24 hours. 1776 ÷ 24 = 74 km/h.",
+    "hi": "30 जनवरी 17:00 से 31 जनवरी 17:00 तक 24 घंटे हैं। 1776 ÷ 24 = 74 km/h."
+   }
+  },
+  {
+   "id": "p24e90",
+   "section": "evs",
+   "concept": "evs_nature",
+   "q": {
+    "en": "In the following question, Assertion and Reason are followed. Read the statements carefully and choose the correct option from the following :\nAssertion : The curriculum of Environmental Studies is theme-based and each theme is interrelated.\nReason : The main reason for keeping the syllabus of Environmental Studies theme-based is that it creates a deep understanding of each theme and each theme begins with questions.",
+    "hi": "निम्नलिखित प्रश्न में, अभिकथन और कारण को आगे रखा गया है। कथनों को ध्यान से पढ़ें और निम्नलिखित में से सही विकल्प का चयन करें :\nअभिकथन : पर्यावरण अध्ययन की पाठ्यचर्या थीम पर आधारित है और प्रत्येक थीम अंतःसंबंधित हैं।\nकारण : पर्यावरण अध्ययन की पाठ्यचर्या को थीम आधारित रखने का सबसे मुख्य कारण है कि इससे हर थीम की गहरी समझ बनती है और हर थीम की शुरुआत सवालों से होती है।"
+   },
+   "options": {
+    "en": [
+     "Assertion is true but Reason is false.",
+     "Assertion is false but Reason is true.",
+     "Both Assertion and Reason are correct and Reason is the correct explanation of Assertion.",
+     "Assertion and Reason are correct but Reason is not the correct explanation of Assertion."
+    ],
+    "hi": [
+     "अभिकथन सत्य है लेकिन कारण असत्य है।",
+     "अभिकथन असत्य है परन्तु कारण सत्य है।",
+     "अभिकथन और कारण दोनों सही हैं और कारण, अभिकथन की सही व्याख्या है।",
+     "अभिकथन और कारण सही है लेकिन कारण, अभिकथन की सही व्याख्या नहीं है।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The EVS syllabus is built on six interrelated themes (Family and Friends, Food, Shelter, Water, Travel, Things We Make and Do). The official key accepts R as the explanation: themes build deep understanding and each begins with questions.",
+    "hi": "EVS पाठ्यचर्या छह अंतःसंबंधित थीमों पर आधारित है (परिवार और मित्र, भोजन, आवास, पानी, यात्रा, चीज़ें जो हम बनाते और करते हैं)। आधिकारिक कुंजी R को व्याख्या मानती है: थीम गहरी समझ बनाती हैं और हर थीम सवालों से शुरू होती है।"
+   }
+  }
+ ]
+}

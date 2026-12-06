@@ -1,0 +1,854 @@
+{
+ "id": "pyq24_maths",
+ "title": {
+  "en": "Past paper Dec 2024 · Maths",
+  "hi": "पिछला पेपर दिसं 2024 · गणित"
+ },
+ "description": {
+  "en": "CTET Paper 1, 14 Dec 2024 (real paper) · Mathematics, Q31–60 · 30 questions",
+  "hi": "CTET पेपर 1, 14 दिसंबर 2024 (असली प्रश्नपत्र) · गणित, प्रश्न 31–60 · 30 प्रश्न"
+ },
+ "suggestedMinutes": 30,
+ "questions": [
+  {
+   "id": "p24m31",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "What is the result when 7 kg 7 g is subtracted from 9 kg ?",
+    "hi": "9 kg में से 7 kg 7 g को घटाने पर क्या परिणाम प्राप्त होता है ?"
+   },
+   "options": {
+    "en": [
+     "1.93 kg",
+     "1.093 kg",
+     "1.3 kg",
+     "1.993 kg"
+    ],
+    "hi": [
+     "1.93 kg",
+     "1.093 kg",
+     "1.3 kg",
+     "1.993 kg"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "9 kg = 9000 g and 7 kg 7 g = 7007 g. 9000 − 7007 = 1993 g = 1.993 kg.",
+    "hi": "9 kg = 9000 g और 7 kg 7 g = 7007 g. 9000 − 7007 = 1993 g = 1.993 kg."
+   }
+  },
+  {
+   "id": "p24m32",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "In class III, 150 children were asked to name their one favourite fruit and results for 5 favourite fruits were written in the form of the following table :\nApple 28 · Guava 26 · Mangoes 44 · Banana 14 · Grapes 28\nChoose the correct option :",
+    "hi": "कक्षा III में 150 बच्चों से उनके पसंदीदा एक फल के बारे में पूछा गया और 5 पसंदीदा फलों के परिणामों को निम्न तालिका में लिखा गया :\nसेब 28 · अमरूद 26 · आम 44 · केला 14 · अंगूर 28\nसही विकल्प को चुनिए :"
+   },
+   "options": {
+    "en": [
+     "Equal number of children have Apple and Guava as their favourite fruit.",
+     "The difference between the number of childrens who like grapes and those who like bananas is 16.",
+     "The number of children who like Mangoes and Banana is two times the number of children who like Guava.",
+     "Ten children do not like any fruit given in the table."
+    ],
+    "hi": [
+     "सेब और अमरूद पसंद करने वाले बच्चों की संख्या समान है।",
+     "अंगूर और केलों को पसंद करने वाले बच्चों की संख्याओं का अंतर 16 है।",
+     "आम और केला पसंद करने वाले बच्चों की संख्या, अमरूद पसंद करने वाले बच्चों की संख्या की दुगुनी है।",
+     "10 बच्चे, इस तालिका में दिए गए किसी भी फल को पसंद नहीं करते हैं।"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The table adds up to 28 + 26 + 44 + 14 + 28 = 140, so 150 − 140 = 10 children chose none of these fruits. Grapes − banana = 14, and mango + banana = 58, not 52.",
+    "hi": "तालिका का योग 28 + 26 + 44 + 14 + 28 = 140 है, इसलिए 150 − 140 = 10 बच्चों ने इनमें से कोई फल नहीं चुना। अंगूर − केला = 14 और आम + केला = 58 है, 52 नहीं।"
+   }
+  },
+  {
+   "id": "p24m33",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Which of the following is least appropriate about Formative Assessment in mathematics classrooms ?",
+    "hi": "गणित की कक्षाओं में निम्नलिखित में से कौन-सा रचनात्मक आकलन के बारे में सबसे कम उपयुक्त है ?"
+   },
+   "options": {
+    "en": [
+     "It helps to identify students' misconceptions",
+     "It provides cumulative evaluations that helps to rank children",
+     "To check the progress of students during instructional activities",
+     "To identify students' conceptual understanding"
+    ],
+    "hi": [
+     "यह विद्यार्थियों की भ्रांतियों की पहचान करने में सहायता करता है",
+     "यह संचयी मूल्यांकन उपलब्ध कराता है जो कि बच्चों को श्रेणीबद्ध करने में सहायता करता है",
+     "निर्देशात्मक क्रियाकलापों के दौरान विद्यार्थियों की प्रगति को जाँचना",
+     "विद्यार्थियों की अवधारणात्मक समझ की पहचान करना"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Formative assessment happens during learning to find gaps and misconceptions. Cumulative evaluation for ranking is summative assessment.",
+    "hi": "रचनात्मक आकलन सीखने के दौरान कमियाँ और भ्रांतियाँ पहचानने के लिए होता है। रैंक देने के लिए संचयी मूल्यांकन योगात्मक आकलन है।"
+   }
+  },
+  {
+   "id": "p24m34",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "A person withdrew ₹ 4,560 from his bank account on 4th of a month and deposited ₹ 2,567 on 20th of the same month. If at the end of the month, balance is ₹ 3,125, then money (in ₹) at the start of the month in his account was :",
+    "hi": "एक व्यक्ति ने अपने बैंक के खाते में से किसी महीने की 4 तारीख को ₹ 4,560 निकाले और उसी महीने में 20 तारीख को ₹ 2,567 जमा करा दिए। यदि महीने के अंत में उसके खाते में ₹ 3,125 की धनराशि है, तो महीने के प्रारंभ में उसके खाते में कितनी धनराशि (₹ में) थी ?"
+   },
+   "options": {
+    "en": [
+     "5,128",
+     "5,118",
+     "4,998",
+     "5,213"
+    ],
+    "hi": [
+     "5,128",
+     "5,118",
+     "4,998",
+     "5,213"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Work backwards: 3,125 − 2,567 + 4,560 = 5,118.",
+    "hi": "उल्टा चलकर: 3,125 − 2,567 + 4,560 = 5,118."
+   }
+  },
+  {
+   "id": "p24m35",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "A primary class mathematics teacher gave his students the following problem to solve :\n“How many classes of 28 pupils would be needed for a school of 616 pupils ?”\nOne of the student solved the problem in the following way :\n1 Class = 28 Pupils\n10 → 280\n10 → 280\n2 → 56\n10 + 10 + 2 = 22 Classes (280 + 280 + 56 = 616)\nWhich of the following is most appropriate for the algorithm used by the student ?",
+    "hi": "प्राथमिक कक्षा के एक गणित के शिक्षक ने अपने विद्यार्थियों को निम्नलिखित समस्या हल करने को दी :\n“616 विद्यार्थियों के स्कूल के लिए 28 विद्यार्थियों वाली कितनी कक्षाओं की आवश्यकता होगी ?”\nएक विद्यार्थी ने समस्या को इस प्रकार हल किया :\n1 कक्षा = 28 विद्यार्थी\n10 → 280\n10 → 280\n2 → 56\n10 + 10 + 2 = 22 कक्षाएँ (280 + 280 + 56 = 616)\nनिम्नलिखित में से विद्यार्थी द्वारा उपयोग की गई कलनविधि के लिए कौन-सा सबसे उपयुक्त है ?"
+   },
+   "options": {
+    "en": [
+     "The student has used both the distributive and associative laws of division to solve the problem",
+     "The student has used an incorrect algorithm to solve the problem",
+     "The student has used the associative law of division across addition to solve the problem",
+     "The student has used the distributive law of division across addition to solve the problem"
+    ],
+    "hi": [
+     "विद्यार्थी ने समस्या हल करने के लिए विभाजन के वितरण और सहचर्य दोनों नियमों का उपयोग किया है",
+     "विद्यार्थी ने समस्या हल करने के लिए एक गलत कलनविधि का उपयोग किया है",
+     "विद्यार्थी ने समस्या हल करने के लिए योग पर विभाजन के सहचर्य नियम का उपयोग किया है",
+     "विद्यार्थी ने समस्या हल करने के लिए योग पर विभाजन के वितरण नियम का उपयोग किया है"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The student split 616 into 280 + 280 + 56 and divided each part by 28: (280 + 280 + 56) ÷ 28 = 10 + 10 + 2. That is division distributing over addition.",
+    "hi": "विद्यार्थी ने 616 को 280 + 280 + 56 में बाँटा और हर भाग को 28 से भाग दिया: (280 + 280 + 56) ÷ 28 = 10 + 10 + 2. यह योग पर विभाजन का वितरण नियम है।"
+   }
+  },
+  {
+   "id": "p24m36",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "A triangle having all sides of different lengths is called :",
+    "hi": "एक त्रिभुज जिसकी सभी भुजाएं अलग-अलग लम्बाइयों की होती हैं, कहलाता है :"
+   },
+   "options": {
+    "en": [
+     "A scalene triangle",
+     "A right triangle",
+     "An equilateral triangle",
+     "An isosceles triangle"
+    ],
+    "hi": [
+     "एक विषमबाहु त्रिभुज",
+     "एक समकोण त्रिभुज",
+     "एक समबाहु त्रिभुज",
+     "एक समद्विबाहु त्रिभुज"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Scalene: all three sides different. Isosceles: two equal. Equilateral: all three equal.",
+    "hi": "विषमबाहु: तीनों भुजाएँ अलग। समद्विबाहु: दो बराबर। समबाहु: तीनों बराबर।"
+   }
+  },
+  {
+   "id": "p24m37",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The sum of the prime numbers between 31 and 60 is :",
+    "hi": "31 और 60 के बीच की अभाज्य संख्याओं का योग है :"
+   },
+   "options": {
+    "en": [
+     "280",
+     "311",
+     "221",
+     "227"
+    ],
+    "hi": [
+     "280",
+     "311",
+     "221",
+     "227"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Primes between 31 and 60: 37, 41, 43, 47, 53, 59. Their sum is 280.",
+    "hi": "31 और 60 के बीच अभाज्य संख्याएँ: 37, 41, 43, 47, 53, 59. इनका योग 280 है।"
+   }
+  },
+  {
+   "id": "p24m38",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The product of the predecessor of 201 and the successor of 4781 is :",
+    "hi": "201 के पूर्ववर्ती और 4781 के परवर्ती का गुणनफल है :"
+   },
+   "options": {
+    "en": [
+     "965560",
+     "965650",
+     "956200",
+     "956400"
+    ],
+    "hi": [
+     "965560",
+     "965650",
+     "956200",
+     "956400"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Predecessor of 201 = 200, successor of 4781 = 4782. 200 × 4782 = 956400.",
+    "hi": "201 का पूर्ववर्ती = 200, 4781 का परवर्ती = 4782. 200 × 4782 = 956400."
+   }
+  },
+  {
+   "id": "p24m39",
+   "section": "maths",
+   "concept": "m_prenumber",
+   "q": {
+    "en": "What is the most appropriate cognitive skill that helps students to recognize and group shapes according to their attributes and properties?",
+    "hi": "वह कौन-सा सबसे उपयुक्त संज्ञानात्मक कौशल है जो विद्यार्थियों को उनके गुणों और विशेषताओं के अनुसार आकृतियों को पहचानने और वर्गीकृत करने में मदद करता है?"
+   },
+   "options": {
+    "en": [
+     "Conservation",
+     "Seriation",
+     "Classification",
+     "Reversibility"
+    ],
+    "hi": [
+     "संरक्षण",
+     "श्रेणीकरण",
+     "वर्गीकरण",
+     "प्रतिवर्त्यता"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Grouping objects by shared attributes is classification. Seriation is ordering by size or another quantity.",
+    "hi": "साझा गुणों के आधार पर समूह बनाना वर्गीकरण है। क्रमबद्धता (श्रेणीकरण) आकार आदि के अनुसार क्रम में लगाना है।"
+   }
+  },
+  {
+   "id": "p24m40",
+   "section": "maths",
+   "concept": "m_errors",
+   "q": {
+    "en": "Students feel difficulty in solving division problems because :",
+    "hi": "विद्यार्थियों को भाग की समस्याओं को हल करने में कठिनाई महसूस होती है क्योंकि :"
+   },
+   "options": {
+    "en": [
+     "division is just the inverse of multiplication.",
+     "division problems are more complex than multiplication problems.",
+     "for solving division problems students need to know addition, subtraction and multiplication thoroughly.",
+     "students are not interested in learning division."
+    ],
+    "hi": [
+     "भाग केवल गुणा का प्रतिलोम है।",
+     "भाग की समस्याएँ गुणा की समस्याओं की तुलना में अधिक जटिल हैं।",
+     "भाग की समस्याओं को हल करने के लिए विद्यार्थियों को जोड़, घटाव और गुणा को अच्छी तरह से जानने की आवश्यकता होती है।",
+     "विद्यार्थी भाग सीखने में रुचि नहीं रखते हैं।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "The division algorithm uses multiplication, subtraction and addition together, so a gap in any of them makes division hard.",
+    "hi": "भाग की विधि में गुणा, घटाव और जोड़ तीनों एक साथ लगते हैं, इसलिए इनमें से किसी में कमी हो तो भाग कठिन लगता है।"
+   }
+  },
+  {
+   "id": "p24m41",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Most II graders are able to add two quantities like four candies and three candies, but when asked to do 4 + 5 on a worksheet a large number of the same set of learners is unable to do so. What is the most appropriate explanation of this observation according to National Curriculum Framework 2005 ?",
+    "hi": "दूसरी कक्षा के अधिकांश शिक्षार्थी चार कैंडी और तीन कैंडी जैसी दो मात्राएँ जोड़ने में सक्षम होते हैं, लेकिन जब वर्कशीट पर 4 + 5 करने के लिए कहा जाता है तो अधिकांश वही शिक्षार्थी ऐसा करने में असमर्थ होते हैं। राष्ट्रीय पाठ्यचर्या रूपरेखा 2005 के अनुसार इसका क्या कारण है ?"
+   },
+   "options": {
+    "en": [
+     "Learners are not interested in learning real-life mathematics",
+     "The learners are not ready for the use of abstract mathematical symbols",
+     "Learners are not taught addition properly",
+     "Some learners are poor in mathematical skills"
+    ],
+    "hi": [
+     "शिक्षार्थी वास्तविक गणित सीखने में रुचि नहीं रखते हैं",
+     "शिक्षार्थी अमूर्त गणितीय प्रतीकों के उपयोग के लिए तैयार नहीं होते हैं",
+     "शिक्षार्थियों को योग ठीक से नहीं सिखाया जाता है",
+     "कुछ शिक्षार्थी गणितीय कौशल में कमजोर होते हैं"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The children can add concrete objects, so they understand addition. What they lack is readiness for abstract symbols; NCF 2005 asks teachers to move from concrete to abstract.",
+    "hi": "बच्चे ठोस वस्तुएँ जोड़ लेते हैं, यानी जोड़ समझते हैं। कमी अमूर्त प्रतीकों के लिए तैयारी की है; NCF 2005 ठोस से अमूर्त की ओर जाने को कहता है।"
+   }
+  },
+  {
+   "id": "p24m42",
+   "section": "maths",
+   "concept": "m_errors",
+   "q": {
+    "en": "A 3rd standard student, when asked to write one hundred and five in numeral form, s/he writes it as '1005'. This indicates that :",
+    "hi": "तीसरी कक्षा के एक विद्यार्थी से जब एक सौ पाँच को अंक के रूप में लिखने को कहा जाता है तो वह इसे '1005' लिखता / लिखती है। यह इंगित करता है :"
+   },
+   "options": {
+    "en": [
+     "s/he needs more help in understanding the concept of place value",
+     "s/he is unfit to learn mathematics",
+     "The student is a slow learner",
+     "s/he is mischievous"
+    ],
+    "hi": [
+     "उसे स्थानीय मान की अवधारणा को समझने में और सहायता की आवश्यकता है",
+     "वह गणित सीखने में अयोग्य है",
+     "विद्यार्थी सीखने में कमज़ोर है",
+     "वह शरारती है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Writing '100' then '5' side by side shows the child has not grasped place value. It is an error to work on, not a sign of inability.",
+    "hi": "'100' और फिर '5' साथ-साथ लिखना दिखाता है कि बच्चे ने स्थानीय मान नहीं समझा। यह सुधारने योग्य त्रुटि है, अयोग्यता का संकेत नहीं।"
+   }
+  },
+  {
+   "id": "p24m43",
+   "section": "maths",
+   "concept": "fractions",
+   "q": {
+    "en": "Which of the following statements is NOT true with respect to the concept of Fractions?",
+    "hi": "भिन्नों की अवधारणा के संदर्भ में निम्नलिखित में से कौन-सा कथन सत्य नहीं है?"
+   },
+   "options": {
+    "en": [
+     "It represents a part of a collection of same objects",
+     "The mathematical notation of a fraction can be represented as a ratio",
+     "It represents a part of a whole which is greater than 1",
+     "The mathematical notation of a fraction can be represented as a division problem"
+    ],
+    "hi": [
+     "यह एक समान वस्तुओं वाले समूह के भाग को निरूपित करता है",
+     "एक भिन्न का गणितीय चिन्ह (नोटेशन) एक अनुपात के रूप में निरूपित किया जा सकता है",
+     "यह एक पूर्ण का वह भाग निरूपित करता है जो कि '1' से बड़ा हो",
+     "एक भिन्न का गणितीय चिन्ह (नोटेशन) एक विभाजन समस्या को निरूपित करने के लिए किया जा सकता है"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A fraction can mean part of a whole, part of a collection, a ratio or a division. 'A part of a whole greater than 1' is not a correct description.",
+    "hi": "भिन्न का अर्थ पूर्ण का भाग, समूह का भाग, अनुपात या भाग (विभाजन) हो सकता है। 'पूर्ण का वह भाग जो 1 से बड़ा हो' सही वर्णन नहीं है।"
+   }
+  },
+  {
+   "id": "p24m44",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "Radha walks 3 km 725 m per day on Monday, Wednesday and Friday, whereas she walks 2 km 9 m per day on Tuesday and Thursday. Total distance covered by her from Monday to Friday is:",
+    "hi": "राधा सोमवार, बुधवार और शुक्रवार को प्रतिदिन 3 km 725 m चलती है, जबकि मंगलवार और बृहस्पतिवार को वह प्रतिदिन 2 km 9 m चलती है। उसके द्वारा सोमवार से शुक्रवार तक चली गई कुल दूरी है :"
+   },
+   "options": {
+    "en": [
+     "15.355 km",
+     "15.193 km",
+     "16.975 km",
+     "16.202 km"
+    ],
+    "hi": [
+     "15.355 km",
+     "15.193 km",
+     "16.975 km",
+     "16.202 km"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "3 × 3.725 = 11.175 km and 2 × 2.009 = 4.018 km. Total = 15.193 km. (Note 2 km 9 m = 2.009 km, not 2.9 km.)",
+    "hi": "3 × 3.725 = 11.175 km और 2 × 2.009 = 4.018 km. कुल = 15.193 km. (ध्यान दें 2 km 9 m = 2.009 km, 2.9 km नहीं।)"
+   }
+  },
+  {
+   "id": "p24m45",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "Jasmine said, “A rectangle has two pairs of opposite sides parallel; a square also has two pairs of opposite sides parallel and so does a parallelogram. So, both rectangle and square are also parallelograms.” Jasmine is at ______ stage of Van Hieles theory of geometric thinking.",
+    "hi": "जैसमीन ने कहा, “एक आयत में विपरीत भुजाओं के दो युग्म समानांतर होते हैं; एक वर्ग में भी विपरीत भुजाओं के दो युग्म समानांतर होते हैं और उसी प्रकार एक समानांतर चतुर्भुज में भी। इसलिए आयत और वर्ग दोनों ही समानांतर चतुर्भुज होंगे।” जैसमीन, वैन हैले के सिद्धांत के ज्यामितीय चिंतन के ______ स्तर पर है।"
+   },
+   "options": {
+    "en": [
+     "Formal Deduction",
+     "Visualization",
+     "Analysis",
+     "Relationships"
+    ],
+    "hi": [
+     "औपचारिक निगमन",
+     "दृश्यीकरण",
+     "विश्लेषण",
+     "संबंधों की समझ"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Relating classes of shapes by their properties (squares and rectangles are parallelograms) is level 2 of van Hiele: informal deduction, or relationships. Analysis only lists properties of one shape.",
+    "hi": "गुणों के आधार पर आकृतियों के वर्गों को जोड़ना (वर्ग और आयत समानांतर चतुर्भुज हैं) वैन हीले का स्तर 2 है: अनौपचारिक निगमन या संबंध। विश्लेषण में केवल एक आकृति के गुण बताए जाते हैं।"
+   }
+  },
+  {
+   "id": "p24m46",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The sum of the greatest and smallest six digit numbers that can be formed from the digits 5, 9, 0, 2, 8 and 6 (without repetition) is:",
+    "hi": "अंकों 5, 9, 0, 2, 8 और 6 से (बिना पुनरावर्ती के) 6 अंकों की बनाई जा सकने वाली सबसे बड़ी और सबसे छोटी संख्याओं का योग है :"
+   },
+   "options": {
+    "en": [
+     "1192290",
+     "1192209",
+     "1292290",
+     "1292209"
+    ],
+    "hi": [
+     "1192290",
+     "1192209",
+     "1292290",
+     "1292209"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Greatest = 986520. Smallest = 205689 (0 cannot be first, so it goes second). Sum = 1192209.",
+    "hi": "सबसे बड़ी = 986520. सबसे छोटी = 205689 (0 पहले नहीं आ सकता, इसलिए दूसरे स्थान पर)। योग = 1192209."
+   }
+  },
+  {
+   "id": "p24m47",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The missing numbers in the pattern 12, 14, 17, 13, 8, 14, 21, _, _ are respectively :",
+    "hi": "पैटर्न 12, 14, 17, 13, 8, 14, 21, _, _ में लुप्त दो संख्याएँ क्रमशः हैं :"
+   },
+   "options": {
+    "en": [
+     "14, 5",
+     "13, 4",
+     "15, 7",
+     "12, 3"
+    ],
+    "hi": [
+     "14, 5",
+     "13, 4",
+     "15, 7",
+     "12, 3"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The steps are +2, +3, −4, −5, +6, +7, so next come −8 and −9: 21 − 8 = 13, 13 − 9 = 4.",
+    "hi": "अंतर +2, +3, −4, −5, +6, +7 हैं, इसलिए आगे −8 और −9: 21 − 8 = 13, 13 − 9 = 4."
+   }
+  },
+  {
+   "id": "p24m48",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The smallest four-digit number which is a multiple of 6, 7 and 4 is :",
+    "hi": "चार अंकों की वह न्यूनतम संख्या, जो 6, 7 और 4 का गुणज है, निम्न है :"
+   },
+   "options": {
+    "en": [
+     "1006",
+     "1008",
+     "1000",
+     "1002"
+    ],
+    "hi": [
+     "1006",
+     "1008",
+     "1000",
+     "1002"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "LCM of 6, 7 and 4 is 84. The first multiple of 84 with four digits is 84 × 12 = 1008.",
+    "hi": "6, 7 और 4 का लघुत्तम समापवर्त्य 84 है। 84 का पहला चार अंकों वाला गुणज 84 × 12 = 1008 है।"
+   }
+  },
+  {
+   "id": "p24m49",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "Which of the following has a definite length ?",
+    "hi": "निम्न में से किस की एक निश्चित लम्बाई होती है ?"
+   },
+   "options": {
+    "en": [
+     "a ray",
+     "a plane",
+     "a line",
+     "a line segment"
+    ],
+    "hi": [
+     "एक किरण",
+     "एक समतल",
+     "एक रेखा",
+     "एक रेखाखंड"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "A line segment has two end points, so its length can be measured. A ray and a line go on endlessly.",
+    "hi": "रेखाखंड के दो अंत बिंदु होते हैं, इसलिए उसकी लंबाई मापी जा सकती है। किरण और रेखा अनंत तक जाती हैं।"
+   }
+  },
+  {
+   "id": "p24m50",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Which of the following is most appropriate for including open ended questions in mathematics class ?",
+    "hi": "गणित की कक्षा में मुक्त सिरे वाले प्रश्नों को समाकलित करने के लिए निम्नलिखित में से क्या सबसे अधिक उपयुक्त है ?"
+   },
+   "options": {
+    "en": [
+     "These questions develop critical thinking in students",
+     "Answers to these questions are not given in the book",
+     "These questions take more time to solve",
+     "These questions are not easy to copy from each other"
+    ],
+    "hi": [
+     "ये प्रश्न विद्यार्थियों में आलोचनात्मक चिंतन का विकास करते हैं",
+     "इन प्रश्नों के उत्तर पुस्तक में नहीं दिए होते",
+     "इन प्रश्नों को हल करने में समय अधिक लगता है",
+     "इन प्रश्नों की एक-दूसरे से नकल करना आसान नहीं है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Open-ended questions allow many answers and methods, which builds critical and creative thinking.",
+    "hi": "मुक्त-अंत प्रश्नों के कई उत्तर और तरीके हो सकते हैं, जिससे आलोचनात्मक और सृजनात्मक चिंतन विकसित होता है।"
+   }
+  },
+  {
+   "id": "p24m51",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Which of the following statements are true with respect to 'Data handling' ?",
+    "hi": "'आँकड़ों का प्रबंधन' के संबंध में निम्नलिखित में से कौन-सा सही है ?"
+   },
+   "options": {
+    "en": [
+     "A line graph is used to show comparison among categories of data.",
+     "A histogram is used to compare the parts of a whole.",
+     "A graphical representation of data is easier to understand when there is a trend or comparison to be shown.",
+     "A bar graph displays data that changes continuously over periods of time."
+    ],
+    "hi": [
+     "एक रेखा-आलेख आँकड़ों की विभिन्न श्रेणियों के बीच तुलना करने के काम आता है।",
+     "एक आयत चित्र किसी एक संपूर्ण के विभिन्न भागों की तुलना करने के लिए उपयोग किया जाता है।",
+     "आँकड़ों का आलेखों द्वारा प्रदर्शन समझने में बहुत आसान होता है, जब भी आँकड़ों का रूझान या तुलना दिखानी हो।",
+     "एक दंड-आलेख ऐसे आँकड़ें प्रस्तुत करता है, जो समय के साथ-साथ लगातार बदलते रहते हैं।"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Graphs make trends and comparisons easy to see. The others are mixed up: bar graphs compare categories, pie charts show parts of a whole, line graphs show change over time.",
+    "hi": "आलेख से रुझान और तुलना आसानी से दिखती है। बाकी विकल्प उलटे हैं: दंड-आलेख श्रेणियों की तुलना, पाई चार्ट पूर्ण के भाग, और रेखा-आलेख समय के साथ बदलाव दिखाता है।"
+   }
+  },
+  {
+   "id": "p24m52",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "How many planks of size 2 m × 35 cm × 8 cm can be made from a wooden block 8 m long, 70 cm wide and 40 cm thick ?",
+    "hi": "8 m लम्बे, 70 cm चौड़े और 40 cm मोटे लकड़ी के एक ब्लॉक से 2 m × 35 cm × 8 cm माप वाले कितने फट्टे बनाए जा सकते हैं ?"
+   },
+   "options": {
+    "en": [
+     "45",
+     "40",
+     "50",
+     "48"
+    ],
+    "hi": [
+     "45",
+     "40",
+     "50",
+     "48"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Along each side: 800 ÷ 200 = 4, 70 ÷ 35 = 2, 40 ÷ 8 = 5. So 4 × 2 × 5 = 40 planks.",
+    "hi": "हर भुजा के साथ: 800 ÷ 200 = 4, 70 ÷ 35 = 2, 40 ÷ 8 = 5. इसलिए 4 × 2 × 5 = 40 फट्टे।"
+   }
+  },
+  {
+   "id": "p24m53",
+   "section": "maths",
+   "concept": "m_errors",
+   "q": {
+    "en": "A child solved a problem : 1/2 + 1/3 = 2/5. What is the most appropriate inference drawn from the solution ?",
+    "hi": "एक बच्चे ने प्रश्न हल किया : 1/2 + 1/3 = 2/5 । इस हल से सबसे उपयुक्त क्या निष्कर्ष निकाला जा सकता है ?"
+   },
+   "options": {
+    "en": [
+     "Child does not know how to represent fractions on number line",
+     "Child has extended the concept of addition of natural numbers to addition of fractions",
+     "Child does not know addition of numbers",
+     "Child does not know how to take L.C.M."
+    ],
+    "hi": [
+     "बच्चा नहीं जानता कि भिन्नों को संख्या रेखा पर कैसे प्रदर्शित किया जाता है",
+     "बच्चे ने प्राकृतिक संख्याओं के जोड़ की अवधारणा को भिन्नों के जोड़ तक विस्तारिक किया है",
+     "बच्चे को संख्याओं को जोड़ना नहीं आता है",
+     "बच्चे को लघुत्तम समापवर्त्य लेना नहीं आता है"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Adding tops and bottoms separately (1+1, 2+3) applies whole-number addition to fractions. It is an overgeneralisation, not a lack of addition skill.",
+    "hi": "अंश और हर को अलग-अलग जोड़ना (1+1, 2+3) पूर्ण संख्याओं के जोड़ को भिन्नों पर लगाना है। यह अति-सामान्यीकरण है, जोड़ न आना नहीं।"
+   }
+  },
+  {
+   "id": "p24m54",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "According to National Education Policy 2020 Mathematics and Computational Thinking is to be given increased importance as :",
+    "hi": "राष्ट्रीय शिक्षा नीति 2020 गणित और कम्प्यूटेशनल सोच के महत्व को बढ़ावा देती हैं क्योंकि :"
+   },
+   "options": {
+    "en": [
+     "It is foundational to evolving technologies like Artificial Intelligence (AI), machine learning and Data Science etc",
+     "It can be a substitute for a teacher",
+     "It is the most difficult aspect of learning in school",
+     "It is foundational to human survival"
+    ],
+    "hi": [
+     "यह एआई (AI), मशीन लर्निंग और डेटा साइंस आदि जैसी उभरती हुई तकनीकों का आधार है",
+     "यह एक शिक्षक का स्थान ले सकता है",
+     "यह स्कूल में सीखने का सबसे कठिन पहलू है",
+     "यह मानव अस्तित्व के लिए मूलभूत है"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "NEP 2020 stresses mathematics and computational thinking because they underpin fields such as AI, machine learning and data science.",
+    "hi": "NEP 2020 गणित और कम्प्यूटेशनल सोच पर ज़ोर देती है क्योंकि ये AI, मशीन लर्निंग और डेटा साइंस जैसे क्षेत्रों का आधार हैं।"
+   }
+  },
+  {
+   "id": "p24m55",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "According to National Curriculum Framework 2005 mathematics teachers need to shift towards :\n(a) Promoting memorization and rigorous algorithms\n(b) Mathematical reasoning and logic\n(c) Becoming sole authority for right answers\nChoose the correct option :",
+    "hi": "राष्ट्रीय पाठ्यचर्या रूपरेखा 2005 के अनुसार गणित के शिक्षकों को इस ओर ध्यान केंद्रित करने की ज़रूरत है :\n(a) संस्मरण और गहन रूप से एल्गोरिदम को बढ़ावा देना\n(b) गणितीय तर्क विचार\n(c) सही उत्तरों के लिए एकमात्र अधिकारी बनना\nसही विकल्प चुनें :"
+   },
+   "options": {
+    "en": [
+     "Only (b)",
+     "(b) and (c)",
+     "Only (a)",
+     "(a) and (b)"
+    ],
+    "hi": [
+     "केवल (b)",
+     "(b) और (c)",
+     "केवल (a)",
+     "(a) और (b)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "NCF 2005 wants mathematics to build reasoning and logic, not rote algorithms, and wants the teacher as a facilitator rather than the sole authority on answers.",
+    "hi": "NCF 2005 चाहता है कि गणित तर्क और चिंतन विकसित करे, रटी हुई विधियाँ नहीं, और शिक्षक उत्तरों का एकमात्र अधिकारी नहीं बल्कि सहायक बने।"
+   }
+  },
+  {
+   "id": "p24m56",
+   "section": "maths",
+   "concept": "measurement",
+   "q": {
+    "en": "Which one of the following is the most effective way to introduce the concept of area to fourth graders ?",
+    "hi": "चौथी कक्षा के बच्चों को क्षेत्र की अवधारणा से परिचित कराने का सबसे प्रभावी तरीका कौन-सा है ?"
+   },
+   "options": {
+    "en": [
+     "Formula based method",
+     "Approximation and Estimation",
+     "Tessellations",
+     "Abacus"
+    ],
+    "hi": [
+     "सूत्र आधारित विधि",
+     "सन्निकटन और अनुमान",
+     "टेसेलेशन (टाइलिंग)",
+     "गिनतारा"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Covering a surface with tiles without gaps (tessellation) shows directly that area is the amount of surface covered. Formulas come later.",
+    "hi": "किसी सतह को बिना खाली जगह के टाइलों से ढकना (टेसेलेशन) सीधे दिखाता है कि क्षेत्रफल ढकी गई सतह की माप है। सूत्र बाद में आते हैं।"
+   }
+  },
+  {
+   "id": "p24m57",
+   "section": "maths",
+   "concept": "fractions",
+   "q": {
+    "en": "The value of 4/7 + 5/14 – 7/8 is :",
+    "hi": "4/7 + 5/14 – 7/8 का मान है :"
+   },
+   "options": {
+    "en": [
+     "3/56",
+     "5/56",
+     "3/14",
+     "5/28"
+    ],
+    "hi": [
+     "3/56",
+     "5/56",
+     "3/14",
+     "5/28"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "With denominator 56: 32/56 + 20/56 − 49/56 = 3/56.",
+    "hi": "हर 56 लेकर: 32/56 + 20/56 − 49/56 = 3/56."
+   }
+  },
+  {
+   "id": "p24m58",
+   "section": "maths",
+   "concept": "geometry",
+   "q": {
+    "en": "Which of the following letters has two lines of symmetry ?",
+    "hi": "निम्न में से किस अक्षर की दो सममिति रेखाएं हैं ?"
+   },
+   "options": {
+    "en": [
+     "E",
+     "U",
+     "H",
+     "B"
+    ],
+    "hi": [
+     "E",
+     "U",
+     "H",
+     "B"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "H has a vertical and a horizontal line of symmetry. E and B have only a horizontal one; U has only a vertical one.",
+    "hi": "H में एक ऊर्ध्वाधर और एक क्षैतिज सममिति रेखा है। E और B में केवल क्षैतिज, U में केवल ऊर्ध्वाधर रेखा है।"
+   }
+  },
+  {
+   "id": "p24m59",
+   "section": "maths",
+   "concept": "m_methods",
+   "q": {
+    "en": "Which of the following is NOT related to Indian mathematics ?",
+    "hi": "निम्नलिखित में से कौन-सा भारतीय गणित से संबंधित नहीं है ?"
+   },
+   "options": {
+    "en": [
+     "Surya Siddhant",
+     "Baudhayan Sulba Sutra",
+     "Lilavati",
+     "Charak Samhita"
+    ],
+    "hi": [
+     "सूर्य सिद्धांत",
+     "बौधायन शुल्ब सूत्र",
+     "लीलावती",
+     "चरक संहिता"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Charak Samhita is an Ayurveda (medicine) text. Surya Siddhanta, the Baudhayana Sulba Sutra and Lilavati are works of Indian mathematics and astronomy.",
+    "hi": "चरक संहिता आयुर्वेद (चिकित्सा) का ग्रंथ है। सूर्य सिद्धांत, बौधायन शुल्ब सूत्र और लीलावती भारतीय गणित व खगोलशास्त्र के ग्रंथ हैं।"
+   }
+  },
+  {
+   "id": "p24m60",
+   "section": "maths",
+   "concept": "numbers",
+   "q": {
+    "en": "The difference of the place values of 5 and 7 in the number 352876 is :",
+    "hi": "संख्या 352876 में 5 और 7 के स्थानीय मानों का अंतर है :"
+   },
+   "options": {
+    "en": [
+     "49997",
+     "50007",
+     "49930",
+     "49993"
+    ],
+    "hi": [
+     "49997",
+     "50007",
+     "49930",
+     "49993"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "In 352876, 5 is in the ten-thousands place (50000) and 7 in the tens place (70). 50000 − 70 = 49930.",
+    "hi": "352876 में 5 दस हज़ार के स्थान पर (50000) और 7 दहाई के स्थान पर (70) है। 50000 − 70 = 49930."
+   }
+  }
+ ]
+}
