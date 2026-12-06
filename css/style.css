@@ -271,3 +271,8 @@ a.btn { text-decoration: none; }
 .moved { padding: 4px 14px; }
 .moved .list-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .next-card { background: var(--blue-soft); }
+/* My progress: Concepts / Results tabs */
+.ptabs { display: flex; gap: 4px; background: var(--blue-soft); border-radius: 12px; padding: 4px; margin: 12px 0 10px; }
+.ptabs a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 9px; text-decoration: none; color: var(--blue); font-weight: 600; font-size: 15px; }
+.ptabs a.on { background: var(--card); box-shadow: 0 1px 3px rgba(16,24,40,.12); }
+.list-row .pill { white-space: nowrap; }
