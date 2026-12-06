@@ -162,6 +162,13 @@
   const L = obj => (obj && typeof obj === "object") ? (obj[S.lang] || obj.en || "") : (obj || "");
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const secName = id => { const s = S.exam && (S.exam.sections || []).find(x => x.id === id); return s ? L(s.name) : id; };
+  // A section with "onlyFor": ["hi"] in exam.json (CTET: the Hindi language paper) is only used when the user's
+  // language is one of those. Someone reading in English then never gets Hindi-paper questions, concepts or notes.
+  const sectionOn = id => {
+    const s = S.exam && (S.exam.sections || []).find(x => x.id === id);
+    return !s || !Array.isArray(s.onlyFor) || s.onlyFor.includes(S.lang);
+  };
+  const qOn = q => q && sectionOn(q.section);
   const fill = (str, vals) => String(str).replace(/\{(\w+)\}/g, (m, k) => (k in vals ? vals[k] : m));
   const examShort = () => S.exam ? L(S.exam.short || S.exam.name) : "";
   const examOf = a => (a && a.exam_id) || LEGACY_EXAM;
@@ -212,13 +219,19 @@
       const run = Store.local.get(runKey(id, VIRTUAL[id].mode), null);
       return buildVirtual(id, (run && run.qids) || [], run && run.concept);
     }
-    if (S.setCache[id]) return S.setCache[id];
+    if (S.setCache[id]) return withLang(S.setCache[id]);
     await loadBase();
     const meta = S.index.sets.find(s => s.id === id);
     if (!meta) throw new Error("Unknown set " + id);
     const data = await getJSON(examPath("sets/" + meta.file));
     S.setCache[id] = data;
-    return data;
+    return withLang(data);
+  }
+
+  // A fixed set without the questions of sections turned off for the user's language (see sectionOn).
+  function withLang(data) {
+    const qs = data.questions || [];
+    return qs.every(qOn) ? data : { ...data, questions: qs.filter(qOn) };
   }
 
   // ---------- generated tests (full mock, daily weak-area quiz) ----------
@@ -240,8 +253,11 @@
     const m = (S.exam && S.exam.mock) || {};
     const pattern = (Array.isArray(m.pattern) && m.pattern.length ? m.pattern : (S.exam.sections || []).map(x => ({ section: x.id, count: 30 })))
       .filter(p => p && p.section && p.count > 0);
-    const total = pattern.reduce((n, p) => n + p.count, 0);
-    return { pattern, total, minutes: Number(m.minutes) || total };
+    const full = pattern.reduce((n, p) => n + p.count, 0);
+    const mine = pattern.filter(p => sectionOn(p.section));   // e.g. no Hindi paper for someone reading in English
+    const total = mine.reduce((n, p) => n + p.count, 0);
+    const minutes = Number(m.minutes) || full;
+    return { pattern: mine, total, minutes: full ? Math.max(1, Math.round(minutes * total / full)) : minutes };
   }
 
   // Every question in the listed sets plus the practice pool, by id.
@@ -260,7 +276,7 @@
     let title = VIRTUAL[id].title;
     const c = concept && S.concepts && S.concepts[concept];
     if (id === "drill" && c) title = { en: title.en + " · " + (c.name.en || concept), hi: title.hi + " · " + (c.name.hi || c.name.en || concept) };
-    return { id, title, virtual: true, questions: qids.map(x => all[x]).filter(Boolean) };
+    return { id, title, virtual: true, questions: qids.map(x => all[x]).filter(qOn) };
   }
   // Latest result per question id across past attempts (newest first): {qid: correct}.
   function lastAnswers() {
@@ -346,9 +362,9 @@
   }
   // Concepts that have questions in this exam's bank (counts come from the loaded sets, else every concept counts).
   function bankConcepts() {
-    const ids = Object.keys(S.concepts || {});
+    const ids = Object.keys(S.concepts || {}).filter(c => sectionOn(S.concepts[c].section));
     if (!S.allQ) return ids;
-    const has = new Set(Object.values(S.allQ).map(q => q.concept));
+    const has = new Set(Object.values(S.allQ).filter(qOn).map(q => q.concept));
     return ids.filter(c => has.has(c));
   }
   // The 3 concepts the next smart practice will lean on most (among concepts already tried).
@@ -386,7 +402,7 @@
     };
     const pool = {};
     all.forEach(q => {
-      if (!S.concepts[q.concept]) return;
+      if (!S.concepts[q.concept] || !qOn(q)) return;
       if (opts.sections && !opts.sections.includes(q.section)) return;
       if (opts.concept && q.concept !== opts.concept) return;
       (pool[q.concept] = pool[q.concept] || []).push(q);
@@ -427,7 +443,7 @@
   function paperPlan() {
     const m = mockPattern();
     const f = m.total > PAPER_MAX ? PAPER_MAX / m.total : 1;
-    const pattern = m.pattern.map(p => ({ section: p.section, count: Math.max(1, Math.round(p.count * f)) }));
+    const pattern = m.pattern.map(p => ({ section: p.section, count: Math.max(1, Math.floor(p.count * f)) }));
     const total = pattern.reduce((n, p) => n + p.count, 0);
     return { pattern, total, minutes: Math.max(1, Math.round(m.minutes * total / m.total)) };
   }
@@ -769,7 +785,7 @@
         const runN = run ? Object.keys(run.answers || {}).length : 0;
         const parts = [];
         if (last) parts.push(`<b class="${pct(last) >= PASS ? "ok" : "low"}">${last.score}/${last.total} · ${pct(last)}%</b> · ${esc(fmtWhen(last.created_at))}${mine.length > 1 ? ` · ${esc(t("best"))} ${best}%` : ""}`);
-        if (run) parts.push(`<b class="wip">${esc(t("inProgress"))} ${runN}/${s.count}</b>`);
+        if (run) parts.push(`<b class="wip">${esc(t("inProgress"))} ${runN}/${run.total || s.count}</b>`);
         if (!parts.length) parts.push(esc(t("notTried")));
         const icon = mode === "exam" ? "📝" : "⚡";
         return `<div class="mode-row">
@@ -1115,7 +1131,7 @@
         Store.local.remove(key); continue;
       }
       if (run.mode === "exam") continue;              // exam mode is only finished by Submit
-      if (Object.keys(run.answers || {}).length < s.count) continue;
+      if (Object.keys(run.answers || {}).length < (run.total || s.count)) continue;
       try {
         const set = await loadSet(s.id);
         if (set.questions.some(q => run.answers[q.id] === undefined)) continue;
@@ -1312,12 +1328,12 @@
 
   // ---------- REVISION NOTES (data/notes.json, format in AGENTS.md) ----------
   async function loadNotes() {
-    if (S.notes) return S.notes;
+    if (S.notes) return S.notes.filter(x => sectionOn(x.id));
     try {
       const d = await getJSON(examPath("notes.json"));
       const list = (d && Array.isArray(d.sections)) ? d.sections.filter(x => x && x.id) : [];
       if (list.length) S.notes = list;
-      return list;
+      return list.filter(x => sectionOn(x.id));
     } catch (e) { console.warn(e); return []; }   // not written yet: the page says so
   }
   // Language array with fallback to English when the chosen language has none.
@@ -1367,7 +1383,7 @@
     const pool = await loadPool();
     const c = S.concepts[concept];
     const seen = new Set(excludeIds || []);
-    let queue = shuffle(pool.filter(q => q.concept === concept && !seen.has(q.id)));
+    let queue = shuffle(pool.filter(q => q.concept === concept && qOn(q) && !seen.has(q.id)));
     // also use other sets' questions on the same concept (not the current run's)
     for (const s of S.index.sets) {
       try {
