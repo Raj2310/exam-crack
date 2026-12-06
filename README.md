@@ -72,7 +72,7 @@ If the phone is offline, the attempt is kept in the browser and sent to the data
 The paths below are inside the exam's folder, for example `data/exams/ctet-p1/`.
 
 1. Copy `sets/_template.json` to `sets/set6.json` and fill in the questions. For each question:
-   - `id`: unique across all files, e.g. `s3_01`. Set ids like `set3` should use only letters, digits and `_` (no hyphens).
+   - `id`: unique across all files, e.g. `s3_01`. Exception: a compilation set such as `pyq_common.json` repeats past-paper questions as exact copies with their original ids, so progress counts them once. Set ids like `set3` should use only letters, digits and `_` (no hyphens).
    - `section`: one of the section ids in the exam's `exam.json` (CTET: `cdp`, `maths`, `evs`, `english`, `hindi`)
    - `concept`: a key from the exam's `concepts.json`, e.g. `piaget`, `m_errors`, `evs_geo`. This drives the concept note and "Practise similar questions". To add a new concept, add a new key to `concepts.json`.
    - `q`, `options`, `explain`: give `en`, and `hi` if you have it. If `hi` is missing, English is shown.
