@@ -16,7 +16,7 @@ She picks a question set, answers multiple-choice questions, and gets feedback s
 ## Hard constraints (don't break these)
 
 1. **No build tooling.** Plain HTML/CSS/vanilla JS plus JSON. No frameworks, bundlers or npm dependencies. It must work by dropping the files on GitHub Pages.
-2. **Routes use plain hash names:** `#home`, `#history`, `#quiz-<setId>-<index>`, `#result-<attemptId>`, `#login`, `#signup`. Don't switch to `#/path` style. The app is also previewed inside claude.ai artifacts, which only pass plain `#name` hashes.
+2. **Routes use plain hash names:** `#home`, `#history`, `#quiz-<setId>-<index>`, `#result-<attemptId>`, `#notes`, `#notes-<sectionId>`, `#login`, `#signup`. Don't switch to `#/path` style. The app is also previewed inside claude.ai artifacts, which only pass plain `#name` hashes.
 3. **No `alert()`, `confirm()` or `prompt()`.** Embedded viewers block them. Use the in-page `askConfirm()` sheet in `js/app.js`.
 4. **Escape all data before inserting HTML.** Use `esc()` on every question, option, explanation and concept string. Data files may later be edited by hand.
 5. **Wrap every localStorage call in try/catch.** Use `Store.local.get/set/remove`, which already does this.
@@ -38,6 +38,7 @@ data/sets/set2.json        Set 2 (25 questions)
 data/sets/_template.json   template for a new set (not listed in index.json)
 data/practice-pool.json    {questions:[...]} — 84 extra questions used only by "Practise similar"
 data/concepts.json         {conceptId: {name{en,hi}, section, note{en,hi}}} — 33 concepts
+data/notes.json            revision notes, one page per section (optional: the Notes page says so if it is missing)
 supabase/schema.sql        tables: attempts, practice_events; RLS policies; view concept_progress
 tools/validate_sets.py     validates sets, pool and concepts (run before every commit that touches data/)
 README.md                  human setup guide (GitHub Pages, Supabase, adding sets)
@@ -77,6 +78,29 @@ concept_stats: {concept: {right, total}}, section_stats: {section: {right, total
 ```
 `client_id` is unique in the database. A `409` on insert counts as already saved, which makes re-sync safe.
 
+### Revision notes (`data/notes.json`)
+```json
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "cdp",                                  // cdp | maths | evs | english | hindi ([A-Za-z0-9_], used in #notes-<id>)
+      "title": {"en": "...", "hi": "..."},
+      "intro": {"en": "...", "hi": "..."},          // optional, one or two lines
+      "blocks": [
+        {
+          "heading": {"en": "...", "hi": "..."},
+          "points":  {"en": ["...", "..."], "hi": ["...", "..."]},   // bullet points
+          "tip":     {"en": "...", "hi": "..."},    // optional one-line exam tip, shown highlighted
+          "concepts": ["piaget"]                    // optional concept ids → "Practise" buttons
+        }
+      ]
+    }
+  ]
+}
+```
+Plain text only (no HTML or Markdown); everything is rendered with `esc()`. If `hi` is missing the page falls back to `en`. The `english` section keeps English text in both fields and `hindi` keeps Hindi in both, as in the exam. Unknown concept ids are ignored.
+
 ### practice_event
 `{student, question_id, concept, correct, created_at}`
 
@@ -86,6 +110,11 @@ concept_stats: {concept: {right, total}}, section_stats: {section: {right, total
 - **Quiz:** the in-progress run is saved in localStorage under `ctet_run_<student>_<setId>` (instant) or `..._<setId>_exam` (exam), so each mode can be resumed separately. `ctet_mode` holds the mode of the quiz being taken, so the `#quiz-` route stays mode-free. Instant runs are saved as attempts as soon as every question is answered (and on load if Finish was never tapped); exam runs only on Submit. There is a timer, a progress bar and a question palette.
   - In *instant* mode, an answer locks after one tap and the feedback panel shows the verdict, the correct answer, `explain`, and the concept note (`<details>`, open when wrong), plus a "Practise similar" button.
   - In *exam* mode, answers can be changed and there is no feedback until the test is submitted.
+- **Exam practice card (home, above the sets):** three generated tools that are not files in `data/sets/` (ids `mock` and `weak` are reserved; don't use them for set files).
+  - *Full mock test* (`mock`, exam mode): 150 questions in 150 minutes, 30 each from cdp, hindi, english, maths, evs (in that order), drawn from every listed set plus the practice pool, unseen questions first. A short section is topped up from the others. The chosen ids are kept in the run (`run.qids`, `run.limit` in seconds); the clock counts down and the test is submitted automatically at 0. For long tests the palette folds into a `<details>` and Submit is available from any question.
+  - *Daily weak-area quiz* (`weak`, instant mode): 10 questions on the concepts with the worst accuracy in the last 20 attempts (local + database), 2 per concept, preferring questions last answered wrong, then unseen ones. Disabled until there is at least one wrong answer; shows "Done today" after a run today.
+  - *Revision notes:* `#notes` lists the sections in `data/notes.json`, `#notes-<id>` shows one; concept ids become Practise buttons. A missing file shows a "not ready yet" message.
+  - Results of `mock`/`weak` are saved like any attempt (`set_id` = `mock`/`weak`); the result page rebuilds the question list from `answers[].qid`.
 - **Practise similar:** a modal draws questions with the same `concept` from the practice pool, plus other sets' questions (never from the set currently being attempted). Each answer is logged with `Store.logPractice`.
 - **Results:** score, pass/fail against `passPercent`, feedback text by score band (≥80, ≥pass, ≥pass−15, lower), weakest and strongest section, section bars, weak concepts with notes and practice buttons, and a full answer review.
 - **History:** Supabase rows merged with local rows (deduplicated by id). If the database is not set up, it shows local rows only.

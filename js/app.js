@@ -51,7 +51,14 @@
       err_confirmOn: "Account created, but it needs email confirmation before you can log in. Please contact us.",
       err_rateLimit: "Too many tries. Please wait a few minutes and try again.",
       err_network: "No internet connection. Please check it and try again.",
-      err_unknown: "Something went wrong. Please try again."
+      err_unknown: "Something went wrong. Please try again.",
+      tools: "Exam practice", mockTitle: "Full mock test", mockDesc: "150 questions · 150 minutes · like the real Paper 1",
+      left: "left", timeUp: "Time is up. Your test was submitted automatically.", allQs: "All questions",
+      weakQuiz: "Daily weak-area quiz", weakQuizDesc: "10 quick questions on the concepts you miss most",
+      weakNeedData: "Finish a set first. Then this quiz picks your weak concepts.", doneToday: "Done today",
+      notes: "Revision notes", notesDesc: "One-page summaries for every section", open: "Open",
+      notesMissing: "The revision notes are not ready yet. Please check back soon.", allNotes: "All notes", examTip: "Exam tip",
+      topicsN: "topics"
     },
     hi: {
       hello: "नमस्ते", sub: "एक सेट चुनें। हर उत्तर तुरंत जाँचा जाएगा, साथ में कारण और उससे जुड़ी अवधारणा भी।",
@@ -96,7 +103,14 @@
       err_confirmOn: "खाता बन गया, लेकिन लॉग इन से पहले ईमेल पुष्टि ज़रूरी है। कृपया हमसे संपर्क करें।",
       err_rateLimit: "बहुत अधिक प्रयास हो गए। कुछ मिनट रुककर फिर से कोशिश करें।",
       err_network: "इंटरनेट कनेक्शन नहीं है। कृपया जाँचें और फिर से कोशिश करें।",
-      err_unknown: "कुछ गड़बड़ हो गई। कृपया फिर से कोशिश करें।"
+      err_unknown: "कुछ गड़बड़ हो गई। कृपया फिर से कोशिश करें।",
+      tools: "परीक्षा अभ्यास", mockTitle: "पूर्ण मॉक टेस्ट", mockDesc: "150 प्रश्न · 150 मिनट · असली पेपर 1 की तरह",
+      left: "बाकी", timeUp: "समय समाप्त। आपका टेस्ट अपने-आप जमा हो गया।", allQs: "सभी प्रश्न",
+      weakQuiz: "दैनिक कमज़ोर-क्षेत्र क्विज़", weakQuizDesc: "जिन अवधारणाओं में सबसे ज़्यादा गलती होती है, उन पर 10 छोटे प्रश्न",
+      weakNeedData: "पहले कोई सेट पूरा करें। फिर यह क्विज़ आपकी कमज़ोर अवधारणाएँ चुनेगा।", doneToday: "आज हो गया",
+      notes: "रिवीज़न नोट्स", notesDesc: "हर खंड का एक पेज का सारांश", open: "खोलें",
+      notesMissing: "रिवीज़न नोट्स अभी तैयार नहीं हैं। कृपया थोड़ी देर बाद देखें।", allNotes: "सभी नोट्स", examTip: "परीक्षा टिप",
+      topicsN: "विषय"
     }
   };
 
@@ -127,6 +141,10 @@
   }
   async function loadPool() { if (!S.pool) S.pool = (await getJSON("data/practice-pool.json")).questions; return S.pool; }
   async function loadSet(id) {
+    if (VIRTUAL[id]) {   // mock test / weak-area quiz: the question list lives in the saved run
+      const run = Store.local.get(runKey(id, VIRTUAL[id].mode), null);
+      return buildVirtual(id, (run && run.qids) || []);
+    }
     if (S.setCache[id]) return S.setCache[id];
     await loadBase();
     const meta = S.index.sets.find(s => s.id === id);
@@ -135,6 +153,80 @@
     S.setCache[id] = data;
     return data;
   }
+
+  // ---------- generated tests (full mock, daily weak-area quiz) ----------
+  // They are not files in data/sets: questions are drawn from every set and the practice pool when
+  // the test starts, and the chosen ids are kept in the run (run.qids) and in the attempt's answers.
+  const VIRTUAL = {
+    mock: { mode: "exam", minutes: 150, title: { en: "Full mock test", hi: "पूर्ण मॉक टेस्ट" } },
+    weak: { mode: "instant", title: { en: "Daily weak-area quiz", hi: "दैनिक कमज़ोर-क्षेत्र क्विज़" } }
+  };
+  const MOCK_ORDER = ["cdp", "hindi", "english", "maths", "evs"];   // CDP, Language I, Language II, Maths, EVS
+  const MOCK_PER_SECTION = 30, WEAK_COUNT = 10;
+
+  // Every question in the listed sets plus the practice pool, by id.
+  async function allQuestions() {
+    if (S.allQ) return S.allQ;
+    await loadBase();
+    const map = {};
+    for (const s of S.index.sets) {
+      try { (await loadSet(s.id)).questions.forEach(q => { map[q.id] = map[q.id] || q; }); } catch (e) { console.warn(e); }
+    }
+    try { (await loadPool()).forEach(q => { map[q.id] = map[q.id] || q; }); } catch (e) { console.warn(e); }
+    return (S.allQ = map);
+  }
+  async function buildVirtual(id, qids) {
+    const all = await allQuestions();
+    return { id, title: VIRTUAL[id].title, virtual: true, questions: qids.map(x => all[x]).filter(Boolean) };
+  }
+  // Latest result per question id across past attempts (newest first): {qid: correct}.
+  function lastAnswers() {
+    const seen = {};
+    homeAttempts().forEach(a => (a.answers || []).forEach(r => { if (!(r.qid in seen)) seen[r.qid] = Boolean(r.correct); }));
+    return seen;
+  }
+  // 30 per section in exam order, questions not seen before first. If a section is short, the gap
+  // is filled from the other sections so the paper still has 150 questions when the bank allows it.
+  async function pickMock() {
+    const all = Object.values(await allQuestions());
+    const seen = lastAnswers();
+    const fresh = qs => shuffle(qs).sort((x, y) => (x.id in seen) - (y.id in seen));
+    const bySec = {}, picked = {};
+    MOCK_ORDER.forEach(s => { bySec[s] = fresh(all.filter(q => q.section === s)); picked[s] = bySec[s].splice(0, MOCK_PER_SECTION); });
+    let gap = MOCK_ORDER.reduce((n, s) => n + MOCK_PER_SECTION - picked[s].length, 0);
+    while (gap > 0) {
+      const donor = MOCK_ORDER.filter(s => bySec[s].length).sort((x, y) => bySec[y].length - bySec[x].length)[0];
+      if (!donor) break;
+      picked[donor].push(bySec[donor].shift()); gap--;
+    }
+    return MOCK_ORDER.flatMap(s => picked[s].map(q => q.id));
+  }
+  // Concepts missed most in the last 20 attempts (worst accuracy first), then up to 2 questions each:
+  // questions last answered wrong, then ones never seen, then the rest.
+  async function pickWeak() {
+    const agg = {};
+    homeAttempts().slice(0, 20).forEach(a => Object.entries(a.concept_stats || {}).forEach(([c, v]) => {
+      agg[c] = agg[c] || { right: 0, total: 0 }; agg[c].right += v.right; agg[c].total += v.total;
+    }));
+    const concepts = Object.entries(agg).filter(([, v]) => v.right < v.total)
+      .sort((x, y) => (x[1].right / x[1].total) - (y[1].right / y[1].total) || (y[1].total - y[1].right) - (x[1].total - x[1].right))
+      .map(([c]) => c);
+    if (!concepts.length) return [];
+    const all = Object.values(await allQuestions());
+    const last = lastAnswers();
+    const rank = q => (last[q.id] === false ? 0 : !(q.id in last) ? 1 : 2);
+    const lists = concepts.map(c => shuffle(all.filter(q => q.concept === c)).sort((x, y) => rank(x) - rank(y)));
+    const out = [];
+    for (let round = 0; out.length < WEAK_COUNT && lists.some(l => l.length); round++) {
+      for (const l of lists) {
+        // first pass: 2 per concept, weakest first; later passes take one more from any concept left
+        const take = round === 0 ? 2 : 1;
+        for (let k = 0; k < take && l.length && out.length < WEAK_COUNT; k++) out.push(l.shift().id);
+      }
+    }
+    return shuffle(out);
+  }
+  const isToday = iso => new Date(iso).toDateString() === new Date().toDateString();
 
   // ---------- language button ----------
   const langBtn = document.getElementById("langBtn");
@@ -210,6 +302,8 @@
       if ((m = h.match(/^quiz-([A-Za-z0-9_]+)-(\d+)$/))) return renderQuiz(m[1], parseInt(m[2], 10));
       if (h.startsWith("result-")) return renderResult(h.slice(7));
       if (h === "history") return renderHistory();
+      if (h === "notes") return renderNotes(null);
+      if ((m = h.match(/^notes-([A-Za-z0-9_]+)$/))) return renderNotes(m[1]);
       await finalizeCompletedRuns();
       return renderHome();
     } catch (e) {
@@ -388,6 +482,41 @@
       </div>`;
     }).join("");
 
+    // Full mock test, daily weak-area quiz and revision notes, above the sets.
+    const pctOf = a => Math.round(100 * a.score / a.total);
+    const toolRow = (id, icon, name, desc, extra) => {
+      const v = VIRTUAL[id], mode = v.mode;
+      const mine = attempts.filter(a => a.set_id === id && a.total > 0);
+      const last = mine[0] || null;
+      let run = Store.local.get(runKey(id, mode), null);
+      if (run && (run.saved || !Object.keys(run.answers || {}).length)) run = null;
+      const parts = [];
+      if (extra && extra.today) parts.push(`<b class="ok">✓ ${esc(t("doneToday"))}</b>`);
+      if (last) parts.push(`<b class="${pctOf(last) >= PASS ? "ok" : "low"}">${last.score}/${last.total} · ${pctOf(last)}%</b> · ${esc(fmtWhen(last.created_at))}`);
+      if (run) parts.push(`<b class="wip">${esc(t("inProgress"))} ${Object.keys(run.answers).length}/${run.total}</b>${run.limit ? ` · ⏱ ${fmtTime(run.limit - run.elapsed)} ${esc(t("left"))}` : ""}`);
+      if (!parts.length) parts.push(esc(desc));
+      const off = extra && extra.disabled;
+      return `<div class="mode-row">
+        <div class="mode-info"><div class="mode-name">${icon} ${esc(name)}</div><div class="mode-status">${parts.join(" · ")}</div></div>
+        <div class="mode-btns">
+          ${run ? `<button class="btn icon" data-restart="${id}" data-m="${mode}" title="${esc(t("restart"))}" aria-label="${esc(t("restart"))}">↺</button>
+            <button class="btn primary" data-resume="${id}" data-m="${mode}">${esc(t("resume"))}</button>`
+            : `<button class="btn" data-start="${id}" data-m="${mode}" ${off ? "disabled" : ""}>${esc(last ? t("again") : t("start"))}</button>`}
+        </div>
+      </div>`;
+    };
+    const hasWeak = attempts.some(a => Object.values(a.concept_stats || {}).some(v => v.right < v.total));
+    const toolsHtml = `<div class="sets-head"><h2>${esc(t("tools"))}</h2></div>
+      <div class="card set-card tools-card">
+        ${toolRow("mock", "⏱️", t("mockTitle"), t("mockDesc"))}
+        ${toolRow("weak", "🎯", t("weakQuiz"), hasWeak ? t("weakQuizDesc") : t("weakNeedData"),
+          { disabled: !hasWeak, today: attempts.some(a => a.set_id === "weak" && isToday(a.created_at)) })}
+        <div class="mode-row">
+          <div class="mode-info"><div class="mode-name">📘 ${esc(t("notes"))}</div><div class="mode-status">${esc(t("notesDesc"))}</div></div>
+          <div class="mode-btns"><a class="btn secondary" href="#notes">${esc(t("open"))}</a></div>
+        </div>
+      </div>`;
+
     const weak = weakConceptsFromHistory();
     const weakHtml = weak.length ? `<h2>${esc(t("weakTitle"))}</h2><div class="muted small">${esc(t("weakHelp"))}</div>
       <div class="card">${weak.map(([c, v]) => `<div class="list-row"><span>${esc(L(S.concepts[c] && S.concepts[c].name) || c)}</span>
@@ -398,6 +527,7 @@
           <div class="field"><input id="nameInput" value="${esc(S.student)}" placeholder="${esc(t("name"))}" aria-label="${esc(t("name"))}"><button class="btn secondary" id="saveName">${esc(t("save"))}</button></div>
       </div>`}
       ${perfBar(attempts)}
+      ${toolsHtml}
       <div class="sets-head"><h2>${esc(t("sets"))}</h2><span class="muted small">${esc(t("modesHelp"))}</span></div>
       ${setsHtml}
       ${weakHtml}
@@ -433,9 +563,17 @@
   }
 
   async function startSet(id, mode) {
+    const v = VIRTUAL[id];
+    if (v) mode = v.mode;
     if (mode) setMode(mode);
-    const set = await loadSet(id);
-    const run = { id: uid(), set_id: id, mode: S.mode, started: Date.now(), elapsed: 0, answers: {}, pos: 0, total: set.questions.length };
+    let set, extra = {};
+    if (v) {
+      const qids = id === "mock" ? await pickMock() : await pickWeak();
+      if (!qids.length) return go("#home");
+      extra = { qids, limit: v.minutes ? v.minutes * 60 : 0 };
+      set = { questions: qids };
+    } else set = await loadSet(id);
+    const run = { id: uid(), set_id: id, mode: S.mode, started: Date.now(), elapsed: 0, answers: {}, pos: 0, total: set.questions.length, ...extra };
     Store.local.set(runKey(id, S.mode), run);
     go(`#quiz-${id}-0`);
   }
@@ -445,12 +583,17 @@
 
   async function renderQuiz(setId, pos) {
     stopTimer();
-    const set = await loadSet(setId);
+    if (VIRTUAL[setId]) setMode(VIRTUAL[setId].mode);
     let run = Store.local.get(runKey(setId, S.mode), null);
     if (!run) { await startSet(setId, S.mode); return; }
+    const set = await loadSet(setId);
+    // Timed test (full mock): the clock counts down and the test is submitted when it reaches 0.
+    const limit = run.limit || 0;
+    if (limit && !run.saved && run.elapsed >= limit) return finishRun(set, run, true);
     const key = runKey(setId, run.mode);
     S.run = run;
     const qs = set.questions;
+    if (!qs.length) { Store.local.remove(key); return go("#home"); }   // generated test whose questions are gone
     pos = Math.min(Math.max(0, pos || 0), qs.length - 1);
     run.pos = pos; Store.local.set(key, run);
     const q = qs[pos];
@@ -479,16 +622,20 @@
     }).join("");
 
     const last = pos === qs.length - 1;
+    const clockText = () => limit ? fmtTime(limit - run.elapsed) + " " + t("left") : fmtTime(run.elapsed);
+    const long = qs.length > 40;   // full mock: fold the palette away and offer Submit from any question
     app.innerHTML = `
       <div class="quiz-head">
-        <div class="quiz-meta"><span>${esc(L(set.title))} · ${esc(secName(q.section))}</span><span>⏱ <span id="clock">${fmtTime(run.elapsed)}</span></span></div>
+        <div class="quiz-meta"><span>${esc(L(set.title))} · ${esc(secName(q.section))}</span><span>⏱ <span id="clock"${limit && limit - run.elapsed < 300 ? ' class="low"' : ""}>${esc(clockText())}</span></span></div>
         <div class="progress"><div style="width:${Math.round(100 * answered / qs.length)}%"></div></div>
       </div>
       <div class="muted small">${esc(t("q"))} ${pos + 1} ${esc(t("of"))} ${qs.length}</div>
       <div class="qtext">${esc(L(q.q))}</div>
       <div class="options">${optHtml}</div>
       <div id="fb"></div>
-      <div class="palette">${palette}</div>
+      ${long ? `<details class="palette-fold"><summary>${esc(t("allQs"))} · ${answered}/${qs.length} ${esc(t("answeredN"))}</summary><div class="palette">${palette}</div></details>
+        ${last ? "" : `<button class="btn ghost block" id="submitAny">${esc(t("submit"))}</button>`}`
+        : `<div class="palette">${palette}</div>`}
       <div class="navbar"><div class="inner">
         <button class="btn ghost" id="prevBtn" ${pos === 0 ? "disabled" : ""}>‹ ${esc(t("prev"))}</button>
         ${last ? `<button class="btn" id="finishBtn">${esc(instant ? t("finish") : t("submit"))}</button>`
@@ -501,8 +648,10 @@
     let tick = Date.now();
     if (!run.saved) S.timer = setInterval(() => {
       const now = Date.now(); run.elapsed += (now - tick) / 1000; tick = now;
-      const el = document.getElementById("clock"); if (el) el.textContent = fmtTime(run.elapsed);
+      const el = document.getElementById("clock");
+      if (el) { el.textContent = clockText(); if (limit) el.classList.toggle("low", limit - run.elapsed < 300); }
       Store.local.set(key, run);
+      if (limit && run.elapsed >= limit) { stopTimer(); finishRun(set, run, true); }
     }, 1000);
 
     app.querySelectorAll(".opt").forEach(b => b.onclick = () => {
@@ -525,6 +674,7 @@
     const prev = document.getElementById("prevBtn"); if (prev) prev.onclick = () => go(`#quiz-${setId}-${pos - 1}`);
     const next = document.getElementById("nextBtn"); if (next) next.onclick = () => go(`#quiz-${setId}-${pos + 1}`);
     const fin = document.getElementById("finishBtn"); if (fin) fin.onclick = () => finishRun(set, run);
+    const any = document.getElementById("submitAny"); if (any) any.onclick = () => finishRun(set, run);
   }
 
   function showFeedback(q, ans, allDone, onDone) {
@@ -545,12 +695,14 @@
     if (allDone) document.getElementById("doneBtn").onclick = onDone;
   }
 
-  async function finishRun(set, run) {
+  // timeUp: the timed test ran out, so submit without asking.
+  async function finishRun(set, run, timeUp) {
     if (run.saved) { stopTimer(); Store.local.remove(runKey(set.id, run.mode)); return go("#result-" + run.saved); }
     const qs = set.questions;
     const unanswered = qs.filter(q => run.answers[q.id] === undefined).length;
-    if (unanswered && !(await askConfirm(t("confirmSubmit") + ` (${unanswered} ${t("unanswered")})`))) return;
+    if (!timeUp && unanswered && !(await askConfirm(t("confirmSubmit") + ` (${unanswered} ${t("unanswered")})`))) return;
     stopTimer();
+    if (timeUp) { closeModal(); run.elapsed = Math.min(run.elapsed, run.limit || run.elapsed); Store.local.set("ctet_timeup", run.id); }
     const attempt = await saveRun(set, run);
     Store.local.remove(runKey(set.id, run.mode));
     go("#result-" + attempt.id);
@@ -583,6 +735,10 @@
   // Tests where every question was answered but Finish was never tapped (e.g. instant mode
   // before auto-save existed) are saved as finished. Runs already saved are cleared away.
   async function finalizeCompletedRuns() {
+    Object.keys(VIRTUAL).forEach(id => {
+      const k = runKey(id, VIRTUAL[id].mode), r = Store.local.get(k, null);
+      if (r && r.saved) Store.local.remove(k);
+    });
     for (const s of S.index.sets) for (const mode of MODES) {
       const key = runKey(s.id, mode);
       const run = Store.local.get(key, null);
@@ -631,7 +787,7 @@
   async function renderResult(id) {
     const a = await findAttempt(id);
     if (!a) return renderHome();
-    const set = await loadSet(a.set_id);
+    const set = VIRTUAL[a.set_id] ? await buildVirtual(a.set_id, a.answers.map(x => x.qid)) : await loadSet(a.set_id);
     const byId = Object.fromEntries(set.questions.map(q => [q.id, q]));
     const pct = Math.round(100 * a.score / a.total);
     const fb = pct >= 80 ? t("fbGreat") : pct >= PASS ? t("fbPass") : pct >= PASS - 15 ? t("fbNear") : t("fbLow");
@@ -640,6 +796,7 @@
     const weak = Object.entries(a.concept_stats || {}).filter(([, v]) => v.right < v.total)
       .sort((x, y) => (x[1].right / x[1].total) - (y[1].right / y[1].total));
     const lastSave = Store.local.get("ctet_last_save", null);
+    const timedOut = Store.local.get("ctet_timeup", null) === a.id;
 
     const review = a.answers.map((r, i) => {
       const q = byId[r.qid]; if (!q) return "";
@@ -657,6 +814,7 @@
 
     app.innerHTML = `
       <h1>${esc(t("result"))} · ${esc(L(set.title))}</h1>
+      ${timedOut ? `<div class="notice">⏱ ${esc(t("timeUp"))}</div>` : ""}
       <div class="card score">
         <div class="big">${a.score}/${a.total}</div>
         <div class="pct">${pct}% · ${esc(t("dur"))} ${Math.max(1, Math.round(a.duration_sec / 60))} ${esc(t("min"))}</div>
@@ -685,6 +843,7 @@
       <div class="muted small" style="margin-top:10px">${esc(lastSave === "db" ? t("savedDB") : Store.hasDB() ? t("savedLocal") : t("dbOff"))}</div>
     `;
     Store.local.remove("ctet_last_save");
+    if (timedOut) Store.local.remove("ctet_timeup");
     app.querySelectorAll("[data-practice]").forEach(b => b.onclick = () => openPractice(b.dataset.practice, a.answers.map(x => x.qid)));
     document.getElementById("againBtn").onclick = () => startSet(a.set_id);
     window.scrollTo(0, 0);
@@ -698,7 +857,7 @@
       const pct = Math.round(100 * a.score / a.total);
       const d = new Date(a.created_at);
       const setMeta = S.index.sets.find(s => s.id === a.set_id);
-      return `<div class="list-row"><div><b>${esc(setMeta ? L(setMeta.title) : a.set_title)}</b>
+      return `<div class="list-row"><div><b>${esc(setMeta ? L(setMeta.title) : VIRTUAL[a.set_id] ? L(VIRTUAL[a.set_id].title) : a.set_title)}</b>
         <div class="muted small">${d.toLocaleDateString()} ${d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} · ${esc(a.mode === "exam" ? t("exam") : t("instant"))}</div></div>
         <div style="text-align:right"><span class="pill ${pct >= PASS ? "green" : "red"}">${a.score}/${a.total} · ${pct}%</span><br>
         <a href="#result-${encodeURIComponent(a.id)}" class="small">${esc(t("view"))}</a></div></div>`;
@@ -707,6 +866,55 @@
       <div class="card">${rows || esc(t("historyEmpty"))}</div>
       ${r.source === "local" ? `<div class="notice">${esc(Store.hasDB() ? t("savedLocal") : t("dbOff"))}</div>` : ""}
       <a class="btn ghost block" href="#home">${esc(t("home"))}</a>`;
+  }
+
+  // ---------- REVISION NOTES (data/notes.json, format in AGENTS.md) ----------
+  async function loadNotes() {
+    if (S.notes) return S.notes;
+    try {
+      const d = await getJSON("data/notes.json");
+      const list = (d && Array.isArray(d.sections)) ? d.sections.filter(x => x && x.id) : [];
+      if (list.length) S.notes = list;
+      return list;
+    } catch (e) { console.warn(e); return []; }   // not written yet: the page says so
+  }
+  // Language array with fallback to English when the chosen language has none.
+  const LA = obj => { if (!obj || typeof obj !== "object") return []; const v = obj[S.lang]; return Array.isArray(v) && v.length ? v : (Array.isArray(obj.en) ? obj.en : []); };
+
+  async function renderNotes(id) {
+    app.innerHTML = `<h1>📘 ${esc(t("notes"))}</h1><div class="loading">…</div>`;
+    const list = await loadNotes();
+    const back = `<div class="btn-row" style="margin-top:16px">
+      ${id ? `<a class="btn secondary" href="#notes">${esc(t("allNotes"))}</a>` : ""}<a class="btn ghost" href="#home">${esc(t("home"))}</a></div>`;
+    const sec = id ? list.find(x => x.id === id) : null;
+    if (!list.length || (id && !sec)) {
+      app.innerHTML = `<h1>📘 ${esc(t("notes"))}</h1><div class="card">${esc(t("notesMissing"))}</div>${back}`;
+      return;
+    }
+    if (!id) {
+      app.innerHTML = `<h1>📘 ${esc(t("notes"))}</h1><div class="muted small">${esc(t("notesDesc"))}</div>
+        ${list.map(x => `<a class="card note-link" href="#notes-${esc(x.id)}">
+          <span class="nl-title">${esc(L(x.title) || secName(x.id))}</span>
+          <span class="nl-sub">${L(x.intro) ? esc(L(x.intro)) : `${(x.blocks || []).length} ${esc(t("topicsN"))}`}</span>
+        </a>`).join("")}${back}`;
+      window.scrollTo(0, 0);
+      return;
+    }
+    const blocks = (sec.blocks || []).map(b => {
+      const pts = LA(b.points);
+      const cs = (b.concepts || []).filter(c => S.concepts[c]);
+      return `<div class="card note-block">
+        ${L(b.heading) ? `<h3>${esc(L(b.heading))}</h3>` : ""}
+        ${pts.length ? `<ul>${pts.map(p => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}
+        ${L(b.tip) ? `<div class="note-tip">💡 <b>${esc(t("examTip"))}:</b> ${esc(L(b.tip))}</div>` : ""}
+        ${cs.length ? `<div class="note-concepts">${cs.map(c => `<button class="btn secondary" data-practice="${esc(c)}">🔁 ${esc(L(S.concepts[c].name))}</button>`).join("")}</div>` : ""}
+      </div>`;
+    }).join("");
+    app.innerHTML = `<h1>📘 ${esc(L(sec.title) || secName(sec.id))}</h1>
+      ${L(sec.intro) ? `<div class="muted">${esc(L(sec.intro))}</div>` : ""}
+      ${blocks}${back}`;
+    app.querySelectorAll("[data-practice]").forEach(b => b.onclick = () => openPractice(b.dataset.practice, []));
+    window.scrollTo(0, 0);
   }
 
   // ---------- PRACTICE SIMILAR (modal) ----------
