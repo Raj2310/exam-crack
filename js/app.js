@@ -59,6 +59,18 @@
       left: "left", timeUp: "Time is up. Your test was submitted automatically.", allQs: "All questions",
       weakQuiz: "Daily weak-area quiz", weakQuizDesc: "10 quick questions on the concepts you miss most",
       weakNeedData: "Finish a set first. Then this quiz picks your weak concepts.", doneToday: "Done today",
+      forYou: "For you · updates after every answer", smartTitle: "Smart practice", smartBtn: "Start · {n} questions",
+      focusLbl: "Today's focus:", plusStrong: "+ a few strong ones to keep sharp",
+      coldStart: "First time? It starts with a mix of every topic to find your level.",
+      paperTitle: "Smart paper", paperBtn: "Smart paper · {n} q · {m} min", drillTitle: "Concept drill",
+      resumeN: "Resume {a}/{b}", myConcepts: "My concepts",
+      lvl_weak: "Weak", lvl_improving: "Improving", lvl_strong: "Strong", lvl_new: "New",
+      conceptsHelp: "How well you know each topic. The score is how often you answer it right, and recent answers count more. It starts at 50 and settles after a few answers.",
+      weakestFirst: "Weakest first", answersN: "{n} answers", oneAnswer: "1 answer", notTriedC: "Not tried yet",
+      practiseBtn: "Practise", notesBtn: "Notes", practiseWeak: "Practise my weak concepts",
+      why_weak: "Picked because {c} is one of your weak concepts ({p}%).", why_improving: "{c} is improving ({p}%). One more push.",
+      why_new: "New topic for you: {c}.", why_strong: "Keeping a strong concept sharp: {c} ({p}%).", why_review: "You missed this one before. Try it again.",
+      moved: "Concepts that moved", nextSmart: "Next smart practice", nextUp: "Next up:", noMoved: "No change yet.",
       notes: "Revision notes", notesDesc: "One-page summaries for every section", open: "Open",
       notesMissing: "The revision notes are not ready yet. Please check back soon.", allNotes: "All notes", examTip: "Exam tip",
       topicsN: "topics", recommended: "Recommended",
@@ -113,6 +125,18 @@
       left: "बाकी", timeUp: "समय समाप्त। आपका टेस्ट अपने-आप जमा हो गया।", allQs: "सभी प्रश्न",
       weakQuiz: "दैनिक कमज़ोर-क्षेत्र क्विज़", weakQuizDesc: "जिन अवधारणाओं में सबसे ज़्यादा गलती होती है, उन पर 10 छोटे प्रश्न",
       weakNeedData: "पहले कोई सेट पूरा करें। फिर यह क्विज़ आपकी कमज़ोर अवधारणाएँ चुनेगा।", doneToday: "आज हो गया",
+      forYou: "आपके लिए · हर उत्तर के बाद अपडेट", smartTitle: "स्मार्ट अभ्यास", smartBtn: "शुरू करें · {n} प्रश्न",
+      focusLbl: "आज का फोकस:", plusStrong: "+ कुछ मज़बूत अवधारणाएँ भी",
+      coldStart: "पहली बार? शुरुआत हर विषय के मिले-जुले प्रश्नों से होगी, ताकि आपका स्तर पता चले।",
+      paperTitle: "स्मार्ट पेपर", paperBtn: "स्मार्ट पेपर · {n} प्रश्न · {m} मिनट", drillTitle: "अवधारणा अभ्यास",
+      resumeN: "जारी रखें {a}/{b}", myConcepts: "मेरी अवधारणाएँ",
+      lvl_weak: "कमज़ोर", lvl_improving: "सुधार पर", lvl_strong: "मज़बूत", lvl_new: "नई",
+      conceptsHelp: "आप हर विषय कितना जानते हैं। स्कोर बताता है कि आप कितनी बार सही उत्तर देते हैं, हाल के उत्तर ज़्यादा गिने जाते हैं। यह 50 से शुरू होता है और कुछ उत्तरों के बाद स्थिर होता है।",
+      weakestFirst: "सबसे कमज़ोर पहले", answersN: "{n} उत्तर", oneAnswer: "1 उत्तर", notTriedC: "अभी तक नहीं किया",
+      practiseBtn: "अभ्यास", notesBtn: "नोट्स", practiseWeak: "मेरी कमज़ोर अवधारणाओं का अभ्यास",
+      why_weak: "यह प्रश्न इसलिए चुना गया क्योंकि {c} आपकी कमज़ोर अवधारणा है ({p}%)।", why_improving: "{c} में सुधार हो रहा है ({p}%)। थोड़ा और।",
+      why_new: "आपके लिए नया विषय: {c}।", why_strong: "मज़बूत अवधारणा को ताज़ा रखने के लिए: {c} ({p}%)।", why_review: "यह प्रश्न पहले गलत हुआ था। फिर से कोशिश करें।",
+      moved: "जिन अवधारणाओं में बदलाव हुआ", nextSmart: "अगला स्मार्ट अभ्यास", nextUp: "आगे:", noMoved: "अभी कोई बदलाव नहीं।",
       notes: "रिवीज़न नोट्स", notesDesc: "हर खंड का एक पेज का सारांश", open: "खोलें",
       notesMissing: "रिवीज़न नोट्स अभी तैयार नहीं हैं। कृपया थोड़ी देर बाद देखें।", allNotes: "सभी नोट्स", examTip: "परीक्षा टिप",
       topicsN: "विषय", recommended: "सुझाया गया",
@@ -186,7 +210,7 @@
   async function loadSet(id) {
     if (VIRTUAL[id]) {   // mock test / weak-area quiz: the question list lives in the saved run
       const run = Store.local.get(runKey(id, VIRTUAL[id].mode), null);
-      return buildVirtual(id, (run && run.qids) || []);
+      return buildVirtual(id, (run && run.qids) || [], run && run.concept);
     }
     if (S.setCache[id]) return S.setCache[id];
     await loadBase();
@@ -202,9 +226,14 @@
   // the test starts, and the chosen ids are kept in the run (run.qids) and in the attempt's answers.
   const VIRTUAL = {
     mock: { mode: "exam", title: { en: "Full mock test", hi: "पूर्ण मॉक टेस्ट" } },   // length and time come from exam.json
-    weak: { mode: "instant", title: { en: "Daily weak-area quiz", hi: "दैनिक कमज़ोर-क्षेत्र क्विज़" } }
+    // Personalised tests built from the user's concept mastery (see "concept mastery" below).
+    smart: { mode: "instant", title: { en: "Smart practice", hi: "स्मार्ट अभ्यास" } },
+    paper: { mode: "exam", title: { en: "Smart paper", hi: "स्मार्ट पेपर" } },
+    drill: { mode: "instant", title: { en: "Concept drill", hi: "अवधारणा अभ्यास" } },
+    // Old daily weak-area quiz: replaced by Smart practice. Kept so its saved results still show.
+    weak: { mode: "instant", legacy: true, title: { en: "Daily weak-area quiz", hi: "दैनिक कमज़ोर-क्षेत्र क्विज़" } }
   };
-  const WEAK_COUNT = 10;
+  const SMART_COUNT = 15, DRILL_COUNT = 10, PAPER_MAX = 50;
   // The exam's mock pattern: [{section, count}] in paper order, and the time in minutes.
   // Without a "mock" block in exam.json: 30 per section, one minute per question.
   function mockPattern() {
@@ -226,9 +255,12 @@
     try { (await loadPool()).forEach(q => { map[q.id] = map[q.id] || q; }); } catch (e) { console.warn(e); }
     return (S.allQ = map);
   }
-  async function buildVirtual(id, qids) {
+  async function buildVirtual(id, qids, concept) {
     const all = await allQuestions();
-    return { id, title: VIRTUAL[id].title, virtual: true, questions: qids.map(x => all[x]).filter(Boolean) };
+    let title = VIRTUAL[id].title;
+    const c = concept && S.concepts && S.concepts[concept];
+    if (id === "drill" && c) title = { en: title.en + " · " + (c.name.en || concept), hi: title.hi + " · " + (c.name.hi || c.name.en || concept) };
+    return { id, title, virtual: true, questions: qids.map(x => all[x]).filter(Boolean) };
   }
   // Latest result per question id across past attempts (newest first): {qid: correct}.
   function lastAnswers() {
@@ -254,32 +286,180 @@
     }
     return order.flatMap(s => picked[s].map(q => q.id));
   }
-  // Concepts missed most in the last 20 attempts (worst accuracy first), then up to 2 questions each:
-  // questions last answered wrong, then ones never seen, then the rest.
-  async function pickWeak() {
-    const agg = {};
-    homeAttempts().slice(0, 20).forEach(a => Object.entries(a.concept_stats || {}).forEach(([c, v]) => {
-      agg[c] = agg[c] || { right: 0, total: 0 }; agg[c].right += v.right; agg[c].total += v.total;
-    }));
-    const concepts = Object.entries(agg).filter(([, v]) => v.right < v.total)
-      .sort((x, y) => (x[1].right / x[1].total) - (y[1].right / y[1].total) || (y[1].total - y[1].right) - (x[1].total - x[1].right))
-      .map(([c]) => c);
-    if (!concepts.length) return [];
-    const all = Object.values(await allQuestions());
-    const last = lastAnswers();
-    const rank = q => (last[q.id] === false ? 0 : !(q.id in last) ? 1 : 2);
-    const lists = concepts.map(c => shuffle(all.filter(q => q.concept === c)).sort((x, y) => rank(x) - rank(y)));
-    const out = [];
-    for (let round = 0; out.length < WEAK_COUNT && lists.some(l => l.length); round++) {
-      for (const l of lists) {
-        // first pass: 2 per concept, weakest first; later passes take one more from any concept left
-        const take = round === 0 ? 2 : 1;
-        for (let k = 0; k < take && l.length && out.length < WEAK_COUNT; k++) out.push(l.shift().id);
-      }
-    }
-    return shuffle(out);
+  // ---------- concept mastery (the adaptive loop) ----------
+  // Every answered question (any mode, plus "Practise similar") is an answer event. A concept's mastery is a
+  // smoothed, recency-weighted accuracy:
+  //   weight of an answer w = 0.5 ^ (age in days / 21)           (a 3-week-old answer counts half)
+  //   mastery m = (2 + Σ w·correct) / (4 + Σ w)                  (starts at 50%; one lucky answer can't make it 100%)
+  //   confidence n = Σ w                                          (effective number of recent answers)
+  // Levels: New (n < 3), Weak (m < 50%), Strong (m ≥ 75% and n ≥ 5), otherwise Improving.
+  const HALF_LIFE_DAYS = 21, PRIOR_RIGHT = 2, PRIOR_TOTAL = 4, DAY = 86400000;
+  const EXPLORE_SHARE = 0.2;   // share of a smart set drawn from Strong concepts
+  const BLANK = { m: 0.5, n: 0, count: 0, right: 0, last: 0 };
+
+  // All answer events for the current user and exam: events logged on this device and in the database
+  // (answer_events), plus older history that has no events yet: finished attempts' answers and
+  // "Practise similar" answers. Skipped questions don't count.
+  function answerEvents() {
+    const u = who();
+    const map = new Map();
+    const remote = S.remoteEvents && S.user && S.remoteEvents.key === S.user.id + "|" + S.examId ? S.remoteEvents.list : [];
+    remote.concat(Store.answerLog(u).filter(e => examOf(e) === S.examId)).forEach(e => map.set(e.id, e));
+    const list = [...map.values()];
+    const runs = new Set(list.map(e => e.run_id).filter(Boolean));
+    const keys = new Set(list.map(e => e.question_id + "|" + e.answered_at));
+    homeAttempts().forEach(a => {
+      if (runs.has(a.id)) return;
+      (a.answers || []).forEach(r => {
+        if (r.choice === null || r.choice === undefined) return;
+        list.push({ question_id: r.qid, concept: r.concept, section: r.section, correct: Boolean(r.correct), answered_at: a.created_at, run_id: a.id });
+      });
+    });
+    Store.practiceLog(u).filter(p => examOf(p) === S.examId && !keys.has(p.question_id + "|" + p.created_at))
+      .forEach(p => list.push({ question_id: p.question_id, concept: p.concept, correct: Boolean(p.correct), answered_at: p.created_at, run_id: null }));
+    return list;
   }
-  const isToday = iso => new Date(iso).toDateString() === new Date().toDateString();
+  function masteryFrom(events) {
+    const now = Date.now(), out = {};
+    events.forEach(e => {
+      if (!e.concept) return;
+      const tm = Date.parse(e.answered_at) || now;
+      const w = Math.pow(0.5, Math.max(0, now - tm) / DAY / HALF_LIFE_DAYS);
+      const c = out[e.concept] || (out[e.concept] = { w: 0, wr: 0, count: 0, right: 0, last: 0 });
+      c.w += w; c.count++;
+      if (e.correct) { c.wr += w; c.right++; }
+      if (tm > c.last) c.last = tm;
+    });
+    Object.values(out).forEach(c => { c.m = (PRIOR_RIGHT + c.wr) / (PRIOR_TOTAL + c.w); c.n = c.w; });
+    return out;
+  }
+  const mastery = () => masteryFrom(answerEvents());
+  const levelOf = c => (!c || c.n < 3) ? "new" : c.m < 0.5 ? "weak" : (c.m >= 0.75 && c.n >= 5) ? "strong" : "improving";
+  const scoreOf = c => Math.round(100 * (c ? c.m : 0.5));
+  const LEVEL_COLOR = { weak: "var(--red)", improving: "var(--amber)", strong: "var(--green)", new: "#98a2b3" };
+  const LEVEL_PILL = { weak: "red", improving: "amber", strong: "green", new: "" };
+  // How much a concept needs practice: weak, rarely answered and long-unpractised concepts score higher.
+  function needOf(c) {
+    const s = c || BLANK;
+    const stale = s.last ? Math.min(1, (Date.now() - s.last) / DAY / 14) : 1;
+    return Math.pow(1 - s.m, 2) + 0.3 / (1 + s.n) + 0.2 * stale;
+  }
+  // Concepts that have questions in this exam's bank (counts come from the loaded sets, else every concept counts).
+  function bankConcepts() {
+    const ids = Object.keys(S.concepts || {});
+    if (!S.allQ) return ids;
+    const has = new Set(Object.values(S.allQ).map(q => q.concept));
+    return ids.filter(c => has.has(c));
+  }
+  // The 3 concepts the next smart practice will lean on most (among concepts already tried).
+  function focusConcepts(M) {
+    return bankConcepts().filter(c => M[c] && levelOf(M[c]) !== "strong")
+      .sort((x, y) => needOf(M[y]) - needOf(M[x])).slice(0, 3);
+  }
+
+  // Build a personalised list of questions.
+  //  count: how many; opts.sections: only these sections; opts.concept: only this concept (concept drill).
+  // About 80% of slots go to concepts drawn by need (weighted random, so two sets differ), 20% to Strong concepts.
+  // No concept takes more than ~30% of a set (max 4). Inside a concept: questions answered wrong and due again
+  // (a day or more ago) first, then never-seen ones, then the oldest-seen; questions seen in the last 3 days or in
+  // the last 2 personalised tests come last.
+  async function pickAdaptive(count, opts) {
+    opts = opts || {};
+    const all = Object.values(await allQuestions());
+    const events = answerEvents();
+    const M = masteryFrom(events);
+    const now = Date.now();
+    const hist = {};
+    events.forEach(e => {
+      const tm = Date.parse(e.answered_at) || 0, h = hist[e.question_id];
+      if (!h || tm > h.t) hist[e.question_id] = { t: tm, correct: Boolean(e.correct) };
+    });
+    const recent = new Set(homeAttempts().filter(a => ["smart", "paper", "drill", "weak"].includes(a.set_id)).slice(0, 2)
+      .flatMap(a => (a.answers || []).map(r => r.qid)));
+    const rank = q => {
+      const h = hist[q.id];
+      if (recent.has(q.id)) return 4;
+      if (!h) return 1;
+      const age = (now - h.t) / DAY;
+      if (!h.correct) return age >= 1 ? 0 : 3;
+      return age < 3 ? 4 : 2;
+    };
+    const pool = {};
+    all.forEach(q => {
+      if (!S.concepts[q.concept]) return;
+      if (opts.sections && !opts.sections.includes(q.section)) return;
+      if (opts.concept && q.concept !== opts.concept) return;
+      (pool[q.concept] = pool[q.concept] || []).push(q);
+    });
+    Object.keys(pool).forEach(c => {
+      pool[c] = shuffle(pool[c]).sort((x, y) => rank(x) - rank(y) || ((hist[x.id] || {}).t || 0) - ((hist[y.id] || {}).t || 0));
+    });
+    const concepts = Object.keys(pool);
+    let cap = opts.concept ? count : Math.max(2, Math.ceil(count * 0.3));
+    if (count <= 15) cap = Math.min(cap, 4);
+    const used = {}, qids = [], reasons = {};
+    const take = c => {
+      const q = pool[c].shift();
+      used[c] = (used[c] || 0) + 1;
+      const lvl = levelOf(M[c]);
+      reasons[q.id] = [rank(q) === 0 ? "review" : lvl, scoreOf(M[c])];
+      qids.push(q.id);
+    };
+    // Weighted draw; each pick of a concept halves its weight so the set spreads over several concepts.
+    const draw = (cands, ignoreCap) => {
+      const ok = cands.filter(c => pool[c].length && (ignoreCap || (used[c] || 0) < cap));
+      if (!ok.length) return null;
+      const w = ok.map(c => needOf(M[c]) * Math.pow(0.5, used[c] || 0) + 1e-6);
+      let r = Math.random() * w.reduce((a, b) => a + b, 0);
+      for (let i = 0; i < ok.length; i++) { r -= w[i]; if (r <= 0) return ok[i]; }
+      return ok[ok.length - 1];
+    };
+    const strong = concepts.filter(c => levelOf(M[c]) === "strong");
+    const exploreN = !opts.concept && strong.length ? Math.round(count * EXPLORE_SHARE) : 0;
+    const mainPool = concepts.filter(c => !strong.includes(c));
+    for (let i = 0; i < count - exploreN; i++) { const c = draw(mainPool.length ? mainPool : concepts); if (!c) break; take(c); }
+    for (let i = 0; qids.length < count && i < exploreN; i++) { const c = draw(strong); if (!c) break; take(c); }
+    while (qids.length < count) { const c = draw(concepts) || draw(concepts, true); if (!c) break; take(c); }
+    return { qids: shuffle(qids), reasons };
+  }
+  // Smart paper: the exam's mock pattern scaled down to at most 50 questions (time scaled the same way),
+  // each section filled by pickAdaptive.
+  function paperPlan() {
+    const m = mockPattern();
+    const f = m.total > PAPER_MAX ? PAPER_MAX / m.total : 1;
+    const pattern = m.pattern.map(p => ({ section: p.section, count: Math.max(1, Math.round(p.count * f)) }));
+    const total = pattern.reduce((n, p) => n + p.count, 0);
+    return { pattern, total, minutes: Math.max(1, Math.round(m.minutes * total / m.total)) };
+  }
+  async function pickPaper() {
+    const plan = paperPlan(), qids = [], reasons = {};
+    for (const p of plan.pattern) {
+      const r = await pickAdaptive(p.count, { sections: [p.section] });
+      qids.push(...r.qids); Object.assign(reasons, r.reasons);
+    }
+    return { qids, reasons, minutes: plan.minutes };
+  }
+  // Log one answer as an answer event (this device first, then the database).
+  function logAnswer(q, correct, run, at) {
+    Store.logAnswer({
+      id: uid(), exam_id: S.examId, user_id: S.user ? S.user.id : null, student: S.student,
+      question_id: q.id, concept: q.concept, section: q.section, correct: Boolean(correct),
+      mode: run ? run.mode : "instant", set_id: run ? run.set_id : "similar", run_id: run ? run.id : null,
+      answered_at: at || new Date().toISOString()
+    });
+  }
+  // A concept's score before and after logging one answer: [before, after], for the little "42 → 48" chip.
+  function logWithDelta(q, correct, run, at) {
+    const before = scoreOf(mastery()[q.concept]);
+    logAnswer(q, correct, run, at);
+    return [before, scoreOf(mastery()[q.concept])];
+  }
+  function deltaChip(concept, d) {
+    if (!d) return "";
+    const c = S.concepts[concept];
+    const up = d[1] >= d[0];
+    return `<div class="delta ${up ? "up" : "down"}">${up ? "📈" : "📉"} ${esc(c ? L(c.name) : concept)} ${d[0]} → ${d[1]}</div>`;
+  }
 
   // ---------- language button ----------
   const langBtn = document.getElementById("langBtn");
@@ -323,10 +503,11 @@
     e.stopPropagation();
     if (!menu.classList.contains("hidden")) return closeMenu();
     menu.innerHTML = `<div class="pm-who">${S.user.name ? `<b>${esc(S.user.name)}</b>` : ""}<span>${esc(S.user.email || "")}</span></div>
+      <a role="menuitem" class="pm-item pm-link" href="#concepts">🎯 ${esc(t("myConcepts"))}</a>
       <a role="menuitem" class="pm-item pm-link" href="#history">📊 ${esc(t("history"))}</a>
       <button type="button" role="menuitem" class="pm-item" id="pmLogout">${esc(t("logout"))}</button>`;
     menu.classList.remove("hidden"); profileBtn.setAttribute("aria-expanded", "true");
-    menu.querySelector(".pm-link").onclick = () => closeMenu();
+    menu.querySelectorAll(".pm-link").forEach(l => l.onclick = () => closeMenu());
     menu.querySelector("#pmLogout").onclick = async ev => {
       ev.currentTarget.disabled = true;
       await Store.auth.signOut();
@@ -367,6 +548,7 @@
       if (h.startsWith("result-")) return renderResult(h.slice(7));
       if (h === "exams") return openExamPicker(true);
       if (h === "history") return renderHistory();
+      if (h === "concepts") return renderConcepts();
       if (h === "notes") return renderNotes(null);
       if ((m = h.match(/^notes-([A-Za-z0-9_]+)$/))) return renderNotes(m[1]);
       await finalizeCompletedRuns();
@@ -386,19 +568,6 @@
   const runKey = (id, mode) => "ctet_run_" + (S.examId && S.examId !== LEGACY_EXAM ? S.examId + "_" : "") + (S.user ? S.user.id : S.student) + "_" + id + (mode === "exam" ? "_exam" : "");
   const MODES = ["instant", "exam"];
   const setMode = m => { S.mode = m === "exam" ? "exam" : "instant"; Store.local.set("ctet_mode", S.mode); };
-  // Uses the same merged list as the set cards (this browser + database), so a phone also
-  // shows weak concepts from tests taken on another device.
-  function weakConceptsFromHistory() {
-    const agg = {};
-    homeAttempts().slice(0, 10).forEach(a => {
-      Object.entries(a.concept_stats || {}).forEach(([c, v]) => {
-        agg[c] = agg[c] || { right: 0, total: 0 }; agg[c].right += v.right; agg[c].total += v.total;
-      });
-    });
-    return Object.entries(agg).filter(([, v]) => v.right < v.total)
-      .sort((x, y) => (x[1].right / x[1].total) - (y[1].right / y[1].total)).slice(0, 6);
-  }
-
   // ---------- LOGIN / SIGN UP ----------
   const PHONE = String(CFG.contactPhone || "8902263001").replace(/\D/g, "");
   const phoneIntl = PHONE.length === 10 ? "91" + PHONE : PHONE; // Indian mobile → add country code
@@ -643,25 +812,18 @@
         </div>
       </div>`;
     };
-    const hasWeak = attempts.some(a => Object.values(a.concept_stats || {}).some(v => v.right < v.total));
     const toolsHtml = `<div class="sets-head"><h2>${esc(t("tools"))}</h2></div>
       <div class="card set-card tools-card">
         ${toolRow("mock", "⏱️", t("mockTitle"), mockDesc())}
-        ${toolRow("weak", "🎯", t("weakQuiz"), hasWeak ? t("weakQuizDesc") : t("weakNeedData"),
-          { disabled: !hasWeak, today: attempts.some(a => a.set_id === "weak" && isToday(a.created_at)) })}
         <div class="mode-row">
           <div class="mode-info"><div class="mode-name">📘 ${esc(t("notes"))}</div><div class="mode-status">${esc(t("notesDesc"))}</div></div>
           <div class="mode-btns"><a class="btn secondary" href="#notes">${esc(t("open"))}</a></div>
         </div>
       </div>`;
 
-    const weak = weakConceptsFromHistory();
-    const weakHtml = weak.length ? `<h2>${esc(t("weakTitle"))}</h2><div class="muted small">${esc(t("weakHelp"))}</div>
-      <div class="card">${weak.map(([c, v]) => `<div class="list-row"><span>${esc(L(S.concepts[c] && S.concepts[c].name) || c)}</span>
-        <span><span class="pill red">${v.right}/${v.total}</span> <button class="btn secondary" style="min-height:36px;padding:6px 12px" data-practice="${c}">${esc(t("practice"))}</button></span></div>`).join("")}</div>` : "";
-
     app.innerHTML = `
       ${examBar()}
+      ${forYouCard()}
       ${S.user ? "" : `<div class="home-top">
           <div class="field"><input id="nameInput" value="${esc(S.student)}" placeholder="${esc(t("name"))}" aria-label="${esc(t("name"))}"><button class="btn secondary" id="saveName">${esc(t("save"))}</button></div>
       </div>`}
@@ -669,7 +831,6 @@
       ${toolsHtml}
       <div class="sets-head"><h2>${esc(t("sets"))}</h2><span class="muted small">${esc(t("modesHelp"))}</span></div>
       ${setsHtml}
-      ${weakHtml}
       ${S.user ? "" : `<div style="margin-top:18px"><a class="btn ghost block" href="#history">${esc(t("history"))}</a></div>`}
       ${Store.hasDB() ? "" : `<div class="notice">${esc(t("dbOff"))}</div>`}
     `;
@@ -687,7 +848,6 @@
       const run = Store.local.get(runKey(b.dataset.resume, S.mode), null);
       go(`#quiz-${b.dataset.resume}-${run ? run.pos || 0 : 0}`);
     });
-    app.querySelectorAll("[data-practice]").forEach(b => b.onclick = () => openPractice(b.dataset.practice, []));
     const ce = app.querySelector("#changeExam"); if (ce) ce.onclick = () => openExamPicker(false);
 
     // Recommended flags can change in the database at any time: fetch them, redraw if they changed.
@@ -700,28 +860,79 @@
       });
     }
 
-    // Results saved from other devices live only in the database: load them, then redraw the cards.
-    if (!fromDB && Store.hasDB() && S.user) {
-      const userId = S.user.id;
-      Store.listAttempts(who()).then(r => {
-        if (r.source !== "db" || !S.user || S.user.id !== userId) return;
-        S.remote = { userId, list: r.list };
-        const h = location.hash.replace(/^#\/?/, "");
-        if ((h === "" || h === "home") && document.querySelector(".set-card")) renderHome(true);
-      }).catch(e => console.warn(e));
-    }
+    // Results and answers saved from other devices live only in the database: load them, then redraw.
+    if (!fromDB) refreshRemote(() => {
+      const h = location.hash.replace(/^#\/?/, "");
+      if ((h === "" || h === "home") && document.querySelector(".set-card")) renderHome(true);
+    });
   }
 
-  async function startSet(id, mode) {
+  // Load this account's attempts and answer events from the database, then call redraw (once per page view).
+  function refreshRemote(redraw) {
+    if (!Store.hasDB() || !S.user) return;
+    const userId = S.user.id, examId = S.examId;
+    Promise.all([Store.listAttempts(who()), Store.listAnswerEvents(examId)]).then(([r, ev]) => {
+      if (!S.user || S.user.id !== userId || S.examId !== examId) return;
+      if (r.source === "db") S.remote = { userId, list: r.list };
+      if (ev) S.remoteEvents = { key: userId + "|" + examId, list: ev };
+      redraw();
+    }).catch(e => console.warn(e));
+  }
+
+  // A generated test's unfinished run (smart practice, smart paper, drill), or null.
+  function openRun(id) {
+    const run = Store.local.get(runKey(id, VIRTUAL[id].mode), null);
+    return run && !run.saved && Object.keys(run.answers || {}).length ? run : null;
+  }
+  // Home, top: the personalised practice card (the main thing to do on the site).
+  function forYouCard() {
+    const M = mastery();
+    const ids = bankConcepts();
+    const counts = { weak: 0, improving: 0, strong: 0, new: 0 };
+    ids.forEach(c => counts[levelOf(M[c])]++);
+    const focus = focusConcepts(M);
+    const smartRun = openRun("smart"), paperRun = openRun("paper");
+    const plan = paperPlan();
+    const seg = ["weak", "improving", "strong", "new"].filter(k => counts[k])
+      .map(k => `<i class="s-${k}" style="flex:${counts[k]}"></i>`).join("");
+    return `<div class="card foryou">
+      <div class="fy-lbl">${esc(t("forYou"))}</div>
+      <h3>🎯 ${esc(t("smartTitle"))}</h3>
+      <div class="fy-focus">${focus.length
+        ? `${esc(t("focusLbl"))} ${focus.map(c => `<b>${esc(L(S.concepts[c].name))}</b>`).join(" ")} <b>${esc(t("plusStrong"))}</b>`
+        : esc(t("coldStart"))}</div>
+      ${smartRun
+        ? `<div class="fy-row"><button class="btn fy-main" data-resume="smart" data-m="instant">${esc(fill(t("resumeN"), { a: Object.keys(smartRun.answers).length, b: smartRun.total }))}</button>
+           <button class="btn fy-icon" data-restart="smart" data-m="instant" title="${esc(t("restart"))}" aria-label="${esc(t("restart"))}">↺</button></div>`
+        : `<button class="btn fy-main block" data-start="smart" data-m="instant">${esc(fill(t("smartBtn"), { n: SMART_COUNT }))}</button>`}
+      ${paperRun
+        ? `<div class="fy-row"><button class="btn fy-alt" data-resume="paper" data-m="exam">⏱️ ${esc(t("paperTitle"))} · ${esc(fill(t("resumeN"), { a: Object.keys(paperRun.answers).length, b: paperRun.total }))}</button>
+           <button class="btn fy-icon alt" data-restart="paper" data-m="exam" title="${esc(t("restart"))}" aria-label="${esc(t("restart"))}">↺</button></div>`
+        : `<button class="btn fy-alt block" data-start="paper" data-m="exam">⏱️ ${esc(fill(t("paperBtn"), { n: plan.total, m: plan.minutes }))}</button>`}
+      <a class="fy-mastery" href="#concepts">
+        <span class="fy-seg">${seg}</span>
+        <span class="fy-mini"><span>${counts.weak} ${esc(t("lvl_weak"))} · ${counts.improving} ${esc(t("lvl_improving"))} · ${counts.strong} ${esc(t("lvl_strong"))} · ${counts.new} ${esc(t("lvl_new"))}</span><b>${esc(t("myConcepts"))} ›</b></span>
+      </a>
+    </div>`;
+  }
+
+  // opts.concept: the concept of a concept drill.
+  async function startSet(id, mode, opts) {
+    if (id === "weak") id = "smart";   // the old daily weak-area quiz is now Smart practice
+    opts = opts || {};
     const v = VIRTUAL[id];
     if (v) mode = v.mode;
     if (mode) setMode(mode);
     let set, extra = {};
     if (v) {
-      const qids = id === "mock" ? await pickMock() : await pickWeak();
-      if (!qids.length) return go("#home");
-      extra = { qids, limit: id === "mock" ? mockPattern().minutes * 60 : 0 };
-      set = { questions: qids };
+      let pick;
+      if (id === "mock") pick = { qids: await pickMock(), minutes: mockPattern().minutes };
+      else if (id === "paper") pick = await pickPaper();
+      else if (id === "drill") pick = await pickAdaptive(DRILL_COUNT, { concept: opts.concept });
+      else pick = await pickAdaptive(SMART_COUNT);
+      if (!pick.qids.length) return go("#home");
+      extra = { qids: pick.qids, reasons: pick.reasons || null, concept: opts.concept || null, limit: v.mode === "exam" ? pick.minutes * 60 : 0 };
+      set = { questions: pick.qids };
     } else set = await loadSet(id);
     const run = { id: uid(), set_id: id, mode: S.mode, started: Date.now(), elapsed: 0, answers: {}, pos: 0, total: set.questions.length, ...extra };
     Store.local.set(runKey(id, S.mode), run);
@@ -780,6 +991,7 @@
         <div class="progress"><div style="width:${Math.round(100 * answered / qs.length)}%"></div></div>
       </div>
       <div class="muted small">${esc(t("q"))} ${pos + 1} ${esc(t("of"))} ${qs.length}</div>
+      ${instant && run.reasons && run.reasons[q.id] ? `<div class="why">${esc(fill(t("why_" + run.reasons[q.id][0]), { c: S.concepts[q.concept] ? L(S.concepts[q.concept].name) : q.concept, p: run.reasons[q.id][1] }))}</div>` : ""}
       <div class="qtext">${esc(L(q.q))}</div>
       <div class="options">${optHtml}</div>
       <div id="fb"></div>
@@ -808,6 +1020,8 @@
       const i = parseInt(b.dataset.i, 10);
       if (instant && run.answers[q.id] !== undefined) return;
       run.answers[q.id] = { choice: i, correct: i === q.answer };
+      // Instant mode: the answer is final, so it counts towards the concept score straight away.
+      if (instant) { run.answers[q.id].d = logWithDelta(q, i === q.answer, run); run.answers[q.id].logged = true; }
       run.updated = Date.now();
       Store.local.set(key, run);
       // Instant mode: save the result as soon as every question is answered, so it counts
@@ -834,6 +1048,7 @@
     box.innerHTML = `
       <div class="feedback ${ans.correct ? "ok" : "bad"}">
         <div class="verdict">${ans.correct ? "✅ " + esc(t("correct")) : "❌ " + esc(t("wrong"))}</div>
+        ${deltaChip(q.concept, ans.d)}
         ${ans.correct ? "" : `<div><span class="label">${esc(t("yourAns"))}:</span> (${ans.choice + 1}) ${esc(opts[ans.choice])}</div>
           <div><span class="label">${esc(t("correctAns"))}:</span> (${q.answer + 1}) ${esc(opts[q.answer])}</div>`}
         ${L(q.explain) ? `<div style="margin-top:6px"><span class="label">${esc(t("why"))}:</span> ${esc(L(q.explain))}</div>` : ""}
@@ -877,6 +1092,8 @@
       score: answers.filter(a => a.correct).length, total: qs.length, duration_sec: Math.round(run.elapsed),
       created_at: new Date(run.updated || Date.now()).toISOString(), answers, concept_stats, section_stats
     };
+    // Exam-mode answers can change until Submit, so they count towards concept scores now.
+    qs.forEach(q => { const x = run.answers[q.id]; if (x && !x.logged) { logAnswer(q, x.correct, run, attempt.created_at); x.logged = true; } });
     const res = await Store.saveAttempt(attempt);
     Store.local.set("ctet_last_save", res.saved);
     return attempt;
@@ -948,7 +1165,14 @@
     if (!a) return renderHome();
     // A result from another exam (e.g. an old link): show it with that exam's sets and sections.
     if (examOf(a) !== S.examId && liveExams().some(e => e.id === examOf(a))) { await chooseExam(examOf(a)); await loadBase(); }
-    const set = VIRTUAL[a.set_id] ? await buildVirtual(a.set_id, a.answers.map(x => x.qid)) : await loadSet(a.set_id);
+    const set = VIRTUAL[a.set_id] ? await buildVirtual(a.set_id, a.answers.map(x => x.qid), a.set_id === "drill" && a.answers[0] ? a.answers[0].concept : null) : await loadSet(a.set_id);
+    // Concept scores without this test and with it, for "Concepts that moved".
+    const evAll = answerEvents();
+    const mBefore = masteryFrom(evAll.filter(e => e.run_id !== a.id)), mAfter = masteryFrom(evAll);
+    const movedList = Object.keys(a.concept_stats || {}).filter(c => S.concepts[c])
+      .map(c => [c, scoreOf(mBefore[c]), scoreOf(mAfter[c])])
+      .sort((x, y) => Math.abs(y[2] - y[1]) - Math.abs(x[2] - x[1])).slice(0, 8);
+    const nextFocus = focusConcepts(mAfter);
     const byId = Object.fromEntries(set.questions.map(q => [q.id, q]));
     const pct = Math.round(100 * a.score / a.total);
     const fb = pct >= 80 ? t("fbGreat") : pct >= PASS ? t("fbPass") : pct >= PASS - 15 ? t("fbNear") : t("fbLow");
@@ -986,6 +1210,11 @@
       <div class="card"><b>${esc(t("feedback"))}</b><p style="margin:6px 0 0">${esc(fb)}</p>
         ${ranked.length > 1 ? `<p class="small" style="margin:8px 0 0">📉 ${esc(t("fbWeakest"))}: <b>${esc(secName(ranked[0][0]))}</b> · 📈 ${esc(t("fbStrongest"))}: <b>${esc(secName(ranked[ranked.length - 1][0]))}</b></p>` : ""}
       </div>
+      <h2>${esc(t("moved"))}</h2>
+      <div class="card moved">${movedList.length ? movedList.map(([c, b, n]) => `<div class="list-row"><span>${esc(L(S.concepts[c].name))}</span>
+        <span class="pill ${n > b ? "green" : n < b ? "red" : ""}">${b} → ${n} ${n > b ? "▲" : n < b ? "▼" : ""}</span></div>`).join("") : esc(t("noMoved"))}</div>
+      <div class="card next-card">${nextFocus.length ? `<b>${esc(t("nextUp"))}</b> ${esc(nextFocus.map(c => L(S.concepts[c].name)).join(", "))}` : ""}
+        <div class="btn-row" style="margin-top:10px"><button class="btn" id="nextSmart">🎯 ${esc(t("nextSmart"))}</button><a class="btn ghost" href="#concepts">${esc(t("myConcepts"))}</a></div></div>
       <h2>${esc(t("bySection"))}</h2>
       <div class="card">${secs.map(([s, v]) => barHtml(secName(s), v.right, v.total)).join("")}</div>
       <h2>${esc(t("weakTitle"))}</h2>
@@ -1008,8 +1237,48 @@
     Store.local.remove("ctet_last_save");
     if (timedOut) Store.local.remove("ctet_timeup");
     app.querySelectorAll("[data-practice]").forEach(b => b.onclick = () => openPractice(b.dataset.practice, a.answers.map(x => x.qid)));
-    document.getElementById("againBtn").onclick = () => startSet(a.set_id);
+    document.getElementById("againBtn").onclick = () => startSet(a.set_id, undefined, { concept: a.set_id === "drill" && a.answers[0] ? a.answers[0].concept : null });
+    document.getElementById("nextSmart").onclick = () => startSet("smart");
     window.scrollTo(0, 0);
+  }
+
+  // ---------- MY CONCEPTS (#concepts) ----------
+  // Mastery per concept, weakest first or by section, with a drill and the notes for each.
+  async function renderConcepts(fromDB) {
+    if (!fromDB) app.innerHTML = `<h1>🎯 ${esc(t("myConcepts"))}</h1><div class="loading">…</div>`;
+    await allQuestions();   // so bankConcepts() knows which concepts have questions
+    const M = mastery();
+    const rows = bankConcepts().map(c => ({ c, s: M[c], lvl: levelOf(M[c]), sec: S.concepts[c].section }));
+    const counts = { weak: 0, improving: 0, strong: 0, new: 0 };
+    rows.forEach(r => counts[r.lvl]++);
+    const filter = S.conceptFilter && rows.some(r => r.sec === S.conceptFilter) ? S.conceptFilter : "all";
+    const secs = (S.exam.sections || []).filter(x => rows.some(r => r.sec === x.id));
+    const shown = rows.filter(r => filter === "all" || r.sec === filter)
+      .sort((x, y) => ((x.lvl === "new") - (y.lvl === "new")) || (scoreOf(x.s) - scoreOf(y.s)) || ((y.s ? y.s.count : 0) - (x.s ? x.s.count : 0)));
+    const meta = r => !r.s ? esc(t("notTriedC")) : `${esc(r.s.count === 1 ? t("oneAnswer") : fill(t("answersN"), { n: r.s.count }))} · ${esc(fmtWhen(new Date(r.s.last).toISOString()))}`;
+    app.innerHTML = `<h1>🎯 ${esc(t("myConcepts"))}</h1>
+      <div class="muted small">📚 ${esc(L(S.exam.name))} · ${esc(t("conceptsHelp"))}</div>
+      <div class="msummary">${["weak", "improving", "strong", "new"].map(k => `<div><b style="color:${LEVEL_COLOR[k]}">${counts[k]}</b>${esc(t("lvl_" + k))}</div>`).join("")}</div>
+      <div class="ctabs" role="tablist">
+        <button type="button" class="${filter === "all" ? "on" : ""}" data-f="all">${esc(t("weakestFirst"))}</button>
+        ${secs.map(x => `<button type="button" class="${filter === x.id ? "on" : ""}" data-f="${esc(x.id)}">${esc(L(x.name))}</button>`).join("")}
+      </div>
+      <div class="card clist">${shown.map(r => `<div class="cl-row">
+        <div class="cl-top"><span class="cl-name">${esc(L(S.concepts[r.c].name))}</span><span class="pill ${LEVEL_PILL[r.lvl]}">${esc(t("lvl_" + r.lvl))} ${scoreOf(r.s)}</span></div>
+        <div class="track"><div class="fill" style="width:${scoreOf(r.s)}%;background:${LEVEL_COLOR[r.lvl]}"></div></div>
+        <div class="cl-meta"><span>${meta(r)}</span><span class="cl-btns">
+          <button type="button" class="btn secondary" data-drill="${esc(r.c)}">${esc(t("practiseBtn"))}</button>
+          <a class="btn ghost" href="#notes-${esc(r.sec)}">${esc(t("notesBtn"))}</a></span></div>
+      </div>`).join("")}</div>
+      <button class="btn block" id="smartAll">🎯 ${esc(t("practiseWeak"))}</button>
+      <a class="btn ghost block" style="margin-top:10px" href="#home">${esc(t("home"))}</a>`;
+    app.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { S.conceptFilter = b.dataset.f; renderConcepts(true); });
+    app.querySelectorAll("[data-drill]").forEach(b => b.onclick = () => startSet("drill", "instant", { concept: b.dataset.drill }));
+    document.getElementById("smartAll").onclick = () => startSet("smart");
+    if (!fromDB) {
+      window.scrollTo(0, 0);
+      refreshRemote(() => { if (location.hash.replace(/^#\/?/, "") === "concepts") renderConcepts(true); });
+    }
   }
 
   // ---------- HISTORY ----------
@@ -1122,9 +1391,12 @@
           x.disabled = true;
           x.classList.add(j === q.answer ? "correct" : j === k ? "wrong" : "dim");
         });
-        Store.logPractice({ exam_id: S.examId, user_id: S.user ? S.user.id : null, student: S.student, question_id: q.id, concept: q.concept, correct: ok, created_at: new Date().toISOString() });
+        const at = new Date().toISOString();
+        Store.logPractice({ exam_id: S.examId, user_id: S.user ? S.user.id : null, student: S.student, question_id: q.id, concept: q.concept, correct: ok, created_at: at });
+        const d = logWithDelta(q, ok, null, at);
         modal.querySelector("#pfb").innerHTML = `<div class="feedback ${ok ? "ok" : "bad"}">
           <div class="verdict">${ok ? "✅ " + esc(t("correct")) : "❌ " + esc(t("wrong"))}</div>
+          ${deltaChip(q.concept, d)}
           ${ok ? "" : `<div><span class="label">${esc(t("correctAns"))}:</span> (${q.answer + 1}) ${esc(opts[q.answer])}</div>`}
           ${L(q.explain) ? `<div style="margin-top:6px"><span class="label">${esc(t("why"))}:</span> ${esc(L(q.explain))}</div>` : ""}
           ${c ? `<details class="concept"><summary>📘 ${esc(t("concept"))}: ${esc(L(c.name))}</summary><p>${esc(L(c.note))}</p></details>` : ""}

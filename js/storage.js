@@ -147,6 +147,16 @@
       answers: r.answers || [], concept_stats: r.concept_stats || {}, section_stats: r.section_stats || {}, synced: true
     };
   }
+  // answer_events: one row per answered question (any mode). exam_id is always sent: the table is new.
+  const aeRow = ev => ({
+    client_id: ev.id, exam_id: ev.exam_id || LEGACY_EXAM, question_id: ev.question_id, concept: ev.concept, section: ev.section,
+    correct: ev.correct, mode: ev.mode, set_id: ev.set_id, run_id: ev.run_id, answered_at: ev.answered_at
+  });
+  const fromAe = r => ({
+    id: r.client_id, exam_id: r.exam_id || LEGACY_EXAM, question_id: r.question_id, concept: r.concept, section: r.section,
+    correct: Boolean(r.correct), mode: r.mode, set_id: r.set_id, run_id: r.run_id, answered_at: r.answered_at
+  });
+  const mine = who => x => who.userId ? x.user_id === who.userId : (!x.user_id && x.student === who.name);
   const evRow = ev => withExam({ student: ev.student, question_id: ev.question_id, concept: ev.concept, correct: ev.correct, created_at: ev.created_at }, ev.exam_id);
 
   const Store = {
@@ -202,6 +212,47 @@
         try { await insert("practice_events", evRow(ev)); } catch (e) { left.push(ev); }
       }
       local.set("ctet_practice_queue", left);
+      // Answer events: stop at the first failure (e.g. the answer_events SQL has not been run yet) and keep the rest.
+      const aq = local.get("ctet_answer_queue", []);
+      const keep = [];
+      let failed = false;
+      for (const ev of aq) {
+        if (failed || (ev.user_id && ev.user_id !== u.id)) { keep.push(ev); continue; }
+        try { await insert("answer_events", aeRow(ev)); } catch (e) { failed = true; keep.push(ev); }
+      }
+      local.set("ctet_answer_queue", keep);
+    },
+
+    // Every answered question, for concept mastery: kept on this device (last 3000) and sent to answer_events.
+    async logAnswer(ev) {
+      const all = local.get("ctet_answer_log", []);
+      all.unshift(ev);
+      local.set("ctet_answer_log", all.slice(0, 3000));
+      if (!hasDB() || !auth.user()) return;
+      const queue = local.get("ctet_answer_queue", []);
+      if (queue.length) { queue.push(ev); local.set("ctet_answer_queue", queue.slice(-3000)); return; }   // keep order behind older ones
+      try { await insert("answer_events", aeRow(ev)); }
+      catch (e) { const q = local.get("ctet_answer_queue", []); q.push(ev); local.set("ctet_answer_queue", q.slice(-3000)); }
+    },
+    answerLog(who) { return local.get("ctet_answer_log", []).filter(mine(who)); },
+    practiceLog(who) { return local.get("ctet_practice_log", []).filter(mine(who)); },
+    // This account's answer events for one exam from the database (newest first, up to 5000), or null if the
+    // table can't be read (e.g. its SQL has not been run): the site then uses this device's log and past attempts.
+    async listAnswerEvents(examId) {
+      if (!hasDB() || !auth.user()) return null;
+      try {
+        const out = [];
+        for (let page = 0; page < 5; page++) {
+          const url = base() + "answer_events?select=client_id,exam_id,question_id,concept,section,correct,mode,set_id,run_id,answered_at" +
+            "&exam_id=eq." + encodeURIComponent(examId) + "&order=answered_at.desc&offset=" + (page * 1000) + "&limit=1000";
+          const res = await fetch(url, { headers: await headers() });
+          if (!res.ok) throw new Error("answer_events " + res.status);
+          const rows = await res.json();
+          out.push(...rows.map(fromAe));
+          if (rows.length < 1000) break;
+        }
+        return out;
+      } catch (e) { console.warn(e); return null; }
     },
 
     async logPractice(ev) {

@@ -136,3 +136,31 @@ insert into public.set_flags (exam_id, set_id, recommended, sort_order) values
   ('ctet-p1', 'pyq26f_cdp', true, 1), ('ctet-p1', 'pyq26f_maths', true, 2), ('ctet-p1', 'pyq26f_evs', true, 3),
   ('ctet-p1', 'set4', true, 4), ('ctet-p1', 'set3', true, 5)
 on conflict (exam_id, set_id) do nothing;
+
+-- ---------------------------------------------------------------------------------------------
+-- Concept mastery: one row per answered question, in any mode (instant answers as they are tapped,
+-- exam-mode answers on Submit, "Practise similar" answers too). The site computes each user's mastery
+-- per concept from these rows in the browser, so there is no mastery table to keep in step.
+create table if not exists public.answer_events (
+  id          bigint generated always as identity primary key,
+  client_id   text unique,                -- id created in the browser (prevents duplicates when re-syncing)
+  user_id     uuid default auth.uid() references auth.users (id) on delete cascade,
+  exam_id     text not null default 'ctet-p1',
+  question_id text not null,
+  concept     text,
+  section     text,
+  correct     boolean not null,
+  mode        text,                       -- 'instant' or 'exam'
+  set_id      text,                       -- set id, or smart / paper / drill / mock / similar
+  run_id      text,                       -- the attempt's id (attempts.client_id); null for "Practise similar"
+  answered_at timestamptz not null default now()
+);
+create index if not exists answer_events_user_idx on public.answer_events (user_id, exam_id, answered_at desc);
+grant select, insert on public.answer_events to authenticated;
+alter table public.answer_events enable row level security;
+drop policy if exists "users insert own answers" on public.answer_events;
+create policy "users insert own answers" on public.answer_events
+  for insert to authenticated with check (user_id = auth.uid());
+drop policy if exists "users read own answers" on public.answer_events;
+create policy "users read own answers" on public.answer_events
+  for select to authenticated using (user_id = auth.uid());
