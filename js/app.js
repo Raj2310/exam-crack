@@ -20,7 +20,7 @@
       sets: "Question sets", questions: "questions", start: "Start", resume: "Resume", again: "Try again",
       best: "Best", attempts: "attempts", notTried: "Not attempted yet", last: "Last", attemptOne: "attempt",
       inProgress: "In progress", answeredN: "answered", restart: "Start over", confirmRestart: "Start over? Your answers in this attempt will be cleared.",
-      modesHelp: "⚡ feedback after each question · 📝 feedback at the end", seeResult: "All done! See your result", history: "My results",
+      modesHelp: "⚡ feedback after each question · 📝 feedback at the end", seeResult: "All done! See your result", history: "My progress", tabConcepts: "Concepts", tabResults: "Results",
       weakTitle: "Concepts to practise", weakHelp: "From your past attempts. Tap one to practise similar questions.",
       q: "Question", of: "of", next: "Next", prev: "Back", finish: "Finish", submit: "Submit test",
       correct: "Correct!", wrong: "Not quite", correctAns: "Correct answer", yourAns: "Your answer", why: "Why",
@@ -86,7 +86,7 @@
       sets: "प्रश्न सेट", questions: "प्रश्न", start: "शुरू करें", resume: "जारी रखें", again: "फिर से करें",
       best: "सर्वश्रेष्ठ", attempts: "प्रयास", notTried: "अभी तक प्रयास नहीं किया", last: "पिछला", attemptOne: "प्रयास",
       inProgress: "जारी है", answeredN: "हल किए", restart: "नए सिरे से शुरू करें", confirmRestart: "नए सिरे से शुरू करें? इस प्रयास के आपके उत्तर हट जाएँगे।",
-      modesHelp: "⚡ हर प्रश्न के बाद फ़ीडबैक · 📝 अंत में फ़ीडबैक", seeResult: "सब हो गया! अपना परिणाम देखें", history: "मेरे परिणाम",
+      modesHelp: "⚡ हर प्रश्न के बाद फ़ीडबैक · 📝 अंत में फ़ीडबैक", seeResult: "सब हो गया! अपना परिणाम देखें", history: "मेरी प्रगति", tabConcepts: "अवधारणाएँ", tabResults: "परिणाम",
       weakTitle: "अभ्यास के लिए अवधारणाएँ", weakHelp: "आपके पिछले प्रयासों से। मिलते-जुलते प्रश्नों के अभ्यास के लिए किसी पर टैप करें।",
       q: "प्रश्न", of: "/", next: "अगला", prev: "पिछला", finish: "समाप्त करें", submit: "टेस्ट जमा करें",
       correct: "सही!", wrong: "गलत", correctAns: "सही उत्तर", yourAns: "आपका उत्तर", why: "कारण",
@@ -503,8 +503,7 @@
     e.stopPropagation();
     if (!menu.classList.contains("hidden")) return closeMenu();
     menu.innerHTML = `<div class="pm-who">${S.user.name ? `<b>${esc(S.user.name)}</b>` : ""}<span>${esc(S.user.email || "")}</span></div>
-      <a role="menuitem" class="pm-item pm-link" href="#concepts">🎯 ${esc(t("myConcepts"))}</a>
-      <a role="menuitem" class="pm-item pm-link" href="#history">📊 ${esc(t("history"))}</a>
+      <a role="menuitem" class="pm-item pm-link" href="#concepts">📊 ${esc(t("history"))}</a>
       <button type="button" role="menuitem" class="pm-item" id="pmLogout">${esc(t("logout"))}</button>`;
     menu.classList.remove("hidden"); profileBtn.setAttribute("aria-expanded", "true");
     menu.querySelectorAll(".pm-link").forEach(l => l.onclick = () => closeMenu());
@@ -1214,7 +1213,7 @@
       <div class="card moved">${movedList.length ? movedList.map(([c, b, n]) => `<div class="list-row"><span>${esc(L(S.concepts[c].name))}</span>
         <span class="pill ${n > b ? "green" : n < b ? "red" : ""}">${b} → ${n} ${n > b ? "▲" : n < b ? "▼" : ""}</span></div>`).join("") : esc(t("noMoved"))}</div>
       <div class="card next-card">${nextFocus.length ? `<b>${esc(t("nextUp"))}</b> ${esc(nextFocus.map(c => L(S.concepts[c].name)).join(", "))}` : ""}
-        <div class="btn-row" style="margin-top:10px"><button class="btn" id="nextSmart">🎯 ${esc(t("nextSmart"))}</button><a class="btn ghost" href="#concepts">${esc(t("myConcepts"))}</a></div></div>
+        <div class="btn-row" style="margin-top:10px"><button class="btn" id="nextSmart">🎯 ${esc(t("nextSmart"))}</button><a class="btn ghost" href="#concepts">${esc(t("history"))}</a></div></div>
       <h2>${esc(t("bySection"))}</h2>
       <div class="card">${secs.map(([s, v]) => barHtml(secName(s), v.right, v.total)).join("")}</div>
       <h2>${esc(t("weakTitle"))}</h2>
@@ -1242,10 +1241,19 @@
     window.scrollTo(0, 0);
   }
 
-  // ---------- MY CONCEPTS (#concepts) ----------
+  // ---------- MY PROGRESS: one page, two tabs (#concepts = concept scores, #history = past results) ----------
+  function progressHead(tab) {
+    return `<h1>📊 ${esc(t("history"))}${S.student ? " · " + esc(S.student) : ""}</h1>
+      <div class="muted small">📚 ${esc(L(S.exam.name))}</div>
+      <div class="ptabs" role="tablist">
+        <a role="tab" href="#concepts" class="${tab === "concepts" ? "on" : ""}" aria-selected="${tab === "concepts"}">🎯 ${esc(t("tabConcepts"))}</a>
+        <a role="tab" href="#history" class="${tab === "history" ? "on" : ""}" aria-selected="${tab === "history"}">📝 ${esc(t("tabResults"))}</a>
+      </div>`;
+  }
+
   // Mastery per concept, weakest first or by section, with a drill and the notes for each.
   async function renderConcepts(fromDB) {
-    if (!fromDB) app.innerHTML = `<h1>🎯 ${esc(t("myConcepts"))}</h1><div class="loading">…</div>`;
+    if (!fromDB) app.innerHTML = `${progressHead("concepts")}<div class="loading">…</div>`;
     await allQuestions();   // so bankConcepts() knows which concepts have questions
     const M = mastery();
     const rows = bankConcepts().map(c => ({ c, s: M[c], lvl: levelOf(M[c]), sec: S.concepts[c].section }));
@@ -1256,8 +1264,8 @@
     const shown = rows.filter(r => filter === "all" || r.sec === filter)
       .sort((x, y) => ((x.lvl === "new") - (y.lvl === "new")) || (scoreOf(x.s) - scoreOf(y.s)) || ((y.s ? y.s.count : 0) - (x.s ? x.s.count : 0)));
     const meta = r => !r.s ? esc(t("notTriedC")) : `${esc(r.s.count === 1 ? t("oneAnswer") : fill(t("answersN"), { n: r.s.count }))} · ${esc(fmtWhen(new Date(r.s.last).toISOString()))}`;
-    app.innerHTML = `<h1>🎯 ${esc(t("myConcepts"))}</h1>
-      <div class="muted small">📚 ${esc(L(S.exam.name))} · ${esc(t("conceptsHelp"))}</div>
+    app.innerHTML = `${progressHead("concepts")}
+      <div class="muted small">${esc(t("conceptsHelp"))}</div>
       <div class="msummary">${["weak", "improving", "strong", "new"].map(k => `<div><b style="color:${LEVEL_COLOR[k]}">${counts[k]}</b>${esc(t("lvl_" + k))}</div>`).join("")}</div>
       <div class="ctabs" role="tablist">
         <button type="button" class="${filter === "all" ? "on" : ""}" data-f="all">${esc(t("weakestFirst"))}</button>
@@ -1283,7 +1291,7 @@
 
   // ---------- HISTORY ----------
   async function renderHistory() {
-    app.innerHTML = `<h1>${esc(t("history"))}</h1><div class="loading">…</div>`;
+    app.innerHTML = `${progressHead("history")}<div class="loading">…</div>`;
     const r = await Store.listAttempts(who());
     const rows = r.list.filter(a => examOf(a) === S.examId).map(a => {
       const pct = Math.round(100 * a.score / a.total);
@@ -1294,8 +1302,9 @@
         <div style="text-align:right"><span class="pill ${pct >= PASS ? "green" : "red"}">${a.score}/${a.total} · ${pct}%</span><br>
         <a href="#result-${encodeURIComponent(a.id)}" class="small">${esc(t("view"))}</a></div></div>`;
     }).join("");
-    app.innerHTML = `<h1>${esc(t("history"))}${S.student ? " · " + esc(S.student) : ""}</h1>
-      <div class="muted small">📚 ${esc(L(S.exam.name))}</div>
+    const done = r.list.filter(a => examOf(a) === S.examId && a.total > 0);
+    app.innerHTML = `${progressHead("history")}
+      ${perfBar(done)}
       <div class="card">${rows || esc(t("historyEmpty"))}</div>
       ${r.source === "local" ? `<div class="notice">${esc(Store.hasDB() ? t("savedLocal") : t("dbOff"))}</div>` : ""}
       <a class="btn ghost block" href="#home">${esc(t("home"))}</a>`;
