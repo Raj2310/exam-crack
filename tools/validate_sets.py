@@ -63,6 +63,17 @@ def check_exam(exam_id):
         for q in s.get("questions", []): check_question(q, f"{tag} {meta['file']}", concepts, sections, seen)
     pool = load(d / "practice-pool.json")
     for q in pool["questions"]: check_question(q, f"{tag} practice-pool.json", concepts, sections, seen)
+    if (d / "banks.json").exists():   # subject-wise past-paper banks: ids of questions in the sets
+        banks = load(d / "banks.json")
+        sits = {x.get("id") for x in banks.get("sittings", [])}
+        for b in banks.get("subjects", []):
+            if b.get("section") not in sections: err(f"{tag} banks.json: unknown section '{b.get('section')}'")
+            if b.get("count") != len(b.get("items", [])): err(f"{tag} banks.json {b.get('section')}: count does not match items")
+            for i in b.get("items", []):
+                q = seen.get(i.get("id"), (None, None))[1]
+                if not q: err(f"{tag} banks.json: question {i.get('id')} is not in any set"); continue
+                if q.get("section") != b.get("section"): err(f"{tag} banks.json: {i['id']} is in bank {b.get('section')} but its section is {q.get('section')}")
+                if i.get("src") not in sits: err(f"{tag} banks.json: {i['id']} has unknown sitting {i.get('src')}")
     return f"{exam_id}: {len(index['sets'])} sets, {len(seen)} questions, {len(concepts)} concepts"
 
 def main():

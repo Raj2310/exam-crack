@@ -276,3 +276,8 @@ a.btn { text-decoration: none; }
 .ptabs a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 9px; text-decoration: none; color: var(--blue); font-weight: 600; font-size: 15px; }
 .ptabs a.on { background: var(--card); box-shadow: 0 1px 3px rgba(16,24,40,.12); }
 .list-row .pill { white-space: nowrap; }
+
+/* Subject-wise past-paper banks (home) */
+.bank-card .mode-name { font-weight: 700; }
+.bank-track { height: 4px; background: var(--line); border-radius: 2px; margin-top: 5px; overflow: hidden; max-width: 220px; }
+.bank-track i { display: block; height: 100%; background: var(--blue-2); }
