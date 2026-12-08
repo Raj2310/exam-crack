@@ -73,6 +73,10 @@
       moved: "Concepts that moved", nextSmart: "Next smart practice", nextUp: "Next up:", noMoved: "No change yet.",
       notes: "Revision notes", notesDesc: "One-page summaries for every section", open: "Open",
       notesMissing: "The revision notes are not ready yet. Please check back soon.", allNotes: "All notes", examTip: "Exam tip",
+      bankTitle: "Subject-wise practice · past papers", bankHelp: "Real questions from the last {n} CTET papers ({list}), repeats counted once. {c} at a time: new ones first, then the ones you got wrong.",
+      bankNew: "{n} questions · not started", bankDone: "{a}/{b} practised", bankRight: "{p}% right",
+      bankBtn: "Practise {n}", bankPast: "past papers", bankScore: "Your {s} score so far", bankScoreHelp: "Latest answer to each question in this subject's past-paper bank.",
+      bankNext: "Next {n} questions", fromPaper: "CTET {d}",
       topicsN: "topics", recommended: "Recommended",
       changeExam: "Change exam", chooseExam: "Choose your exam", chooseHelp: "Your sets, mock tests, notes and results are kept separately for each exam.",
       comingSoon: "Coming soon", current: "Current", daysLeft: "{n} days to the exam", dayLeft: "1 day to the exam", examToday: "Exam day today. Best of luck!",
@@ -139,6 +143,10 @@
       moved: "जिन अवधारणाओं में बदलाव हुआ", nextSmart: "अगला स्मार्ट अभ्यास", nextUp: "आगे:", noMoved: "अभी कोई बदलाव नहीं।",
       notes: "रिवीज़न नोट्स", notesDesc: "हर खंड का एक पेज का सारांश", open: "खोलें",
       notesMissing: "रिवीज़न नोट्स अभी तैयार नहीं हैं। कृपया थोड़ी देर बाद देखें।", allNotes: "सभी नोट्स", examTip: "परीक्षा टिप",
+      bankTitle: "विषयवार अभ्यास · पिछले पेपर", bankHelp: "पिछले {n} CTET पेपरों ({list}) के असली प्रश्न, दोहराए गए प्रश्न एक बार। एक बार में {c}: पहले नए, फिर जिनमें गलती हुई।",
+      bankNew: "{n} प्रश्न · अभी शुरू नहीं किया", bankDone: "{a}/{b} हल किए", bankRight: "{p}% सही",
+      bankBtn: "{n} प्रश्न हल करें", bankPast: "पिछले पेपर", bankScore: "{s} में अब तक आपका स्कोर", bankScoreHelp: "इस विषय के पिछले-पेपर प्रश्नों में हर प्रश्न का आपका आख़िरी उत्तर।",
+      bankNext: "अगले {n} प्रश्न", fromPaper: "CTET {d}",
       topicsN: "विषय", recommended: "सुझाया गया",
       changeExam: "परीक्षा बदलें", chooseExam: "अपनी परीक्षा चुनें", chooseHelp: "हर परीक्षा के सेट, मॉक टेस्ट, नोट्स और परिणाम अलग-अलग रखे जाते हैं।",
       comingSoon: "जल्द आ रहा है", current: "चालू", daysLeft: "परीक्षा में {n} दिन बाकी", dayLeft: "परीक्षा में 1 दिन बाकी", examToday: "आज परीक्षा है। शुभकामनाएँ!",
@@ -200,7 +208,7 @@
     const exam = await getJSON("data/exams/" + id + "/exam.json");
     S.examId = id; S.exam = exam;
     Store.local.set("ctet_exam", id);
-    S.index = S.concepts = S.pool = S.allQ = S.notes = null; S.setCache = {};
+    S.index = S.concepts = S.pool = S.allQ = S.notes = null; S.banks = undefined; S.setCache = {};
     PASS = Number(exam.passPercent) || CFG.passPercent || 60;
     const langs = Array.isArray(exam.languages) && exam.languages.length ? exam.languages : ["hi", "en"];
     // The language the user picked wins when this exam has it; otherwise the exam's default.
@@ -212,11 +220,13 @@
     await loadExams();
     if (!S.index) S.index = await getJSON(examPath("sets/index.json"));
     if (!S.concepts) S.concepts = await getJSON(examPath("concepts.json"));
+    // Subject-wise past-paper banks (optional file; built by tools/build_banks.py).
+    if (S.banks === undefined) S.banks = await getJSON(examPath("banks.json")).catch(() => null);
   }
   async function loadPool() { if (!S.pool) S.pool = (await getJSON(examPath("practice-pool.json"))).questions; return S.pool; }
   async function loadSet(id) {
-    if (VIRTUAL[id]) {   // mock test / weak-area quiz: the question list lives in the saved run
-      const run = Store.local.get(runKey(id, VIRTUAL[id].mode), null);
+    if (vt(id)) {   // generated test (mock, smart practice, subject bank…): the question list lives in the saved run
+      const run = Store.local.get(runKey(id, vt(id).mode), null);
       return buildVirtual(id, (run && run.qids) || [], run && run.concept);
     }
     if (S.setCache[id]) return withLang(S.setCache[id]);
@@ -247,6 +257,40 @@
     weak: { mode: "instant", legacy: true, title: { en: "Daily weak-area quiz", hi: "दैनिक कमज़ोर-क्षेत्र क्विज़" } }
   };
   const SMART_COUNT = 15, DRILL_COUNT = 10, PAPER_MAX = 50;
+  // Subject-wise past-paper banks (banks.json): one generated test per subject, id "bank_<section>".
+  const BANK_COUNT = 15;
+  const bankOf = id => { const m = /^bank_([A-Za-z0-9]+)$/.exec(id || ""); return (m && S.banks && (S.banks.subjects || []).find(b => b.section === m[1])) || null; };
+  const bankIds = () => ((S.banks && S.banks.subjects) || []).map(b => "bank_" + b.section);
+  // A generated test's description (mode, title), or null for a fixed set.
+  function vt(id) {
+    if (VIRTUAL[id]) return VIRTUAL[id];
+    const b = bankOf(id); if (!b) return null;
+    const sec = ((S.exam && S.exam.sections) || []).find(x => x.id === b.section) || { name: { en: b.section } };
+    return { mode: "instant", bank: b, title: { en: sec.name.en + " · past papers", hi: (sec.name.hi || sec.name.en) + " · पिछले पेपर" } };
+  }
+  // Latest answer per question from every answer event: {qid: {at, ok}}.
+  function latestByQ() {
+    const last = {};
+    answerEvents().forEach(e => {
+      const at = Date.parse(e.answered_at) || 0, p = last[e.question_id];
+      if (!p || at >= p.at) last[e.question_id] = { at, ok: Boolean(e.correct) };
+    });
+    return last;
+  }
+  // A subject bank's progress: questions practised and how many of them were right the last time.
+  function bankStats(b, last) {
+    const items = b.items.filter(i => last[i.id]);
+    return { total: b.items.length, done: items.length, right: items.filter(i => last[i.id].ok).length };
+  }
+  // The next questions from a subject bank: never answered first, then the ones last answered wrong
+  // (oldest first), then the rest (longest ago first).
+  async function pickBank(b) {
+    const all = await allQuestions(), last = latestByQ();
+    const rank = q => { const l = last[q.id]; return !l ? [0, 0] : [l.ok ? 2 : 1, l.at]; };
+    const qs = shuffle(b.items.map(i => all[i.id]).filter(qOn))
+      .sort((x, y) => { const a = rank(x), c = rank(y); return a[0] - c[0] || a[1] - c[1]; });
+    return { qids: qs.slice(0, BANK_COUNT).map(q => q.id) };
+  }
   // The exam's mock pattern: [{section, count}] in paper order, and the time in minutes.
   // Without a "mock" block in exam.json: 30 per section, one minute per question.
   function mockPattern() {
@@ -273,7 +317,7 @@
   }
   async function buildVirtual(id, qids, concept) {
     const all = await allQuestions();
-    let title = VIRTUAL[id].title;
+    let title = vt(id).title;
     const c = concept && S.concepts && S.concepts[concept];
     if (id === "drill" && c) title = { en: title.en + " · " + (c.name.en || concept), hi: title.hi + " · " + (c.name.hi || c.name.en || concept) };
     return { id, title, virtual: true, questions: qids.map(x => all[x]).filter(qOn) };
@@ -454,6 +498,17 @@
       qids.push(...r.qids); Object.assign(reasons, r.reasons);
     }
     return { qids, reasons, minutes: plan.minutes };
+  }
+  // "1 Mar 2026" for a question from a real past paper (from banks.json), else "".
+  function paperOf(qid) {
+    if (!S.banks) return "";
+    if (!S.paperIdx) {
+      const names = Object.fromEntries((S.banks.sittings || []).map(x => [x.id, x.name]));
+      S.paperIdx = { banks: S.banks, map: {} };
+      (S.banks.subjects || []).forEach(b => b.items.forEach(i => { S.paperIdx.map[i.id] = names[i.src]; }));
+    }
+    if (S.paperIdx.banks !== S.banks) { S.paperIdx = null; return paperOf(qid); }
+    return L(S.paperIdx.map[qid]) || "";
   }
   // Log one answer as an answer event (this device first, then the database).
   function logAnswer(q, correct, run, at) {
@@ -807,7 +862,7 @@
     // Full mock test, daily weak-area quiz and revision notes, above the sets.
     const pctOf = a => Math.round(100 * a.score / a.total);
     const toolRow = (id, icon, name, desc, extra) => {
-      const v = VIRTUAL[id], mode = v.mode;
+      const v = vt(id), mode = v.mode;
       const mine = attempts.filter(a => a.set_id === id && a.total > 0);
       const last = mine[0] || null;
       let run = Store.local.get(runKey(id, mode), null);
@@ -844,6 +899,7 @@
       </div>`}
       ${perfBar(attempts)}
       ${toolsHtml}
+      ${bankCard()}
       <div class="sets-head"><h2>${esc(t("sets"))}</h2><span class="muted small">${esc(t("modesHelp"))}</span></div>
       ${setsHtml}
       ${S.user ? "" : `<div style="margin-top:18px"><a class="btn ghost block" href="#history">${esc(t("history"))}</a></div>`}
@@ -882,6 +938,34 @@
     });
   }
 
+  // Home: subject-wise practice from the past-paper banks, one row per subject with its progress.
+  function bankCard() {
+    const subs = ((S.banks && S.banks.subjects) || []).filter(b => sectionOn(b.section) && b.items.length);
+    if (!subs.length) return "";
+    const last = latestByQ();
+    const sits = S.banks.sittings || [];
+    const rows = subs.map(b => {
+      const id = "bank_" + b.section, st = bankStats(b, last), run = openRun(id);
+      const pct = st.done ? Math.round(100 * st.right / st.done) : 0;
+      const parts = [];
+      if (st.done) parts.push(`<b class="${pct >= PASS ? "ok" : "low"}">${esc(fill(t("bankRight"), { p: pct }))}</b> · ${esc(fill(t("bankDone"), { a: st.done, b: st.total }))}`);
+      else parts.push(esc(fill(t("bankNew"), { n: st.total })));
+      if (run) parts.push(`<b class="wip">${esc(t("inProgress"))} ${Object.keys(run.answers).length}/${run.total}</b>`);
+      return `<div class="mode-row">
+        <div class="mode-info"><div class="mode-name">${esc(secName(b.section))}</div><div class="mode-status">${parts.join(" · ")}</div>
+          <div class="bank-track"><i style="width:${st.total ? Math.round(100 * st.done / st.total) : 0}%"></i></div></div>
+        <div class="mode-btns">
+          ${run ? `<button class="btn icon" data-restart="${id}" data-m="instant" title="${esc(t("restart"))}" aria-label="${esc(t("restart"))}">↺</button>
+            <button class="btn primary" data-resume="${id}" data-m="instant">${esc(t("resume"))}</button>`
+            : `<button class="btn" data-start="${id}" data-m="instant">${esc(fill(t("bankBtn"), { n: Math.min(BANK_COUNT, st.total) }))}</button>`}
+        </div>
+      </div>`;
+    }).join("");
+    return `<div class="sets-head"><h2>📚 ${esc(t("bankTitle"))}</h2>
+        <span class="muted small">${esc(fill(t("bankHelp"), { n: sits.length, list: sits.map(x => L(x.name)).join(", "), c: BANK_COUNT }))}</span></div>
+      <div class="card set-card tools-card bank-card">${rows}</div>`;
+  }
+
   // Load this account's attempts and answer events from the database, then call redraw (once per page view).
   function refreshRemote(redraw) {
     if (!Store.hasDB() || !S.user) return;
@@ -896,7 +980,7 @@
 
   // A generated test's unfinished run (smart practice, smart paper, drill), or null.
   function openRun(id) {
-    const run = Store.local.get(runKey(id, VIRTUAL[id].mode), null);
+    const run = Store.local.get(runKey(id, vt(id).mode), null);
     return run && !run.saved && Object.keys(run.answers || {}).length ? run : null;
   }
   // Home, top: the personalised practice card (the main thing to do on the site).
@@ -935,7 +1019,7 @@
   async function startSet(id, mode, opts) {
     if (id === "weak") id = "smart";   // the old daily weak-area quiz is now Smart practice
     opts = opts || {};
-    const v = VIRTUAL[id];
+    const v = vt(id);
     if (v) mode = v.mode;
     if (mode) setMode(mode);
     let set, extra = {};
@@ -943,6 +1027,7 @@
       let pick;
       if (id === "mock") pick = { qids: await pickMock(), minutes: mockPattern().minutes };
       else if (id === "paper") pick = await pickPaper();
+      else if (v.bank) pick = await pickBank(v.bank);
       else if (id === "drill") pick = await pickAdaptive(DRILL_COUNT, { concept: opts.concept });
       else pick = await pickAdaptive(SMART_COUNT);
       if (!pick.qids.length) return go("#home");
@@ -959,7 +1044,7 @@
 
   async function renderQuiz(setId, pos) {
     stopTimer();
-    if (VIRTUAL[setId]) setMode(VIRTUAL[setId].mode);
+    if (vt(setId)) setMode(vt(setId).mode);
     let run = Store.local.get(runKey(setId, S.mode), null);
     if (!run) { await startSet(setId, S.mode); return; }
     const set = await loadSet(setId);
@@ -1002,10 +1087,10 @@
     const long = qs.length > 40;   // full mock: fold the palette away and offer Submit from any question
     app.innerHTML = `
       <div class="quiz-head">
-        <div class="quiz-meta"><span>${esc(L(set.title))} · ${esc(secName(q.section))}</span><span>⏱ <span id="clock"${limit && limit - run.elapsed < 300 ? ' class="low"' : ""}>${esc(clockText())}</span></span></div>
+        <div class="quiz-meta"><span>${esc(L(set.title))}${bankOf(setId) ? "" : " · " + esc(secName(q.section))}</span><span>⏱ <span id="clock"${limit && limit - run.elapsed < 300 ? ' class="low"' : ""}>${esc(clockText())}</span></span></div>
         <div class="progress"><div style="width:${Math.round(100 * answered / qs.length)}%"></div></div>
       </div>
-      <div class="muted small">${esc(t("q"))} ${pos + 1} ${esc(t("of"))} ${qs.length}</div>
+      <div class="muted small">${esc(t("q"))} ${pos + 1} ${esc(t("of"))} ${qs.length}${paperOf(q.id) ? ` · <span class="pill">📄 ${esc(fill(t("fromPaper"), { d: paperOf(q.id) }))}</span>` : ""}</div>
       ${instant && run.reasons && run.reasons[q.id] ? `<div class="why">${esc(fill(t("why_" + run.reasons[q.id][0]), { c: S.concepts[q.concept] ? L(S.concepts[q.concept].name) : q.concept, p: run.reasons[q.id][1] }))}</div>` : ""}
       <div class="qtext">${esc(L(q.q))}</div>
       <div class="options">${optHtml}</div>
@@ -1117,8 +1202,8 @@
   // Tests where every question was answered but Finish was never tapped (e.g. instant mode
   // before auto-save existed) are saved as finished. Runs already saved are cleared away.
   async function finalizeCompletedRuns() {
-    Object.keys(VIRTUAL).forEach(id => {
-      const k = runKey(id, VIRTUAL[id].mode), r = Store.local.get(k, null);
+    Object.keys(VIRTUAL).concat(bankIds()).forEach(id => {
+      const k = runKey(id, vt(id).mode), r = Store.local.get(k, null);
       if (r && r.saved) Store.local.remove(k);
     });
     for (const s of S.index.sets) for (const mode of MODES) {
@@ -1175,12 +1260,24 @@
     return { got: Math.round((a.score * c - wrong * w) * 100) / 100, max: a.total * c, w };
   }
 
+  // Result of a subject-bank test: the subject's score so far over its whole past-paper bank.
+  function bankResult(a) {
+    const v = vt(a.set_id);
+    if (!v || !v.bank) return "";
+    const st = bankStats(v.bank, latestByQ());
+    if (!st.done) return "";
+    return `<h2>${esc(fill(t("bankScore"), { s: secName(v.bank.section) }))}</h2>
+      <div class="card">${barHtml(fill(t("bankDone"), { a: st.done, b: st.total }), st.right, st.done)}
+        <div class="muted small">${esc(t("bankScoreHelp"))}</div>
+        ${st.done < st.total || st.right < st.total ? `<button class="btn" id="bankNext" style="margin-top:10px">📚 ${esc(fill(t("bankNext"), { n: BANK_COUNT }))}</button>` : ""}</div>`;
+  }
+
   async function renderResult(id) {
     const a = await findAttempt(id);
     if (!a) return renderHome();
     // A result from another exam (e.g. an old link): show it with that exam's sets and sections.
     if (examOf(a) !== S.examId && liveExams().some(e => e.id === examOf(a))) { await chooseExam(examOf(a)); await loadBase(); }
-    const set = VIRTUAL[a.set_id] ? await buildVirtual(a.set_id, a.answers.map(x => x.qid), a.set_id === "drill" && a.answers[0] ? a.answers[0].concept : null) : await loadSet(a.set_id);
+    const set = vt(a.set_id) ? await buildVirtual(a.set_id, a.answers.map(x => x.qid), a.set_id === "drill" && a.answers[0] ? a.answers[0].concept : null) : await loadSet(a.set_id);
     // Concept scores without this test and with it, for "Concepts that moved".
     const evAll = answerEvents();
     const mBefore = masteryFrom(evAll.filter(e => e.run_id !== a.id)), mAfter = masteryFrom(evAll);
@@ -1225,6 +1322,7 @@
       <div class="card"><b>${esc(t("feedback"))}</b><p style="margin:6px 0 0">${esc(fb)}</p>
         ${ranked.length > 1 ? `<p class="small" style="margin:8px 0 0">📉 ${esc(t("fbWeakest"))}: <b>${esc(secName(ranked[0][0]))}</b> · 📈 ${esc(t("fbStrongest"))}: <b>${esc(secName(ranked[ranked.length - 1][0]))}</b></p>` : ""}
       </div>
+      ${bankResult(a)}
       <h2>${esc(t("moved"))}</h2>
       <div class="card moved">${movedList.length ? movedList.map(([c, b, n]) => `<div class="list-row"><span>${esc(L(S.concepts[c].name))}</span>
         <span class="pill ${n > b ? "green" : n < b ? "red" : ""}">${b} → ${n} ${n > b ? "▲" : n < b ? "▼" : ""}</span></div>`).join("") : esc(t("noMoved"))}</div>
@@ -1254,6 +1352,7 @@
     app.querySelectorAll("[data-practice]").forEach(b => b.onclick = () => openPractice(b.dataset.practice, a.answers.map(x => x.qid)));
     document.getElementById("againBtn").onclick = () => startSet(a.set_id, undefined, { concept: a.set_id === "drill" && a.answers[0] ? a.answers[0].concept : null });
     document.getElementById("nextSmart").onclick = () => startSet("smart");
+    const bn = document.getElementById("bankNext"); if (bn) bn.onclick = () => startSet(a.set_id);
     window.scrollTo(0, 0);
   }
 
@@ -1313,7 +1412,7 @@
       const pct = Math.round(100 * a.score / a.total);
       const d = new Date(a.created_at);
       const setMeta = S.index.sets.find(s => s.id === a.set_id);
-      return `<div class="list-row"><div><b>${esc(setMeta ? L(setMeta.title) : VIRTUAL[a.set_id] ? L(VIRTUAL[a.set_id].title) : a.set_title)}</b>
+      return `<div class="list-row"><div><b>${esc(setMeta ? L(setMeta.title) : vt(a.set_id) ? L(vt(a.set_id).title) : a.set_title)}</b>
         <div class="muted small">${d.toLocaleDateString()} ${d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} · ${esc(a.mode === "exam" ? t("exam") : t("instant"))}</div></div>
         <div style="text-align:right"><span class="pill ${pct >= PASS ? "green" : "red"}">${a.score}/${a.total} · ${pct}%</span><br>
         <a href="#result-${encodeURIComponent(a.id)}" class="small">${esc(t("view"))}</a></div></div>`;
