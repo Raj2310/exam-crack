@@ -78,6 +78,8 @@
       bankBtn: "Practise {n}", bankPast: "past papers", bankScore: "Your {s} score so far", bankScoreHelp: "Latest answer to each question in this subject's past-paper bank.",
       bankNext: "Next {n} questions", fromPaper: "CTET {d}",
       topicsN: "topics", recommended: "Recommended",
+      wsExamples: "Examples", wsRevise: "Quick revision", wsLearn: "Full lesson and practice",
+      readMore: "Read more", readMoreHelp: "Free official teacher-training books (PDF). They open in a new tab.",
       wsTitle: "Worksheets", wsDesc: "Read a chapter's theory, answer a few questions on it, then go to the next chapter.",
       wsChapter: "Chapter", wsChapterOf: "Chapter {a} of {b}", wsDoneN: "{a}/{b} chapters done", wsDoneSome: "{n} chapters done",
       wsContinue: "Continue", wsTheory: "Theory", wsQuestions: "Questions", wsKeyIdeas: "Key ideas", wsRead: "Read",
@@ -156,6 +158,8 @@
       bankBtn: "{n} प्रश्न हल करें", bankPast: "पिछले पेपर", bankScore: "{s} में अब तक आपका स्कोर", bankScoreHelp: "इस विषय के पिछले-पेपर प्रश्नों में हर प्रश्न का आपका आख़िरी उत्तर।",
       bankNext: "अगले {n} प्रश्न", fromPaper: "CTET {d}",
       topicsN: "विषय", recommended: "सुझाया गया",
+      wsExamples: "उदाहरण", wsRevise: "त्वरित दोहराव", wsLearn: "पूरा पाठ और अभ्यास",
+      readMore: "और पढ़ें", readMoreHelp: "मुफ़्त आधिकारिक शिक्षक-प्रशिक्षण पुस्तकें (PDF), नए टैब में खुलेंगी।",
       wsTitle: "वर्कशीट", wsDesc: "पहले अध्याय की थ्योरी पढ़ें, फिर उस पर कुछ प्रश्न हल करें, फिर अगले अध्याय पर जाएँ।",
       wsChapter: "अध्याय", wsChapterOf: "अध्याय {a} / {b}", wsDoneN: "{a}/{b} अध्याय पूरे", wsDoneSome: "{n} अध्याय पूरे",
       wsContinue: "जारी रखें", wsTheory: "थ्योरी", wsQuestions: "प्रश्न", wsKeyIdeas: "मुख्य अवधारणाएँ", wsRead: "पढ़ लिया",
@@ -1487,7 +1491,7 @@
       window.scrollTo(0, 0);
       return;
     }
-    const blocks = (sec.blocks || []).map(b => {
+    const blocks = (sec.blocks || []).map((b, i) => {
       const pts = LA(b.points);
       const cs = (b.concepts || []).filter(c => S.concepts[c]);
       return `<div class="card note-block">
@@ -1495,6 +1499,8 @@
         ${pts.length ? `<ul>${pts.map(p => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}
         ${L(b.tip) ? `<div class="note-tip">💡 <b>${esc(t("examTip"))}:</b> ${esc(L(b.tip))}</div>` : ""}
         ${cs.length ? `<div class="note-concepts">${cs.map(c => `<button class="btn secondary" data-practice="${esc(c)}">🔁 ${esc(L(S.concepts[c].name))}</button>`).join("")}</div>` : ""}
+        <div class="note-concepts"><a class="btn ghost" href="#ws-${esc(sec.id)}_${i}">📝 ${esc(t("wsLearn"))}</a></div>
+        ${sourcesHtml(b)}
       </div>`;
     }).join("");
     app.innerHTML = `<h1>📘 ${esc(L(sec.title) || secName(sec.id))}</h1>
@@ -1502,6 +1508,15 @@
       ${blocks}${back}`;
     app.querySelectorAll("[data-practice]").forEach(b => b.onclick = () => openPractice(b.dataset.practice, []));
     window.scrollTo(0, 0);
+  }
+
+  // "Read more" links of a notes block (sources: [{title{en,hi}, url}]); only https links are shown.
+  function sourcesHtml(b) {
+    const list = (Array.isArray(b && b.sources) ? b.sources : []).filter(x => x && /^https:\/\//.test(x.url || ""));
+    if (!list.length) return "";
+    return `<div class="card ws-sources"><h3>🔗 ${esc(t("readMore"))}</h3><ul>${list.map(x =>
+      `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(L(x.title) || x.url)}</a></li>`).join("")}</ul>
+      <div class="muted small">${esc(t("readMoreHelp"))}</div></div>`;
   }
 
   // ---------- WORKSHEETS (learn a chapter, practise it, move on) ----------
@@ -1599,17 +1614,20 @@
     if (!ch) return go("#worksheet");
     const p = wsLoad(), st = p.ch[id] || {};
     st.read = true; p.ch[id] = st; p.last = id; wsSave(p);
-    const pts = LA(ch.b.points);
+    const pts = LA(ch.b.points), lesson = LA(ch.b.lesson), exs = LA(ch.b.examples);
     const answered = Object.keys(st.answers || {}).length;
     const btnText = st.done ? t("wsSeeScore") : (st.qids && answered) ? fill(t("wsResumeQ"), { a: answered, b: st.qids.length }) : fill(t("wsPractise"), { n: WS_COUNT });
     app.innerHTML = `
       <div class="ws-crumb"><a href="#worksheet">📝 ${esc(t("wsTitle"))}</a> · ${esc(sub.title)}</div>
       <div class="muted small">${esc(fill(t("wsChapterOf"), { a: ch.n + 1, b: sub.chapters.length }))} · 📖 ${esc(t("wsTheory"))}</div>
       <h1>${esc(ch.title)}</h1>
-      ${pts.length ? `<div class="card note-block"><ul>${pts.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+      ${lesson.length ? `<div class="card ws-lesson">${lesson.map(x => `<p>${esc(x)}</p>`).join("")}</div>` : ""}
+      ${exs.length ? `<div class="card ws-examples"><h3>🧩 ${esc(t("wsExamples"))}</h3><ul>${exs.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
+      ${pts.length ? `${lesson.length ? `<h2 class="ws-h2">📌 ${esc(t("wsRevise"))}</h2>` : ""}<div class="card note-block"><ul>${pts.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
         ${L(ch.b.tip) ? `<div class="note-tip">💡 <b>${esc(t("examTip"))}:</b> ${esc(L(ch.b.tip))}</div>` : ""}</div>` : ""}
       ${ch.concepts.length ? `<h2 class="ws-h2">🔑 ${esc(t("wsKeyIdeas"))}</h2>
         ${ch.concepts.map(c => `<div class="card ws-idea"><b>${esc(L(S.concepts[c].name))}</b><p>${esc(L(S.concepts[c].note))}</p></div>`).join("")}` : ""}
+      ${sourcesHtml(ch.b)}
       ${ch.concepts.length ? `<button class="btn block" id="wsGo">✍️ ${esc(btnText)} ›</button>` : `<div class="card">${esc(t("wsNoQ"))}</div>`}
       <div class="btn-row" style="margin-top:10px">${wsBack()}</div>`;
     const b = document.getElementById("wsGo"); if (b) b.onclick = () => go("#wsq-" + id);

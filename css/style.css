@@ -302,3 +302,11 @@ a.btn { text-decoration: none; }
 .ws-score.ok .ws-big { color: var(--green); }
 .ws-score.low { background: var(--amber-soft); border-color: #f5d7a8; }
 .ws-score.low .ws-big { color: var(--amber); }
+.ws-lesson p { margin: 0 0 10px; font-size: 16px; line-height: 1.6; }
+.ws-lesson p:last-child { margin-bottom: 0; }
+.ws-examples { background: var(--blue-soft); border-color: #cfdcf2; }
+.ws-examples h3, .ws-sources h3 { margin: 0 0 6px; font-size: 15px; color: var(--blue); }
+.ws-examples ul, .ws-sources ul { margin: 0; padding-left: 20px; }
+.ws-examples li, .ws-sources li { margin: 4px 0; font-size: 15px; }
+.ws-sources a { word-break: break-word; }
+.note-block .ws-sources { margin: 10px 0 0; padding: 10px 12px; background: var(--bg); }
