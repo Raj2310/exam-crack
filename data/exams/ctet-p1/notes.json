@@ -33,6 +33,43 @@
           },
           "concepts": [
             "development"
+          ],
+          "lesson": {
+            "en": [
+              "Growth means increase in size and weight (it can be measured). Development is wider: it means changes in skills, thinking, feelings and behaviour, and it goes on throughout life. CTET questions are mostly about development.",
+              "Development is continuous and sequential: every child passes through the same stages in the same order (sit → crawl → stand → walk), but the speed differs from child to child. So a teacher should never compare one child with another; individual differences are normal.",
+              "Direction of development: cephalocaudal means from head to toe (a baby controls its head before its legs); proximodistal means from the centre of the body outwards (arm movements come before finger control). Development also moves from general to specific: a baby first moves the whole body, later makes precise movements.",
+              "Heredity (genes from parents) and environment (nutrition, family, school, culture) both shape development, and they work together (interaction). Heredity sets the limits; environment decides how much of it is reached.",
+              "The domains of development (physical, cognitive, language, social and emotional) are interrelated: a child who is ill or anxious also learns less. Development is also cumulative (new learning builds on old) and partly predictable, which is why age-wise norms exist.",
+              "Socialisation: the family is the primary agent of socialisation; school, peers and media are secondary agents. Childhood stages often asked: infancy (0–2), early childhood (2–6, 'pre-gang' or play age), later childhood (6–12, 'gang age')."
+            ],
+            "hi": [
+              "वृद्धि का अर्थ है आकार और भार में बढ़ोतरी (इसे मापा जा सकता है)। विकास इससे व्यापक है: इसमें कौशल, चिंतन, भावनाओं और व्यवहार में बदलाव आते हैं और यह जीवन भर चलता है। CTET के प्रश्न ज़्यादातर विकास पर होते हैं।",
+              "विकास निरंतर और क्रमिक है: हर बच्चा एक ही क्रम से गुज़रता है (बैठना → घुटनों के बल चलना → खड़ा होना → चलना), पर गति हर बच्चे में अलग होती है। इसलिए शिक्षक को बच्चों की आपस में तुलना नहीं करनी चाहिए; वैयक्तिक भिन्नताएँ स्वाभाविक हैं।",
+              "विकास की दिशा: शिरःपुच्छीय (सेफेलोकॉडल) यानी सिर से पैर की ओर (बच्चा पहले सिर संभालता है, बाद में पैर); निकट-दूर (प्रॉक्सिमोडिस्टल) यानी शरीर के केंद्र से बाहर की ओर (पहले बाँह, फिर उंगलियों पर नियंत्रण)। विकास सामान्य से विशिष्ट की ओर भी होता है: बच्चा पहले पूरा शरीर हिलाता है, बाद में सटीक गतियाँ करता है।",
+              "वंशानुक्रम (माता-पिता से मिले जीन) और वातावरण (पोषण, परिवार, विद्यालय, संस्कृति) दोनों विकास को आकार देते हैं, और दोनों साथ मिलकर काम करते हैं (अंतःक्रिया)। वंशानुक्रम सीमा तय करता है; वातावरण तय करता है कि उसमें से कितना हासिल होगा।",
+              "विकास के आयाम (शारीरिक, संज्ञानात्मक, भाषायी, सामाजिक और संवेगात्मक) आपस में जुड़े हैं: बीमार या चिंतित बच्चा कम सीखता है। विकास संचयी भी है (नया सीखना पुराने पर टिकता है) और काफ़ी हद तक पूर्वानुमेय है, इसलिए आयु-अनुसार मानक बनते हैं।",
+              "समाजीकरण: परिवार समाजीकरण का प्राथमिक अभिकरण है; विद्यालय, साथी समूह और मीडिया द्वितीयक अभिकरण हैं। अक्सर पूछी जाने वाली अवस्थाएँ: शैशवावस्था (0–2), पूर्व बाल्यावस्था (2–6, 'पूर्व-टोली' या खेल की आयु), उत्तर बाल्यावस्था (6–12, 'टोली की आयु')।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "Riya walked at 11 months and her brother at 15 months. Both are normal: the sequence is the same, the rate differs.",
+              "A Class 1 child can hold a crayon in a fist before she can write neat letters: proximodistal and general-to-specific development."
+            ],
+            "hi": [
+              "रिया 11 महीने में और उसका भाई 15 महीने में चला। दोनों सामान्य हैं: क्रम एक ही है, गति अलग है।",
+              "कक्षा 1 का बच्चा साफ़ अक्षर लिखने से पहले मुट्ठी में क्रेयॉन पकड़ता है: निकट-दूर और सामान्य से विशिष्ट विकास।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 506, Block 1: Child Growth and Development: Basics",
+                "hi": "NIOS D.El.Ed 506, खंड 1: बाल वृद्धि एवं विकास: आधारभूत बातें"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block1_506.pdf"
+            }
           ]
         },
         {
@@ -62,7 +99,53 @@
           "tip": {
             "en": "'Conservation' points to concrete operational; 'egocentrism' or 'animism' points to pre-operational.",
             "hi": "'संरक्षण' मूर्त संक्रियात्मक की ओर, 'अहंकेंद्रितता' या 'जीववाद' पूर्व-संक्रियात्मक की ओर संकेत करते हैं।"
-          }
+          },
+          "lesson": {
+            "en": [
+              "Jean Piaget saw the child as a 'little scientist' who builds knowledge by acting on the world. Knowledge is stored in schemas (mental patterns). When something new fits an existing schema, the child assimilates it; when it does not fit, the child changes the schema (accommodation). Moving between the two to reach balance is equilibration; the confusion before it is disequilibrium.",
+              "Sensorimotor stage (0–2 years): the child learns through senses and movement. Key achievement: object permanence, knowing that a toy still exists when it is hidden. Goal-directed behaviour and early imitation begin.",
+              "Pre-operational stage (2–7): language and symbolic (pretend) play grow fast, but thinking is limited. Egocentrism: the child cannot see another person's point of view (three-mountain task). Animism: lifeless things are alive ('the moon is following me'). Centration: focusing on one feature only. Irreversibility and no conservation: the child thinks a tall thin glass has more water than a short wide one.",
+              "Concrete operational stage (7–11): logical thinking about real, concrete things. The child understands conservation and reversibility, and can classify (group by a property) and seriate (arrange in order of size). Abstract ideas are still hard, so teachers use concrete materials.",
+              "Formal operational stage (11+): abstract, hypothetical and deductive thinking ('what if…'), scientific reasoning and systematic problem solving.",
+              "For the classroom: let children explore, discover and make mistakes; give activities that match their stage; create a little disequilibrium (a puzzling question) so that they adjust their thinking. Piaget's view: development comes before learning; critics say he underestimated children and social influence."
+            ],
+            "hi": [
+              "जीन पियाजे ने बच्चे को 'नन्हा वैज्ञानिक' माना जो दुनिया पर क्रिया करके ज्ञान रचता है। ज्ञान स्कीमा (मानसिक ढाँचे) में रहता है। जब कोई नई बात पुराने स्कीमा में फिट हो जाती है तो बच्चा उसे आत्मसात करता है (आत्मसातीकरण); जब फिट नहीं होती तो वह स्कीमा बदलता है (समायोजन)। दोनों के बीच संतुलन पाना साम्यधारण है; उससे पहले की उलझन असंतुलन है।",
+              "संवेदी-गामक अवस्था (0–2 वर्ष): बच्चा इंद्रियों और गति से सीखता है। मुख्य उपलब्धि: वस्तु स्थायित्व, यानी छिपाया गया खिलौना भी मौजूद है, यह समझना। लक्ष्य-निर्देशित व्यवहार और आरंभिक अनुकरण शुरू होते हैं।",
+              "पूर्व-संक्रियात्मक अवस्था (2–7): भाषा और प्रतीकात्मक (नाटकीय) खेल तेज़ी से बढ़ते हैं, पर चिंतन सीमित रहता है। अहंकेंद्रितता: बच्चा दूसरे का दृष्टिकोण नहीं देख पाता (तीन-पहाड़ प्रयोग)। जीववाद: निर्जीव चीज़ें सजीव लगती हैं ('चाँद मेरे पीछे आ रहा है')। केंद्रीकरण: केवल एक विशेषता पर ध्यान। अनुत्क्रमणीयता और संरक्षण का अभाव: बच्चा सोचता है कि लंबे पतले गिलास में चौड़े छोटे गिलास से ज़्यादा पानी है।",
+              "मूर्त संक्रियात्मक अवस्था (7–11): ठोस, वास्तविक चीज़ों के बारे में तार्किक चिंतन। बच्चा संरक्षण और उत्क्रमणीयता समझता है, वर्गीकरण (गुण के आधार पर समूह) और क्रमबद्धता (आकार के क्रम में रखना) कर सकता है। अमूर्त विचार अब भी कठिन हैं, इसलिए शिक्षक मूर्त सामग्री का उपयोग करते हैं।",
+              "औपचारिक संक्रियात्मक अवस्था (11+): अमूर्त, परिकल्पनात्मक और निगमनात्मक चिंतन ('अगर ऐसा हो तो…'), वैज्ञानिक तर्क और व्यवस्थित समस्या समाधान।",
+              "कक्षा के लिए: बच्चों को खोजने, स्वयं पता लगाने और गलतियाँ करने दें; उनकी अवस्था के अनुसार गतिविधियाँ दें; थोड़ा असंतुलन (कोई उलझाने वाला प्रश्न) पैदा करें ताकि वे अपना चिंतन बदलें। पियाजे के अनुसार विकास सीखने से पहले आता है; आलोचक कहते हैं कि उन्होंने बच्चों की क्षमता और सामाजिक प्रभाव को कम आँका।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "A 4-year-old says the sun went to sleep because it is tired: animism (pre-operational).",
+              "An 8-year-old knows a flattened clay ball still has the same amount of clay: conservation (concrete operational).",
+              "A child who calls every four-legged animal 'dog' meets a cow and learns a new word: accommodation."
+            ],
+            "hi": [
+              "4 साल का बच्चा कहता है कि सूरज थककर सो गया: जीववाद (पूर्व-संक्रियात्मक)।",
+              "8 साल का बच्चा जानता है कि मिट्टी की गोली चपटी करने पर भी मिट्टी उतनी ही रहती है: संरक्षण (मूर्त संक्रियात्मक)।",
+              "हर चार पैर वाले जानवर को 'कुत्ता' कहने वाला बच्चा गाय देखकर नया शब्द सीखता है: समायोजन।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 502, Block 1: Learning and Teaching Process",
+                "hi": "NIOS D.El.Ed 502, खंड 1: सीखने-सिखाने की प्रक्रिया"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block1_502.pdf"
+            },
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 506, Block 1: Child Growth and Development: Basics",
+                "hi": "NIOS D.El.Ed 506, खंड 1: बाल वृद्धि एवं विकास: आधारभूत बातें"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block1_506.pdf"
+            }
+          ]
         },
         {
           "heading": {
@@ -89,7 +172,46 @@
           "tip": {
             "en": "If an option says 'help that is gradually withdrawn', the answer is scaffolding.",
             "hi": "यदि विकल्प में 'धीरे-धीरे हटाई जाने वाली सहायता' हो, तो उत्तर पाड़ (स्कैफोल्डिंग) है।"
-          }
+          },
+          "lesson": {
+            "en": [
+              "Lev Vygotsky said that learning is social and cultural: children learn first by interacting with parents, teachers and peers, and only then make the idea their own (internalisation). Unlike Piaget, he held that learning leads development.",
+              "Zone of Proximal Development (ZPD): the gap between what a child can do alone (actual level) and what she can do with help (potential level). Teaching works best inside this zone: not so easy that it is already known, not so hard that help cannot bridge it.",
+              "More Knowledgeable Other (MKO): anyone who knows more about the task, such as a teacher, parent, older child or even a classmate.",
+              "Scaffolding (a term from Wood, Bruner and Ross, built on Vygotsky): temporary, adjustable help such as hints, questions, demonstrations or partly solved examples. As the child gains skill the help is withdrawn gradually, until she can do it alone.",
+              "Language is the most important cultural tool of thinking. Young children talk to themselves while working (private speech); this self-talk guides their actions and later becomes silent inner speech.",
+              "For the classroom: group work, peer tutoring, discussion, reciprocal teaching and cooperative learning; the teacher is a guide and facilitator; assessment should also look at what a child can do with help (dynamic assessment)."
+            ],
+            "hi": [
+              "लेव वाइगोत्स्की के अनुसार सीखना सामाजिक और सांस्कृतिक है: बच्चे पहले माता-पिता, शिक्षकों और साथियों से अंतःक्रिया करके सीखते हैं, फिर उस विचार को अपना बनाते हैं (आंतरिकीकरण)। पियाजे के विपरीत, उनका मत था कि सीखना विकास को आगे ले जाता है।",
+              "समीपस्थ विकास का क्षेत्र (ZPD): बच्चा अकेले क्या कर सकता है (वास्तविक स्तर) और मदद से क्या कर सकता है (संभावित स्तर), इनके बीच का अंतर। शिक्षण इसी क्षेत्र में सबसे प्रभावी होता है: न इतना आसान कि पहले से आता हो, न इतना कठिन कि मदद से भी न हो सके।",
+              "अधिक जानकार अन्य (MKO): कोई भी जो उस कार्य को ज़्यादा जानता हो, जैसे शिक्षक, माता-पिता, बड़ा बच्चा या कोई सहपाठी।",
+              "पाड़ (स्कैफोल्डिंग) (वुड, ब्रूनर और रॉस का शब्द, वाइगोत्स्की पर आधारित): अस्थायी और बदलने वाली मदद, जैसे संकेत, प्रश्न, प्रदर्शन या आधे हल किए उदाहरण। जैसे-जैसे बच्चा कुशल होता है, मदद धीरे-धीरे हटा ली जाती है, जब तक वह स्वयं न कर सके।",
+              "भाषा चिंतन का सबसे महत्वपूर्ण सांस्कृतिक उपकरण है। छोटे बच्चे काम करते समय खुद से बात करते हैं (निजी वाक्); यह उनके कार्य को दिशा देता है और बाद में मौन आंतरिक वाक् बन जाता है।",
+              "कक्षा के लिए: समूह कार्य, साथी-शिक्षण, चर्चा, पारस्परिक शिक्षण और सहयोगात्मक अधिगम; शिक्षक मार्गदर्शक और सुगमकर्ता है; आकलन में यह भी देखें कि बच्चा मदद से क्या कर सकता है (गतिशील आकलन)।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "Anu cannot solve a word problem alone, but solves it when the teacher asks 'What is given? What do we need?': she is working in her ZPD.",
+              "The teacher first solves two sums on the board, then gives a half-done sum, then lets children do one alone: scaffolding being withdrawn.",
+              "A child mutters 'carry one, then add' while doing a sum: private speech."
+            ],
+            "hi": [
+              "अनु अकेले शाब्दिक प्रश्न हल नहीं कर पाती, पर शिक्षक के पूछने पर 'क्या दिया है? क्या निकालना है?' हल कर लेती है: वह अपने ZPD में काम कर रही है।",
+              "शिक्षक पहले बोर्ड पर दो सवाल हल करती हैं, फिर आधा हल सवाल देती हैं, फिर बच्चे अकेले एक सवाल करते हैं: पाड़ धीरे-धीरे हटाई जा रही है।",
+              "बच्चा जोड़ करते समय बुदबुदाता है 'हासिल एक, फिर जोड़ो': निजी वाक्।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 502, Block 1: Learning and Teaching Process",
+                "hi": "NIOS D.El.Ed 502, खंड 1: सीखने-सिखाने की प्रक्रिया"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block1_502.pdf"
+            }
+          ]
         },
         {
           "heading": {
@@ -115,6 +237,52 @@
             "learning_theories",
             "intelligence",
             "motivation"
+          ],
+          "lesson": {
+            "en": [
+              "Lawrence Kohlberg studied moral reasoning by asking children about moral dilemmas such as the Heinz dilemma (should a man steal a medicine to save his wife?). He scored the reasoning behind the answer, not the yes or no.",
+              "Three levels, two stages each. Pre-conventional: (1) avoid punishment and obey, (2) self-interest, 'what do I get?'. Conventional: (3) good boy / good girl, seeking approval, (4) law and order, rules must be kept. Post-conventional: (5) social contract, laws can be changed for the good of people, (6) universal ethical principles of justice. Carol Gilligan criticised the theory as biased towards males and proposed an ethics of care.",
+              "Behaviourist theories explain learning as a link between stimulus and response. Pavlov (classical conditioning): a dog learns to salivate at a bell paired with food. Skinner (operant conditioning): behaviour that is reinforced is repeated; positive reinforcement adds something pleasant, negative reinforcement removes something unpleasant. Thorndike: trial and error, with the laws of readiness, exercise and effect.",
+              "Bandura (social learning): children learn by observing and imitating models (Bobo doll experiment); steps are attention, retention, reproduction and motivation. Gestalt psychologists (Köhler, Koffka, Wertheimer): learning by insight, seeing the whole before the parts (Köhler's chimpanzee Sultan joining sticks).",
+              "Intelligence: Gardner's multiple intelligences (linguistic, logical-mathematical, spatial, musical, bodily-kinaesthetic, interpersonal, intrapersonal, naturalist). Sternberg's triarchic theory (analytical, creative, practical). Binet made the first intelligence test; IQ = mental age ÷ chronological age × 100.",
+              "Motivation: intrinsic motivation (interest, curiosity, joy of learning) lasts longer than extrinsic rewards. Maslow's hierarchy: basic needs (hunger, safety) must be met before a child can focus on learning and self-actualisation."
+            ],
+            "hi": [
+              "लॉरेंस कोलबर्ग ने बच्चों से नैतिक दुविधाओं पर प्रश्न पूछकर नैतिक तर्क का अध्ययन किया, जैसे हाइन्ज़ की दुविधा (क्या पत्नी को बचाने के लिए दवा चुराना ठीक है?)। उन्होंने हाँ या ना नहीं, बल्कि उत्तर के पीछे के तर्क को आँका।",
+              "तीन स्तर, हर स्तर में दो अवस्थाएँ। पूर्व-परंपरागत: (1) दंड से बचना और आज्ञापालन, (2) स्वार्थ, 'मुझे क्या मिलेगा?'। परंपरागत: (3) अच्छा लड़का / अच्छी लड़की, स्वीकृति पाना, (4) कानून और व्यवस्था, नियम मानने ही चाहिए। उत्तर-परंपरागत: (5) सामाजिक अनुबंध, लोगों की भलाई के लिए कानून बदले जा सकते हैं, (6) न्याय के सार्वभौमिक नैतिक सिद्धांत। कैरोल गिलिगन ने इसे पुरुष-पक्षपाती कहा और देखभाल की नैतिकता दी।",
+              "व्यवहारवादी सिद्धांत सीखने को उद्दीपक और अनुक्रिया के संबंध से समझाते हैं। पावलव (शास्त्रीय अनुबंधन): कुत्ता भोजन के साथ बजी घंटी पर लार टपकाना सीख लेता है। स्किनर (क्रियाप्रसूत अनुबंधन): जिस व्यवहार को पुनर्बलन मिलता है वह दोहराया जाता है; धनात्मक पुनर्बलन में कुछ सुखद जोड़ा जाता है, ऋणात्मक में कुछ अप्रिय हटाया जाता है। थॉर्नडाइक: प्रयास और त्रुटि, तत्परता, अभ्यास और प्रभाव के नियम।",
+              "बंडूरा (सामाजिक अधिगम): बच्चे मॉडल को देखकर और नकल करके सीखते हैं (बोबो डॉल प्रयोग); चरण हैं ध्यान, धारण, पुनरुत्पादन और अभिप्रेरणा। गेस्टाल्ट मनोवैज्ञानिक (कोहलर, कोफ़्का, वर्दाइमर): अंतर्दृष्टि से सीखना, भागों से पहले पूर्ण को देखना (कोहलर का चिंपैंजी सुल्तान डंडे जोड़ता है)।",
+              "बुद्धि: गार्डनर की बहु-बुद्धि (भाषिक, तार्किक-गणितीय, स्थानिक, संगीतात्मक, शारीरिक-गतिसंवेदी, अंतर्वैयक्तिक, अंतःवैयक्तिक, प्रकृतिवादी)। स्टर्नबर्ग का त्रिचापीय सिद्धांत (विश्लेषणात्मक, रचनात्मक, व्यावहारिक)। बिने ने पहला बुद्धि परीक्षण बनाया; बुद्धि-लब्धि = मानसिक आयु ÷ वास्तविक आयु × 100।",
+              "अभिप्रेरणा: आंतरिक अभिप्रेरणा (रुचि, जिज्ञासा, सीखने का आनंद) बाहरी पुरस्कार से ज़्यादा टिकाऊ है। मैस्लो का पदानुक्रम: मूल आवश्यकताएँ (भूख, सुरक्षा) पूरी होने पर ही बच्चा सीखने और आत्म-सिद्धि पर ध्यान दे पाता है।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "'I won't cheat because the teacher will punish me': pre-conventional, stage 1.",
+              "'I share my lunch so that my friends think I am nice': conventional, stage 3.",
+              "A child starts saying 'please' after seeing her elder sister praised for it: Bandura's observational learning."
+            ],
+            "hi": [
+              "'मैं नकल नहीं करूँगा क्योंकि शिक्षक सज़ा देंगे': पूर्व-परंपरागत, अवस्था 1।",
+              "'मैं टिफ़िन बाँटता हूँ ताकि दोस्त मुझे अच्छा समझें': परंपरागत, अवस्था 3।",
+              "बड़ी बहन की 'कृपया' कहने पर तारीफ़ देखकर बच्ची भी 'कृपया' कहने लगती है: बंडूरा का अवलोकन द्वारा अधिगम।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 506, Block 2: Personality Development of Children",
+                "hi": "NIOS D.El.Ed 506, खंड 2: बच्चों का व्यक्तित्व विकास"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block2_506.pdf"
+            },
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 502, Block 1: Learning and Teaching Process",
+                "hi": "NIOS D.El.Ed 502, खंड 1: सीखने-सिखाने की प्रक्रिया"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block1_502.pdf"
+            }
           ]
         },
         {
@@ -144,7 +312,51 @@
           "tip": {
             "en": "Choose the option that includes every child; avoid 'separate school' or 'separate class' answers.",
             "hi": "वह विकल्प चुनें जो हर बच्चे को शामिल करे; 'अलग स्कूल' या 'अलग कक्षा' वाले उत्तरों से बचें।"
-          }
+          },
+          "lesson": {
+            "en": [
+              "Inclusive education means that all children, including children with disabilities, from poor or marginalised families, and girls, learn together in regular classrooms. The school and the teaching adapt to the child, not the other way round. Labelling and separate classes are against inclusion. The RPwD Act 2016 lists 21 disabilities.",
+              "Learning disabilities are often asked: dyslexia (reading), dysgraphia (writing), dyscalculia (maths), dyspraxia (motor coordination), aphasia (language and speech), ADHD (attention and hyperactivity). Gifted and creative children also have special needs: enrichment and open-ended tasks, not just more of the same work.",
+              "Ways to include every child: multi-sensory teaching (see, hear, touch), peer support, flexible time, simple and clear instructions, assistive devices (Braille, large print, hearing aids), seating near the board, and an Individualised Education Plan where needed.",
+              "Gender is a social construct: ideas about what boys and girls 'should' do are learnt from society, not given by biology. Teachers should avoid stereotypes in examples, roles and duties (girls sweep, boys lift desks), and use textbooks and stories that show men and women in many roles.",
+              "Assessment for learning (formative) happens during teaching to find gaps and improve teaching. Assessment of learning (summative) comes at the end to grade. Assessment as learning means children assess themselves and reflect. CCE (Continuous and Comprehensive Evaluation) covered both scholastic and co-scholastic areas. Good tools: observation, portfolios, anecdotal records, rubrics, checklists, projects, self- and peer-assessment.",
+              "Children's errors are windows into their thinking: they show how a child is reasoning. The teacher should analyse the error and plan remedial help, not punish it."
+            ],
+            "hi": [
+              "समावेशी शिक्षा का अर्थ है कि सभी बच्चे, जिनमें दिव्यांग बच्चे, गरीब या वंचित परिवारों के बच्चे और लड़कियाँ शामिल हैं, नियमित कक्षाओं में साथ सीखें। विद्यालय और शिक्षण बच्चे के अनुसार बदलें, बच्चा नहीं। ठप्पा लगाना और अलग कक्षाएँ समावेशन के विरुद्ध हैं। RPwD अधिनियम 2016 में 21 दिव्यांगताएँ हैं।",
+              "अधिगम अक्षमताएँ अक्सर पूछी जाती हैं: डिस्लेक्सिया (पढ़ना), डिस्ग्राफ़िया (लिखना), डिस्कैलकुलिया (गणित), डिस्प्रैक्सिया (गामक समन्वय), अफ़ेज़िया (भाषा और बोलना), ADHD (ध्यान और अतिसक्रियता)। प्रतिभाशाली और सृजनशील बच्चों की भी विशेष ज़रूरतें होती हैं: संवर्धन और मुक्त-उत्तरीय कार्य, उसी काम का ज़्यादा हिस्सा नहीं।",
+              "हर बच्चे को शामिल करने के तरीके: बहु-संवेदी शिक्षण (देखना, सुनना, छूना), साथी सहायता, लचीला समय, सरल और स्पष्ट निर्देश, सहायक उपकरण (ब्रेल, बड़े अक्षर, श्रवण यंत्र), बोर्ड के पास बैठाना और ज़रूरत हो तो व्यक्तिगत शिक्षा योजना।",
+              "जेंडर एक सामाजिक रचना है: लड़के और लड़कियों को क्या 'करना चाहिए', ये धारणाएँ समाज से सीखी जाती हैं, जीव-विज्ञान से नहीं मिलतीं। शिक्षक उदाहरणों, भूमिकाओं और कामों में रूढ़ियों से बचें (लड़कियाँ झाड़ू, लड़के बेंच उठाएँ), और ऐसी पुस्तकें और कहानियाँ लें जिनमें स्त्री-पुरुष अनेक भूमिकाओं में हों।",
+              "सीखने के लिए आकलन (रचनात्मक) पढ़ाते समय होता है ताकि कमियाँ पता चलें और शिक्षण सुधरे। सीखने का आकलन (योगात्मक) अंत में ग्रेड देने के लिए होता है। सीखने के रूप में आकलन में बच्चे स्वयं का आकलन और चिंतन करते हैं। CCE (सतत और व्यापक मूल्यांकन) में शैक्षिक और सह-शैक्षिक दोनों क्षेत्र थे। अच्छे उपकरण: अवलोकन, पोर्टफोलियो, उपाख्यान अभिलेख, रूब्रिक, जाँच-सूची, परियोजना, स्व- और साथी-आकलन।",
+              "बच्चों की त्रुटियाँ उनके चिंतन की खिड़की हैं: वे दिखाती हैं कि बच्चा कैसे सोच रहा है। शिक्षक को त्रुटि का विश्लेषण करके उपचारात्मक मदद की योजना बनानी चाहिए, दंड नहीं देना चाहिए।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "A child keeps writing 'b' for 'd' and reads very slowly though she answers orally well: a sign of dyslexia; use phonics and multi-sensory letters, do not label her.",
+              "The teacher keeps a folder of each child's drawings and writing over the term: a portfolio for formative assessment."
+            ],
+            "hi": [
+              "बच्ची बार-बार 'b' की जगह 'd' लिखती है और बहुत धीरे पढ़ती है, जबकि मौखिक उत्तर अच्छे देती है: डिस्लेक्सिया का संकेत; ध्वनि-आधारित और बहु-संवेदी अक्षर-अभ्यास कराएँ, ठप्पा न लगाएँ।",
+              "शिक्षक सत्र भर हर बच्चे के चित्र और लेखन एक फ़ोल्डर में रखती हैं: रचनात्मक आकलन के लिए पोर्टफोलियो।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 506, Block 3: Inclusive Education",
+                "hi": "NIOS D.El.Ed 506, खंड 3: समावेशी शिक्षा"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block3_506.pdf"
+            },
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 502, Block 4: Learning Assessment",
+                "hi": "NIOS D.El.Ed 502, खंड 4: अधिगम आकलन"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block4_502.pdf"
+            }
+          ]
         },
         {
           "heading": {
@@ -169,6 +381,48 @@
             "policy",
             "constructivism",
             "language_dev"
+          ],
+          "lesson": {
+            "en": [
+              "NCF 2005 (National Curriculum Framework) gives five guiding principles: connect knowledge to life outside school; move away from rote learning; enrich the curriculum beyond textbooks; make exams flexible and part of classroom life; and nurture a caring identity within the democratic values of the country. It drew on the Yashpal Committee report 'Learning Without Burden' (1993).",
+              "RTE Act 2009: free and compulsory education for every child aged 6 to 14 in a neighbourhood school. It bans physical punishment and mental harassment, screening at admission, capitation fees, detention and expulsion (the no-detention rule was later changed in 2019), and private tuition by teachers. Private schools keep 25% seats for disadvantaged children. Section 29 asks for child-centred, activity-based learning and CCE.",
+              "NEP 2020: new 5+3+3+4 structure (foundational 3–8 years, preparatory 8–11, middle 11–14, secondary 14–18). Foundational literacy and numeracy for all by Class 3 (NIPUN Bharat). Mother tongue or home language as medium at least up to Class 5 where possible. Play- and activity-based early learning, and holistic report cards.",
+              "Constructivism (Piaget, Vygotsky, Bruner, Dewey): children are active learners who build knowledge from experience and by linking new ideas to old ones. The teacher is a facilitator who asks questions, sets up activities and lets children discuss and discover. Dewey: 'learning by doing'.",
+              "Child-centred education: the child's needs, interests, pace and context come first. Language and thought: children's language develops through use and conversation, so the classroom should give many chances to talk."
+            ],
+            "hi": [
+              "NCF 2005 (राष्ट्रीय पाठ्यचर्या की रूपरेखा) के पाँच मार्गदर्शक सिद्धांत: ज्ञान को स्कूल के बाहर के जीवन से जोड़ना; रटने की प्रवृत्ति से हटना; पाठ्यचर्या को पाठ्यपुस्तकों से आगे समृद्ध करना; परीक्षा को लचीला और कक्षा-जीवन का हिस्सा बनाना; और देश के लोकतांत्रिक मूल्यों के भीतर संवेदनशील पहचान विकसित करना। यह यशपाल समिति की रिपोर्ट 'शिक्षा बिना बोझ के' (1993) पर आधारित है।",
+              "RTE अधिनियम 2009: 6 से 14 वर्ष के हर बच्चे को पड़ोस के विद्यालय में निःशुल्क और अनिवार्य शिक्षा। यह शारीरिक दंड और मानसिक उत्पीड़न, प्रवेश में छँटाई (स्क्रीनिंग), कैपिटेशन फ़ीस, रोकना और निष्कासन (नो-डिटेंशन नियम 2019 में बदला गया), और शिक्षकों द्वारा निजी ट्यूशन पर रोक लगाता है। निजी विद्यालय वंचित बच्चों के लिए 25% सीटें रखते हैं। धारा 29 बाल-केंद्रित, गतिविधि-आधारित शिक्षा और CCE की बात करती है।",
+              "NEP 2020: नई 5+3+3+4 संरचना (आधारभूत 3–8 वर्ष, प्रारंभिक 8–11, मध्य 11–14, माध्यमिक 14–18)। कक्षा 3 तक सभी के लिए आधारभूत साक्षरता और संख्या-ज्ञान (निपुण भारत)। जहाँ संभव हो कम से कम कक्षा 5 तक मातृभाषा या घर की भाषा माध्यम। खेल और गतिविधि आधारित आरंभिक शिक्षा, और समग्र रिपोर्ट कार्ड।",
+              "रचनावाद (पियाजे, वाइगोत्स्की, ब्रूनर, ड्यूई): बच्चे सक्रिय शिक्षार्थी हैं जो अनुभव से और नए विचारों को पुराने से जोड़कर ज्ञान रचते हैं। शिक्षक सुगमकर्ता है जो प्रश्न पूछता है, गतिविधियाँ रचता है और बच्चों को चर्चा और खोज करने देता है। ड्यूई: 'करके सीखना'।",
+              "बाल-केंद्रित शिक्षा: बच्चे की ज़रूरतें, रुचियाँ, गति और परिवेश सबसे पहले। भाषा और चिंतन: बच्चों की भाषा प्रयोग और बातचीत से विकसित होती है, इसलिए कक्षा में बोलने के बहुत अवसर होने चाहिए।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "Children measure their classroom with hand spans before learning metres: knowledge linked to life (NCF 2005) and learning by doing.",
+              "A school asks a 6-year-old to pass an interview before admission: not allowed under RTE 2009 (no screening)."
+            ],
+            "hi": [
+              "मीटर सीखने से पहले बच्चे बित्ते से कक्षा नापते हैं: ज्ञान को जीवन से जोड़ना (NCF 2005) और करके सीखना।",
+              "विद्यालय 6 साल के बच्चे का प्रवेश से पहले साक्षात्कार लेता है: RTE 2009 में इसकी अनुमति नहीं (कोई स्क्रीनिंग नहीं)।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NCERT: National Curriculum Framework 2005",
+                "hi": "NCERT: राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005"
+              },
+              "url": "https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf"
+            },
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 502, Block 3: Emerging Issues in Classroom Learning",
+                "hi": "NIOS D.El.Ed 502, खंड 3: कक्षा अधिगम के उभरते मुद्दे"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block3_502.pdf"
+            }
           ]
         }
       ]
@@ -203,6 +457,41 @@
           },
           "concepts": [
             "evs_nature"
+          ],
+          "lesson": {
+            "en": [
+              "Environmental Studies (EVS) is taught in Classes 3 to 5 as one integrated subject. It brings together science, social science and environmental education, because a young child sees the world as a whole, not split into subjects. In Classes 1 and 2 these ideas are woven into language and maths.",
+              "The NCERT EVS textbooks (Looking Around) are built around six themes: family and friends (with sub-themes relationships, work and play, animals, plants), food, shelter, water, travel, and things we make and do. Each theme moves from the child's own home and neighbourhood to the wider world.",
+              "The aims of EVS are to help children understand and care for their natural, social and cultural surroundings; to build curiosity, observation and questioning; to develop sensitivity towards plants, animals, people with disabilities and the poor; and to see links between people and nature.",
+              "EVS starts from what the child already knows and experiences. Children are not empty vessels: they come with rich ideas from home. The textbook is only one resource; the child's surroundings are the main laboratory.",
+              "EVS also builds values such as respect for diversity, gender equality, conservation of resources and concern for justice, by using real situations and stories rather than lectures."
+            ],
+            "hi": [
+              "पर्यावरण अध्ययन (EVS) कक्षा 3 से 5 में एक समेकित विषय के रूप में पढ़ाया जाता है। इसमें विज्ञान, सामाजिक विज्ञान और पर्यावरण शिक्षा एक साथ हैं, क्योंकि छोटा बच्चा दुनिया को टुकड़ों में नहीं, पूरे रूप में देखता है। कक्षा 1 और 2 में ये विचार भाषा और गणित में बुने जाते हैं।",
+              "NCERT की EVS पाठ्यपुस्तकें (आस-पास) छह विषयों पर आधारित हैं: परिवार और मित्र (उप-विषय: संबंध, काम और खेल, जानवर, पौधे), भोजन, आवास, पानी, यात्रा, और चीज़ें जो हम बनाते और करते हैं। हर विषय बच्चे के घर और पड़ोस से शुरू होकर बड़ी दुनिया तक जाता है।",
+              "EVS के उद्देश्य: बच्चों को अपने प्राकृतिक, सामाजिक और सांस्कृतिक परिवेश को समझने और उसकी परवाह करने में मदद करना; जिज्ञासा, अवलोकन और प्रश्न पूछने की क्षमता बढ़ाना; पेड़-पौधों, जानवरों, दिव्यांग लोगों और गरीबों के प्रति संवेदनशीलता विकसित करना; और मनुष्य और प्रकृति के संबंध देखना।",
+              "EVS वहीं से शुरू होता है जो बच्चा पहले से जानता और अनुभव करता है। बच्चे खाली बर्तन नहीं हैं: वे घर से समृद्ध विचार लेकर आते हैं। पाठ्यपुस्तक केवल एक संसाधन है; बच्चे का परिवेश ही असली प्रयोगशाला है।",
+              "EVS विविधता का सम्मान, लैंगिक समानता, संसाधनों का संरक्षण और न्याय के प्रति चिंता जैसे मूल्य भी भाषण से नहीं, बल्कि वास्तविक परिस्थितियों और कहानियों से विकसित करता है।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "A lesson on water starts with 'Where does the water in your home come from?' before talking about rivers and wells.",
+              "A chapter on food covers both how plants grow (science) and why people in different states eat different food (social science): integration."
+            ],
+            "hi": [
+              "पानी का पाठ नदियों और कुओं से पहले 'आपके घर में पानी कहाँ से आता है?' से शुरू होता है।",
+              "भोजन के पाठ में पौधे कैसे उगते हैं (विज्ञान) और अलग-अलग राज्यों में लोग अलग भोजन क्यों खाते हैं (सामाजिक विज्ञान), दोनों हैं: समेकन।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 505, Block 1: Importance of Teaching-Learning of EVS at the Primary Level",
+                "hi": "NIOS D.El.Ed 505, खंड 1: प्राथमिक स्तर पर EVS के शिक्षण-अधिगम का महत्व"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block1_505.pdf"
+            }
           ]
         },
         {
@@ -230,7 +519,44 @@
           "tip": {
             "en": "Pick the option with hands-on, local, child-led activity over lecture or memorising.",
             "hi": "व्याख्यान या रटने की जगह स्थानीय, बच्चों द्वारा की जाने वाली गतिविधि वाला विकल्प चुनें।"
-          }
+          },
+          "lesson": {
+            "en": [
+              "EVS is learnt best by doing and observing, not by memorising definitions. Good methods are field trips and nature walks, observation and recording, simple experiments, activities, projects, surveys and interviews, discussion, storytelling, role play, and drawing.",
+              "Field trip or excursion: children visit a pond, market, post office or farm with a clear purpose and record what they see. Survey: children collect information from people (for example, 'Which fuel is used for cooking in your neighbourhood?') and present it in tables or pictures.",
+              "Project method: a group explores a real question over days or weeks, such as 'How does water reach our school?'. It joins many subjects and builds cooperation and inquiry.",
+              "Children's questions and their own experiences are the starting point. The teacher uses local examples, local resources (plants, stones, waste material) and the community, such as elders, farmers, a nurse or a potter, as sources of knowledge.",
+              "Storytelling, narratives and a child-friendly, conversational tone in the textbook help children connect with people's lives. Things to avoid: lecture only, reading the textbook aloud, copying answers, and expecting one 'correct' answer for open questions.",
+              "Teaching should respect children's ideas even when they are 'wrong' (alternative conceptions) and help them test those ideas with evidence."
+            ],
+            "hi": [
+              "EVS करके और देखकर सबसे अच्छी तरह सीखा जाता है, परिभाषाएँ रटकर नहीं। अच्छी विधियाँ हैं: क्षेत्र भ्रमण और प्रकृति भ्रमण, अवलोकन और रिकॉर्ड करना, सरल प्रयोग, गतिविधियाँ, परियोजनाएँ, सर्वेक्षण और साक्षात्कार, चर्चा, कहानी कहना, भूमिका-निर्वाह और चित्र बनाना।",
+              "क्षेत्र भ्रमण: बच्चे स्पष्ट उद्देश्य के साथ तालाब, बाज़ार, डाकघर या खेत जाते हैं और जो देखते हैं उसे दर्ज करते हैं। सर्वेक्षण: बच्चे लोगों से जानकारी इकट्ठा करते हैं (जैसे 'आपके मोहल्ले में खाना पकाने के लिए कौन-सा ईंधन इस्तेमाल होता है?') और तालिका या चित्रों में प्रस्तुत करते हैं।",
+              "परियोजना विधि: समूह कई दिनों या हफ़्तों तक किसी वास्तविक प्रश्न की खोज करता है, जैसे 'हमारे विद्यालय तक पानी कैसे पहुँचता है?'। यह कई विषयों को जोड़ती है और सहयोग और खोज की भावना बढ़ाती है।",
+              "बच्चों के प्रश्न और उनके अपने अनुभव शुरुआती बिंदु हैं। शिक्षक स्थानीय उदाहरण, स्थानीय संसाधन (पौधे, पत्थर, बेकार सामग्री) और समुदाय, जैसे बुज़ुर्ग, किसान, नर्स या कुम्हार, को ज्ञान के स्रोत के रूप में उपयोग करते हैं।",
+              "कहानी, वर्णन और पाठ्यपुस्तक की बातचीत वाली बाल-सुलभ शैली बच्चों को लोगों के जीवन से जोड़ती है। किन बातों से बचें: केवल व्याख्यान, पाठ्यपुस्तक ज़ोर से पढ़ना, उत्तर नकल कराना, और खुले प्रश्नों के लिए एक ही 'सही' उत्तर की अपेक्षा।",
+              "शिक्षण में बच्चों के विचारों का सम्मान होना चाहिए, भले वे 'गलत' हों (वैकल्पिक अवधारणाएँ), और उन्हें प्रमाण से अपने विचार जाँचने में मदद करनी चाहिए।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "To teach 'plants need sunlight', children keep one pot in the sun and one in a dark cupboard for a week and compare.",
+              "To learn about old times, children interview their grandparents about games they played and present a chart."
+            ],
+            "hi": [
+              "'पौधों को धूप चाहिए' सिखाने के लिए बच्चे एक गमला धूप में और एक अँधेरी अलमारी में एक सप्ताह रखते हैं और तुलना करते हैं।",
+              "पुराने समय के बारे में जानने के लिए बच्चे दादा-दादी से उनके खेलों के बारे में साक्षात्कार लेकर चार्ट बनाते हैं।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 505, Block 2: Curriculum and Pedagogy of EVS",
+                "hi": "NIOS D.El.Ed 505, खंड 2: EVS की पाठ्यचर्या और शिक्षाशास्त्र"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block2_505.pdf"
+            }
+          ]
         },
         {
           "heading": {
@@ -252,6 +578,41 @@
           "concepts": [
             "evs_assessment",
             "evs_inclusion"
+          ],
+          "lesson": {
+            "en": [
+              "Assessment in EVS should be continuous and part of teaching. It looks at how a child observes, explains, asks and cares, not only at what she remembers. Written tests alone cannot show this.",
+              "Tools: observation of children during activities, their drawings, oral answers, worksheets with open questions, projects, field-trip records, portfolios and group work. Questions should ask children to think: 'Why do you think…?', 'What would happen if…?'.",
+              "NCERT's indicators for assessing EVS learning: observation and recording; discussion; expression (drawing, body movement, creative writing); explanation; classification; questioning; analysis (prediction, inference); experimentation; concern for justice and equality; and cooperation.",
+              "Inclusion in EVS: children's homes, food, clothes, languages and festivals differ, and all of them are valid examples. Avoid stereotypes of gender, caste, region or disability. Activities should be adapted so that every child can take part, for example tactile models for a child with low vision, and pictures and gestures for a child with hearing loss.",
+              "Feedback should be descriptive ('you noticed that ants walk in a line, can you find out why?') rather than only marks or grades."
+            ],
+            "hi": [
+              "EVS में आकलन सतत और शिक्षण का हिस्सा होना चाहिए। यह देखता है कि बच्चा कैसे अवलोकन करता है, समझाता है, प्रश्न पूछता है और परवाह करता है, केवल यह नहीं कि उसे क्या याद है। केवल लिखित परीक्षा से यह पता नहीं चलता।",
+              "उपकरण: गतिविधियों के दौरान बच्चों का अवलोकन, उनके चित्र, मौखिक उत्तर, खुले प्रश्नों वाली कार्यपत्रिकाएँ, परियोजनाएँ, क्षेत्र भ्रमण के अभिलेख, पोर्टफोलियो और समूह कार्य। प्रश्न बच्चों को सोचने पर मजबूर करें: 'आपको क्यों लगता है…?', 'अगर… हो तो क्या होगा?'।",
+              "NCERT के EVS आकलन संकेतक: अवलोकन और रिकॉर्ड करना; चर्चा; अभिव्यक्ति (चित्र, शारीरिक गति, सृजनात्मक लेखन); व्याख्या; वर्गीकरण; प्रश्न करना; विश्लेषण (अनुमान, निष्कर्ष); प्रयोग; न्याय और समानता के प्रति सरोकार; और सहयोग।",
+              "EVS में समावेशन: बच्चों के घर, भोजन, कपड़े, भाषाएँ और त्योहार अलग होते हैं, और सभी मान्य उदाहरण हैं। लिंग, जाति, क्षेत्र या दिव्यांगता की रूढ़ियों से बचें। गतिविधियाँ ऐसी हों कि हर बच्चा भाग ले सके, जैसे कम दृष्टि वाले बच्चे के लिए स्पर्श मॉडल, और श्रवण बाधित बच्चे के लिए चित्र और इशारे।",
+              "प्रतिपुष्टि केवल अंक या ग्रेड नहीं, बल्कि वर्णनात्मक हो ('तुमने देखा कि चींटियाँ कतार में चलती हैं, क्या पता कर सकते हो क्यों?')।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "Children sort leaves by shape and edge and explain their groups: the teacher is assessing classification and explanation.",
+              "After a lesson on homes, a child draws her house on stilts in Assam: a valid answer that brings diversity into the class."
+            ],
+            "hi": [
+              "बच्चे पत्तियों को आकार और किनारे के आधार पर समूहों में बाँटकर समझाते हैं: शिक्षक वर्गीकरण और व्याख्या का आकलन कर रहे हैं।",
+              "घरों के पाठ के बाद एक बच्ची असम में खंभों पर बना अपना घर बनाती है: यह मान्य उत्तर है जो कक्षा में विविधता लाता है।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 505, Block 3: Assessment of Learning in EVS",
+                "hi": "NIOS D.El.Ed 505, खंड 3: EVS में अधिगम का आकलन"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block3_505.pdf"
+            }
           ]
         },
         {
@@ -276,6 +637,41 @@
           "concepts": [
             "evs_health",
             "evs_animals"
+          ],
+          "lesson": {
+            "en": [
+              "A balanced diet has carbohydrates and fats (energy), proteins (growth and repair), vitamins and minerals (protection), plus water and roughage. Deficiency diseases: vitamin A → night blindness; B1 → beriberi; C → scurvy (bleeding gums); D → rickets (weak, bent bones); iron → anaemia; iodine → goitre. Too little food over a long time causes malnutrition such as kwashiorkor (protein) and marasmus (overall).",
+              "Diseases spread by mosquitoes: malaria by the female Anopheles mosquito (breeds in stagnant water); dengue and chikungunya by Aedes (breeds in clean stored water, bites by day). Water-borne diseases: cholera, typhoid, jaundice (hepatitis A), diarrhoea. Prevention: clean drinking water, covered food, hand washing, no stagnant water. ORS (salt, sugar and water) treats dehydration from diarrhoea.",
+              "Senses of animals: bats find their way by echolocation (sound echoes); owls see well at night and can turn their heads a long way; dogs have a very strong sense of smell; snakes have no outer ears and sense vibrations from the ground; ants follow scent trails; a mosquito finds people by smell and body heat.",
+              "Elephants live in herds of females and young, led by the oldest female; adult males usually live alone. An elephant eats about 100–200 kg of food a day and loves mud baths to cool down. Sloths hang upside down and sleep most of the day. Tigers have stripes and hunt alone; a tiger's roar can be heard far away.",
+              "Special features: dolphins and whales are mammals that breathe air through a blowhole; the penguin and the ostrich are birds that cannot fly; the camel stores fat (not water) in its hump and can go without water for days; animals that eat only plants are herbivores, only flesh carnivores, both omnivores."
+            ],
+            "hi": [
+              "संतुलित आहार में कार्बोहाइड्रेट और वसा (ऊर्जा), प्रोटीन (वृद्धि और मरम्मत), विटामिन और खनिज (सुरक्षा), तथा पानी और रेशे होते हैं। कमी से होने वाले रोग: विटामिन A → रतौंधी; B1 → बेरी-बेरी; C → स्कर्वी (मसूड़ों से खून); D → रिकेट्स (कमज़ोर, मुड़ी हड्डियाँ); आयरन → एनीमिया; आयोडीन → घेंघा। लंबे समय तक कम भोजन से कुपोषण होता है, जैसे क्वाशियोरकॉर (प्रोटीन) और मरास्मस (समग्र)।",
+              "मच्छर से फैलने वाले रोग: मलेरिया मादा एनोफ़िलीज़ से (रुके हुए पानी में पनपता है); डेंगू और चिकनगुनिया एडीज़ से (साफ़ जमा पानी में पनपता है, दिन में काटता है)। जल-जनित रोग: हैजा, टाइफ़ॉइड, पीलिया (हेपेटाइटिस A), दस्त। बचाव: साफ़ पीने का पानी, ढका भोजन, हाथ धोना, पानी जमा न होने देना। दस्त से पानी की कमी में ORS (नमक, चीनी और पानी) दिया जाता है।",
+              "जानवरों की इंद्रियाँ: चमगादड़ प्रतिध्वनि (ईकोलोकेशन) से रास्ता खोजते हैं; उल्लू रात में अच्छा देखता है और गर्दन बहुत घुमा सकता है; कुत्ते की सूँघने की शक्ति बहुत तेज़ होती है; साँप के बाहरी कान नहीं होते और वह ज़मीन के कंपन महसूस करता है; चींटियाँ गंध की लकीर पर चलती हैं; मच्छर गंध और शरीर की गर्मी से इंसान को ढूँढता है।",
+              "हाथी मादाओं और बच्चों के झुंड में रहते हैं, जिसकी मुखिया सबसे बूढ़ी हथिनी होती है; वयस्क नर प्रायः अकेले रहते हैं। हाथी दिन में लगभग 100–200 किलो भोजन खाता है और ठंडक के लिए कीचड़ में नहाना पसंद करता है। स्लॉथ उल्टा लटकता है और दिन का अधिकतर समय सोता है। बाघ पर धारियाँ होती हैं और वह अकेले शिकार करता है; उसकी दहाड़ दूर तक सुनाई देती है।",
+              "विशेषताएँ: डॉल्फ़िन और व्हेल स्तनधारी हैं जो सिर के छिद्र से हवा में साँस लेते हैं; पेंगुइन और शुतुरमुर्ग ऐसे पक्षी हैं जो उड़ नहीं सकते; ऊँट कूबड़ में वसा (पानी नहीं) जमा करता है और कई दिन बिना पानी रह सकता है; केवल पौधे खाने वाले शाकाहारी, केवल मांस खाने वाले मांसाहारी, दोनों खाने वाले सर्वाहारी कहलाते हैं।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "A child cannot see well at dusk: likely lack of vitamin A; carrots, papaya and green leafy vegetables help.",
+              "Water collected in an old tyre near school after rain can breed Aedes mosquitoes: empty it to prevent dengue."
+            ],
+            "hi": [
+              "बच्चे को शाम ढलने पर ठीक से दिखाई नहीं देता: शायद विटामिन A की कमी; गाजर, पपीता और हरी पत्तेदार सब्ज़ियाँ मदद करती हैं।",
+              "बारिश के बाद विद्यालय के पास पुराने टायर में जमा पानी में एडीज़ मच्छर पनप सकते हैं: डेंगू से बचने के लिए उसे खाली करें।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 505, Block 2: Curriculum and Pedagogy of EVS",
+                "hi": "NIOS D.El.Ed 505, खंड 2: EVS की पाठ्यचर्या और शिक्षाशास्त्र"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block2_505.pdf"
+            }
           ]
         },
         {
@@ -298,6 +694,41 @@
           "concepts": [
             "evs_geo",
             "evs_environment"
+          ],
+          "lesson": {
+            "en": [
+              "Maps: the four main directions are north, south, east and west; on most maps north is at the top. A map uses symbols and a scale. Children first draw maps of their classroom, home and route to school before reading the map of India.",
+              "Places often asked: Kerala has backwaters and houseboats (Kathakali dance); Rajasthan has the Thar desert, camels and stepwells such as Chand Baori; Ladakh is a cold desert where yak and pashmina goats are reared; Assam has houses on bamboo stilts because of floods; Andaman and Nicobar are islands in the Bay of Bengal. Folk and classical dances: Bihu (Assam), Garba (Gujarat), Bhangra (Punjab), Kuchipudi (Andhra Pradesh), Odissi (Odisha), Bharatanatyam (Tamil Nadu).",
+              "Plants make their own food by photosynthesis in the leaves, using sunlight, water, carbon dioxide and the green pigment chlorophyll, and they give out oxygen. Seeds are spread by wind (cotton, dandelion), water (coconut), animals (burrs that stick to fur, fruits eaten by birds) and by bursting (balsam, pea pods). Some plants grow from stems (potato, sugarcane) or leaves (bryophyllum).",
+              "Water sources: rain, rivers, lakes, wells, tube wells and taps. Traditional water harvesting: stepwells (baoli or bawdi) in Rajasthan and Gujarat, johads in Rajasthan, kuls (channels from glaciers) in Himachal Pradesh, and rooftop rainwater harvesting in cities.",
+              "Saving resources: reduce, reuse, recycle; fix leaking taps; use a bucket instead of a shower; segregate wet and dry waste; avoid plastic. Water can be made safe by boiling, filtering, or adding alum and chlorine."
+            ],
+            "hi": [
+              "मानचित्र: चार मुख्य दिशाएँ उत्तर, दक्षिण, पूर्व और पश्चिम हैं; अधिकतर मानचित्रों में उत्तर ऊपर होता है। मानचित्र में चिह्न और पैमाना होता है। बच्चे भारत का मानचित्र पढ़ने से पहले अपनी कक्षा, घर और विद्यालय के रास्ते के नक्शे बनाते हैं।",
+              "अक्सर पूछे जाने वाले स्थान: केरल में बैकवाटर और हाउसबोट (कथकली नृत्य); राजस्थान में थार मरुस्थल, ऊँट और चाँद बावड़ी जैसी बावड़ियाँ; लद्दाख ठंडा मरुस्थल है जहाँ याक और पश्मीना बकरियाँ पाली जाती हैं; असम में बाढ़ के कारण बाँस के खंभों पर घर; अंडमान और निकोबार बंगाल की खाड़ी में द्वीप हैं। लोक और शास्त्रीय नृत्य: बिहू (असम), गरबा (गुजरात), भांगड़ा (पंजाब), कुचिपुड़ी (आंध्र प्रदेश), ओडिसी (ओडिशा), भरतनाट्यम (तमिलनाडु)।",
+              "पौधे पत्तियों में प्रकाश संश्लेषण से अपना भोजन बनाते हैं, जिसमें धूप, पानी, कार्बन डाइऑक्साइड और हरा वर्णक क्लोरोफ़िल चाहिए, और वे ऑक्सीजन छोड़ते हैं। बीज हवा (कपास, सिंहपर्णी), पानी (नारियल), जानवरों (फ़र में चिपकने वाले काँटेदार बीज, पक्षियों द्वारा खाए फल) और फटकर (गुलमेंहदी, मटर की फली) फैलते हैं। कुछ पौधे तने (आलू, गन्ना) या पत्तियों (पत्थरचट्टा) से उगते हैं।",
+              "पानी के स्रोत: वर्षा, नदियाँ, झीलें, कुएँ, ट्यूबवेल और नल। पारंपरिक जल संचयन: राजस्थान और गुजरात में बावड़ियाँ, राजस्थान में जोहड़, हिमाचल प्रदेश में कूल (हिमनद से नालियाँ), और शहरों में छत पर वर्षा जल संचयन।",
+              "संसाधन बचाना: कम उपयोग, पुनः उपयोग, पुनर्चक्रण; टपकते नल ठीक करें; शावर की जगह बाल्टी इस्तेमाल करें; गीला और सूखा कचरा अलग करें; प्लास्टिक से बचें। पानी को उबालकर, छानकर, या फिटकरी और क्लोरीन डालकर सुरक्षित बनाया जा सकता है।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "Burrs stick to a dog's fur after a walk in the field and fall off far away: seed dispersal by animals.",
+              "A village digs a johad to hold rain water so that its wells do not dry up: traditional water harvesting."
+            ],
+            "hi": [
+              "खेत में घूमने के बाद काँटेदार बीज कुत्ते के बालों में चिपक जाते हैं और दूर जाकर गिरते हैं: जानवरों द्वारा बीज प्रकीर्णन।",
+              "गाँव वर्षा का पानी रोकने के लिए जोहड़ बनाता है ताकि कुएँ न सूखें: पारंपरिक जल संचयन।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 505, Block 2: Curriculum and Pedagogy of EVS",
+                "hi": "NIOS D.El.Ed 505, खंड 2: EVS की पाठ्यचर्या और शिक्षाशास्त्र"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block2_505.pdf"
+            }
           ]
         }
       ]
@@ -332,6 +763,48 @@
           },
           "concepts": [
             "m_methods"
+          ],
+          "lesson": {
+            "en": [
+              "Mathematics is about patterns, relationships, logic and abstraction. Its ideas (number, shape, measure) are abstract, so children need many concrete experiences before they can work with symbols. Maths has its own precise language and is built in a logical, hierarchical way: later ideas rest on earlier ones.",
+              "NCF 2005 says the main goal of school maths is the 'mathematisation' of the child's thinking: to develop the ability to think logically, handle abstractions, and pose and solve problems, not just to compute. Its vision: children learn to enjoy maths rather than fear it; see maths as something to talk about and reason with; pose and solve meaningful problems; and use abstractions to see relationships and structures. The narrow aim is useful numeracy; the higher aim is mathematical thinking.",
+              "Problems identified by the NCERT position paper: many children fear and fail in maths; the curriculum is too demanding for the majority and not challenging enough for others; assessment checks only mechanical computation; and teachers are not well prepared.",
+              "Concrete → Pictorial → Abstract (CPA): first handle real objects (beads, sticks), then draw or see pictures, then use symbols (3 + 2 = 5). The child's own language and daily life (shopping, cooking, games, rangoli) should be used as the context.",
+              "Mathematical communication: children should explain how they got an answer, discuss different strategies, and use correct words (for example 'equal to', 'more than'). There can be more than one way to solve a problem, and estimating is a valuable skill."
+            ],
+            "hi": [
+              "गणित पैटर्न, संबंधों, तर्क और अमूर्तता का विषय है। इसके विचार (संख्या, आकृति, माप) अमूर्त हैं, इसलिए प्रतीकों से पहले बच्चों को बहुत से मूर्त अनुभव चाहिए। गणित की अपनी सटीक भाषा है और यह तार्किक, पदानुक्रमिक ढंग से बना है: बाद के विचार पहले वाले पर टिके होते हैं।",
+              "NCF 2005 के अनुसार विद्यालयी गणित का मुख्य लक्ष्य बच्चे के चिंतन का 'गणितीकरण' है: तार्किक सोचने, अमूर्तता से जूझने, और समस्याएँ बनाने और हल करने की क्षमता विकसित करना, केवल गणना नहीं। इसकी दृष्टि: बच्चे गणित से डरें नहीं बल्कि उसका आनंद लें; गणित को बातचीत और तर्क का विषय मानें; सार्थक समस्याएँ बनाएँ और हल करें; और अमूर्तता से संबंध और संरचनाएँ देखें। संकीर्ण लक्ष्य उपयोगी संख्या-ज्ञान है; उच्च लक्ष्य गणितीय चिंतन।",
+              "NCERT के आधार पत्र में बताई समस्याएँ: बहुत से बच्चे गणित से डरते हैं और असफल होते हैं; पाठ्यचर्या अधिकांश के लिए बहुत कठिन और कुछ के लिए पर्याप्त चुनौतीपूर्ण नहीं; आकलन केवल यांत्रिक गणना जाँचता है; और शिक्षक पर्याप्त तैयार नहीं हैं।",
+              "मूर्त → चित्रात्मक → अमूर्त (CPA): पहले असली वस्तुएँ (मनके, तीलियाँ), फिर चित्र, फिर प्रतीक (3 + 2 = 5)। बच्चे की अपनी भाषा और रोज़मर्रा का जीवन (खरीदारी, खाना बनाना, खेल, रंगोली) संदर्भ बनें।",
+              "गणितीय संप्रेषण: बच्चे बताएँ कि उत्तर कैसे निकाला, अलग-अलग तरीकों पर चर्चा करें, और सही शब्दों का प्रयोग करें (जैसे 'बराबर', 'से अधिक')। एक समस्या के एक से अधिक हल हो सकते हैं, और अनुमान लगाना एक मूल्यवान कौशल है।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "Before writing 23, children make 2 bundles of ten sticks and 3 loose sticks, then draw them, then write the number: CPA.",
+              "'Find two different ways to make ₹50 with coins and notes' is an open problem that invites reasoning, not one fixed answer."
+            ],
+            "hi": [
+              "23 लिखने से पहले बच्चे दस-दस तीलियों के 2 बंडल और 3 खुली तीलियाँ बनाते हैं, फिर उनका चित्र बनाते हैं, फिर संख्या लिखते हैं: CPA।",
+              "'सिक्कों और नोटों से ₹50 बनाने के दो अलग तरीके खोजो' एक खुली समस्या है जो एक तय उत्तर नहीं, तर्क माँगती है।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 504, Block 1: Importance of Learning Mathematics at the Elementary Stage",
+                "hi": "NIOS D.El.Ed 504, खंड 1: प्रारंभिक स्तर पर गणित सीखने का महत्व"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block1_504.pdf"
+            },
+            {
+              "title": {
+                "en": "NCERT: National Curriculum Framework 2005",
+                "hi": "NCERT: राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005"
+              },
+              "url": "https://ncert.nic.in/pdf/nc-framework/nf2005-english.pdf"
+            }
           ]
         },
         {
@@ -359,7 +832,42 @@
           "tip": {
             "en": "For Classes 1–5, prefer concrete objects and the inductive method.",
             "hi": "कक्षा 1–5 के लिए मूर्त वस्तुएँ और आगमन विधि को प्राथमिकता दें।"
-          }
+          },
+          "lesson": {
+            "en": [
+              "Inductive method: from examples to a rule (children add many pairs and discover that order does not change the sum). It is natural and suits primary classes. Deductive method: from a rule to examples (state the formula, then apply it). It is faster but needs the rule to be understood first. Good teaching often moves inductive first, then deductive.",
+              "Other methods: analytic (from the unknown to the known, breaking a problem into parts, good for reasoning) and synthetic (from the known to the unknown, joining known facts); heuristic or discovery (the child finds out by herself, as a researcher); problem solving; project method; play-way and activity method (games, puzzles, songs); laboratory method (learning with materials).",
+              "Pre-number skills come before counting: matching, sorting and classification (by colour, shape, size), seriation (ordering by size or length), one-to-one correspondence (one plate for each child), and pattern recognition. Piaget showed that number concept also needs conservation of number: the count stays the same when objects are spread out.",
+              "Counting principles: stable order (1, 2, 3 always in the same order), one-to-one (one number name per object), cardinality (the last number said tells how many), and order irrelevance. Subitizing means seeing small quantities (up to 4 or 5) at a glance without counting, as with dice dots.",
+              "Number sense also needs place value (tens and ones), comparing numbers, and the meaning of operations: addition as putting together, subtraction as taking away or comparing, multiplication as repeated addition, and division as equal sharing or repeated subtraction."
+            ],
+            "hi": [
+              "आगमन विधि: उदाहरणों से नियम (बच्चे कई जोड़े जोड़कर पता लगाते हैं कि क्रम बदलने से योग नहीं बदलता)। यह स्वाभाविक है और प्राथमिक कक्षाओं के लिए उपयुक्त है। निगमन विधि: नियम से उदाहरण (पहले सूत्र बताएँ, फिर लागू करें)। यह तेज़ है पर पहले नियम की समझ चाहिए। अच्छा शिक्षण प्रायः पहले आगमन, फिर निगमन की ओर जाता है।",
+              "अन्य विधियाँ: विश्लेषण (अज्ञात से ज्ञात की ओर, समस्या को भागों में तोड़ना, तर्क के लिए अच्छी) और संश्लेषण (ज्ञात से अज्ञात की ओर, ज्ञात तथ्यों को जोड़ना); अन्वेषण या खोज विधि (बच्चा शोधकर्ता की तरह स्वयं खोजता है); समस्या समाधान; परियोजना विधि; खेल और गतिविधि विधि (खेल, पहेलियाँ, गीत); प्रयोगशाला विधि (सामग्री के साथ सीखना)।",
+              "गिनती से पहले पूर्व-संख्या कौशल आते हैं: मिलान, छँटाई और वर्गीकरण (रंग, आकार, माप से), क्रमबद्धता (आकार या लंबाई के क्रम में रखना), एक-एक संगति (हर बच्चे के लिए एक थाली), और पैटर्न पहचानना। पियाजे ने दिखाया कि संख्या की अवधारणा के लिए संख्या का संरक्षण भी चाहिए: वस्तुएँ फैला देने पर भी गिनती वही रहती है।",
+              "गिनती के सिद्धांत: स्थिर क्रम (1, 2, 3 हमेशा एक ही क्रम में), एक-एक संगति (हर वस्तु के लिए एक संख्या-नाम), गणनांक (आख़िरी बोली संख्या बताती है कि कितने हैं), और क्रम की अप्रासंगिकता। सबिटाइज़िंग का अर्थ है छोटी मात्राएँ (4 या 5 तक) बिना गिने एक नज़र में पहचानना, जैसे पासे के बिंदु।",
+              "संख्या-बोध के लिए स्थानीय मान (दहाई और इकाई), संख्याओं की तुलना, और संक्रियाओं के अर्थ भी चाहिए: जोड़ यानी मिलाना, घटाना यानी निकालना या तुलना करना, गुणा यानी बार-बार जोड़ना, और भाग यानी बराबर बाँटना या बार-बार घटाना।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "A child counts 5 marbles, and when asked 'how many?' counts all again instead of saying 5: cardinality is not yet clear.",
+              "Children arrange sticks from shortest to longest: seriation, a pre-number skill."
+            ],
+            "hi": [
+              "बच्चा 5 कंचे गिनता है, और 'कितने हैं?' पूछने पर 5 कहने की जगह फिर से गिनता है: गणनांक अभी स्पष्ट नहीं है।",
+              "बच्चे तीलियों को सबसे छोटी से सबसे लंबी तक जमाते हैं: क्रमबद्धता, एक पूर्व-संख्या कौशल।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 504, Block 2: Enriching Contents and Methodology",
+                "hi": "NIOS D.El.Ed 504, खंड 2: विषयवस्तु और कार्यप्रणाली का संवर्धन"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block2_504.pdf"
+            }
+          ]
         },
         {
           "heading": {
@@ -387,7 +895,49 @@
           "tip": {
             "en": "A repeated mistake is a 'misconception'; the remedy is to find its cause, not more drill.",
             "hi": "बार-बार होने वाली गलती 'भ्रांति' है; उपाय उसका कारण खोजना है, अधिक अभ्यास नहीं।"
-          }
+          },
+          "lesson": {
+            "en": [
+              "Children's errors are not careless accidents; most follow a pattern that shows how the child is thinking. A repeated, systematic error comes from a misconception, for example 'multiplication always makes bigger' or 'a longer decimal is bigger (0.25 > 0.5)'. The teacher should collect errors, find the pattern, diagnose the cause, and then plan remedial teaching. More drill of the same kind does not fix a misconception.",
+              "Common errors: place value (writing 'three hundred five' as 3005); subtraction 'smaller from bigger' in each column (52 − 27 = 35); forgetting to carry; adding fractions by adding tops and bottoms (1/2 + 1/3 = 2/5); and confusing area with perimeter. Remedies: bundles and sticks, Dienes blocks, abacus and place-value charts; fraction strips and paper folding; drawing on squared paper.",
+              "Van Hiele levels of geometric thinking: level 0 visualisation (recognises shapes by how they look), level 1 analysis (knows properties: a square has 4 equal sides), level 2 informal deduction (relates properties: every square is a rectangle), level 3 deduction (proofs), level 4 rigour. Primary children are mostly at levels 0–1, so teach with real shapes, folding, tangrams and drawing.",
+              "Teaching aids: tangram (7 pieces, shapes and spatial sense), geoboard (shapes, area, perimeter), Dienes blocks and abacus (place value), number line (addition, subtraction, fractions), fraction strips and kits, ganit mala (bead string), clock models, measuring tapes and balances.",
+              "Assessment in maths should check understanding and reasoning, not only the final answer. Use open-ended questions, oral explanations, observation during activities, error analysis, and portfolios. A child's method tells more than a tick or cross."
+            ],
+            "hi": [
+              "बच्चों की त्रुटियाँ लापरवाही नहीं होतीं; अधिकतर एक पैटर्न पर चलती हैं जो दिखाता है कि बच्चा कैसे सोच रहा है। बार-बार होने वाली व्यवस्थित त्रुटि किसी भ्रांति से आती है, जैसे 'गुणा करने से संख्या हमेशा बड़ी होती है' या 'लंबा दशमलव बड़ा होता है (0.25 > 0.5)'। शिक्षक त्रुटियाँ इकट्ठा करें, पैटर्न पहचानें, कारण का निदान करें, फिर उपचारात्मक शिक्षण की योजना बनाएँ। उसी तरह का और अभ्यास भ्रांति को ठीक नहीं करता।",
+              "आम त्रुटियाँ: स्थानीय मान ('तीन सौ पाँच' को 3005 लिखना); हर स्तंभ में 'बड़े में से छोटा' घटाना (52 − 27 = 35); हासिल भूल जाना; भिन्नों के अंश और हर अलग-अलग जोड़ना (1/2 + 1/3 = 2/5); और क्षेत्रफल और परिमाप में भ्रम। उपचार: बंडल और तीलियाँ, डीन्स ब्लॉक, अबेकस और स्थानीय मान चार्ट; भिन्न पट्टियाँ और कागज़ मोड़ना; वर्गाकार कागज़ पर चित्र बनाना।",
+              "वैन हील के ज्यामितीय चिंतन के स्तर: स्तर 0 दृश्यीकरण (आकृति को उसके रूप से पहचानना), स्तर 1 विश्लेषण (गुण जानना: वर्ग की 4 भुजाएँ बराबर), स्तर 2 अनौपचारिक निगमन (गुणों को जोड़ना: हर वर्ग एक आयत है), स्तर 3 निगमन (उपपत्ति), स्तर 4 दृढ़ता। प्राथमिक बच्चे प्रायः स्तर 0–1 पर होते हैं, इसलिए असली आकृतियों, मोड़ने, टैनग्राम और चित्र बनाने से पढ़ाएँ।",
+              "शिक्षण सहायक सामग्री: टैनग्राम (7 टुकड़े, आकृतियाँ और स्थानिक समझ), जियोबोर्ड (आकृतियाँ, क्षेत्रफल, परिमाप), डीन्स ब्लॉक और अबेकस (स्थानीय मान), संख्या रेखा (जोड़, घटाना, भिन्न), भिन्न पट्टियाँ और किट, गणित माला (मनकों की माला), घड़ी मॉडल, मापने के फ़ीते और तराज़ू।",
+              "गणित में आकलन केवल अंतिम उत्तर नहीं, समझ और तर्क जाँचे। मुक्त-उत्तरीय प्रश्न, मौखिक व्याख्या, गतिविधियों के दौरान अवलोकन, त्रुटि विश्लेषण और पोर्टफोलियो का उपयोग करें। बच्चे का तरीका सही या गलत के निशान से ज़्यादा बताता है।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "A child writes 64 − 28 = 44 (taking 4 − 8 as 8 − 4): a systematic error about regrouping; remedy with bundles of ten, not more sums.",
+              "A child says a tilted square is 'not a square any more': Van Hiele level 0, judging by look; let her turn and measure cut-out shapes."
+            ],
+            "hi": [
+              "बच्चा 64 − 28 = 44 लिखता है (4 − 8 को 8 − 4 मान लेता है): पुनर्समूहन की व्यवस्थित त्रुटि; और सवाल नहीं, दस के बंडलों से उपचार करें।",
+              "बच्ची कहती है कि तिरछा रखा वर्ग 'अब वर्ग नहीं रहा': वैन हील स्तर 0, रूप देखकर निर्णय; उसे कटी आकृतियाँ घुमाकर नापने दें।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 504, Block 3: Learner Assessment in Mathematics",
+                "hi": "NIOS D.El.Ed 504, खंड 3: गणित में शिक्षार्थी आकलन"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block3_504.pdf"
+            },
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 504, Block 2: Enriching Contents and Methodology",
+                "hi": "NIOS D.El.Ed 504, खंड 2: विषयवस्तु और कार्यप्रणाली का संवर्धन"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block2_504.pdf"
+            }
+          ]
         },
         {
           "heading": {
@@ -414,6 +964,43 @@
             "measurement",
             "fractions",
             "ratio_profit"
+          ],
+          "lesson": {
+            "en": [
+              "Numbers: a prime has exactly two factors (2, 3, 5, 7, 11…); 2 is the smallest and the only even prime; 1 is neither prime nor composite. Co-prime numbers have HCF 1 (8 and 15). For two numbers, LCM × HCF = product of the numbers. The place value of a digit depends on its place; its face value is the digit itself (in 4,725 the place value of 7 is 700, face value 7). Roman numerals: I 1, V 5, X 10, L 50, C 100, D 500, M 1000.",
+              "Divisibility rules: by 2 if the last digit is even; by 3 if the sum of digits is divisible by 3; by 4 if the last two digits are divisible by 4; by 5 if it ends in 0 or 5; by 6 if divisible by both 2 and 3; by 8 if the last three digits are divisible by 8; by 9 if the digit sum is divisible by 9; by 10 if it ends in 0; by 11 if the difference between the sums of alternate digits is 0 or a multiple of 11.",
+              "Measurement: 1 km = 1000 m, 1 m = 100 cm, 1 cm = 10 mm; 1 kg = 1000 g; 1 L = 1000 mL. Time: 1 hour = 60 minutes, 1 day = 24 hours; a leap year has 366 days (February 29). Rectangle: perimeter 2(l + b), area l × b. Square: perimeter 4a, area a². Area is measured in square units (cm²).",
+              "Fractions: a fraction is part of a whole or a collection. Equivalent fractions: 1/2 = 2/4 = 3/6. To compare fractions with the same denominator, compare numerators; with different denominators, make them the same first. Decimals: 0.5 = 5/10 = 1/2; 25% = 1/4. Profit = SP − CP; profit % = profit ÷ CP × 100. Simple ratios compare two quantities of the same kind (3 : 2).",
+              "Geometry: angles are measured in degrees: acute (less than 90°), right (90°), obtuse (between 90° and 180°), straight (180°), full turn (360°). The angles of a triangle add up to 180°. Lines of symmetry: square 4, rectangle 2, equilateral triangle 3, circle infinite; the letters A, M, T, U, V, W, Y have a vertical line of symmetry. Patterns in numbers and shapes (growing, repeating) are a big CTET topic."
+            ],
+            "hi": [
+              "संख्याएँ: अभाज्य संख्या के ठीक दो गुणनखंड होते हैं (2, 3, 5, 7, 11…); 2 सबसे छोटी और एकमात्र सम अभाज्य संख्या है; 1 न अभाज्य है न भाज्य। सह-अभाज्य संख्याओं का म.स. 1 होता है (8 और 15)। दो संख्याओं के लिए ल.स. × म.स. = संख्याओं का गुणनफल। अंक का स्थानीय मान उसके स्थान पर निर्भर करता है; जातीय (अंकित) मान अंक स्वयं है (4,725 में 7 का स्थानीय मान 700, अंकित मान 7)। रोमन अंक: I 1, V 5, X 10, L 50, C 100, D 500, M 1000।",
+              "विभाज्यता के नियम: 2 से यदि अंतिम अंक सम हो; 3 से यदि अंकों का योग 3 से विभाज्य हो; 4 से यदि अंतिम दो अंक 4 से विभाज्य हों; 5 से यदि अंत में 0 या 5 हो; 6 से यदि 2 और 3 दोनों से विभाज्य हो; 8 से यदि अंतिम तीन अंक 8 से विभाज्य हों; 9 से यदि अंकों का योग 9 से विभाज्य हो; 10 से यदि अंत में 0 हो; 11 से यदि एकांतर अंकों के योगों का अंतर 0 या 11 का गुणज हो।",
+              "माप: 1 किमी = 1000 मी, 1 मी = 100 सेमी, 1 सेमी = 10 मिमी; 1 किग्रा = 1000 ग्रा; 1 ली = 1000 मिली। समय: 1 घंटा = 60 मिनट, 1 दिन = 24 घंटे; लीप वर्ष में 366 दिन होते हैं (29 फ़रवरी)। आयत: परिमाप 2(ल + चौ), क्षेत्रफल ल × चौ। वर्ग: परिमाप 4a, क्षेत्रफल a²। क्षेत्रफल वर्ग इकाइयों (सेमी²) में मापा जाता है।",
+              "भिन्न: भिन्न किसी पूर्ण या समूह का भाग है। तुल्य भिन्न: 1/2 = 2/4 = 3/6। समान हर वाली भिन्नों की तुलना में अंश देखें; अलग हर हों तो पहले हर समान करें। दशमलव: 0.5 = 5/10 = 1/2; 25% = 1/4। लाभ = विक्रय मूल्य − क्रय मूल्य; लाभ % = लाभ ÷ क्रय मूल्य × 100। सरल अनुपात एक ही प्रकार की दो राशियों की तुलना है (3 : 2)।",
+              "ज्यामिति: कोण अंशों में मापे जाते हैं: न्यून (90° से कम), समकोण (90°), अधिक कोण (90° और 180° के बीच), ऋजु कोण (180°), पूर्ण घूर्णन (360°)। त्रिभुज के कोणों का योग 180° होता है। सममिति रेखाएँ: वर्ग 4, आयत 2, समबाहु त्रिभुज 3, वृत्त अनंत; अक्षर A, M, T, U, V, W, Y में ऊर्ध्वाधर सममिति रेखा होती है। संख्याओं और आकृतियों में पैटर्न (बढ़ते, दोहराते) CTET का बड़ा विषय है।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "Is 7,392 divisible by 4? The last two digits are 92, and 92 ÷ 4 = 23, so yes.",
+              "A rectangular garden is 12 m long and 5 m wide: perimeter 2(12 + 5) = 34 m, area 60 m².",
+              "Pattern 1, 4, 9, 16, … : square numbers; the next is 25."
+            ],
+            "hi": [
+              "क्या 7,392 को 4 से भाग दिया जा सकता है? अंतिम दो अंक 92 हैं और 92 ÷ 4 = 23, इसलिए हाँ।",
+              "आयताकार बगीचा 12 मी लंबा और 5 मी चौड़ा है: परिमाप 2(12 + 5) = 34 मी, क्षेत्रफल 60 मी²।",
+              "पैटर्न 1, 4, 9, 16, … : वर्ग संख्याएँ; अगली 25 है।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 504, Block 2: Enriching Contents and Methodology",
+                "hi": "NIOS D.El.Ed 504, खंड 2: विषयवस्तु और कार्यप्रणाली का संवर्धन"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block2_504.pdf"
+            }
           ]
         }
       ]
@@ -451,6 +1038,41 @@
           "concepts": [
             "eng_acquisition",
             "language_dev"
+          ],
+          "lesson": {
+            "en": [
+              "Acquisition is the natural, subconscious way a child picks up a language by being surrounded by it, as with the mother tongue. Learning is conscious and formal, with rules and practice, as often happens with a second language in school. Stephen Krashen held that acquisition matters more for real fluency.",
+              "Noam Chomsky: every child is born with a Language Acquisition Device (LAD) and a sense of Universal Grammar, so children can create sentences they have never heard. This is the innatist (nativist) view, and it explains why children everywhere learn to speak at about the same age.",
+              "Krashen's hypotheses: comprehensible input (i + 1, language just a little above the learner's level); the affective filter (fear and anxiety block learning, so a relaxed, friendly class helps); the natural order of acquiring grammar; the monitor (learnt rules only check output); and acquisition versus learning.",
+              "Vygotsky: language develops through social interaction and is the main tool of thinking. Skinner (behaviourist): language is learnt by imitation, practice and reinforcement; Chomsky criticised this because children say things they never heard ('I goed').",
+              "Multilingualism is a resource, not a problem (NCF 2005). The child's home language should be respected and used as a bridge to English. Children learn a second language best when it is used for meaningful communication in a low-stress, print-rich environment."
+            ],
+            "hi": [
+              "Acquisition is the natural, subconscious way a child picks up a language by being surrounded by it, as with the mother tongue. Learning is conscious and formal, with rules and practice, as often happens with a second language in school. Stephen Krashen held that acquisition matters more for real fluency.",
+              "Noam Chomsky: every child is born with a Language Acquisition Device (LAD) and a sense of Universal Grammar, so children can create sentences they have never heard. This is the innatist (nativist) view, and it explains why children everywhere learn to speak at about the same age.",
+              "Krashen's hypotheses: comprehensible input (i + 1, language just a little above the learner's level); the affective filter (fear and anxiety block learning, so a relaxed, friendly class helps); the natural order of acquiring grammar; the monitor (learnt rules only check output); and acquisition versus learning.",
+              "Vygotsky: language develops through social interaction and is the main tool of thinking. Skinner (behaviourist): language is learnt by imitation, practice and reinforcement; Chomsky criticised this because children say things they never heard ('I goed').",
+              "Multilingualism is a resource, not a problem (NCF 2005). The child's home language should be respected and used as a bridge to English. Children learn a second language best when it is used for meaningful communication in a low-stress, print-rich environment."
+            ]
+          },
+          "examples": {
+            "en": [
+              "A 4-year-old says 'I runned fast': she is applying a rule she worked out herself (over-generalisation), which supports Chomsky's view.",
+              "The teacher lets a shy child answer first in her home language and then helps her say it in English: using multilingualism as a resource and lowering the affective filter."
+            ],
+            "hi": [
+              "A 4-year-old says 'I runned fast': she is applying a rule she worked out herself (over-generalisation), which supports Chomsky's view.",
+              "The teacher lets a shy child answer first in her home language and then helps her say it in English: using multilingualism as a resource and lowering the affective filter."
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 503, Block 1: Understanding Language",
+                "hi": "NIOS D.El.Ed 503, खंड 1: भाषा को समझना"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block1_503.pdf"
+            }
           ]
         },
         {
@@ -474,6 +1096,41 @@
           },
           "concepts": [
             "eng_reading"
+          ],
+          "lesson": {
+            "en": [
+              "The four language skills develop in the order Listening → Speaking → Reading → Writing (LSRW). Listening and reading are receptive skills; speaking and writing are productive skills. In a real classroom the skills are taught together, not in isolation.",
+              "Reading is making meaning from text, not just decoding letters and sounds. Sub-skills: skimming (a quick look for the gist or main idea), scanning (searching for a specific fact such as a date or name), intensive reading (close reading of a short text for detail, often in class), and extensive reading (reading longer texts for pleasure and fluency).",
+              "Approaches to early reading: phonics (letter–sound links), the whole language approach (reading meaningful texts, stories and labels), and the balanced approach that mixes both. Reading readiness includes listening to stories, holding a book, and seeing print around them (a print-rich classroom).",
+              "Reading lessons work well in three stages: pre-reading (predict from the title or pictures, link to experience, key words), while-reading (find information, guess meaning from context), and post-reading (discuss, retell, write, role play).",
+              "Writing is a process: brainstorm ideas, draft, revise, edit, and publish or share. Children should write for real purposes (letters, notices, diaries, stories). Spelling and handwriting matter, but ideas and meaning come first."
+            ],
+            "hi": [
+              "The four language skills develop in the order Listening → Speaking → Reading → Writing (LSRW). Listening and reading are receptive skills; speaking and writing are productive skills. In a real classroom the skills are taught together, not in isolation.",
+              "Reading is making meaning from text, not just decoding letters and sounds. Sub-skills: skimming (a quick look for the gist or main idea), scanning (searching for a specific fact such as a date or name), intensive reading (close reading of a short text for detail, often in class), and extensive reading (reading longer texts for pleasure and fluency).",
+              "Approaches to early reading: phonics (letter–sound links), the whole language approach (reading meaningful texts, stories and labels), and the balanced approach that mixes both. Reading readiness includes listening to stories, holding a book, and seeing print around them (a print-rich classroom).",
+              "Reading lessons work well in three stages: pre-reading (predict from the title or pictures, link to experience, key words), while-reading (find information, guess meaning from context), and post-reading (discuss, retell, write, role play).",
+              "Writing is a process: brainstorm ideas, draft, revise, edit, and publish or share. Children should write for real purposes (letters, notices, diaries, stories). Spelling and handwriting matter, but ideas and meaning come first."
+            ]
+          },
+          "examples": {
+            "en": [
+              "Looking through a bus timetable for the departure time of one bus is scanning.",
+              "Before reading a story about a kite, the teacher asks children what they know about kites and to guess the story from the picture: a pre-reading task."
+            ],
+            "hi": [
+              "Looking through a bus timetable for the departure time of one bus is scanning.",
+              "Before reading a story about a kite, the teacher asks children what they know about kites and to guess the story from the picture: a pre-reading task."
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 503, Block 2: Skills Associated with Language Learning",
+                "hi": "NIOS D.El.Ed 503, खंड 2: भाषा अधिगम से जुड़े कौशल"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block2_503.pdf"
+            }
           ]
         },
         {
@@ -501,7 +1158,42 @@
           "tip": {
             "en": "Prefer options about meaningful context and communication over drills and rules.",
             "hi": "Prefer options about meaningful context and communication over drills and rules."
-          }
+          },
+          "lesson": {
+            "en": [
+              "Communicative Language Teaching (CLT): language is for real communication, so lessons are built around meaningful tasks such as asking for directions, sharing news or planning a party. Fluency comes before accuracy, and errors are accepted as part of learning. Pair work, group work, role play, games and information-gap activities are typical.",
+              "Grammar-translation method (old): teaching through the mother tongue, translating texts and memorising grammar rules and word lists. Reading and writing are stressed, and speaking is neglected.",
+              "Direct method: no use of the mother tongue; meaning is shown through objects, pictures and actions; speaking and listening first; grammar is learnt inductively. Audio-lingual method: drills and repetition (based on behaviourism). Structural approach: teaching sentence patterns in graded order. Total Physical Response (TPR, James Asher): children respond to commands with actions ('Stand up', 'Touch your nose'), which suits young learners.",
+              "Grammar should be taught in context, through stories, conversations and texts, so that children notice how it is used. Learning rules by rote does not lead to correct use. Rhymes, songs, stories, poems, role play and language games make the class interesting and give repeated exposure.",
+              "Errors are a natural part of learning a language. Correct gently and indirectly, for example by repeating the sentence correctly (recasting), rather than stopping the child every time. Constant correction raises anxiety."
+            ],
+            "hi": [
+              "Communicative Language Teaching (CLT): language is for real communication, so lessons are built around meaningful tasks such as asking for directions, sharing news or planning a party. Fluency comes before accuracy, and errors are accepted as part of learning. Pair work, group work, role play, games and information-gap activities are typical.",
+              "Grammar-translation method (old): teaching through the mother tongue, translating texts and memorising grammar rules and word lists. Reading and writing are stressed, and speaking is neglected.",
+              "Direct method: no use of the mother tongue; meaning is shown through objects, pictures and actions; speaking and listening first; grammar is learnt inductively. Audio-lingual method: drills and repetition (based on behaviourism). Structural approach: teaching sentence patterns in graded order. Total Physical Response (TPR, James Asher): children respond to commands with actions ('Stand up', 'Touch your nose'), which suits young learners.",
+              "Grammar should be taught in context, through stories, conversations and texts, so that children notice how it is used. Learning rules by rote does not lead to correct use. Rhymes, songs, stories, poems, role play and language games make the class interesting and give repeated exposure.",
+              "Errors are a natural part of learning a language. Correct gently and indirectly, for example by repeating the sentence correctly (recasting), rather than stopping the child every time. Constant correction raises anxiety."
+            ]
+          },
+          "examples": {
+            "en": [
+              "Children in pairs: one has a picture of a room, the other must draw it by asking questions only: an information-gap task (CLT).",
+              "A child says 'She go to school daily.' The teacher replies 'Oh, she goes to school daily? Which school?': indirect correction by recasting."
+            ],
+            "hi": [
+              "Children in pairs: one has a picture of a room, the other must draw it by asking questions only: an information-gap task (CLT).",
+              "A child says 'She go to school daily.' The teacher replies 'Oh, she goes to school daily? Which school?': indirect correction by recasting."
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 503, Block 3: Language Learning in the Classroom",
+                "hi": "NIOS D.El.Ed 503, खंड 3: कक्षा में भाषा अधिगम"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block3_503.pdf"
+            }
+          ]
         },
         {
           "heading": {
@@ -525,6 +1217,48 @@
           "concepts": [
             "eng_teaching",
             "eng_reading"
+          ],
+          "lesson": {
+            "en": [
+              "Assessment in English should check the use of language in real contexts (understanding a new passage, writing a message, speaking about an event), not memorised answers from the textbook. Questions on unseen texts and open-ended tasks show real ability.",
+              "Formative assessment tools: observation during activities, checklists, anecdotal records, portfolios of writing, oral tasks, quizzes, and self- and peer-assessment with simple rubrics. Feedback should tell children what they did well and what to improve.",
+              "Remedial teaching comes after diagnosis: first find the exact difficulty (for example confusing 'b' and 'd', not knowing letter sounds, slow reading, weak vocabulary), then plan targeted help, often in small groups and with different materials.",
+              "Phonemic awareness (hearing and playing with the sounds in words, such as rhyming and blending c-a-t) and phonics (linking sounds to letters) help early readers. Children with dyslexia struggle with reading and spelling despite normal intelligence; they need multi-sensory support, extra time and patience, not labels.",
+              "Diagnostic tests find the cause of a learning difficulty; achievement tests measure what has been learnt; proficiency tests measure general ability regardless of the syllabus."
+            ],
+            "hi": [
+              "Assessment in English should check the use of language in real contexts (understanding a new passage, writing a message, speaking about an event), not memorised answers from the textbook. Questions on unseen texts and open-ended tasks show real ability.",
+              "Formative assessment tools: observation during activities, checklists, anecdotal records, portfolios of writing, oral tasks, quizzes, and self- and peer-assessment with simple rubrics. Feedback should tell children what they did well and what to improve.",
+              "Remedial teaching comes after diagnosis: first find the exact difficulty (for example confusing 'b' and 'd', not knowing letter sounds, slow reading, weak vocabulary), then plan targeted help, often in small groups and with different materials.",
+              "Phonemic awareness (hearing and playing with the sounds in words, such as rhyming and blending c-a-t) and phonics (linking sounds to letters) help early readers. Children with dyslexia struggle with reading and spelling despite normal intelligence; they need multi-sensory support, extra time and patience, not labels.",
+              "Diagnostic tests find the cause of a learning difficulty; achievement tests measure what has been learnt; proficiency tests measure general ability regardless of the syllabus."
+            ]
+          },
+          "examples": {
+            "en": [
+              "Asking children to write a short invitation for a class party assesses real writing better than asking them to copy a letter from the book.",
+              "A teacher notices several children cannot blend sounds, so she plays daily oral games ('What word is s-u-n?') with that group: diagnosis followed by remedial teaching."
+            ],
+            "hi": [
+              "Asking children to write a short invitation for a class party assesses real writing better than asking them to copy a letter from the book.",
+              "A teacher notices several children cannot blend sounds, so she plays daily oral games ('What word is s-u-n?') with that group: diagnosis followed by remedial teaching."
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 503, Block 3: Language Learning in the Classroom",
+                "hi": "NIOS D.El.Ed 503, खंड 3: कक्षा में भाषा अधिगम"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block3_503.pdf"
+            },
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 503, Block 2: Skills Associated with Language Learning",
+                "hi": "NIOS D.El.Ed 503, खंड 2: भाषा अधिगम से जुड़े कौशल"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block2_503.pdf"
+            }
           ]
         }
       ]
@@ -565,7 +1299,42 @@
           "tip": {
             "en": "जिस विकल्प में बच्चे की मातृभाषा को संसाधन माना गया हो, वही प्रायः सही होता है।",
             "hi": "जिस विकल्प में बच्चे की मातृभाषा को संसाधन माना गया हो, वही प्रायः सही होता है।"
-          }
+          },
+          "lesson": {
+            "en": [
+              "भाषा अर्जन एक स्वाभाविक और अचेतन प्रक्रिया है: बच्चा अपने परिवेश में भाषा सुनते-बोलते हुए उसे सहज रूप से ग्रहण कर लेता है, जैसे मातृभाषा। भाषा अधिगम सचेत और औपचारिक प्रयास है, जिसमें नियम और अभ्यास होते हैं, जैसे विद्यालय में दूसरी भाषा सीखना।",
+              "नोम चॉम्स्की के अनुसार हर बच्चे में जन्म से भाषा अर्जन यंत्र (LAD) और सार्वभौमिक व्याकरण की समझ होती है, इसीलिए बच्चे ऐसे वाक्य भी बना लेते हैं जो उन्होंने कभी नहीं सुने। स्किनर (व्यवहारवादी) के अनुसार भाषा अनुकरण, अभ्यास और पुनर्बलन से सीखी जाती है। वाइगोत्स्की के अनुसार भाषा सामाजिक अंतःक्रिया से विकसित होती है और चिंतन का मुख्य साधन है।",
+              "क्रैशन: बोधगम्य इनपुट (i + 1, यानी बच्चे के स्तर से थोड़ा ऊपर की भाषा) और भावात्मक छन्नी (डर और तनाव सीखने में बाधा डालते हैं, इसलिए कक्षा का वातावरण भयमुक्त और आत्मीय हो)।",
+              "बहुभाषिकता कक्षा के लिए संसाधन है, बाधा नहीं (NCF 2005)। अलग-अलग भाषाएँ बोलने वाले बच्चे एक-दूसरे से सीखते हैं, और भाषाओं की तुलना से भाषा की समझ गहरी होती है। त्रिभाषा सूत्र और NEP 2020 भी मातृभाषा को महत्व देते हैं।",
+              "बच्चे की घर की भाषा और बोली का सम्मान करें; उसे 'गलत' न कहें। घर की भाषा को पुल बनाकर बच्चे को मानक हिंदी तक ले जाएँ। बच्चे विद्यालय आने से पहले ही भाषा की नियमबद्ध व्यवस्था के साथ आते हैं।"
+            ],
+            "hi": [
+              "भाषा अर्जन एक स्वाभाविक और अचेतन प्रक्रिया है: बच्चा अपने परिवेश में भाषा सुनते-बोलते हुए उसे सहज रूप से ग्रहण कर लेता है, जैसे मातृभाषा। भाषा अधिगम सचेत और औपचारिक प्रयास है, जिसमें नियम और अभ्यास होते हैं, जैसे विद्यालय में दूसरी भाषा सीखना।",
+              "नोम चॉम्स्की के अनुसार हर बच्चे में जन्म से भाषा अर्जन यंत्र (LAD) और सार्वभौमिक व्याकरण की समझ होती है, इसीलिए बच्चे ऐसे वाक्य भी बना लेते हैं जो उन्होंने कभी नहीं सुने। स्किनर (व्यवहारवादी) के अनुसार भाषा अनुकरण, अभ्यास और पुनर्बलन से सीखी जाती है। वाइगोत्स्की के अनुसार भाषा सामाजिक अंतःक्रिया से विकसित होती है और चिंतन का मुख्य साधन है।",
+              "क्रैशन: बोधगम्य इनपुट (i + 1, यानी बच्चे के स्तर से थोड़ा ऊपर की भाषा) और भावात्मक छन्नी (डर और तनाव सीखने में बाधा डालते हैं, इसलिए कक्षा का वातावरण भयमुक्त और आत्मीय हो)।",
+              "बहुभाषिकता कक्षा के लिए संसाधन है, बाधा नहीं (NCF 2005)। अलग-अलग भाषाएँ बोलने वाले बच्चे एक-दूसरे से सीखते हैं, और भाषाओं की तुलना से भाषा की समझ गहरी होती है। त्रिभाषा सूत्र और NEP 2020 भी मातृभाषा को महत्व देते हैं।",
+              "बच्चे की घर की भाषा और बोली का सम्मान करें; उसे 'गलत' न कहें। घर की भाषा को पुल बनाकर बच्चे को मानक हिंदी तक ले जाएँ। बच्चे विद्यालय आने से पहले ही भाषा की नियमबद्ध व्यवस्था के साथ आते हैं।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "कक्षा 1 का बच्चा कहता है 'हम पानी पीबे' (अपनी बोली में)। शिक्षक उसे टोकते नहीं, बल्कि बातचीत में 'अच्छा, तुम पानी पीओगे?' कहकर मानक रूप सुनाते हैं।",
+              "कहानी सुनाते समय शिक्षक बच्चों से पूछते हैं कि उनकी भाषा में 'बादल' को क्या कहते हैं: बहुभाषिकता का संसाधन के रूप में उपयोग।"
+            ],
+            "hi": [
+              "कक्षा 1 का बच्चा कहता है 'हम पानी पीबे' (अपनी बोली में)। शिक्षक उसे टोकते नहीं, बल्कि बातचीत में 'अच्छा, तुम पानी पीओगे?' कहकर मानक रूप सुनाते हैं।",
+              "कहानी सुनाते समय शिक्षक बच्चों से पूछते हैं कि उनकी भाषा में 'बादल' को क्या कहते हैं: बहुभाषिकता का संसाधन के रूप में उपयोग।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 503, Block 1: Understanding Language",
+                "hi": "NIOS D.El.Ed 503, खंड 1: भाषा को समझना"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block1_503.pdf"
+            }
+          ]
         },
         {
           "heading": {
@@ -588,6 +1357,41 @@
           },
           "concepts": [
             "hin_reading"
+          ],
+          "lesson": {
+            "en": [
+              "भाषा के चार कौशल इस क्रम में विकसित होते हैं: सुनना → बोलना → पढ़ना → लिखना। सुनना और पढ़ना ग्रहणात्मक कौशल हैं; बोलना और लिखना अभिव्यक्तात्मक (उत्पादक) कौशल। कक्षा में ये कौशल अलग-अलग नहीं, साथ-साथ विकसित किए जाते हैं।",
+              "पढ़ने का अर्थ है लिखित सामग्री से अर्थ ग्रहण करना, केवल अक्षर पहचानना या उच्चारण करना नहीं। समझ के साथ पढ़ना ही मुख्य उद्देश्य है। बच्चे अपने अनुभव और अनुमान से अर्थ बनाते हैं: चित्र, संदर्भ और पूर्वज्ञान से।",
+              "सस्वर वाचन (ज़ोर से पढ़ना) से उच्चारण, लय और आत्मविश्वास बढ़ता है; मौन वाचन से पढ़ने की गति और समझ बढ़ती है और यह आगे के जीवन में ज़्यादा काम आता है। गहन पठन बारीकी से समझने के लिए और विस्तृत पठन आनंद और प्रवाह के लिए होता है।",
+              "पढ़ने की आदत के लिए: समृद्ध प्रिंट परिवेश (कक्षा में लेबल, चार्ट, बच्चों का लेखन), रोचक बाल साहित्य, कक्षा पुस्तकालय और कहानी सुनाना। पढ़ना सिखाने की विधियाँ: ध्वनि-आधारित (वर्ण से), शब्द और वाक्य विधि, कहानी विधि और संतुलित उपागम।",
+              "लेखन एक प्रक्रिया है: विचार करना, मसौदा बनाना, सुधारना, संपादित करना और साझा करना। बच्चों को वास्तविक उद्देश्य के लिए लिखने के अवसर दें (चिट्ठी, सूचना, डायरी, कहानी)। सुलेख और वर्तनी ज़रूरी हैं, पर पहले विचार और अर्थ।"
+            ],
+            "hi": [
+              "भाषा के चार कौशल इस क्रम में विकसित होते हैं: सुनना → बोलना → पढ़ना → लिखना। सुनना और पढ़ना ग्रहणात्मक कौशल हैं; बोलना और लिखना अभिव्यक्तात्मक (उत्पादक) कौशल। कक्षा में ये कौशल अलग-अलग नहीं, साथ-साथ विकसित किए जाते हैं।",
+              "पढ़ने का अर्थ है लिखित सामग्री से अर्थ ग्रहण करना, केवल अक्षर पहचानना या उच्चारण करना नहीं। समझ के साथ पढ़ना ही मुख्य उद्देश्य है। बच्चे अपने अनुभव और अनुमान से अर्थ बनाते हैं: चित्र, संदर्भ और पूर्वज्ञान से।",
+              "सस्वर वाचन (ज़ोर से पढ़ना) से उच्चारण, लय और आत्मविश्वास बढ़ता है; मौन वाचन से पढ़ने की गति और समझ बढ़ती है और यह आगे के जीवन में ज़्यादा काम आता है। गहन पठन बारीकी से समझने के लिए और विस्तृत पठन आनंद और प्रवाह के लिए होता है।",
+              "पढ़ने की आदत के लिए: समृद्ध प्रिंट परिवेश (कक्षा में लेबल, चार्ट, बच्चों का लेखन), रोचक बाल साहित्य, कक्षा पुस्तकालय और कहानी सुनाना। पढ़ना सिखाने की विधियाँ: ध्वनि-आधारित (वर्ण से), शब्द और वाक्य विधि, कहानी विधि और संतुलित उपागम।",
+              "लेखन एक प्रक्रिया है: विचार करना, मसौदा बनाना, सुधारना, संपादित करना और साझा करना। बच्चों को वास्तविक उद्देश्य के लिए लिखने के अवसर दें (चिट्ठी, सूचना, डायरी, कहानी)। सुलेख और वर्तनी ज़रूरी हैं, पर पहले विचार और अर्थ।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "कहानी पढ़ने से पहले शिक्षक चित्र दिखाकर पूछते हैं 'क्या लगता है, आगे क्या होगा?': पूर्वानुमान से अर्थ बनाना।",
+              "कक्षा में दरवाज़े, खिड़की, अलमारी पर नाम की पर्चियाँ लगी हैं: समृद्ध प्रिंट परिवेश।"
+            ],
+            "hi": [
+              "कहानी पढ़ने से पहले शिक्षक चित्र दिखाकर पूछते हैं 'क्या लगता है, आगे क्या होगा?': पूर्वानुमान से अर्थ बनाना।",
+              "कक्षा में दरवाज़े, खिड़की, अलमारी पर नाम की पर्चियाँ लगी हैं: समृद्ध प्रिंट परिवेश।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 503, Block 2: Skills Associated with Language Learning",
+                "hi": "NIOS D.El.Ed 503, खंड 2: भाषा अधिगम से जुड़े कौशल"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block2_503.pdf"
+            }
           ]
         },
         {
@@ -611,6 +1415,41 @@
           },
           "concepts": [
             "hin_teaching"
+          ],
+          "lesson": {
+            "en": [
+              "व्याकरण को संदर्भ में पढ़ाएँ: बच्चे कहानी, कविता या बातचीत में किसी रूप को बार-बार देखें, फिर स्वयं नियम खोजें (आगमन विधि)। पहले नियम रटाकर फिर उदाहरण देना (निगमन विधि) प्राथमिक कक्षाओं के लिए उपयुक्त नहीं है।",
+              "भाषा सिखाने के प्रभावी साधन: कहानी, कविता, गीत, नाटक, भूमिका-निर्वाह, बातचीत, भाषा-खेल और चित्र-वर्णन। इनसे बच्चे भाषा को अर्थपूर्ण संदर्भ में बार-बार सुनते और बोलते हैं। कविता शिक्षण का उद्देश्य आनंद और भाव ग्रहण करना है, केवल अर्थ रटना नहीं।",
+              "त्रुटियाँ भाषा सीखने का स्वाभाविक हिस्सा हैं। उन्हें सहजता से और अप्रत्यक्ष रूप से सुधारें, जैसे सही वाक्य दोहराकर। बार-बार टोकने से बच्चा बोलने से डरने लगता है। उपचारात्मक शिक्षण से पहले निदान करें कि कठिनाई ठीक-ठीक कहाँ है।",
+              "आकलन सतत और व्यापक हो: मौखिक (बातचीत, कहानी सुनाना), लिखित, पोर्टफोलियो, अवलोकन, स्व-आकलन और साथी-आकलन। आकलन यह जाँचे कि बच्चा भाषा का प्रयोग कर पाता है या नहीं, जैसे अनदेखे पाठ को समझना या अपने शब्दों में लिखना, न कि याद किए उत्तर।",
+              "पाठ्यपुस्तक एकमात्र साधन नहीं है: अख़बार, पत्रिकाएँ, बाल साहित्य, विज्ञापन और स्थानीय कहानियाँ भी भाषा शिक्षण के संसाधन हैं।"
+            ],
+            "hi": [
+              "व्याकरण को संदर्भ में पढ़ाएँ: बच्चे कहानी, कविता या बातचीत में किसी रूप को बार-बार देखें, फिर स्वयं नियम खोजें (आगमन विधि)। पहले नियम रटाकर फिर उदाहरण देना (निगमन विधि) प्राथमिक कक्षाओं के लिए उपयुक्त नहीं है।",
+              "भाषा सिखाने के प्रभावी साधन: कहानी, कविता, गीत, नाटक, भूमिका-निर्वाह, बातचीत, भाषा-खेल और चित्र-वर्णन। इनसे बच्चे भाषा को अर्थपूर्ण संदर्भ में बार-बार सुनते और बोलते हैं। कविता शिक्षण का उद्देश्य आनंद और भाव ग्रहण करना है, केवल अर्थ रटना नहीं।",
+              "त्रुटियाँ भाषा सीखने का स्वाभाविक हिस्सा हैं। उन्हें सहजता से और अप्रत्यक्ष रूप से सुधारें, जैसे सही वाक्य दोहराकर। बार-बार टोकने से बच्चा बोलने से डरने लगता है। उपचारात्मक शिक्षण से पहले निदान करें कि कठिनाई ठीक-ठीक कहाँ है।",
+              "आकलन सतत और व्यापक हो: मौखिक (बातचीत, कहानी सुनाना), लिखित, पोर्टफोलियो, अवलोकन, स्व-आकलन और साथी-आकलन। आकलन यह जाँचे कि बच्चा भाषा का प्रयोग कर पाता है या नहीं, जैसे अनदेखे पाठ को समझना या अपने शब्दों में लिखना, न कि याद किए उत्तर।",
+              "पाठ्यपुस्तक एकमात्र साधन नहीं है: अख़बार, पत्रिकाएँ, बाल साहित्य, विज्ञापन और स्थानीय कहानियाँ भी भाषा शिक्षण के संसाधन हैं।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "शिक्षक एक कहानी पढ़ाते हैं जिसमें कई 'वाला/वाली' शब्द हैं, फिर बच्चों से ऐसे शब्द खोजकर उनका पैटर्न बताने को कहते हैं: संदर्भ में व्याकरण (आगमन विधि)।",
+              "बच्चे अपनी लिखी कहानियाँ एक फ़ाइल में रखते हैं और महीने के अंत में खुद देखते हैं कि उनका लेखन कैसे सुधरा: पोर्टफोलियो और स्व-आकलन।"
+            ],
+            "hi": [
+              "शिक्षक एक कहानी पढ़ाते हैं जिसमें कई 'वाला/वाली' शब्द हैं, फिर बच्चों से ऐसे शब्द खोजकर उनका पैटर्न बताने को कहते हैं: संदर्भ में व्याकरण (आगमन विधि)।",
+              "बच्चे अपनी लिखी कहानियाँ एक फ़ाइल में रखते हैं और महीने के अंत में खुद देखते हैं कि उनका लेखन कैसे सुधरा: पोर्टफोलियो और स्व-आकलन।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 503, Block 3: Language Learning in the Classroom",
+                "hi": "NIOS D.El.Ed 503, खंड 3: कक्षा में भाषा अधिगम"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block3_503.pdf"
+            }
           ]
         },
         {
@@ -634,6 +1473,41 @@
           },
           "concepts": [
             "hin_grammar"
+          ],
+          "lesson": {
+            "en": [
+              "संज्ञा किसी व्यक्ति, वस्तु, स्थान या भाव का नाम है। भेद: व्यक्तिवाचक (राम, गंगा, दिल्ली), जातिवाचक (लड़का, नदी, शहर), भाववाचक (मिठास, बचपन, ईमानदारी); इनके साथ समूहवाचक (सेना, कक्षा) और द्रव्यवाचक (सोना, दूध, पानी) भी गिने जाते हैं।",
+              "संधि: दो वर्णों के मेल से होने वाला परिवर्तन। भेद: स्वर संधि (विद्या + आलय = विद्यालय, दीर्घ संधि), व्यंजन संधि (सत् + जन = सज्जन), विसर्ग संधि (निः + चल = निश्चल)।",
+              "समास: दो या अधिक शब्दों को मिलाकर नया छोटा शब्द बनाना। भेद: अव्ययीभाव (पहला पद प्रधान और अव्यय: यथाशक्ति, प्रतिदिन), तत्पुरुष (दूसरा पद प्रधान: राजपुत्र = राजा का पुत्र), कर्मधारय (विशेषण-विशेष्य या उपमान: नीलकमल), द्विगु (पहला पद संख्या: चौराहा, त्रिलोक), द्वंद्व (दोनों पद प्रधान, 'और' से जुड़े: माता-पिता), बहुव्रीहि (कोई तीसरा अर्थ: दशानन = रावण, नीलकंठ = शिव)।",
+              "उपसर्ग शब्द के आरंभ में जुड़कर अर्थ बदलता है (अ + ज्ञान = अज्ञान, प्र + गति = प्रगति); प्रत्यय शब्द के अंत में जुड़ता है (मीठा + आस = मिठास, लिख + आवट = लिखावट)।",
+              "पर्यायवाची (समान अर्थ: जल, नीर, पानी), विलोम (उलटा अर्थ: दिन-रात, आशा-निराशा), मुहावरे (वाक्यांश जिनका लाक्षणिक अर्थ होता है: नौ दो ग्यारह होना = भाग जाना) और लोकोक्तियाँ (पूरा वाक्य, अनुभव पर आधारित: जैसी करनी वैसी भरनी) अर्थ और प्रयोग के साथ याद करें।"
+            ],
+            "hi": [
+              "संज्ञा किसी व्यक्ति, वस्तु, स्थान या भाव का नाम है। भेद: व्यक्तिवाचक (राम, गंगा, दिल्ली), जातिवाचक (लड़का, नदी, शहर), भाववाचक (मिठास, बचपन, ईमानदारी); इनके साथ समूहवाचक (सेना, कक्षा) और द्रव्यवाचक (सोना, दूध, पानी) भी गिने जाते हैं।",
+              "संधि: दो वर्णों के मेल से होने वाला परिवर्तन। भेद: स्वर संधि (विद्या + आलय = विद्यालय, दीर्घ संधि), व्यंजन संधि (सत् + जन = सज्जन), विसर्ग संधि (निः + चल = निश्चल)।",
+              "समास: दो या अधिक शब्दों को मिलाकर नया छोटा शब्द बनाना। भेद: अव्ययीभाव (पहला पद प्रधान और अव्यय: यथाशक्ति, प्रतिदिन), तत्पुरुष (दूसरा पद प्रधान: राजपुत्र = राजा का पुत्र), कर्मधारय (विशेषण-विशेष्य या उपमान: नीलकमल), द्विगु (पहला पद संख्या: चौराहा, त्रिलोक), द्वंद्व (दोनों पद प्रधान, 'और' से जुड़े: माता-पिता), बहुव्रीहि (कोई तीसरा अर्थ: दशानन = रावण, नीलकंठ = शिव)।",
+              "उपसर्ग शब्द के आरंभ में जुड़कर अर्थ बदलता है (अ + ज्ञान = अज्ञान, प्र + गति = प्रगति); प्रत्यय शब्द के अंत में जुड़ता है (मीठा + आस = मिठास, लिख + आवट = लिखावट)।",
+              "पर्यायवाची (समान अर्थ: जल, नीर, पानी), विलोम (उलटा अर्थ: दिन-रात, आशा-निराशा), मुहावरे (वाक्यांश जिनका लाक्षणिक अर्थ होता है: नौ दो ग्यारह होना = भाग जाना) और लोकोक्तियाँ (पूरा वाक्य, अनुभव पर आधारित: जैसी करनी वैसी भरनी) अर्थ और प्रयोग के साथ याद करें।"
+            ]
+          },
+          "examples": {
+            "en": [
+              "'पीतांबर' (पीला है जो अंबर) कर्मधारय है, पर 'पीतांबर' का अर्थ 'श्रीकृष्ण' लें तो बहुव्रीहि: अर्थ से समास तय होता है।",
+              "'सप्ताह' (सात दिनों का समूह) में पहला पद संख्या है: द्विगु समास।"
+            ],
+            "hi": [
+              "'पीतांबर' (पीला है जो अंबर) कर्मधारय है, पर 'पीतांबर' का अर्थ 'श्रीकृष्ण' लें तो बहुव्रीहि: अर्थ से समास तय होता है।",
+              "'सप्ताह' (सात दिनों का समूह) में पहला पद संख्या है: द्विगु समास।"
+            ]
+          },
+          "sources": [
+            {
+              "title": {
+                "en": "NIOS D.El.Ed 503, Block 3: Language Learning in the Classroom",
+                "hi": "NIOS D.El.Ed 503, खंड 3: कक्षा में भाषा अधिगम"
+              },
+              "url": "https://www.nios.ac.in/media/documents/dled/Block3_503.pdf"
+            }
           ]
         }
       ]
