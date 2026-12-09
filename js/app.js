@@ -78,6 +78,14 @@
       bankBtn: "Practise {n}", bankPast: "past papers", bankScore: "Your {s} score so far", bankScoreHelp: "Latest answer to each question in this subject's past-paper bank.",
       bankNext: "Next {n} questions", fromPaper: "CTET {d}",
       topicsN: "topics", recommended: "Recommended",
+      wsTitle: "Worksheets", wsDesc: "Read a chapter's theory, answer a few questions on it, then go to the next chapter.",
+      wsChapter: "Chapter", wsChapterOf: "Chapter {a} of {b}", wsDoneN: "{a}/{b} chapters done", wsDoneSome: "{n} chapters done",
+      wsContinue: "Continue", wsTheory: "Theory", wsQuestions: "Questions", wsKeyIdeas: "Key ideas", wsRead: "Read",
+      wsPractise: "Practise {n} questions", wsResumeQ: "Continue questions ({a}/{b})", wsSeeScore: "See chapter score", wsNextQ: "Next question",
+      wsNextCh: "Next chapter", wsNextSub: "Next subject, {s}", wsAllDone: "You have finished every worksheet. Well done! 🎉",
+      wsRetry: "Practise {n} new questions", wsReread: "Read the theory again", wsAll: "All worksheets", wsReview: "Check these again",
+      wsNoQ: "There are no questions for this chapter yet.", wsGood: "Well done! You can move on to the next chapter.",
+      wsLow: "Read the key ideas once more, then try new questions, or move on and come back later.",
       changeExam: "Change exam", chooseExam: "Choose your exam", chooseHelp: "Your sets, mock tests, notes and results are kept separately for each exam.",
       comingSoon: "Coming soon", current: "Current", daysLeft: "{n} days to the exam", dayLeft: "1 day to the exam", examToday: "Exam day today. Best of luck!",
       marks: "Marks", negInfo: "{w} mark cut for each wrong answer"
@@ -148,6 +156,14 @@
       bankBtn: "{n} प्रश्न हल करें", bankPast: "पिछले पेपर", bankScore: "{s} में अब तक आपका स्कोर", bankScoreHelp: "इस विषय के पिछले-पेपर प्रश्नों में हर प्रश्न का आपका आख़िरी उत्तर।",
       bankNext: "अगले {n} प्रश्न", fromPaper: "CTET {d}",
       topicsN: "विषय", recommended: "सुझाया गया",
+      wsTitle: "वर्कशीट", wsDesc: "पहले अध्याय की थ्योरी पढ़ें, फिर उस पर कुछ प्रश्न हल करें, फिर अगले अध्याय पर जाएँ।",
+      wsChapter: "अध्याय", wsChapterOf: "अध्याय {a} / {b}", wsDoneN: "{a}/{b} अध्याय पूरे", wsDoneSome: "{n} अध्याय पूरे",
+      wsContinue: "जारी रखें", wsTheory: "थ्योरी", wsQuestions: "प्रश्न", wsKeyIdeas: "मुख्य अवधारणाएँ", wsRead: "पढ़ लिया",
+      wsPractise: "{n} प्रश्न हल करें", wsResumeQ: "प्रश्न जारी रखें ({a}/{b})", wsSeeScore: "अध्याय का स्कोर देखें", wsNextQ: "अगला प्रश्न",
+      wsNextCh: "अगला अध्याय", wsNextSub: "अगला विषय, {s}", wsAllDone: "आपने सारी वर्कशीट पूरी कर लीं। शाबाश! 🎉",
+      wsRetry: "{n} नए प्रश्न हल करें", wsReread: "थ्योरी फिर से पढ़ें", wsAll: "सभी वर्कशीट", wsReview: "इन्हें फिर से देखें",
+      wsNoQ: "इस अध्याय के लिए अभी प्रश्न नहीं हैं।", wsGood: "बहुत अच्छे! अब अगले अध्याय पर जाएँ।",
+      wsLow: "मुख्य अवधारणाएँ एक बार फिर पढ़ें, फिर नए प्रश्न हल करें, या आगे बढ़ें और बाद में लौटें।",
       changeExam: "परीक्षा बदलें", chooseExam: "अपनी परीक्षा चुनें", chooseHelp: "हर परीक्षा के सेट, मॉक टेस्ट, नोट्स और परिणाम अलग-अलग रखे जाते हैं।",
       comingSoon: "जल्द आ रहा है", current: "चालू", daysLeft: "परीक्षा में {n} दिन बाकी", dayLeft: "परीक्षा में 1 दिन बाकी", examToday: "आज परीक्षा है। शुभकामनाएँ!",
       marks: "अंक", negInfo: "हर गलत उत्तर पर {w} अंक कटेगा"
@@ -621,6 +637,9 @@
       if (h === "concepts") return renderConcepts();
       if (h === "notes") return renderNotes(null);
       if ((m = h.match(/^notes-([A-Za-z0-9_]+)$/))) return renderNotes(m[1]);
+      if (h === "worksheet") return renderWorksheets();
+      if ((m = h.match(/^ws-([A-Za-z0-9_]+_\d+)$/))) return renderWsTheory(m[1]);
+      if ((m = h.match(/^wsq-([A-Za-z0-9_]+_\d+)$/))) return renderWsQuiz(m[1]);
       await finalizeCompletedRuns();
       return renderHome();
     } catch (e) {
@@ -885,6 +904,7 @@
     const toolsHtml = `<div class="sets-head"><h2>${esc(t("tools"))}</h2></div>
       <div class="card set-card tools-card">
         ${toolRow("mock", "⏱️", t("mockTitle"), mockDesc())}
+        ${wsHomeRow()}
         <div class="mode-row">
           <div class="mode-info"><div class="mode-name">📘 ${esc(t("notes"))}</div><div class="mode-status">${esc(t("notesDesc"))}</div></div>
           <div class="mode-btns"><a class="btn secondary" href="#notes">${esc(t("open"))}</a></div>
@@ -936,6 +956,16 @@
       const h = location.hash.replace(/^#\/?/, "");
       if ((h === "" || h === "home") && document.querySelector(".set-card")) renderHome(true);
     });
+  }
+
+  // Home: the worksheets row (chapters done so far; the total needs notes.json, which home doesn't load).
+  function wsHomeRow() {
+    const p = wsLoad(), done = Object.keys(p.ch).filter(k => p.ch[k] && p.ch[k].done).length;
+    return `<div class="mode-row">
+      <div class="mode-info"><div class="mode-name">📝 ${esc(t("wsTitle"))}</div>
+        <div class="mode-status">${done ? `<b class="ok">${esc(fill(t("wsDoneSome"), { n: done }))}</b>` : esc(t("wsDesc"))}</div></div>
+      <div class="mode-btns"><a class="btn${p.last ? " primary" : ""}" href="#worksheet">${esc(p.last ? t("wsContinue") : t("start"))}</a></div>
+    </div>`;
   }
 
   // Home: subject-wise practice from the past-paper banks, one row per subject with its progress.
@@ -1471,6 +1501,214 @@
       ${L(sec.intro) ? `<div class="muted">${esc(L(sec.intro))}</div>` : ""}
       ${blocks}${back}`;
     app.querySelectorAll("[data-practice]").forEach(b => b.onclick = () => openPractice(b.dataset.practice, []));
+    window.scrollTo(0, 0);
+  }
+
+  // ---------- WORKSHEETS (learn a chapter, practise it, move on) ----------
+  // Built from the exam's notes.json, so every exam with notes gets worksheets without new data:
+  // each notes section is a subject and each block a chapter. A chapter page (#ws-<section>_<n>) shows the
+  // block's points and tip plus the note of every concept it links; its questions (#wsq-<section>_<n>) are
+  // WS_COUNT questions on those concepts from every set and the pool (new first, then last wrong), answered
+  // with instant feedback; then the score and a Next chapter button. Progress is kept per exam and user in
+  // localStorage ctet_ws_<examId>_<user>; every answer is also an answer event, so concept scores move too.
+  const WS_COUNT = 5;
+  const wsKey = () => "ctet_ws_" + S.examId + "_" + (S.user ? S.user.id : S.student);
+  const wsLoad = () => { const p = Store.local.get(wsKey(), null); return p && typeof p === "object" && p.ch ? p : { ch: {}, last: null }; };
+  const wsSave = p => Store.local.set(wsKey(), p);
+  // Subjects (notes sections for the user's language) with their chapters, in notes order.
+  async function wsSubjects() {
+    const list = await loadNotes();
+    return list.map(s => ({
+      id: s.id, title: L(s.title) || secName(s.id),
+      chapters: (s.blocks || []).map((b, i) => ({
+        id: s.id + "_" + i, sec: s.id, n: i, b,
+        title: L(b.heading) || t("wsChapter") + " " + (i + 1),
+        concepts: (b.concepts || []).filter(c => S.concepts[c])
+      }))
+    })).filter(s => s.chapters.length);
+  }
+  const wsFlat = subs => subs.reduce((a, s) => a.concat(s.chapters), []);
+  // First chapter not finished yet, starting after the one used last (then from the top).
+  function wsNextOpen(subs, p) {
+    const f = wsFlat(subs), k = f.findIndex(c => c.id === p.last);
+    const order = f.slice(k + 1).concat(f.slice(0, k + 1));
+    return order.find(c => !(p.ch[c.id] && p.ch[c.id].done)) || null;
+  }
+  // WS_COUNT questions spread over the chapter's concepts: never answered first, then last answered wrong, then the rest.
+  async function wsPick(ch) {
+    const all = await allQuestions(), last = latestByQ();
+    const rank = q => { const l = last[q.id]; return !l ? 0 : l.ok ? 2 : 1; };
+    const lists = ch.concepts.map(c => shuffle(Object.values(all).filter(q => q.concept === c && qOn(q))).sort((x, y) => rank(x) - rank(y)));
+    const out = [], used = new Set();
+    for (let round = 0; out.length < WS_COUNT && lists.some(l => l.length > round); round++) {
+      lists.forEach(l => { const q = l[round]; if (q && out.length < WS_COUNT && !used.has(q.id)) { used.add(q.id); out.push(q.id); } });
+    }
+    return out;
+  }
+  function wsChapterStatus(st) {
+    if (st && st.done) return `<span class="pill ${100 * st.score / st.total >= PASS ? "green" : "red"}">✓ ${st.score}/${st.total}</span>`;
+    if (st && st.qids && Object.keys(st.answers || {}).length) return `<span class="pill amber">${esc(t("inProgress"))} ${Object.keys(st.answers).length}/${st.qids.length}</span>`;
+    if (st && st.read) return `<span class="pill">📖 ${esc(t("wsRead"))}</span>`;
+    return "";
+  }
+  async function wsFind(id) {
+    const subs = await wsSubjects();
+    for (const s of subs) { const ch = s.chapters.find(c => c.id === id); if (ch) return { subs, sub: s, ch }; }
+    return { subs, sub: null, ch: null };
+  }
+  const wsBack = () => `<a class="btn ghost" href="#worksheet">${esc(t("wsAll"))}</a>`;
+
+  // #worksheet: every subject with its chapters and progress, and a Continue button.
+  async function renderWorksheets() {
+    app.innerHTML = `<h1>📝 ${esc(t("wsTitle"))}</h1><div class="loading">…</div>`;
+    const subs = await wsSubjects(), p = wsLoad();
+    if (!subs.length) {
+      app.innerHTML = `<h1>📝 ${esc(t("wsTitle"))}</h1><div class="card">${esc(t("notesMissing"))}</div><a class="btn ghost block" href="#home">${esc(t("home"))}</a>`;
+      return;
+    }
+    const flat = wsFlat(subs), done = flat.filter(c => p.ch[c.id] && p.ch[c.id].done).length;
+    const next = wsNextOpen(subs, p);
+    const cards = subs.map(s => {
+      const d = s.chapters.filter(c => p.ch[c.id] && p.ch[c.id].done).length;
+      const nx = s.chapters.find(c => !(p.ch[c.id] && p.ch[c.id].done));
+      return `<div class="card ws-sub">
+        <div class="ws-sub-head"><div><div class="ws-sub-title">${esc(s.title)}</div>
+          <div class="muted small">${esc(fill(t("wsDoneN"), { a: d, b: s.chapters.length }))}</div>
+          <div class="bank-track"><i style="width:${Math.round(100 * d / s.chapters.length)}%"></i></div></div>
+          ${nx ? `<a class="btn secondary" href="#ws-${esc(nx.id)}">${esc(d ? t("wsContinue") : t("start"))}</a>` : `<span class="pill green">✓</span>`}</div>
+        ${s.chapters.map(c => `<a class="ws-row" href="#ws-${esc(c.id)}"><span class="ws-n">${c.n + 1}</span><span class="ws-t">${esc(c.title)}</span>${wsChapterStatus(p.ch[c.id])}</a>`).join("")}
+      </div>`;
+    }).join("");
+    app.innerHTML = `<h1>📝 ${esc(t("wsTitle"))}</h1>
+      <div class="muted">${esc(t("wsDesc"))}</div>
+      <div class="card ws-overall">
+        <div><b>${esc(fill(t("wsDoneN"), { a: done, b: flat.length }))}</b>
+          <div class="progress" style="margin-top:6px"><div style="width:${Math.round(100 * done / flat.length)}%"></div></div></div>
+        ${next ? `<a class="btn block" style="margin-top:12px" href="#ws-${esc(next.id)}">${esc(done || p.last ? t("wsContinue") : t("start"))}: ${esc(next.title)} ›</a>`
+               : `<div style="margin-top:10px">${esc(t("wsAllDone"))}</div>`}
+      </div>
+      ${cards}
+      <a class="btn ghost block" href="#home">${esc(t("home"))}</a>`;
+    window.scrollTo(0, 0);
+  }
+
+  // #ws-<chapter>: the theory, then a button to the questions.
+  async function renderWsTheory(id) {
+    app.innerHTML = `<div class="loading">…</div>`;
+    const { sub, ch } = await wsFind(id);
+    if (!ch) return go("#worksheet");
+    const p = wsLoad(), st = p.ch[id] || {};
+    st.read = true; p.ch[id] = st; p.last = id; wsSave(p);
+    const pts = LA(ch.b.points);
+    const answered = Object.keys(st.answers || {}).length;
+    const btnText = st.done ? t("wsSeeScore") : (st.qids && answered) ? fill(t("wsResumeQ"), { a: answered, b: st.qids.length }) : fill(t("wsPractise"), { n: WS_COUNT });
+    app.innerHTML = `
+      <div class="ws-crumb"><a href="#worksheet">📝 ${esc(t("wsTitle"))}</a> · ${esc(sub.title)}</div>
+      <div class="muted small">${esc(fill(t("wsChapterOf"), { a: ch.n + 1, b: sub.chapters.length }))} · 📖 ${esc(t("wsTheory"))}</div>
+      <h1>${esc(ch.title)}</h1>
+      ${pts.length ? `<div class="card note-block"><ul>${pts.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+        ${L(ch.b.tip) ? `<div class="note-tip">💡 <b>${esc(t("examTip"))}:</b> ${esc(L(ch.b.tip))}</div>` : ""}</div>` : ""}
+      ${ch.concepts.length ? `<h2 class="ws-h2">🔑 ${esc(t("wsKeyIdeas"))}</h2>
+        ${ch.concepts.map(c => `<div class="card ws-idea"><b>${esc(L(S.concepts[c].name))}</b><p>${esc(L(S.concepts[c].note))}</p></div>`).join("")}` : ""}
+      ${ch.concepts.length ? `<button class="btn block" id="wsGo">✍️ ${esc(btnText)} ›</button>` : `<div class="card">${esc(t("wsNoQ"))}</div>`}
+      <div class="btn-row" style="margin-top:10px">${wsBack()}</div>`;
+    const b = document.getElementById("wsGo"); if (b) b.onclick = () => go("#wsq-" + id);
+    window.scrollTo(0, 0);
+  }
+
+  // #wsq-<chapter>: the chapter's questions one by one with instant feedback, then the score.
+  async function renderWsQuiz(id) {
+    app.innerHTML = `<div class="loading">…</div>`;
+    const { subs, sub, ch } = await wsFind(id);
+    if (!ch) return go("#worksheet");
+    const p = wsLoad();
+    let st = p.ch[id] || {};
+    const all = await allQuestions();
+    // New questions when there are none yet, or when the saved ones are gone (data changed or other language).
+    if (!st.qids || !st.qids.length || st.qids.some(x => !all[x] || !qOn(all[x]))) {
+      st = { read: true, done: st.done, score: st.score, total: st.total, at: st.at, best: st.best, qids: await wsPick(ch), answers: {}, pos: 0, run: uid() };
+    }
+    p.ch[id] = st; p.last = id; wsSave(p);
+    const qs = st.qids.map(x => all[x]);
+    const head = `<div class="ws-crumb"><a href="#worksheet">📝 ${esc(t("wsTitle"))}</a> · ${esc(sub.title)}</div>
+      <div class="muted small">${esc(fill(t("wsChapterOf"), { a: ch.n + 1, b: sub.chapters.length }))} · ✍️ ${esc(t("wsQuestions"))}</div>
+      <h1>${esc(ch.title)}</h1>`;
+    if (!qs.length) { app.innerHTML = `${head}<div class="card">${esc(t("wsNoQ"))}</div><div class="btn-row">${wsBack()}</div>`; return; }
+    const pos = Math.min(st.pos || 0, qs.length);
+    if (pos >= qs.length) return wsSummary(head, subs, sub, ch, st, qs);
+    const q = qs[pos], ans = st.answers[q.id], opts = L(q.options);
+    const optHtml = opts.map((o, i) => {
+      let cls = "opt";
+      if (ans) cls += i === q.answer ? " correct" : i === ans.choice ? " wrong" : " dim";
+      return `<button class="${cls}" data-i="${i}" ${ans ? "disabled" : ""}><span class="k">${i + 1}</span><span>${esc(o)}</span></button>`;
+    }).join("");
+    const c = S.concepts[q.concept];
+    const last = pos === qs.length - 1;
+    app.innerHTML = `${head}
+      <div class="progress"><div style="width:${Math.round(100 * Object.keys(st.answers).length / qs.length)}%"></div></div>
+      <div class="muted small" style="margin-top:8px">${esc(t("q"))} ${pos + 1} ${esc(t("of"))} ${qs.length}${paperOf(q.id) ? ` · <span class="pill">📄 ${esc(fill(t("fromPaper"), { d: paperOf(q.id) }))}</span>` : ""}</div>
+      <div class="qtext">${esc(L(q.q))}</div>
+      <div class="options">${optHtml}</div>
+      ${ans ? `<div class="feedback ${ans.correct ? "ok" : "bad"}">
+        <div class="verdict">${ans.correct ? "✅ " + esc(t("correct")) : "❌ " + esc(t("wrong"))}</div>
+        ${deltaChip(q.concept, ans.d)}
+        ${ans.correct ? "" : `<div><span class="label">${esc(t("correctAns"))}:</span> (${q.answer + 1}) ${esc(opts[q.answer])}</div>`}
+        ${L(q.explain) ? `<div style="margin-top:6px"><span class="label">${esc(t("why"))}:</span> ${esc(L(q.explain))}</div>` : ""}
+        ${c ? `<details class="concept" ${ans.correct ? "" : "open"}><summary>📘 ${esc(t("concept"))}: ${esc(L(c.name))}</summary><p>${esc(L(c.note))}</p></details>` : ""}
+        <button class="btn block" style="margin-top:10px" id="wsNext">${esc(last ? t("wsSeeScore") : t("wsNextQ"))} ›</button>
+      </div>` : ""}
+      <div class="btn-row" style="margin-top:14px"><a class="btn ghost" href="#ws-${esc(id)}">📖 ${esc(t("wsReread"))}</a></div>`;
+    app.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+      if (st.answers[q.id]) return;
+      const i = parseInt(b.dataset.i, 10), ok = i === q.answer;
+      st.answers[q.id] = { choice: i, correct: ok, d: logWithDelta(q, ok, { mode: "instant", set_id: "worksheet", id: st.run }) };
+      wsSave(p);
+      renderWsQuiz(id).then(() => { const f = app.querySelector(".feedback"); if (f) f.scrollIntoView({ behavior: "smooth", block: "nearest" }); });
+    });
+    const nb = document.getElementById("wsNext");
+    if (nb) nb.onclick = () => {
+      st.pos = pos + 1;
+      if (st.pos >= qs.length) {
+        st.done = true; st.total = qs.length; st.at = new Date().toISOString();
+        st.score = qs.filter(x => st.answers[x.id] && st.answers[x.id].correct).length;
+        st.best = Math.max(st.best || 0, st.score);
+      }
+      wsSave(p); renderWsQuiz(id); window.scrollTo(0, 0);
+    };
+    if (!ans) window.scrollTo(0, 0);
+  }
+
+  // The chapter's score, a short review of wrong answers, and the way on.
+  function wsSummary(head, subs, sub, ch, st, qs) {
+    const score = qs.filter(x => st.answers[x.id] && st.answers[x.id].correct).length;
+    const pct = Math.round(100 * score / qs.length);
+    const flat = wsFlat(subs), next = flat[flat.findIndex(c => c.id === ch.id) + 1] || null;
+    const p = wsLoad(), left = flat.filter(c => !(p.ch[c.id] && p.ch[c.id].done));
+    const nextBtn = next
+      ? `<a class="btn block" href="#ws-${esc(next.id)}">${esc(next.sec === ch.sec ? t("wsNextCh") : fill(t("wsNextSub"), { s: (subs.find(s => s.id === next.sec) || {}).title || "" }))}: ${esc(next.title)} ›</a>`
+      : left.length ? `<a class="btn block" href="#ws-${esc(left[0].id)}">${esc(t("wsContinue"))}: ${esc(left[0].title)} ›</a>`
+      : `<div class="card">${esc(t("wsAllDone"))}</div>`;
+    const wrong = qs.filter(x => st.answers[x.id] && !st.answers[x.id].correct);
+    app.innerHTML = `${head}
+      <div class="card ws-score ${pct >= PASS ? "ok" : "low"}">
+        <div class="ws-big">${score}/${qs.length}</div>
+        <div>${esc(pct >= PASS ? t("wsGood") : t("wsLow"))}</div>
+        ${st.best && st.best > score ? `<div class="muted small">${esc(t("best"))}: ${st.best}/${qs.length}</div>` : ""}
+      </div>
+      ${nextBtn}
+      <div class="btn-row" style="margin-top:10px">
+        <button class="btn secondary" id="wsRetry">🔁 ${esc(fill(t("wsRetry"), { n: WS_COUNT }))}</button>
+        <a class="btn ghost" href="#ws-${esc(ch.id)}">📖 ${esc(t("wsReread"))}</a>
+      </div>
+      ${wrong.length ? `<h2 class="ws-h2">${esc(t("wsReview"))}</h2>${wrong.map(x => `<div class="card ws-idea"><div>${esc(L(x.q))}</div>
+        <div class="small" style="margin-top:6px"><span class="label">✅ ${esc(t("correctAns"))}:</span> ${esc(L(x.options)[x.answer])}</div>
+        ${L(x.explain) ? `<div class="muted small">${esc(L(x.explain))}</div>` : ""}</div>`).join("")}` : ""}
+      <div class="btn-row" style="margin-top:10px">${wsBack()}</div>`;
+    document.getElementById("wsRetry").onclick = () => {
+      const pp = wsLoad();
+      if (pp.ch[ch.id]) pp.ch[ch.id].qids = null;   // renderWsQuiz picks new ones and keeps the last score
+      wsSave(pp); renderWsQuiz(ch.id);
+    };
     window.scrollTo(0, 0);
   }
 

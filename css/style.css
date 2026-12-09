@@ -281,3 +281,24 @@ a.btn { text-decoration: none; }
 .bank-card .mode-name { font-weight: 700; }
 .bank-track { height: 4px; background: var(--line); border-radius: 2px; margin-top: 5px; overflow: hidden; max-width: 220px; }
 .bank-track i { display: block; height: 100%; background: var(--blue-2); }
+
+/* Worksheets (#worksheet, #ws-<chapter>, #wsq-<chapter>) */
+.ws-crumb { font-size: 13px; margin-bottom: 2px; }
+.ws-crumb a { text-decoration: none; font-weight: 600; }
+.ws-h2 { font-size: 16px; margin: 18px 2px 4px; }
+.ws-idea { padding: 12px 14px; margin: 8px 0; }
+.ws-idea b { color: var(--blue); }
+.ws-idea p { margin: 4px 0 0; font-size: 15px; }
+.ws-sub-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+.ws-sub-title { font-weight: 700; font-size: 17px; color: var(--blue); }
+.ws-sub-head .btn { min-height: 44px; padding: 8px 14px; font-size: 15px; flex: 0 0 auto; }
+.ws-row { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 6px 0; border-top: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+.ws-row .ws-n { flex: 0 0 26px; height: 26px; border-radius: 50%; background: var(--blue-soft); color: var(--blue); display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; }
+.ws-row .ws-t { flex: 1; font-size: 15px; }
+.ws-row .pill { flex: 0 0 auto; }
+.ws-score { text-align: center; }
+.ws-score .ws-big { font-size: 34px; font-weight: 800; }
+.ws-score.ok { background: var(--green-soft); border-color: #b7e2c4; }
+.ws-score.ok .ws-big { color: var(--green); }
+.ws-score.low { background: var(--amber-soft); border-color: #f5d7a8; }
+.ws-score.low .ws-big { color: var(--amber); }
